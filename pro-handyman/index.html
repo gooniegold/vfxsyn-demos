@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pro Handyman Services LLC: Handyman in Urbandale and the Des Moines Metro</title>
+<meta name="description" content="Pro Handyman Services LLC is licensed and insured handyman service based in Urbandale, serving West Des Moines, Ankeny, Johnston, Clive, Waukee and Ames. Free estimates. Call (515) 528-4761.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef0ea;--panel:#f8f9f4;--ink:#14213d;--muted:#55617a;--line:#ccd2c4;--accent:#d98a06;--accent-ink:A#14213d;--radius:2px;--max:1180px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Archivo",system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E")}
+h1,h2,h3{text-wrap:balance;line-height:1.02;font-family:"Archivo",serif}
+p{text-wrap:pretty}
+a{color:inherit}
+.num{font-variant-numeric:tabular-nums}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(20px,4vw,48px)}
+.eyebrow{display:block;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:var(--radius);font-weight:700;font-size:16px;text-decoration:none;border:1px solid var(--ink);transition:transform 160ms ease-out,opacity 160ms ease-out}
+.btn:active{transform:translateY(1px)}
+.btn-solid{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);box-shadow:0 10px 24px rgba(20,33,61,.16)}
+.btn-solid:hover{opacity:.92}
+.btn-ghost{background:transparent;color:var(--ink)}
+.btn-ghost:hover{opacity:.75}
+header{border-bottom:1px solid var(--line);background:var(--bg);position:relative;z-index:5}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:18px;padding-bottom:18px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.logo-mark{width:42px;height:42px;flex:none;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;border-radius:var(--radius);font-weight:900;font-size:15px;font-family:"Archivo",serif}
+.logo-text{line-height:1.1}
+.logo-text strong{display:block;font-size:18px;font-weight:900;white-space:nowrap}
+.logo-text span{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+nav{display:flex;align-items:center;gap:28px}
+nav a{text-decoration:none;font-weight:600;font-size:15px}
+nav a:hover{color:var(--accent)}
+.header-cta{display:flex;align-items:center;gap:20px}
+.header-phone{font-weight:800;font-size:17px;text-decoration:none;white-space:nowrap}
+.header-phone small{display:block;font-family:"IBM Plex Mono",monospace;font-weight:500;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.header-btn{padding:12px 20px;font-size:15px}
+.hero{padding-top:clamp(48px,7vw,92px);padding-bottom:clamp(40px,6vw,72px);position:relative}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(32px,5vw,68px);align-items:center}
+.hero h1{font-size:clamp(42px,6vw,78px);font-weight:900;margin:18px 0 22px;letter-spacing:-.01em}
+.hero h1 .accent{color:var(--accent)}
+.hero-sub{font-size:clamp(17px,1.6vw,20px);color:var(--muted);max-width:34em;margin-bottom:32px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px}
+.hero-note{margin-top:18px;font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--muted)}
+.scene{border:1px solid var(--line);background:var(--panel);border-radius:calc(var(--radius) + 4px);padding:26px;box-shadow:0 24px 48px rgba(20,33,61,.16),0 4px 12px rgba(20,33,61,.16);perspective:900px}
+.scene-inner{transform-style:preserve-3d;will-change:transform}
+.scene-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:10px}
+.scene-head strong{font-size:15px;font-weight:800}
+.scene-head span{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-align:right}
+.scene svg{width:100%;height:auto;display:block}
+.spec-row{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.spec-row:last-child{border-bottom:none}
+.spec-row dt{color:var(--muted)}
+.spec-row dd{font-weight:700;text-align:right}
+.trust-strip{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);margin-top:clamp(40px,6vw,64px)}
+.trust-strip ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr)}
+.trust-strip li{padding:20px 22px;font-weight:800;font-size:15px;border-left:1px solid var(--line);display:flex;align-items:center;gap:10px}
+.trust-strip li:first-child{border-left:none;padding-left:0}
+.trust-strip li::before{content:"";width:8px;height:8px;background:var(--accent);flex:none}
+section{padding:clamp(60px,9vw,108px) 0}
+.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:end;margin-bottom:clamp(34px,5vw,54px)}
+.sec-head h2{font-size:clamp(32px,4.4vw,54px);font-weight:900;margin-top:14px}
+.sec-head>p{color:var(--muted);font-size:17px;max-width:32em;justify-self:end}
+.index{border-top:1px solid var(--ink)}
+.index-row{display:grid;grid-template-columns:64px 1fr 1.15fr auto;gap:24px;align-items:baseline;padding:26px 0;border-bottom:1px solid var(--line)}
+.index-row .no{font-family:"IBM Plex Mono",monospace;font-size:14px;font-weight:600;color:var(--accent)}
+.index-row h3{font-size:clamp(21px,2.5vw,29px);font-weight:800}
+.index-row p{color:var(--muted);font-size:16px}
+.price{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:15px;white-space:nowrap;text-align:right}
+.price small{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{border:1px solid var(--line);background:var(--panel);border-radius:calc(var(--radius) + 4px);padding:28px;box-shadow:0 14px 30px rgba(20,33,61,.16)}
+.card .no{font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;color:var(--accent)}
+.card h3{font-size:23px;font-weight:800;margin:14px 0 10px}
+.card p{color:var(--muted);font-size:16px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.panel{border:1px solid var(--line);background:var(--panel);border-radius:calc(var(--radius) + 4px);padding:clamp(26px,4vw,40px);box-shadow:0 14px 30px rgba(20,33,61,.16)}
+.panel h3{font-size:26px;font-weight:800;margin:12px 0 14px}
+.panel p{color:var(--muted);font-size:16px;margin-bottom:16px}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:9px;margin-top:6px}
+.chips li{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600;background:var(--bg)}
+.big-num{font-family:"Archivo",serif;font-size:clamp(72px,9vw,120px);font-weight:900;line-height:.95;color:var(--accent)}
+.reviews{border:1px dashed var(--muted);border-radius:calc(var(--radius) + 4px);padding:clamp(28px,4vw,44px);text-align:left;background:var(--panel)}
+.reviews h3{font-size:clamp(24px,3vw,34px);font-weight:800;margin:12px 0 12px}
+.reviews p{color:var(--muted);font-size:17px;max-width:44em}
+.final{background:var(--ink);color:var(--bg);border-radius:calc(var(--radius) + 6px);padding:clamp(36px,6vw,64px);box-shadow:0 28px 56px rgba(20,33,61,.16)}
+.final h2{font-size:clamp(34px,5vw,60px);font-weight:900;margin:14px 0 16px}
+.final .eyebrow{color:var(--accent)}
+.final p{opacity:.82;font-size:18px;max-width:36em;margin-bottom:30px}
+.final .btn-ghost{border-color:var(--bg);color:var(--bg)}
+footer{border-top:1px solid var(--line);padding:34px 0 110px}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+.foot strong{color:var(--ink)}
+.foot a{text-decoration:none;font-weight:700;color:var(--ink)}
+.sticky-bar{display:none}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity 600ms ease-out,transform 600ms ease-out}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){
+ nav{display:none}
+ .hero-grid,.sec-head,.split{grid-template-columns:1fr}
+ .sec-head>p{justify-self:start}
+ .cards{grid-template-columns:1fr}
+ .trust-strip ul{grid-template-columns:1fr 1fr}
+ .trust-strip li{padding:16px 14px}
+ .trust-strip li:nth-child(odd){border-left:none;padding-left:0}
+ .index-row{grid-template-columns:44px 1fr auto;gap:14px}
+ .index-row p{grid-column:2/4}
+ .header-phone{display:none}
+}
+@media(max-width:640px){
+ .sticky-bar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);box-shadow:0 -12px 28px rgba(20,33,61,.16)}
+ .sticky-bar a{text-align:center;text-decoration:none;font-weight:800;font-size:16px;padding:15px 10px;border-radius:var(--radius);border:1px solid var(--ink)}
+ .sticky-bar .call{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+ .hero-ctas .btn{width:100%;justify-content:center}
+ .logo-text strong{font-size:16px;white-space:normal}
+ .header-btn{display:none}
+ .btn{max-width:100%;overflow-wrap:anywhere}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{transition:none!important;animation:none!important}
+ .reveal{opacity:1;transform:none}
+}
+
+.hero h1{text-transform:uppercase}
+.final{background:#14213d;color:#eef0ea}
+.final .btn-ghost{border-color:#eef0ea;color:#eef0ea}
+
+</style>
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+<div id="top"></div>
+<header><div class="wrap topbar">
+<a class="logo" href="#top"><span class="logo-mark">P</span><span class="logo-text"><strong>Pro Handyman Services LLC</strong><span>Licensed handyman · Urbandale</span></span></a>
+<nav><a href="#services">Services</a><a href="#how">How it works</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+<div class="header-cta"><a class="header-phone num" href="tel:+15155284761"><small>Call or text</small>(515) 528-4761</a><a class="btn btn-solid header-btn" href="tel:+15155284761">Free estimate</a></div>
+</div></header>
+<main>
+<div class="wrap hero"><div class="hero-grid">
+<div>
+<span class="eyebrow">Licensed and insured handyman · Urbandale, Iowa</span>
+<h1>The list is not <span class="accent">fixing itself.</span></h1>
+<p class="hero-sub">Pro Handyman Services LLC handles handyman work around the home across the Des Moines metro. Licensed, insured, and free estimates before any work starts.</p>
+<div class="hero-ctas"><a class="btn btn-solid num" href="tel:+15155284761">Call (515) 528-4761</a><a class="btn btn-ghost" href="#contact">Free estimate</a></div>
+<p class="hero-note">Free estimates · Licensed and insured</p>
+</div>
+<div class="scene reveal"><div class="scene-inner">
+<div class="scene-head"><strong>The tool wall</strong><span>Scroll to lift it</span></div>
+<svg viewBox="0 0 520 250" role="img" aria-label="Tool wall with hammer, wrench and level">
+<rect x="36" y="22" width="448" height="196" fill="#f8f9f4" stroke="#14213d" stroke-width="5"/>
+<g fill="#ccd2c4"><circle cx="80" cy="58" r="4"/><circle cx="140" cy="58" r="4"/><circle cx="200" cy="58" r="4"/><circle cx="260" cy="58" r="4"/><circle cx="320" cy="58" r="4"/><circle cx="380" cy="58" r="4"/><circle cx="440" cy="58" r="4"/><circle cx="80" cy="188" r="4"/><circle cx="140" cy="188" r="4"/><circle cx="200" cy="188" r="4"/><circle cx="260" cy="188" r="4"/><circle cx="320" cy="188" r="4"/><circle cx="380" cy="188" r="4"/><circle cx="440" cy="188" r="4"/></g>
+<g class="floaty" data-depth="0.7">
+<path d="M104 66 h64 v26 h-30 v78 h-24 V92 h-10 Z" fill="#14213d"/>
+<rect x="114" y="150" width="24" height="34" fill="#d98a06"/>
+</g>
+<g class="floaty" data-depth="1.2">
+<circle cx="262" cy="84" r="26" fill="none" stroke="#14213d" stroke-width="16"/>
+<rect x="252" y="102" width="20" height="82" fill="#14213d"/>
+<circle cx="262" cy="172" r="7" fill="#f8f9f4"/>
+</g>
+<g class="floaty" data-depth="0.9">
+<rect x="330" y="78" width="118" height="30" fill="#d98a06"/>
+<rect x="374" y="86" width="30" height="14" fill="#f8f9f4" stroke="#14213d" stroke-width="3"/>
+<circle cx="389" cy="93" r="4" fill="#14213d"/>
+<rect x="330" y="140" width="118" height="16" fill="#14213d"/>
+<g stroke="#f8f9f4" stroke-width="3"><line x1="348" y1="140" x2="348" y2="150"/><line x1="372" y1="140" x2="372" y2="150"/><line x1="396" y1="140" x2="396" y2="150"/><line x1="420" y1="140" x2="420" y2="150"/></g>
+</g>
+<defs><clipPath id="wallclip"><rect x="40" y="26" width="440" height="188"/></clipPath></defs>
+<g clip-path="url(#wallclip)"><rect class="shine" x="60" y="0" width="44" height="250" fill="#ffffff" opacity=".35"/></g>
+</svg>
+<dl>
+<div class="spec-row"><dt>Owner</dt><dd>Moises Robles</dd></div>
+<div class="spec-row"><dt>Based in</dt><dd>Urbandale</dd></div>
+<div class="spec-row"><dt>Estimates</dt><dd>Free</dd></div>
+<div class="spec-row"><dt>Hours</dt><dd class="num">Mon to Fri 7:30 to 7</dd></div>
+</dl>
+</div></div>
+</div>
+<div class="trust-strip reveal"><ul><li>Licensed and insured</li><li>Free estimates</li><li>Urbandale based</li><li>Metro wide service</li></ul></div>
+</div>
+<section id="services"><div class="wrap">
+<div class="sec-head reveal"><div><span class="eyebrow">Handyman service</span><h2>One call for the whole list.</h2></div><p>Every home has a running list. Call, walk through yours, and get a free estimate from a licensed and insured pro.</p></div>
+<div class="index"><div class="index-row reveal"><span class="no">01</span><h3>Handyman work</h3><p>Repairs and fixes around the home, handled by one licensed pro.</p><div class="price"></div></div><div class="index-row reveal"><span class="no">02</span><h3>Free estimates</h3><p>Know where you stand before work begins. No pressure, no surprises.</p><div class="price"></div></div><div class="index-row reveal"><span class="no">03</span><h3>Licensed and insured</h3><p>Pro Handyman Services LLC is licensed and insured for peace of mind.</p><div class="price"></div></div></div>
+</div></section>
+<section style="padding-top:0"><div class="wrap"><div class="split">
+<div class="panel reveal"><span class="eyebrow">Service area</span><h3>Urbandale and across the metro.</h3><p>Based in Urbandale and serving these communities.</p>
+<ul class="chips"><li>Urbandale</li><li>West Des Moines</li><li>Ankeny</li><li>Johnston</li><li>Clive</li><li>Waukee</li><li>Ames</li></ul></div>
+<div class="panel reveal"><span class="eyebrow">Hours</span><h3>Early starts, Saturday too.</h3>
+<dl>
+<div class="spec-row"><dt>Monday to Friday</dt><dd class="num">7:30 AM to 7 PM</dd></div>
+<div class="spec-row"><dt>Saturday</dt><dd class="num">7:30 AM to 3 PM</dd></div>
+</dl>
+<p style="margin-top:16px">Owner Moises Robles. Call for your free estimate.</p></div>
+</div></div></section>
+<section id="how"><div class="wrap">
+<div class="sec-head reveal"><div><span class="eyebrow">How it works</span><h2>Simple from first call to done.</h2></div><p>No forms to wrestle with and no runaround. One call or text gets the ball rolling.</p></div>
+<div class="cards"><article class="card reveal"><span class="no">01</span><h3>Call with your list</h3><p>Reach Moises Robles at (515) 528-4761 and walk through what needs doing.</p></article><article class="card reveal"><span class="no">02</span><h3>Get a free estimate</h3><p>Know the plan and the price before any work starts.</p></article><article class="card reveal"><span class="no">03</span><h3>Cross it off</h3><p>Licensed and insured handyman work, done and off your list.</p></article></div></div></section>
+<section id="reviews"><div class="wrap"><div class="reviews reveal">
+<span class="eyebrow">Reviews</span><h3>Real reviews will live here.</h3><p>This space is reserved for real customer reviews, in their own words, once they are collected. No borrowed stars, no made up quotes. When the first reviews come in, they will live right here.</p>
+</div></div></section>
+<section id="contact"><div class="wrap"><div class="final reveal">
+<span class="eyebrow">Free estimates</span>
+<h2>Start with a free estimate.</h2>
+<p>Pro Handyman Services LLC serves Urbandale, West Des Moines, Ankeny, Johnston, Clive, Waukee, and Ames. Call today.</p>
+<div class="hero-ctas"><a class="btn btn-solid num" href="tel:+15155284761">Call (515) 528-4761</a><a class="btn btn-ghost" href="#services">How it works</a></div>
+</div></div></section>
+</main>
+<footer><div class="wrap foot">
+<div><strong>Pro Handyman Services LLC</strong><br>Licensed and insured handyman · Urbandale, Iowa<br>Mon to Fri 7:30 to 7 · Sat 7:30 to 3</div>
+<div><a class="num" href="tel:+15155284761">(515) 528-4761</a></div>
+<div>Demo by VFXSYN Web Design</div>
+</div></footer>
+<div class="sticky-bar"><a class="call num" href="tel:+15155284761">Call (515) 528-4761</a><a href="tel:+15155284761">Free estimate</a></div>
+
+
+<script>
+(function(){
+ var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+ var els=document.querySelectorAll(".reveal");
+ if(reduced||!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("in")});}
+ else{var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)});}
+ if(reduced)return;
+ var scene=document.querySelector(".scene-inner"),shine=document.querySelector(".shine"),floats=document.querySelectorAll(".floaty");
+ var ticking=false;
+ function update(){
+   var y=window.scrollY||0;
+   var p=Math.min(1,Math.max(0,y/700));
+   if(scene){scene.style.transform="rotateX("+(6-6*p)+"deg) rotateY("+(-5+5*p)+"deg) translateY("+(-8*p)+"px)";}
+   if(shine){shine.style.transform="translateX("+(-160+560*p)+"px) skewX(-18deg)";shine.style.opacity=String(.15+.75*Math.sin(p*Math.PI));}
+   floats.forEach(function(f,i){var d=parseFloat(f.getAttribute("data-depth")||"1");f.style.transform="translateY("+(-y*0.06*d)+"px)";});
+   ticking=false;
+ }
+ window.addEventListener("scroll",function(){if(!ticking){ticking=true;requestAnimationFrame(update);}},{passive:true});
+ update();
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Juan's Car Detailing: Mobile Detailing in Des Moines</title>
+<meta name="description" content="Juan's Car Detailing is mobile detailing in Des Moines. We detail at your home or your job. DM or call 515-305-5578. Starting at prices by vehicle size.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,800;1,900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6f8;--panel:#ffffff;--ink:#101820;--muted:#5a6672;--line:#d8dee5;--accent:#d90429;--accent-ink:A#101820;--radius:4px;--max:1180px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Archivo",system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E")}
+h1,h2,h3{text-wrap:balance;line-height:1.02;font-family:"Archivo",serif}
+p{text-wrap:pretty}
+a{color:inherit}
+.num{font-variant-numeric:tabular-nums}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(20px,4vw,48px)}
+.eyebrow{display:block;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:var(--radius);font-weight:700;font-size:16px;text-decoration:none;border:1px solid var(--ink);transition:transform 160ms ease-out,opacity 160ms ease-out}
+.btn:active{transform:translateY(1px)}
+.btn-solid{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);box-shadow:0 10px 24px rgba(16,24,32,.14)}
+.btn-solid:hover{opacity:.92}
+.btn-ghost{background:transparent;color:var(--ink)}
+.btn-ghost:hover{opacity:.75}
+header{border-bottom:1px solid var(--line);background:var(--bg);position:relative;z-index:5}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:18px;padding-bottom:18px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.logo-mark{width:42px;height:42px;flex:none;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;border-radius:var(--radius);font-weight:900;font-size:15px;font-family:"Archivo",serif}
+.logo-text{line-height:1.1}
+.logo-text strong{display:block;font-size:18px;font-weight:900;white-space:nowrap}
+.logo-text span{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+nav{display:flex;align-items:center;gap:28px}
+nav a{text-decoration:none;font-weight:600;font-size:15px}
+nav a:hover{color:var(--accent)}
+.header-cta{display:flex;align-items:center;gap:20px}
+.header-phone{font-weight:800;font-size:17px;text-decoration:none;white-space:nowrap}
+.header-phone small{display:block;font-family:"IBM Plex Mono",monospace;font-weight:500;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.header-btn{padding:12px 20px;font-size:15px}
+.hero{padding-top:clamp(48px,7vw,92px);padding-bottom:clamp(40px,6vw,72px);position:relative}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(32px,5vw,68px);align-items:center}
+.hero h1{font-size:clamp(42px,6vw,78px);font-weight:900;margin:18px 0 22px;letter-spacing:-.01em}
+.hero h1 .accent{color:var(--accent)}
+.hero-sub{font-size:clamp(17px,1.6vw,20px);color:var(--muted);max-width:34em;margin-bottom:32px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px}
+.hero-note{margin-top:18px;font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--muted)}
+.scene{border:1px solid var(--line);background:var(--panel);border-radius:calc(var(--radius) + 4px);padding:26px;box-shadow:0 24px 48px rgba(16,24,32,.14),0 4px 12px rgba(16,24,32,.14);perspective:900px}
+.scene-inner{transform-style:preserve-3d;will-change:transform}
+.scene-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:10px}
+.scene-head strong{font-size:15px;font-weight:800}
+.scene-head span{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-align:right}
+.scene svg{width:100%;height:auto;display:block}
+.spec-row{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.spec-row:last-child{border-bottom:none}
+.spec-row dt{color:var(--muted)}
+.spec-row dd{font-weight:700;text-align:right}
+.trust-strip{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);margin-top:clamp(40px,6vw,64px)}
+.trust-strip ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr)}
+.trust-strip li{padding:20px 22px;font-weight:800;font-size:15px;border-left:1px solid var(--line);display:flex;align-items:center;gap:10px}
+.trust-strip li:first-child{border-left:none;padding-left:0}
+.trust-strip li::before{content:"";width:8px;height:8px;background:var(--accent);flex:none}
+section{padding:clamp(60px,9vw,108px) 0}
+.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:end;margin-bottom:clamp(34px,5vw,54px)}
+.sec-head h2{font-size:clamp(32px,4.4vw,54px);font-weight:900;margin-top:14px}
+.sec-head>p{color:var(--muted);font-size:17px;max-width:32em;justify-self:end}
+.index{border-top:1px solid var(--ink)}
+.index-row{display:grid;grid-template-columns:64px 1fr 1.15fr auto;gap:24px;align-items:baseline;padding:26px 0;border-bottom:1px solid var(--line)}
+.index-row .no{font-family:"IBM Plex Mono",monospace;font-size:14px;font-weight:600;color:var(--accent)}
+.index-row h3{font-size:clamp(21px,2.5vw,29px);font-weight:800}
+.index-row p{color:var(--muted);font-size:16px}
+.price{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:15px;white-space:nowrap;text-align:right}
+.price small{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{border:1px solid var(--line);background:var(--panel);border-radius:calc(var(--radius) + 4px);padding:28px;box-shadow:0 14px 30px rgba(16,24,32,.14)}
+.card .no{font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;color:var(--accent)}
+.card h3{font-size:23px;font-weight:800;margin:14px 0 10px}
+.card p{color:var(--muted);font-size:16px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.panel{border:1px solid var(--line);background:var(--panel);border-radius:calc(var(--radius) + 4px);padding:clamp(26px,4vw,40px);box-shadow:0 14px 30px rgba(16,24,32,.14)}
+.panel h3{font-size:26px;font-weight:800;margin:12px 0 14px}
+.panel p{color:var(--muted);font-size:16px;margin-bottom:16px}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:9px;margin-top:6px}
+.chips li{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600;background:var(--bg)}
+.big-num{font-family:"Archivo",serif;font-size:clamp(72px,9vw,120px);font-weight:900;line-height:.95;color:var(--accent)}
+.reviews{border:1px dashed var(--muted);border-radius:calc(var(--radius) + 4px);padding:clamp(28px,4vw,44px);text-align:left;background:var(--panel)}
+.reviews h3{font-size:clamp(24px,3vw,34px);font-weight:800;margin:12px 0 12px}
+.reviews p{color:var(--muted);font-size:17px;max-width:44em}
+.final{background:var(--ink);color:var(--bg);border-radius:calc(var(--radius) + 6px);padding:clamp(36px,6vw,64px);box-shadow:0 28px 56px rgba(16,24,32,.14)}
+.final h2{font-size:clamp(34px,5vw,60px);font-weight:900;margin:14px 0 16px}
+.final .eyebrow{color:var(--accent)}
+.final p{opacity:.82;font-size:18px;max-width:36em;margin-bottom:30px}
+.final .btn-ghost{border-color:var(--bg);color:var(--bg)}
+footer{border-top:1px solid var(--line);padding:34px 0 110px}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+.foot strong{color:var(--ink)}
+.foot a{text-decoration:none;font-weight:700;color:var(--ink)}
+.sticky-bar{display:none}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity 600ms ease-out,transform 600ms ease-out}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){
+ nav{display:none}
+ .hero-grid,.sec-head,.split{grid-template-columns:1fr}
+ .sec-head>p{justify-self:start}
+ .cards{grid-template-columns:1fr}
+ .trust-strip ul{grid-template-columns:1fr 1fr}
+ .trust-strip li{padding:16px 14px}
+ .trust-strip li:nth-child(odd){border-left:none;padding-left:0}
+ .index-row{grid-template-columns:44px 1fr auto;gap:14px}
+ .index-row p{grid-column:2/4}
+ .header-phone{display:none}
+}
+@media(max-width:640px){
+ .sticky-bar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);box-shadow:0 -12px 28px rgba(16,24,32,.14)}
+ .sticky-bar a{text-align:center;text-decoration:none;font-weight:800;font-size:16px;padding:15px 10px;border-radius:var(--radius);border:1px solid var(--ink)}
+ .sticky-bar .call{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+ .hero-ctas .btn{width:100%;justify-content:center}
+ .logo-text strong{font-size:16px;white-space:normal}
+ .header-btn{display:none}
+ .btn{max-width:100%;overflow-wrap:anywhere}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{transition:none!important;animation:none!important}
+ .reveal{opacity:1;transform:none}
+}
+
+.hero h1{font-style:italic;text-transform:uppercase}
+
+</style>
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+<div id="top"></div>
+<header><div class="wrap topbar">
+<a class="logo" href="#top"><span class="logo-mark">J</span><span class="logo-text"><strong>Juan's Car Detailing</strong><span>Mobile detailing · Des Moines</span></span></a>
+<nav><a href="#services">Services</a><a href="#how">How it works</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+<div class="header-cta"><a class="header-phone num" href="tel:+15153055578"><small>Call or text</small>515-305-5578</a><a class="btn btn-solid header-btn" href="tel:+15153055578">Book a detail</a></div>
+</div></header>
+<main>
+<div class="wrap hero"><div class="hero-grid">
+<div>
+<span class="eyebrow">Mobile detailing · Des Moines, Iowa</span>
+<h1>Detailed at home <span class="accent">or at work.</span></h1>
+<p class="hero-sub">Juan's Car Detailing is mobile in Des Moines, so the detail happens at your home or your job. DM or call to book your spot.</p>
+<div class="hero-ctas"><a class="btn btn-solid num" href="tel:+15153055578">Call 515-305-5578</a><a class="btn btn-ghost" href="#services">See prices</a></div>
+<p class="hero-note">DM or call to book · Mon to Fri, 10 AM to 4 PM</p>
+</div>
+<div class="scene reveal"><div class="scene-inner">
+<div class="scene-head"><strong>Sized and priced</strong><span>Scroll for the shine</span></div>
+<svg viewBox="0 0 520 230" role="img" aria-label="SUV silhouette with a shine pass">
+<defs><clipPath id="carclip2"><path d="M30 160 L44 108 C48 92 60 84 82 82 L150 76 C176 48 214 34 268 34 C330 34 378 56 408 84 L462 96 C486 102 496 116 494 140 L492 160 L456 160 A40 40 0 0 0 376 160 L172 160 A40 40 0 0 0 92 160 Z"/></clipPath></defs>
+<g class="floaty" data-depth="0.6"><line x1="6" y1="204" x2="514" y2="204" stroke="#101820" stroke-width="3"/><line x1="30" y1="204" x2="90" y2="204" stroke="#d90429" stroke-width="6"/><line x1="150" y1="204" x2="210" y2="204" stroke="#d90429" stroke-width="6"/><line x1="270" y1="204" x2="330" y2="204" stroke="#d90429" stroke-width="6"/><line x1="390" y1="204" x2="450" y2="204" stroke="#d90429" stroke-width="6"/></g>
+<path d="M30 160 L44 108 C48 92 60 84 82 82 L150 76 C176 48 214 34 268 34 C330 34 378 56 408 84 L462 96 C486 102 496 116 494 140 L492 160 L456 160 A40 40 0 0 0 376 160 L172 160 A40 40 0 0 0 92 160 Z" fill="#101820"/>
+<path d="M168 72 C192 50 224 44 258 44 L258 72 Z M272 44 C318 46 354 56 380 74 L272 74 Z M96 84 L150 80 L150 104 L92 104 Z" fill="#ffffff"/>
+<g clip-path="url(#carclip2)"><rect class="shine" x="60" y="10" width="64" height="180" fill="#ffffff" opacity=".55"/></g>
+<circle cx="132" cy="160" r="29" fill="#101820"/><circle cx="132" cy="160" r="14" fill="none" stroke="#ffffff" stroke-width="5"/>
+<circle cx="416" cy="160" r="29" fill="#101820"/><circle cx="416" cy="160" r="14" fill="none" stroke="#ffffff" stroke-width="5"/>
+<path d="M44 128 L478 128" stroke="#d90429" stroke-width="5"/>
+</svg>
+<dl>
+<div class="spec-row"><dt>Service</dt><dd>Mobile, home or job</dd></div>
+<div class="spec-row"><dt>Booking</dt><dd>DM or call</dd></div>
+<div class="spec-row"><dt>Hours</dt><dd class="num">Mon to Fri, 10 AM to 4 PM</dd></div>
+<div class="spec-row"><dt>Based in</dt><dd>Des Moines</dd></div>
+</dl>
+</div></div>
+</div>
+<div class="trust-strip reveal"><ul><li>Mobile service</li><li>Home or job</li><li>DM or call to book</li><li>Priced by vehicle size</li></ul></div>
+</div>
+<section id="services"><div class="wrap">
+<div class="sec-head reveal"><div><span class="eyebrow">Packages</span><h2>Priced by the size of your ride.</h2></div><p>Starting at prices from Juan's Booksy listing. DM or call to confirm your price and book.</p></div>
+<div class="index"><div class="index-row reveal"><span class="no">01</span><h3>Sedan to Truck Crew Cab</h3><p>Full detail pricing for sedans up through crew cab trucks.</p><div class="price num"><small>Starting at</small>$150+</div></div><div class="index-row reveal"><span class="no">02</span><h3>SUV to Truck Regular Cab</h3><p>Full detail pricing for SUVs up through regular cab trucks.</p><div class="price num"><small>Starting at</small>$195+</div></div><div class="index-row reveal"><span class="no">03</span><h3>Mini Van to King Cab</h3><p>Full detail pricing for mini vans up through king cab trucks.</p><div class="price num"><small>Starting at</small>$250+</div></div><div class="index-row reveal"><span class="no">04</span><h3>Interior Only</h3><p>Just the inside, refreshed and reset. Sedan pricing shown.</p><div class="price num"><small>Starting at</small>$130+</div></div></div>
+</div></section>
+<section id="how"><div class="wrap">
+<div class="sec-head reveal"><div><span class="eyebrow">How it works</span><h2>Simple from first call to done.</h2></div><p>No forms to wrestle with and no runaround. One call or text gets the ball rolling.</p></div>
+<div class="cards"><article class="card reveal"><span class="no">01</span><h3>DM or call</h3><p>Message Juan or call 515-305-5578 with your vehicle and location.</p></article><article class="card reveal"><span class="no">02</span><h3>Pick your time</h3><p>Booking hours run Monday to Friday, 10 AM to 4 PM.</p></article><article class="card reveal"><span class="no">03</span><h3>We come to you</h3><p>Mobile detailing at your home or your job in Des Moines.</p></article></div></div></section>
+<section id="reviews"><div class="wrap"><div class="reviews reveal">
+<span class="eyebrow">Reviews</span><h3>Real reviews will live here.</h3><p>This space is reserved for real customer reviews, in their own words, once they are collected. No borrowed stars, no made up quotes. When the first reviews come in, they will live right here.</p>
+</div></div></section>
+<section id="contact"><div class="wrap"><div class="final reveal">
+<span class="eyebrow">Book your detail</span>
+<h2>Your driveway is the shop.</h2>
+<p>DM or call Juan's Car Detailing to book mobile detailing at your home or job in Des Moines.</p>
+<div class="hero-ctas"><a class="btn btn-solid num" href="tel:+15153055578">Call 515-305-5578</a><a class="btn btn-ghost" href="#services">See prices</a></div>
+</div></div></section>
+</main>
+<footer><div class="wrap foot">
+<div><strong>Juan's Car Detailing</strong><br>Mobile detailing · Des Moines, Iowa<br>Mon to Fri, 10 AM to 4 PM</div>
+<div><a class="num" href="tel:+15153055578">515-305-5578</a></div>
+<div>Demo by VFXSYN Web Design</div>
+</div></footer>
+<div class="sticky-bar"><a class="call num" href="tel:+15153055578">Call 515-305-5578</a><a href="tel:+15153055578">Book a detail</a></div>
+
+
+<script>
+(function(){
+ var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+ var els=document.querySelectorAll(".reveal");
+ if(reduced||!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("in")});}
+ else{var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)});}
+ if(reduced)return;
+ var scene=document.querySelector(".scene-inner"),shine=document.querySelector(".shine"),floats=document.querySelectorAll(".floaty");
+ var ticking=false;
+ function update(){
+   var y=window.scrollY||0;
+   var p=Math.min(1,Math.max(0,y/700));
+   if(scene){scene.style.transform="rotateX("+(6-6*p)+"deg) rotateY("+(-5+5*p)+"deg) translateY("+(-8*p)+"px)";}
+   if(shine){shine.style.transform="translateX("+(-160+560*p)+"px) skewX(-18deg)";shine.style.opacity=String(.15+.75*Math.sin(p*Math.PI));}
+   floats.forEach(function(f,i){var d=parseFloat(f.getAttribute("data-depth")||"1");f.style.transform="translateY("+(-y*0.06*d)+"px)";});
+   ticking=false;
+ }
+ window.addEventListener("scroll",function(){if(!ticking){ticking=true;requestAnimationFrame(update);}},{passive:true});
+ update();
+})();
+</script>
+
+</body>
+</html>

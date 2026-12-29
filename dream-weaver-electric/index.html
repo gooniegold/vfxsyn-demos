@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dream Weaver Electric LLC | Electrician in Des Moines, Iowa</title>
+<meta name="description" content="Dream Weaver Electric LLC is a family owned electrical business in Des Moines, Iowa, with 10 years in the trade. Call or text 515-631-8443.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b1220; --bg-2:#0f1830; --panel:#111c33; --ink:#e9edf6; --muted:#9aa7c2;
+  --line:#263453; --accent:#f5b301; --accent-ink:#171200; --radius:6px; --max:1200px; --p:0;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Inter",system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;z-index:60;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E")}
+h1,h2,h3{font-family:"Space Grotesk","Inter",sans-serif;text-wrap:balance;line-height:1.02}
+p{text-wrap:pretty}
+a{color:inherit}
+.num{font-variant-numeric:tabular-nums}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(20px,4vw,48px)}
+.eyebrow{display:block;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;border-radius:var(--radius);font-weight:700;font-size:16px;text-decoration:none;border:1px solid var(--ink);cursor:pointer;font-family:inherit;transition:transform 160ms ease-out,opacity 160ms ease-out}
+.btn:active{transform:translateY(1px)}
+.btn-solid{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn-solid:hover{opacity:.92}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{background:var(--bg-2)}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity 450ms ease-out,transform 450ms ease-out}
+.reveal.in{opacity:1;transform:none}
+
+header{border-bottom:1px solid var(--line);background:var(--bg)}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:18px;padding-bottom:18px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.logo-mark{width:42px;height:42px;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;border-radius:var(--radius);font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:16px;flex:none}
+.logo-text{line-height:1.1}
+.logo-text strong{display:block;font-family:"Space Grotesk",sans-serif;font-size:18px;font-weight:700;white-space:nowrap}
+.logo-text span{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+nav{display:flex;align-items:center;gap:28px}
+nav a{text-decoration:none;font-weight:600;font-size:15px;color:var(--muted)}
+nav a:hover{color:var(--accent)}
+.header-cta{display:flex;align-items:center;gap:20px}
+.header-phone{font-weight:700;font-size:17px;text-decoration:none;white-space:nowrap}
+.header-phone small{display:block;font-family:"IBM Plex Mono",monospace;font-weight:500;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.header-btn{padding:12px 20px;font-size:15px}
+
+.hero{padding-top:clamp(48px,7vw,92px);padding-bottom:clamp(40px,6vw,72px)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,72px);align-items:start}
+.hero h1{font-size:clamp(46px,6.6vw,88px);font-weight:700;margin:18px 0 22px}
+.hero h1 .accent{color:var(--accent)}
+.hero-sub{font-size:clamp(17px,1.6vw,20px);color:var(--muted);max-width:33em;margin-bottom:32px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px}
+.hero-note{margin-top:18px;font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--muted)}
+.panel-box{border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:24px;box-shadow:0 24px 48px rgba(0,0,0,.35)}
+.panel-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:18px}
+.panel-head strong{font-family:"Space Grotesk",sans-serif;font-size:15px;font-weight:700}
+.panel-head span{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.circuit{width:100%;height:auto;display:block}
+.circuit .wire{fill:none;stroke:var(--line);stroke-width:2}
+.circuit .live{fill:none;stroke:var(--accent);stroke-width:2.5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--p))}
+.circuit .node{fill:var(--bg);stroke:var(--muted);stroke-width:2}
+.circuit .node-on{fill:var(--accent);stroke:var(--accent);opacity:var(--p)}
+.circuit text{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.1em;fill:var(--muted);text-transform:uppercase}
+.breakers{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:18px}
+.breaker{border:1px solid var(--line);border-radius:4px;padding:10px 0 8px;text-align:center;background:var(--bg-2)}
+.breaker i{display:block;width:14px;height:26px;margin:0 auto 6px;border:1px solid var(--muted);border-radius:3px;position:relative}
+.breaker i::after{content:"";position:absolute;left:2px;right:2px;height:10px;background:var(--muted);border-radius:2px;top:2px;transform:translateY(calc(var(--p) * 10px))}
+.breaker.on i::after{background:var(--accent)}
+.breaker span{font-family:"IBM Plex Mono",monospace;font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.panel-foot{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}
+.panel-foot strong{color:var(--ink)}
+.trust-strip{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);margin-top:clamp(40px,6vw,64px)}
+.trust-strip ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr)}
+.trust-strip li{padding:20px 24px;font-weight:700;font-size:16px;border-left:1px solid var(--line);display:flex;align-items:center;gap:10px}
+.trust-strip li:first-child{border-left:none;padding-left:0}
+.trust-strip li::before{content:"";width:8px;height:8px;background:var(--accent);flex:none;border-radius:50%}
+
+section{padding:clamp(64px,9vw,112px) 0}
+.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:end;margin-bottom:clamp(36px,5vw,56px)}
+.sec-head h2{font-size:clamp(32px,4.4vw,54px);font-weight:700;margin-top:14px}
+.sec-head>p{color:var(--muted);font-size:17px;max-width:32em;justify-self:end}
+.index{border-top:1px solid var(--ink)}
+.index-row{display:grid;grid-template-columns:72px 1fr 1.2fr auto;gap:24px;align-items:baseline;padding:28px 0;border-bottom:1px solid var(--line)}
+.index-row .no{font-family:"IBM Plex Mono",monospace;font-size:14px;font-weight:600;color:var(--accent)}
+.index-row h3{font-size:clamp(22px,2.6vw,30px);font-weight:700}
+.index-row p{color:var(--muted);font-size:16px}
+.index-row .tag{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.card{border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:clamp(26px,3.4vw,40px)}
+.card h3{font-size:clamp(24px,2.8vw,32px);font-weight:700;margin:12px 0 14px}
+.card p{color:var(--muted);font-size:16px;margin-bottom:14px}
+.card p:last-child{margin-bottom:0}
+.card strong{color:var(--ink)}
+.spec-row{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}
+.spec-row:last-child{border-bottom:none}
+.spec-row dt{color:var(--muted)}
+.spec-row dd{font-weight:700;text-align:right;overflow-wrap:anywhere}
+.big-stat{font-family:"Space Grotesk",sans-serif;font-size:clamp(64px,8vw,104px);font-weight:700;line-height:1;color:var(--accent)}
+.big-stat small{display:block;font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.big-quote{font-size:clamp(28px,3.6vw,44px);font-weight:600;line-height:1.15;text-wrap:balance;font-family:"Space Grotesk",sans-serif}
+.big-quote .accent{color:var(--accent)}
+
+.contact{background:var(--bg-2);border-top:1px solid var(--line)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:start}
+.contact h2{font-size:clamp(36px,5vw,64px);font-weight:700;margin:14px 0 18px}
+.contact-sub{color:var(--muted);font-size:17px;max-width:30em;margin-bottom:30px}
+.contact-lines{border-top:1px solid var(--line)}
+.contact-lines a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.contact-lines a:hover{color:var(--accent)}
+.contact-lines small{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.contact-lines strong{font-size:clamp(16px,2vw,21px);font-weight:700;text-align:right;overflow-wrap:anywhere}
+form.estimate{border:1px solid var(--line);border-radius:8px;padding:clamp(24px,3vw,36px);background:var(--panel)}
+form.estimate h3{font-size:22px;font-weight:700;margin-bottom:8px}
+form.estimate>p{color:var(--muted);font-size:15px;margin-bottom:22px}
+.field{margin-bottom:16px}
+.field label{display:block;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.field input,.field textarea{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);color:var(--ink);font-family:inherit;font-size:16px;padding:13px 14px}
+.field input:focus,.field textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+.field textarea{min-height:96px;resize:vertical}
+form.estimate .btn{width:100%}
+.form-note{margin-top:14px;font-size:13px;color:var(--muted);text-align:center}
+
+footer{border-top:1px solid var(--line);padding:36px 0 calc(36px + env(safe-area-inset-bottom))}
+.footer-grid{display:flex;justify-content:space-between;align-items:baseline;gap:20px;flex-wrap:wrap}
+footer strong{font-family:"Space Grotesk",sans-serif;font-weight:700}
+footer p{color:var(--muted);font-size:14px}
+.footer-demo{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+.callbar{display:none}
+@media (max-width:960px){
+  nav{display:none}
+  .hero-grid,.contact-grid{grid-template-columns:1fr}
+  .sec-head{grid-template-columns:1fr}
+  .sec-head>p{justify-self:start}
+  .split{grid-template-columns:1fr}
+  .trust-strip ul{grid-template-columns:1fr 1fr}
+  .trust-strip li{border-left:none;padding-left:0}
+  .index-row{grid-template-columns:48px 1fr}
+  .index-row p{grid-column:2}
+  .index-row .tag{display:none}
+}
+@media (max-width:640px){
+  .header-phone,.header-btn{display:none}
+  .logo-text strong{font-size:16px}
+  .hero h1{font-size:clamp(40px,11.5vw,56px)}
+  body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+  .callbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--bg-2);padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:10px;border-top:1px solid var(--line)}
+  .callbar a{display:flex;align-items:center;justify-content:center;padding:14px 10px;border-radius:var(--radius);font-weight:700;font-size:16px;text-decoration:none}
+  .callbar .call{background:var(--accent);color:var(--accent-ink)}
+  .callbar .text{background:transparent;color:var(--ink);border:1px solid var(--line)}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .circuit .live{stroke-dashoffset:0}
+  .circuit .node-on{opacity:1}
+  .breaker i::after{transform:translateY(10px)}
+  .btn{transition:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap topbar">
+    <a class="logo" href="#top" aria-label="Dream Weaver Electric LLC home">
+      <span class="logo-mark">DW</span>
+      <span class="logo-text"><strong>Dream Weaver Electric</strong><span>Des Moines, Iowa</span></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#work">The Work</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-cta">
+      <a class="header-phone num" href="tel:+15156318443"><small>Call or text</small>515-631-8443</a>
+      <a class="btn btn-solid header-btn" href="#contact">Get an Estimate</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">Electrical work · Des Moines, Iowa</span>
+          <h1>Power, handled by <span class="accent">family.</span></h1>
+          <p class="hero-sub">Dream Weaver Electric is a family owned and operated electrical business in Des Moines, with 10 years in the trade. Call or text and talk to the people who will actually do the work.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-solid" href="tel:+15156318443">Get an Estimate</a>
+            <a class="btn btn-ghost" href="sms:+15156318443">Text Us</a>
+          </div>
+          <p class="hero-note">Call or text <span class="num">515-631-8443</span></p>
+        </div>
+        <div class="panel-box" aria-hidden="true">
+          <div class="panel-head"><strong>The panel</strong><span>Fig. 01 · Scroll to energize</span></div>
+          <svg class="circuit" viewBox="0 0 440 190" role="img" aria-label="Circuit diagram">
+            <path class="wire" d="M30 160 V60 H150 V30 H300"/>
+            <path class="wire" d="M30 160 H200 V100 H330 V40"/>
+            <path class="wire" d="M30 160 H120 V130 H410"/>
+            <path class="live" pathLength="1" d="M30 160 V60 H150 V30 H300"/>
+            <path class="live" pathLength="1" d="M30 160 H200 V100 H330 V40"/>
+            <path class="live" pathLength="1" d="M30 160 H120 V130 H410"/>
+            <circle class="node" cx="30" cy="160" r="7"/>
+            <circle class="node-on" cx="30" cy="160" r="4"/>
+            <circle class="node" cx="300" cy="30" r="6"/>
+            <circle class="node-on" cx="300" cy="30" r="3.5"/>
+            <circle class="node" cx="330" cy="40" r="6"/>
+            <circle class="node-on" cx="330" cy="40" r="3.5"/>
+            <circle class="node" cx="410" cy="130" r="6"/>
+            <circle class="node-on" cx="410" cy="130" r="3.5"/>
+            <text x="14" y="184">Panel</text>
+            <text x="272" y="18">Circuit A</text>
+            <text x="356" y="122">Circuit C</text>
+          </svg>
+          <div class="breakers">
+            <div class="breaker on"><i></i><span>Main</span></div>
+            <div class="breaker on"><i></i><span>Kitchen</span></div>
+            <div class="breaker"><i></i><span>Lights</span></div>
+            <div class="breaker on"><i></i><span>Outlets</span></div>
+            <div class="breaker"><i></i><span>Garage</span></div>
+            <div class="breaker"><i></i><span>Spare</span></div>
+          </div>
+          <p class="panel-foot">Ten years of electrical work, and the phone number still goes to <strong>the family doing the job.</strong></p>
+        </div>
+      </div>
+      <div class="trust-strip">
+        <ul>
+          <li>Family owned and operated</li>
+          <li>10 years in the trade</li>
+          <li>Call or text direct</li>
+          <li>Des Moines, Iowa</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow">The work</span>
+          <h2>Electrical work, start to finish.</h2>
+        </div>
+        <p>Tell us what you are dealing with and we will tell you straight what it takes. No scripts, no upsell desk.</p>
+      </div>
+      <div class="index">
+        <div class="index-row reveal">
+          <span class="no">01</span>
+          <h3>Call or text</h3>
+          <p>Reach the business direct at <span class="num">515-631-8443</span>. A short description of the job is enough to get the conversation going.</p>
+          <span class="tag">Start here</span>
+        </div>
+        <div class="index-row reveal">
+          <span class="no">02</span>
+          <h3>Talk it through</h3>
+          <p>We go over the electrical work you need, ask the right questions, and lay out what the job involves before anything is scheduled.</p>
+          <span class="tag">Straight answers</span>
+        </div>
+        <div class="index-row reveal">
+          <span class="no">03</span>
+          <h3>Get an estimate</h3>
+          <p>You hear the number from the same people who will do the work, so there are no surprises between the quote and the job.</p>
+          <span class="tag">Up front</span>
+        </div>
+        <div class="index-row reveal">
+          <span class="no">04</span>
+          <h3>Work gets done</h3>
+          <p>A family crew with 10 years in the trade handles the job, and questions after the fact go back to the same number.</p>
+          <span class="tag">Family crew</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" style="padding-top:0">
+    <div class="wrap">
+      <div class="split">
+        <div class="card reveal">
+          <span class="eyebrow">About</span>
+          <h3>A family business, not a franchise.</h3>
+          <p>Dream Weaver Electric LLC is family owned and operated in Des Moines. The name on the business is the name behind the work, and the reputation travels with it.</p>
+          <p>That means when you call or text, <strong>you are talking to the business itself</strong>, not a booking service passing your job along.</p>
+        </div>
+        <div class="card reveal">
+          <span class="eyebrow">In the trade</span>
+          <p class="big-stat num">10<small>Years of electrical work</small></p>
+          <dl style="margin-top:22px">
+            <div class="spec-row"><dt>Business</dt><dd>Dream Weaver Electric LLC</dd></div>
+            <div class="spec-row"><dt>Ownership</dt><dd>Family owned and operated</dd></div>
+            <div class="spec-row"><dt>Based in</dt><dd>Des Moines, Iowa</dd></div>
+            <div class="spec-row"><dt>Contact</dt><dd>Call or text</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow">Reviews</span>
+          <h2>Word from past jobs.</h2>
+        </div>
+        <p>Customer reviews are being gathered for this page.</p>
+      </div>
+      <p class="big-quote reveal">Reviews coming soon. <span class="accent">Until then, judge us the old way:</span> call, ask questions, and see how straight the answers are.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <div class="reveal">
+        <span class="eyebrow">Get an estimate</span>
+        <h2>Flip the switch. Call us.</h2>
+        <p class="contact-sub">Electrical work in Des Moines from a family crew with 10 years in the trade. Call, text, or send the form and we will take it from there.</p>
+        <div class="contact-lines">
+          <a href="tel:+15156318443"><small>Call or text</small><strong class="num">515-631-8443</strong></a>
+          <a href="mailto:Dreamweaverelectric@gmail.com"><small>Email</small><strong>Dreamweaverelectric@gmail.com</strong></a>
+          <a href="sms:+15156318443"><small>Fastest</small><strong>Send a text</strong></a>
+        </div>
+      </div>
+      <form class="estimate reveal" id="estimate-form">
+        <h3>Request an estimate</h3>
+        <p>Fill this in and it opens an email to Dream Weaver Electric, ready to send from your own mail app.</p>
+        <div class="field">
+          <label for="f-name">Your name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="f-phone">Your phone</label>
+          <input id="f-phone" name="phone" type="tel" autocomplete="tel">
+        </div>
+        <div class="field">
+          <label for="f-msg">The electrical work</label>
+          <textarea id="f-msg" name="message" placeholder="What do you need done?" required></textarea>
+        </div>
+        <button class="btn btn-solid" type="submit">Email for an Estimate</button>
+        <p class="form-note">Prefer to text? <a href="sms:+15156318443">Text <span class="num">515-631-8443</span></a></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-grid">
+    <div>
+      <strong>Dream Weaver Electric LLC</strong>
+      <p>Family owned electrical work in Des Moines, Iowa. Call or text <a class="num" href="tel:+15156318443">515-631-8443</a>.</p>
+    </div>
+    <p class="footer-demo">Demo by VFXSYN Web Design</p>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="call num" href="tel:+15156318443">Call 515-631-8443</a>
+  <a class="text" href="sms:+15156318443">Text Us</a>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduced){
+    var ticking=false;
+    function update(){
+      var p=Math.min(1,window.scrollY/650);
+      root.style.setProperty('--p',p.toFixed(3));
+      ticking=false;
+    }
+    window.addEventListener('scroll',function(){
+      if(!ticking){ticking=true;requestAnimationFrame(update);}
+    },{passive:true});
+    update();
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+    },{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});
+  }
+  document.getElementById('estimate-form').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var name=document.getElementById('f-name').value.trim();
+    var phone=document.getElementById('f-phone').value.trim();
+    var msg=document.getElementById('f-msg').value.trim();
+    var body='Hi Dream Weaver Electric, I would like an estimate for electrical work.\n\n'+msg+'\n\nName: '+name+(phone?'\nPhone: '+phone:'');
+    window.location.href='mailto:Dreamweaverelectric@gmail.com?subject='+encodeURIComponent('Estimate request')+'&body='+encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>
