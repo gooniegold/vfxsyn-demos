@@ -1,604 +1,485 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light dark" />
-<meta name="description" content="DTR Roofing LLC — residential and commercial roofing in Ankeny and the Des Moines metro. Free estimates and free roof inspections. Call (515) 269-2984." />
-<link rel="icon" href="data:," />
-<title>DTR Roofing LLC — Ankeny, IA</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DTR Roofing LLC — Roofing &amp; Gutters in Ankeny and the Des Moines Metro</title>
+<meta name="description" content="DTR Roofing LLC does metal, flat, EPDM rubber, and shingle roofs, plus gutters. Commercial and residential in Ankeny and the Des Moines metro. Licensed, insured, free estimates. Call (515) 269-2984.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --bg:#eef0f2;
-    --surface:#ffffff;
-    --surface-2:#e3e7eb;
-    --ink:#161b20;
-    --muted:#55606a;
-    --line:#cfd6dd;
-    --slate:#161b20;
-    --slate-2:#222a31;
-    --accent:#c8551d;        /* burnt copper */
-    --accent-ink:#ffffff;
-    --accent-soft:#fbe9df;
-    --hero-ink:#f4f6f8;
-    --hero-muted:#b9c2ca;
-    --radius:14px;
-    --max:1120px;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --bg:#101417;
-      --surface:#1a2026;
-      --surface-2:#222a31;
-      --ink:#eef2f5;
-      --muted:#a7b2bc;
-      --line:#303a43;
-      --accent:#e06a2c;
-      --accent-soft:#33231b;
-    }
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
-  body{
-    margin:0;
-    font-family:"Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
-    background:var(--bg);
-    color:var(--ink);
-    line-height:1.55;
-    padding-bottom:max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
-  }
-  a{color:inherit}
-  .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
-  h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;line-height:.95;letter-spacing:.01em;margin:0;text-transform:uppercase}
-  p{margin:0}
+:root{
+  --paper:#f3efe7; --paper-2:#ece6d8; --ink:#16191d; --muted:#5c6066;
+  --line:#d8d2c4; --accent:#d94f16; --accent-ink:#ffffff;
+  --radius:4px; --max:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Archivo",system-ui,-apple-system,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3{text-wrap:balance;line-height:1.02}
+p{text-wrap:pretty}
+a{color:inherit}
+.num{font-variant-numeric:tabular-nums}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(20px,4vw,48px)}
+.eyebrow{display:block;text-align:left;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:var(--radius);font-weight:700;font-size:16px;text-decoration:none;border:1px solid var(--ink);transition:transform 160ms ease-out,opacity 160ms ease-out}
+.btn:active{transform:translateY(1px)}
+.btn-solid{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn-solid:hover{opacity:.92}
+.btn-ghost{background:transparent;color:var(--ink)}
+.btn-ghost:hover{background:var(--paper-2)}
+.btn-light{border-color:#f3efe7;color:#f3efe7}
+.btn-light:hover{background:rgba(243,239,231,.1)}
 
-  /* ---------- top bar ---------- */
-  .topbar{
-    background:var(--slate);color:var(--hero-ink);
-    border-bottom:3px solid var(--accent);
-  }
-  .topbar .wrap{
-    display:flex;align-items:center;justify-content:space-between;gap:16px;
-    min-height:58px;padding-top:8px;padding-bottom:8px;
-  }
-  .brand{display:flex;align-items:center;gap:11px;text-decoration:none;min-height:40px}
-  .brand-mark{
-    width:38px;height:38px;flex:0 0 38px;border-radius:8px;
-    background:var(--accent);display:grid;place-items:center;
-  }
-  .brand-mark svg{width:26px;height:26px}
-  .brand-name{display:block;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:1.35rem;letter-spacing:.04em;line-height:1;text-transform:uppercase;white-space:nowrap}
-  .brand-sub{display:block;margin-top:3px;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--hero-muted);white-space:nowrap}
-  @media (max-width:480px){
-    .brand{gap:8px}
-    .brand-mark{width:34px;height:34px;flex-basis:34px}
-    .brand-name{font-size:1.08rem;letter-spacing:.02em}
-    .brand-sub{font-size:.64rem;letter-spacing:.14em}
-    .top-call{padding:9px 11px!important;font-size:.88rem!important}
-  }
-  .topbar nav{display:flex;align-items:center;gap:6px}
-  .topbar nav a{
-    text-decoration:none;font-weight:600;font-size:.95rem;
-    padding:10px 12px;border-radius:8px;min-height:40px;display:inline-flex;align-items:center;
-  }
-  .topbar nav a:hover{background:rgba(255,255,255,.08)}
-  .top-call{
-    background:var(--accent);color:var(--accent-ink)!important;
-    padding:10px 16px!important;border-radius:8px;font-weight:700!important;white-space:nowrap;
-  }
-  .top-call:hover{background:#a8461a!important}
-  @media (max-width:760px){ .topbar nav a:not(.top-call){display:none} }
+/* header */
+header{border-bottom:1px solid var(--line);background:var(--paper)}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:18px;padding-bottom:18px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-mark{width:40px;height:40px;background:var(--ink);color:var(--paper);display:grid;place-items:center;border-radius:var(--radius);font-weight:900;font-size:15px}
+.logo-text{line-height:1.1}
+.logo-text strong{display:block;font-size:18px;font-weight:900}
+.logo-text span{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+nav{display:flex;align-items:center;gap:28px}
+nav a{text-decoration:none;font-weight:600;font-size:15px}
+nav a:hover{color:var(--accent)}
+.header-cta{display:flex;align-items:center;gap:20px}
+.header-phone{font-weight:800;font-size:17px;text-decoration:none;white-space:nowrap}
+.header-phone small{display:block;font-family:"IBM Plex Mono",monospace;font-weight:500;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.header-btn{padding:12px 20px;font-size:15px}
 
-  /* ---------- hero ---------- */
-  .hero{
-    background:
-      radial-gradient(900px 420px at 85% -10%, rgba(200,85,29,.28), transparent 60%),
-      linear-gradient(180deg, var(--slate-2), var(--slate));
-    color:var(--hero-ink);
-    overflow:hidden;
-  }
-  .hero-grid{
-    display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;
-    padding:64px 0 0;
-  }
-  .hero-kicker{
-    display:inline-flex;align-items:center;gap:9px;
-    font-size:.8rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#f0a37c;
-    border:1px solid rgba(240,163,124,.45);border-radius:999px;padding:7px 13px;margin-bottom:22px;
-  }
-  .hero-kicker::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
-  .hero h1{font-size:clamp(3.4rem,9vw,6.2rem);font-weight:700}
-  .hero h1 .llc{color:#f0a37c}
-  .hero-lede{font-size:clamp(1.08rem,2.4vw,1.3rem);color:var(--hero-muted);max-width:34rem;margin-top:18px}
-  .hero-lede strong{color:var(--hero-ink)}
-  .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-  .btn{
-    display:inline-flex;align-items:center;justify-content:center;gap:10px;
-    text-decoration:none;font-weight:700;font-size:1.05rem;
-    border-radius:10px;padding:15px 26px;min-height:54px;
-    transition:background .15s ease, transform .15s ease;
-  }
-  .btn svg{width:20px;height:20px;flex:0 0 20px}
-  .btn-primary{background:var(--accent);color:var(--accent-ink)}
-  .btn-primary:hover{background:#a8461a}
-  .btn-ghost{border:1.5px solid rgba(255,255,255,.35);color:var(--hero-ink)}
-  .btn-ghost:hover{border-color:rgba(255,255,255,.7)}
-  .hero-note{margin-top:16px;color:var(--hero-muted);font-size:.98rem}
-  .hero-note a{color:var(--hero-ink);font-weight:700;text-decoration:none;border-bottom:2px solid var(--accent);padding:2px 0}
+/* hero */
+.hero{padding-top:clamp(48px,7vw,96px);padding-bottom:clamp(40px,6vw,72px)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(32px,5vw,72px);align-items:start}
+.hero h1{font-size:clamp(44px,6.4vw,84px);font-weight:900;margin:18px 0 22px}
+.hero h1 .accent{color:var(--accent)}
+.hero-sub{font-size:clamp(17px,1.6vw,20px);color:var(--muted);max-width:34em;margin-bottom:32px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px}
+.hero-note{margin-top:18px;font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--muted)}
+.diagram{border:1px solid var(--line);background:#faf7f0;border-radius:6px;padding:24px}
+.diagram-head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:8px}
+.diagram-head strong{font-size:15px;font-weight:800}
+.diagram-head span{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.spec-row{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}
+.spec-row:last-child{border-bottom:none}
+.spec-row dt{color:var(--muted)}
+.spec-row dd{font-weight:700;text-align:right}
+.trust-strip{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);margin-top:clamp(40px,6vw,64px)}
+.trust-strip ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr)}
+.trust-strip li{padding:20px 24px;font-weight:800;font-size:16px;border-left:1px solid var(--line);display:flex;align-items:center;gap:10px}
+.trust-strip li:first-child{border-left:none;padding-left:0}
+.trust-strip li::before{content:"";width:8px;height:8px;background:var(--accent);flex:none}
 
-  .hero-art{align-self:end}
-  .hero-art svg{display:block;width:100%;height:auto}
+/* sections */
+section{padding:clamp(64px,9vw,112px) 0}
+.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:end;margin-bottom:clamp(36px,5vw,56px)}
+.sec-head h2{font-size:clamp(32px,4.4vw,54px);font-weight:900;margin-top:14px}
+.sec-head>p{color:var(--muted);font-size:17px;max-width:32em;justify-self:end}
+.index{border-top:1px solid var(--ink)}
+.index-row{display:grid;grid-template-columns:72px 1fr 1.2fr auto;gap:24px;align-items:baseline;padding:28px 0;border-bottom:1px solid var(--line)}
+.index-row .no{font-family:"IBM Plex Mono",monospace;font-size:14px;font-weight:600;color:var(--accent)}
+.index-row h3{font-size:clamp(22px,2.6vw,30px);font-weight:800}
+.index-row p{color:var(--muted);font-size:16px}
+.index-row .tag{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
 
-  /* trust strip */
-  .trust{background:var(--accent);color:#fff}
-  .trust .wrap{
-    display:grid;grid-template-columns:repeat(4,1fr);
-  }
-  .trust div{
-    padding:16px 14px;text-align:center;
-    font-family:"Barlow Condensed",sans-serif;font-weight:600;
-    font-size:1.12rem;letter-spacing:.05em;text-transform:uppercase;line-height:1.15;
-  }
-  .trust div + div{border-left:1px solid rgba(255,255,255,.28)}
-  @media (max-width:760px){
-    .hero-grid{grid-template-columns:1fr;padding-top:44px;gap:8px}
-    .hero-art{max-width:520px}
-    .trust .wrap{grid-template-columns:1fr 1fr}
-    .trust div:nth-child(3){border-left:none}
-    .trust div{border-top:1px solid rgba(255,255,255,.28)}
-    .trust div:nth-child(-n+2){border-top:none}
-  }
+.split{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.panel{border:1px solid var(--line);border-radius:6px;padding:clamp(28px,4vw,44px);background:#faf7f0}
+.panel.dark{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.panel .eyebrow{margin-bottom:16px;display:block}
+.panel h3{font-size:clamp(26px,3vw,36px);font-weight:900;margin-bottom:14px}
+.panel p{color:var(--muted);font-size:16px;margin-bottom:22px}
+.panel.dark p{color:#b9bcc0}
+.panel ul{list-style:none;display:grid;gap:10px;font-weight:600;font-size:15px}
+.panel li{display:flex;gap:10px;align-items:baseline}
+.panel li::before{content:"—";color:var(--accent);font-weight:800}
 
-  /* ---------- sections ---------- */
-  section{padding:72px 0}
-  .section-head{max-width:44rem;margin-bottom:38px}
-  .section-head h2{font-size:clamp(2.3rem,5.5vw,3.4rem);font-weight:700}
-  .section-head h2 .accent{color:var(--accent)}
-  .section-head p{color:var(--muted);font-size:1.08rem;margin-top:12px}
-  .rule{width:64px;height:5px;background:var(--accent);border-radius:3px;margin-bottom:20px}
+.process{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,48px)}
+.step .no{font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;color:var(--accent);border-top:2px solid var(--ink);padding-top:16px;display:block;margin-bottom:16px}
+.step h3{font-size:22px;font-weight:800;margin-bottom:10px}
+.step p{color:var(--muted);font-size:16px}
 
-  /* services */
-  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  .service{
-    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
-    padding:26px 24px 24px;
-  }
-  .service .icon{
-    width:52px;height:52px;border-radius:12px;background:var(--accent-soft);
-    display:grid;place-items:center;margin-bottom:18px;
-  }
-  .service .icon svg{width:30px;height:30px;stroke:var(--accent)}
-  .service h3{font-size:1.55rem;font-weight:600;margin-bottom:8px}
-  .service p{color:var(--muted);font-size:1rem}
-  @media (max-width:900px){ .services-grid{grid-template-columns:1fr 1fr} }
-  @media (max-width:560px){ .services-grid{grid-template-columns:1fr} section{padding:52px 0} }
+.reviews-note{border:1px dashed var(--line);border-radius:6px;padding:clamp(28px,4vw,44px);display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
+.reviews-note h3{font-size:24px;font-weight:800;margin-bottom:8px}
+.reviews-note p{color:var(--muted);max-width:36em}
 
-  /* inspection band */
-  .band{background:var(--slate);color:var(--hero-ink)}
-  .band .wrap{
-    display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center;
-  }
-  .band h2{font-size:clamp(2.2rem,5vw,3.2rem);font-weight:700}
-  .band h2 .accent{color:#f0a37c}
-  .band p{color:var(--hero-muted);font-size:1.08rem;margin-top:14px;max-width:36rem}
-  .steps{display:grid;gap:12px}
-  .step{
-    display:flex;gap:16px;align-items:flex-start;
-    background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);
-    border-radius:var(--radius);padding:18px 20px;
-  }
-  .step-num{
-    font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:1.5rem;line-height:1;
-    color:#fff;background:var(--accent);border-radius:9px;
-    width:40px;height:40px;flex:0 0 40px;display:grid;place-items:center;
-  }
-  .step h3{font-size:1.3rem;font-weight:600;margin-bottom:3px}
-  .step p{margin:0;font-size:.99rem}
-  @media (max-width:820px){ .band .wrap{grid-template-columns:1fr} }
+/* estimate */
+.estimate{background:var(--ink);color:var(--paper)}
+.estimate-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,80px)}
+.estimate h2{font-size:clamp(36px,5vw,62px);font-weight:900;margin:16px 0 20px}
+.estimate .lead{color:#b9bcc0;font-size:18px;max-width:30em;margin-bottom:36px}
+.big-phone{display:block;font-size:clamp(30px,4vw,46px);font-weight:900;text-decoration:none;margin-bottom:8px}
+.big-phone:hover{color:var(--accent)}
+.estimate-email{color:#b9bcc0;text-decoration:none;font-size:17px;border-bottom:1px solid #3a3f45;padding-bottom:2px}
+.estimate-email:hover{color:var(--paper)}
+.area{margin-top:36px;font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#8a8f96}
+form{display:grid;gap:16px}
+.field label{display:block;font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#8a8f96;margin-bottom:8px}
+.field input,.field select,.field textarea{width:100%;background:#1f2329;border:1px solid #343a41;border-radius:var(--radius);color:var(--paper);font:inherit;font-size:16px;padding:14px 16px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-note{font-size:14px;color:#8a8f96}
 
-  /* service area */
-  .area-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:stretch}
-  .area-card{
-    border-radius:var(--radius);padding:34px 30px;
-    background:var(--surface);border:1px solid var(--line);
-  }
-  .area-card.dark{background:var(--slate);color:var(--hero-ink);border-color:var(--slate)}
-  .area-card .pin{
-    width:52px;height:52px;border-radius:12px;background:var(--accent-soft);
-    display:grid;place-items:center;margin-bottom:18px;
-  }
-  .area-card.dark .pin{background:rgba(200,85,29,.25)}
-  .area-card .pin svg{width:28px;height:28px;stroke:var(--accent)}
-  .area-card h3{font-size:2rem;font-weight:700;margin-bottom:8px}
-  .area-card p{color:var(--muted);font-size:1.05rem}
-  .area-card.dark p{color:var(--hero-muted)}
-  @media (max-width:700px){ .area-grid{grid-template-columns:1fr} }
+footer{padding:40px 0 calc(40px + env(safe-area-inset-bottom))}
+.footer-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;font-size:14px;color:var(--muted)}
+.footer-grid strong{color:var(--ink)}
 
-  /* reviews placeholder */
-  .reviews{background:var(--surface-2)}
-  @media (prefers-color-scheme: dark){ .reviews{background:#141a1f} }
-  .reviews-box{
-    border:2px dashed var(--line);border-radius:var(--radius);
-    background:var(--surface);padding:44px 30px;text-align:center;
-  }
-  .reviews-box .stars{display:flex;justify-content:center;gap:6px;margin-bottom:18px}
-  .reviews-box .stars svg{width:26px;height:26px;stroke:var(--muted);fill:none;stroke-width:1.6}
-  .reviews-box h3{font-size:1.9rem;font-weight:600;margin-bottom:10px}
-  .reviews-box p{color:var(--muted);max-width:34rem;margin:0 auto;font-size:1.05rem}
+.callbar{display:none}
+@media (max-width:900px){
+  nav{display:none}
+  .hero-grid,.sec-head,.split,.estimate-grid{grid-template-columns:1fr}
+  .sec-head>p{justify-self:start}
+  .steps{grid-template-columns:1fr}
+  .trust-strip ul{grid-template-columns:1fr 1fr}
+  .trust-strip li{border-left:none;padding:16px 0}
+  .index-row{grid-template-columns:44px 1fr;grid-template-rows:auto auto}
+  .index-row p{grid-column:2}
+  .index-row .tag{display:none}
+  .reviews-note{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .header-phone{display:none}
+  .form-row{grid-template-columns:1fr}
+  body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+  .callbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--ink);padding:12px 16px calc(12px + env(safe-area-inset-bottom));gap:12px}
+  .callbar a{text-align:center;padding:14px 8px;border-radius:var(--radius);font-weight:800;font-size:16px;text-decoration:none}
+  .callbar .call{background:var(--accent);color:var(--accent-ink)}
+  .callbar .est{border:1px solid #f3efe7;color:#f3efe7}
+}
 
-  /* contact */
-  .contact-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:16px;align-items:stretch}
-  .contact-card{
-    background:var(--slate);color:var(--hero-ink);border-radius:var(--radius);
-    padding:38px 34px;
-  }
-  .contact-card h2{font-size:clamp(2.3rem,5vw,3.2rem);font-weight:700}
-  .contact-card h2 .accent{color:#f0a37c}
-  .contact-card p{color:var(--hero-muted);margin-top:14px;font-size:1.08rem;max-width:30rem}
-  .contact-card .btn{margin-top:28px}
-  .contact-rows{display:grid;gap:16px}
-  .contact-row{
-    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
-    padding:24px 26px;display:flex;gap:18px;align-items:center;text-decoration:none;
-    min-height:84px;
-  }
-  a.contact-row:hover{border-color:var(--accent)}
-  .contact-row .icon{
-    width:50px;height:50px;flex:0 0 50px;border-radius:12px;background:var(--accent-soft);
-    display:grid;place-items:center;
-  }
-  .contact-row .icon svg{width:26px;height:26px;stroke:var(--accent)}
-  .contact-row .label{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
-  .contact-row .value{font-size:1.28rem;font-weight:700;line-height:1.25;overflow-wrap:anywhere}
-  .contact-row .sub{color:var(--muted);font-size:.98rem}
-  @media (max-width:820px){ .contact-grid{grid-template-columns:1fr} }
-
-  /* footer */
-  footer{background:var(--slate);color:var(--hero-muted);padding:34px 0 40px}
-  footer .wrap{
-    display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between;
-  }
-  footer .f-brand{color:var(--hero-ink);font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:1.25rem;letter-spacing:.04em;text-transform:uppercase}
-  footer a{color:var(--hero-ink);text-decoration:none;font-weight:600;padding:6px 0;display:inline-block}
-  footer .credit{font-size:.88rem;width:100%;border-top:1px solid rgba(255,255,255,.12);padding-top:16px}
-
-  /* sticky mobile call bar */
-  .callbar{display:none}
-  @media (max-width:760px){
-    body{padding-bottom:calc(76px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)))}
-    .callbar{
-      display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:20;
-      background:var(--slate);border-top:3px solid var(--accent);
-      padding:10px 14px calc(10px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
-    }
-    .callbar a{
-      flex:1;display:inline-flex;align-items:center;justify-content:center;gap:8px;
-      min-height:52px;border-radius:10px;text-decoration:none;font-weight:700;font-size:1.02rem;
-    }
-    .callbar .cb-call{background:var(--accent);color:#fff}
-    .callbar .cb-mail{border:1.5px solid rgba(255,255,255,.35);color:var(--hero-ink);flex:.62}
-    .callbar svg{width:19px;height:19px}
-  }
+/* scroll moment: roof layers explode apart */
+.anatomy{height:240vh;padding:0}
+.anatomy-sticky{position:sticky;top:0;height:100dvh;display:flex;align-items:center;overflow:hidden}
+.anatomy-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(24px,5vw,64px);align-items:center;width:100%}
+.anatomy h2{font-size:clamp(32px,4.4vw,54px);font-weight:900;margin:14px 0 16px}
+.anatomy .lead{color:var(--muted);font-size:17px;max-width:30em}
+.layer-labels{list-style:none;margin-top:32px;display:grid;gap:14px}
+.layer-labels li{display:flex;gap:12px;align-items:baseline;font-weight:700;font-size:16px;opacity:.25;transition:opacity 160ms ease-out}
+.layer-labels li.on{opacity:1}
+.layer-labels .sw{width:14px;height:14px;flex:none;border:1px solid var(--ink);transform:translateY(2px)}
+.layer-labels small{display:block;font-weight:500;color:var(--muted);font-size:14px}
+.scene{perspective:1200px;height:min(58dvh,520px);display:grid;place-items:center}
+.stack{position:relative;width:min(520px,82vw);aspect-ratio:1.35;transform-style:preserve-3d;transform:rotateX(56deg) rotateZ(-36deg)}
+.plane{position:absolute;inset:0;border:2px solid var(--ink);border-radius:3px;will-change:transform}
+.plane-surface{background:#2b2f36;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='32'%3E%3Cpath d='M0 31h64M0 15h64M32 0v16M16 16v16M48 16v16' stroke='%234a5058' stroke-width='2'/%3E%3C/svg%3E")}
+.plane-under{background:var(--accent)}
+.plane-deck{background:#c8a876;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72'%3E%3Cpath d='M0 71h72' stroke='%23a8895a' stroke-width='3'/%3E%3C/svg%3E")}
+.plane-frame{background:transparent;border-color:transparent;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='86' height='200'%3E%3Cpath d='M6 0v200' stroke='%2316191d' stroke-width='12'/%3E%3C/svg%3E")}
+@media (max-width:900px){.anatomy-grid{grid-template-columns:1fr}.scene{height:38dvh}.stack{width:min(400px,66vw)}.layer-labels{grid-template-columns:1fr 1fr;gap:10px}.layer-labels small{display:none}}
+@media (prefers-reduced-motion:reduce){.anatomy{height:auto}.anatomy-sticky{position:static;height:auto;padding:64px 0}.layer-labels li{opacity:1}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
 </style>
 </head>
 <body>
 
-<header class="topbar">
-  <div class="wrap">
-    <a class="brand" href="#top" aria-label="DTR Roofing LLC — home">
-      <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15 12 6l9 9"/><path d="M6.5 15v4h11v-4"/></svg>
-      </span>
-      <span>
-        <span class="brand-name">DTR Roofing LLC</span>
-        <span class="brand-sub">Ankeny, Iowa</span>
-      </span>
+<header>
+  <div class="wrap topbar">
+    <a class="logo" href="#top" aria-label="DTR Roofing LLC — back to top">
+      <span class="logo-mark" aria-hidden="true">DTR</span>
+      <span class="logo-text"><strong>DTR Roofing LLC</strong><span>Ankeny, Iowa</span></span>
     </a>
     <nav aria-label="Page sections">
       <a href="#services">Services</a>
-      <a href="#area">Service Area</a>
-      <a href="#reviews">Reviews</a>
-      <a href="#contact">Contact</a>
-      <a class="top-call" href="tel:+15152692984">(515) 269-2984</a>
+      <a href="#who">Commercial &amp; Residential</a>
+      <a href="#process">Process</a>
     </nav>
+    <div class="header-cta">
+      <a class="header-phone num" href="tel:+15152692984"><small>Call Devon</small>(515) 269-2984</a>
+      <a class="btn btn-solid header-btn" href="#estimate">Get an Estimate</a>
+    </div>
   </div>
 </header>
 
 <main id="top">
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">Roofing &amp; Gutters — Ankeny / Des Moines Metro</p>
+        <h1>We do all roofs. <span class="accent">And gutters.</span></h1>
+        <p class="hero-sub">Metal, flat, EPDM rubber, and shingles — DTR Roofing handles the roof systems other crews pass on, for homes and commercial buildings across the Ankeny and Des Moines metro.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-solid" href="tel:+15152692984">Call <span class="num">(515) 269-2984</span></a>
+          <a class="btn btn-ghost" href="#estimate">Get a Free Estimate</a>
+        </div>
+        <p class="hero-note">Licensed · Insured · Free estimates</p>
+      </div>
+      <aside class="diagram" aria-label="Roof systems DTR Roofing installs">
+        <div class="diagram-head"><strong>Roof systems</strong><span>What we install</span></div>
+        <svg viewBox="0 0 520 190" role="img" aria-label="Diagram of a pitched roof and a flat roof" style="width:100%;height:auto;display:block;margin:12px 0 4px">
+          <g fill="none" stroke="#16191d" stroke-width="3">
+            <path d="M30 120 L150 40 L270 120"/>
+            <path d="M55 120 V165 H245 V120"/>
+            <path d="M315 78 H495"/>
+            <path d="M330 78 V165 H480 V78"/>
+          </g>
+          <g stroke="#d94f16" stroke-width="3">
+            <path d="M30 120 L150 40 L270 120" fill="none"/>
+            <path d="M315 78 H495" fill="none"/>
+          </g>
+          <g font-family="IBM Plex Mono, monospace" font-size="12" fill="#5c6066">
+            <text x="118" y="28">PITCHED</text>
+            <text x="382" y="62">FLAT</text>
+          </g>
+        </svg>
+        <dl>
+          <div class="spec-row"><dt>Metal roofing</dt><dd>Standing seam &amp; panels</dd></div>
+          <div class="spec-row"><dt>Flat roofing</dt><dd>Low-slope systems</dd></div>
+          <div class="spec-row"><dt>EPDM rubber</dt><dd>Membrane roofing</dd></div>
+          <div class="spec-row"><dt>Shingles</dt><dd>Asphalt shingle roofs</dd></div>
+          <div class="spec-row"><dt>Gutters</dt><dd>Install &amp; replacement</dd></div>
+        </dl>
+      </aside>
+    </div>
+    <div class="trust-strip">
+      <ul>
+        <li>Licensed</li>
+        <li>Insured</li>
+        <li>Free estimates</li>
+        <li>Commercial + residential</li>
+      </ul>
+    </div>
+  </div>
 
-  <!-- HERO -->
-  <div class="hero">
+  <section id="services" style="padding-top:0">
     <div class="wrap">
-      <div class="hero-grid">
+      <div class="sec-head">
         <div>
-          <span class="hero-kicker">Licensed &amp; Insured</span>
-          <h1>DTR Roofing <span class="llc">LLC</span></h1>
-          <p class="hero-lede">
-            Residential and commercial roofing based in <strong>Ankeny, Iowa</strong>,
-            serving the <strong>Ankeny / Des Moines metro</strong> area.
-            Free estimates and free roof inspections.
-          </p>
-          <div class="hero-ctas">
-            <a class="btn btn-primary" href="tel:+15152692984">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              Get an Estimate
-            </a>
-            <a class="btn btn-ghost" href="#services">View Services</a>
-          </div>
-          <p class="hero-note">Call <a href="tel:+15152692984">(515) 269-2984</a> to schedule your free roof inspection.</p>
+          <p class="eyebrow">Services</p>
+          <h2>Every roof type, one crew.</h2>
         </div>
-
-        <div class="hero-art" aria-hidden="true">
-          <!-- Abstract roofline graphic -->
-          <svg viewBox="0 0 520 360" role="img" aria-label="">
-            <defs>
-              <pattern id="shingles" width="34" height="16" patternUnits="userSpaceOnUse">
-                <path d="M0 15.5h34M17 0v16M0 8h34" stroke="rgba(255,255,255,.14)" stroke-width="1.4" fill="none"/>
-              </pattern>
-              <pattern id="seams" width="26" height="10" patternUnits="userSpaceOnUse">
-                <path d="M1 0v10" stroke="rgba(255,255,255,.18)" stroke-width="2"/>
-              </pattern>
-            </defs>
-            <!-- back roof -->
-            <polygon points="40,210 190,96 340,210" fill="#2b353e"/>
-            <polygon points="40,210 190,96 340,210" fill="url(#seams)"/>
-            <polyline points="40,210 190,96 340,210" fill="none" stroke="#46545f" stroke-width="5" stroke-linejoin="round"/>
-            <!-- main roof -->
-            <polygon points="150,300 350,150 500,300" fill="#39454f"/>
-            <polygon points="150,300 350,150 500,300" fill="url(#shingles)"/>
-            <polyline points="150,300 350,150 500,300" fill="none" stroke="#c8551d" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
-            <!-- house body -->
-            <rect x="205" y="300" width="290" height="60" fill="#222a31"/>
-            <rect x="245" y="318" width="42" height="42" fill="#c8551d" opacity=".85"/>
-            <rect x="320" y="318" width="42" height="42" fill="#f4f6f8" opacity=".16"/>
-            <rect x="395" y="318" width="42" height="42" fill="#f4f6f8" opacity=".16"/>
-            <!-- chimney -->
-            <rect x="408" y="168" width="26" height="52" fill="#2b353e"/>
-            <rect x="402" y="160" width="38" height="10" fill="#46545f"/>
-            <!-- ground line -->
-            <line x1="10" y1="360" x2="510" y2="360" stroke="#46545f" stroke-width="3"/>
-          </svg>
-        </div>
+        <p>Most roofing companies pick one system and turn the rest away. DTR works across all of them, so the recommendation fits your building — not the other way around.</p>
       </div>
-    </div>
-  </div>
-
-  <div class="trust" aria-label="Highlights">
-    <div class="wrap">
-      <div>Free Estimates</div>
-      <div>Free Roof Inspections</div>
-      <div>Licensed &amp; Insured</div>
-      <div>Ankeny / Des Moines Metro</div>
-    </div>
-  </div>
-
-  <!-- SERVICES -->
-  <section id="services">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="rule" aria-hidden="true"></div>
-        <h2>Roofing <span class="accent">Services</span></h2>
-        <p>From shingle and metal roofs to flat and EPDM rubber roofing — plus gutters — for homes and commercial properties across the Ankeny / Des Moines metro.</p>
-      </div>
-
-      <div class="services-grid">
-        <article class="service">
-          <div class="icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5h4v5"/></svg>
-          </div>
-          <h3>Residential &amp; Commercial Roofing</h3>
-          <p>Roofing for homes and commercial buildings throughout Ankeny and the Des Moines metro area.</p>
-        </article>
-
-        <article class="service">
-          <div class="icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16 12 7l9 9"/><path d="M6.2 13.4 12 7.6l5.8 5.8"/><path d="M9.4 10.8 12 8.2l2.6 2.6"/><path d="M4 20h16"/></svg>
-          </div>
+      <div class="index">
+        <article class="index-row">
+          <span class="no num">01</span>
           <h3>Metal Roofing</h3>
-          <p>Metal roof systems for residential and commercial properties.</p>
+          <p>Metal roof systems for homes, shops, and commercial buildings that need a roof built to last through Iowa weather.</p>
+          <span class="tag">Residential / Commercial</span>
         </article>
-
-        <article class="service">
-          <div class="icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h18"/><path d="M5 9v11h14V9"/><path d="M5 14h14M9 20v-6M15 20v-6"/></svg>
-          </div>
+        <article class="index-row">
+          <span class="no num">02</span>
           <h3>Flat Roofing</h3>
-          <p>Flat roofing for homes and commercial buildings.</p>
+          <p>Low-slope and flat roof work for commercial buildings, additions, and garages where drainage makes or breaks the roof.</p>
+          <span class="tag">Commercial</span>
         </article>
-
-        <article class="service">
-          <div class="icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M3 14h18M9 6v12M15 6v12"/></svg>
-          </div>
+        <article class="index-row">
+          <span class="no num">03</span>
           <h3>EPDM Rubber Roofing</h3>
-          <p>EPDM rubber roofing systems for flat and low-slope roofs.</p>
+          <p>EPDM membrane systems — the workhorse for flat and low-slope roofs that need a sealed, watertight surface.</p>
+          <span class="tag">Commercial / Residential</span>
         </article>
-
-        <article class="service">
-          <div class="icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15 12 6l9 9"/><path d="M5.6 12.6h12.8M7.9 10.2h8.2M10.2 7.9h3.6"/></svg>
-          </div>
+        <article class="index-row">
+          <span class="no num">04</span>
           <h3>Shingle Roofing</h3>
-          <p>Shingle roofing for homes across the Ankeny / Des Moines metro.</p>
+          <p>Asphalt shingle tear-offs and replacements for homes across Ankeny and the Des Moines metro.</p>
+          <span class="tag">Residential</span>
         </article>
-
-        <article class="service">
-          <div class="icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18"/><path d="M4 5v3a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V5"/><path d="M17 11v7a2 2 0 0 1-2 2h-1"/></svg>
-          </div>
+        <article class="index-row">
+          <span class="no num">05</span>
           <h3>Gutters</h3>
-          <p>Gutter work to go along with your roofing project.</p>
+          <p>Gutter installation and replacement to move water away from your roof edge, siding, and foundation.</p>
+          <span class="tag">Residential / Commercial</span>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- FREE INSPECTION -->
-  <section class="band" aria-labelledby="inspection-heading">
-    <div class="wrap">
-      <div>
-        <div class="rule" aria-hidden="true"></div>
-        <h2 id="inspection-heading">Start With a <span class="accent">Free Inspection</span></h2>
-        <p>DTR Roofing LLC offers free roof inspections and free estimates. Call to talk through your roof and get an estimate for the work.</p>
-        <div class="hero-ctas">
-          <a class="btn btn-primary" href="tel:+15152692984">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            Get an Estimate
-          </a>
+
+  <section class="anatomy" id="anatomy" aria-label="Anatomy of a roof system">
+    <div class="anatomy-sticky">
+      <div class="wrap anatomy-grid">
+        <div>
+          <p class="eyebrow">Anatomy of a Roof</p>
+          <h2>Every layer has a job.</h2>
+          <p class="lead">Keep scrolling — a roof system comes apart layer by layer. DTR installs and replaces the whole stack, not just the surface you see from the street.</p>
+          <ul class="layer-labels">
+            <li data-layer="0"><span class="sw" style="background:#2b2f36"></span><span>Surface<small>Metal, shingle, flat, or EPDM — the weather face.</small></span></li>
+            <li data-layer="1"><span class="sw" style="background:var(--accent)"></span><span>Underlayment<small>The sealed layer under the surface.</small></span></li>
+            <li data-layer="2"><span class="sw" style="background:#c8a876"></span><span>Decking<small>The solid base everything fastens to.</small></span></li>
+            <li data-layer="3"><span class="sw" style="background:transparent"></span><span>Structure<small>Rafters and framing carrying the load.</small></span></li>
+          </ul>
         </div>
+        <div class="scene" aria-hidden="true">
+          <div class="stack" id="roof-stack">
+            <div class="plane plane-frame"></div>
+            <div class="plane plane-deck"></div>
+            <div class="plane plane-under"></div>
+            <div class="plane plane-surface"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="who" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">Who we work for</p>
+          <h2>Homes and buildings.</h2>
+        </div>
+        <p>Same crew, same standard — whether it is the roof over your family or the roof over your business.</p>
+      </div>
+      <div class="split">
+        <article class="panel">
+          <span class="eyebrow">Residential</span>
+          <h3>For homeowners</h3>
+          <p>Shingle and metal roofs, gutters, and honest answers about what your roof actually needs.</p>
+          <ul>
+            <li>Shingle roof replacement</li>
+            <li>Metal roofing</li>
+            <li>Gutters</li>
+            <li>Free estimates</li>
+          </ul>
+        </article>
+        <article class="panel dark">
+          <span class="eyebrow">Commercial</span>
+          <h3>For building owners</h3>
+          <p>Flat and EPDM systems for commercial roofs, handled by a licensed and insured crew.</p>
+          <ul>
+            <li>Flat roofing</li>
+            <li>EPDM rubber membrane</li>
+            <li>Metal roofing</li>
+            <li>Free estimates</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="process" id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">Process</p>
+          <h2>Straightforward, start to finish.</h2>
+        </div>
+        <p>No pressure and no runaround. Here is how a job with DTR goes.</p>
       </div>
       <div class="steps">
-        <div class="step">
-          <span class="step-num" aria-hidden="true">1</span>
-          <div>
-            <h3>Call or Email</h3>
-            <p>Reach Devon Green at (515) 269-2984 or by email.</p>
-          </div>
-        </div>
-        <div class="step">
-          <span class="step-num" aria-hidden="true">2</span>
-          <div>
-            <h3>Free Roof Inspection</h3>
-            <p>Schedule a free inspection of your roof.</p>
-          </div>
-        </div>
-        <div class="step">
-          <span class="step-num" aria-hidden="true">3</span>
-          <div>
-            <h3>Free Estimate</h3>
-            <p>Get a free estimate for your roofing or gutter work.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SERVICE AREA -->
-  <section id="area">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="rule" aria-hidden="true"></div>
-        <h2>Service <span class="accent">Area</span></h2>
-        <p>Based in Ankeny, Iowa, and serving customers across the Ankeny / Des Moines metro area.</p>
-      </div>
-      <div class="area-grid">
-        <article class="area-card dark">
-          <div class="pin" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-          </div>
-          <h3>Ankeny, IA</h3>
-          <p>DTR Roofing LLC is based in Ankeny, Iowa.</p>
+        <article class="step">
+          <span class="no num">Step 01</span>
+          <h3>Call or send the form</h3>
+          <p>Tell Devon what is going on with your roof — a leak, storm damage, or a roof that is simply at the end of its life.</p>
         </article>
-        <article class="area-card">
-          <div class="pin" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg>
-          </div>
-          <h3>Des Moines Metro</h3>
-          <p>Serving the Ankeny / Des Moines metro area. Call <a href="tel:+15152692984" style="font-weight:700">(515) 269-2984</a> to ask about your property.</p>
+        <article class="step">
+          <span class="no num">Step 02</span>
+          <h3>Get a free estimate</h3>
+          <p>DTR looks at the roof and gives you a clear estimate for the work, with the right system for your building.</p>
+        </article>
+        <article class="step">
+          <span class="no num">Step 03</span>
+          <h3>Roof done right</h3>
+          <p>The crew completes the work and leaves you with a roof — and gutters — that handle Iowa weather.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- REVIEWS -->
-  <section class="reviews" id="reviews">
+  <section>
     <div class="wrap">
-      <div class="section-head">
-        <div class="rule" aria-hidden="true"></div>
-        <h2>Customer <span class="accent">Reviews</span></h2>
-      </div>
-      <div class="reviews-box">
-        <div class="stars" aria-hidden="true">
-          <svg viewBox="0 0 24 24" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6L12 16.7l-5.4 2.9 1.1-6L3.2 9.4l6.1-.8L12 3Z"/></svg>
-          <svg viewBox="0 0 24 24" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6L12 16.7l-5.4 2.9 1.1-6L3.2 9.4l6.1-.8L12 3Z"/></svg>
-          <svg viewBox="0 0 24 24" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6L12 16.7l-5.4 2.9 1.1-6L3.2 9.4l6.1-.8L12 3Z"/></svg>
-          <svg viewBox="0 0 24 24" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6L12 16.7l-5.4 2.9 1.1-6L3.2 9.4l6.1-.8L12 3Z"/></svg>
-          <svg viewBox="0 0 24 24" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6L12 16.7l-5.4 2.9 1.1-6L3.2 9.4l6.1-.8L12 3Z"/></svg>
+      <div class="reviews-note">
+        <div>
+          <h3>Customer reviews coming soon</h3>
+          <p>This page is new, and real reviews from DTR customers will live here. In the meantime, call and ask Devon about recent work in Ankeny and around the metro.</p>
         </div>
-        <h3>Reviews Coming Soon</h3>
-        <p>Customer reviews will be featured here. In the meantime, call DTR Roofing LLC at <a href="tel:+15152692984" style="font-weight:700">(515) 269-2984</a> for a free roof inspection and estimate.</p>
+        <a class="btn btn-ghost" href="tel:+15152692984">Call <span class="num">(515) 269-2984</span></a>
       </div>
     </div>
   </section>
 
-  <!-- CONTACT -->
-  <section id="contact">
-    <div class="wrap">
-      <div class="contact-grid">
-        <div class="contact-card">
-          <div class="rule" aria-hidden="true"></div>
-          <h2>Get an <span class="accent">Estimate</span></h2>
-          <p>Free estimates and free roof inspections in Ankeny and the Des Moines metro. Licensed and insured.</p>
-          <a class="btn btn-primary" href="tel:+15152692984">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            Call (515) 269-2984
-          </a>
-        </div>
-
-        <div class="contact-rows">
-          <div class="contact-row">
-            <span class="icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg>
-            </span>
-            <span>
-              <span class="label">Contact</span><br>
-              <span class="value">Devon Green</span><br>
-              <span class="sub">DTR Roofing LLC — Ankeny, IA</span>
-            </span>
+  <section class="estimate" id="estimate">
+    <div class="wrap estimate-grid">
+      <div>
+        <p class="eyebrow">Free Estimate</p>
+        <h2>Get your roof looked at.</h2>
+        <p class="lead">Call Devon directly, or send the form and it opens an email to DTR with your details filled in.</p>
+        <a class="big-phone num" href="tel:+15152692984">(515) 269-2984</a>
+        <a class="estimate-email" href="mailto:DTR.ROOFINGCOMPANY@GMAIL.COM?subject=Free%20roofing%20estimate%20request">DTR.ROOFINGCOMPANY@GMAIL.COM</a>
+        <p class="area">Serving Ankeny &amp; the Des Moines metro</p>
+      </div>
+      <form id="estimate-form">
+        <div class="form-row">
+          <div class="field">
+            <label for="f-name">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
           </div>
-
-          <a class="contact-row" href="tel:+15152692984">
-            <span class="icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            </span>
-            <span>
-              <span class="label">Phone</span><br>
-              <span class="value">(515) 269-2984</span><br>
-              <span class="sub">Tap to call for a free estimate</span>
-            </span>
-          </a>
-
-          <a class="contact-row" href="mailto:DTR.ROOFINGCOMPANY@GMAIL.COM">
-            <span class="icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
-            </span>
-            <span>
-              <span class="label">Email</span><br>
-              <span class="value">DTR.ROOFINGCOMPANY@GMAIL.COM</span><br>
-              <span class="sub">Tap to send an email</span>
-            </span>
-          </a>
+          <div class="field">
+            <label for="f-phone">Phone</label>
+            <input id="f-phone" name="phone" type="tel" autocomplete="tel">
+          </div>
         </div>
-      </div>
+        <div class="field">
+          <label for="f-type">What do you need?</label>
+          <select id="f-type" name="type">
+            <option>Metal roofing</option>
+            <option>Flat roofing</option>
+            <option>EPDM rubber roofing</option>
+            <option>Shingle roofing</option>
+            <option>Gutters</option>
+            <option>Not sure — come take a look</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-msg">About the job</label>
+          <textarea id="f-msg" name="message" rows="4" placeholder="Address or neighborhood, what the roof is doing, timeline…"></textarea>
+        </div>
+        <button class="btn btn-solid" type="submit" style="justify-content:center">Email My Estimate Request</button>
+        <p class="form-note">This opens your email app with the message ready to send to DTR Roofing. Prefer to talk? Call <a href="tel:+15152692984" class="num" style="color:#f3efe7">(515) 269-2984</a>.</p>
+      </form>
     </div>
   </section>
-
 </main>
 
 <footer>
-  <div class="wrap">
-    <span class="f-brand">DTR Roofing LLC</span>
-    <span>Ankeny, IA &middot; Serving the Ankeny / Des Moines metro</span>
-    <span>
-      <a href="tel:+15152692984">(515) 269-2984</a>
-      &nbsp;&middot;&nbsp;
-      <a href="mailto:DTR.ROOFINGCOMPANY@GMAIL.COM">DTR.ROOFINGCOMPANY@GMAIL.COM</a>
-    </span>
-    <span class="credit">Demo by VFXSYN Web Design</span>
+  <div class="wrap footer-grid">
+    <p><strong>DTR Roofing LLC</strong> · Ankeny, IA</p>
+    <p>Metal · Flat · EPDM · Shingles · Gutters</p>
+    <p>© DTR Roofing LLC · Ankeny, IA — Demo by VFXSYN Web Design</p>
   </div>
 </footer>
 
-<div class="callbar" aria-label="Quick contact">
-  <a class="cb-call" href="tel:+15152692984">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-    Get an Estimate
-  </a>
-  <a class="cb-mail" href="mailto:DTR.ROOFINGCOMPANY@GMAIL.COM">Email</a>
+<div class="callbar">
+  <a class="call num" href="tel:+15152692984" aria-label="Call DTR Roofing at (515) 269-2984">Call Now</a>
+  <a class="est" href="#estimate">Free Estimate</a>
 </div>
 
+<script>
+document.getElementById('estimate-form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var name = document.getElementById('f-name').value.trim();
+  var phone = document.getElementById('f-phone').value.trim();
+  var type = document.getElementById('f-type').value;
+  var msg = document.getElementById('f-msg').value.trim();
+  var subject = 'Free estimate request — ' + type;
+  var body = 'Name: ' + name + '\nPhone: ' + phone + '\nJob: ' + type + '\n\n' + msg;
+  window.location.href = 'mailto:DTR.ROOFINGCOMPANY@GMAIL.COM?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+});
+
+(function(){
+  var sec=document.getElementById('anatomy'); if(!sec) return;
+  var planes=sec.querySelectorAll('.plane'); var labels=sec.querySelectorAll('.layer-labels li');
+  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function render(p){
+    var gaps=[0,55,110,165];
+    planes.forEach(function(el,i){ el.style.transform='translateZ('+(gaps[i]*p)+'px)'; });
+    labels.forEach(function(el,i){ el.classList.toggle('on', p > i*0.22); });
+  }
+  if(reduced){ render(1); return; }
+  var ticking=false;
+  function update(){
+    ticking=false;
+    var r=sec.getBoundingClientRect();
+    var total=sec.offsetHeight-window.innerHeight;
+    var p=total>0?Math.min(1,Math.max(0,-r.top/total)):0;
+    render(p*p*(3-2*p));
+  }
+  window.addEventListener('scroll',function(){ if(!ticking){ticking=true;requestAnimationFrame(update);} },{passive:true});
+  window.addEventListener('resize',update); update();
+})();
+</script>
 </body>
 </html>
