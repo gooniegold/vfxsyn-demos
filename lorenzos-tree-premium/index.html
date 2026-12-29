@@ -1,0 +1,1099 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lorenzo's Professional Tree Service | Knoxville, TN</title>
+<meta name="description" content="Knoxville tree service and 24 hour emergency tree work. Angi 4.9 stars. Call 865-867-4843 for a free estimate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#07121e; --pine:#10281f; --slate:#1b2f3a; --amber:#e8a34c; --amber2:#f4c47c;
+  --bone:#f2ead9; --silver:#b9c9d4; --ease-out:cubic-bezier(0.23,1,0.32,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:auto}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{background:var(--ink);color:var(--bone);font-family:'Archivo',system-ui,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::selection{background:var(--amber);color:var(--ink)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:4px}
+
+#scene{position:fixed;inset:0;z-index:0}
+#scene canvas{display:block;width:100%;height:100%;touch-action:pan-y;cursor:grab}
+#scene canvas:active{cursor:grabbing}
+.scrim{position:fixed;inset:0;z-index:1;pointer-events:none;
+  background:linear-gradient(90deg,rgba(4,10,17,.82) 0%,rgba(4,10,17,.55) 34%,rgba(4,10,17,0) 62%),
+             linear-gradient(0deg,rgba(4,10,17,.55) 0%,rgba(4,10,17,0) 30%)}
+.vignette{position:fixed;inset:0;z-index:2;pointer-events:none;
+  background:radial-gradient(ellipse 120% 90% at 50% 42%,transparent 55%,rgba(2,6,11,.55) 100%)}
+.grain{position:fixed;inset:-40px;z-index:3;pointer-events:none;opacity:.07;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation:grain 1.1s steps(4) infinite}
+@keyframes grain{0%{transform:translate(0,0)}25%{transform:translate(-14px,9px)}50%{transform:translate(11px,-13px)}75%{transform:translate(-8px,-6px)}100%{transform:translate(0,0)}}
+
+/* top bar */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;gap:20px;
+  padding:18px clamp(18px,4vw,48px);pointer-events:none}
+.topbar>*{pointer-events:auto}
+.wordmark{text-decoration:none;line-height:1.05}
+.wordmark .name{font-family:'Fraunces',serif;font-weight:600;font-size:22px;letter-spacing:.01em;display:block}
+.wordmark .sub{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--silver);display:block;margin-top:3px}
+.top-proof{margin-left:auto;font-size:13.5px;color:var(--silver);display:flex;align-items:center;gap:8px;white-space:nowrap}
+.top-proof .stars{color:var(--amber);letter-spacing:2px;font-size:13px}
+.top-proof b{color:var(--bone);font-weight:600}
+.phone-pill{display:inline-flex;align-items:center;gap:9px;background:var(--amber);color:#1a1206;text-decoration:none;
+  font-weight:700;font-size:15px;padding:12px 20px;border-radius:999px;min-height:48px;
+  transition:transform 160ms var(--ease-out),background 160ms ease}
+.phone-pill:hover{background:var(--amber2)}
+.phone-pill:active{transform:scale(.97)}
+.phone-pill svg{width:16px;height:16px;flex:none}
+
+/* timeline spine */
+.spine{position:fixed;left:clamp(18px,4vw,48px);top:50%;transform:translateY(-50%);z-index:15;
+  display:flex;flex-direction:column;align-items:flex-start;gap:14px;pointer-events:none}
+.clock{font-family:'Fraunces',serif;font-size:30px;font-weight:500;font-variant-numeric:tabular-nums;line-height:1;text-shadow:0 2px 18px rgba(0,0,0,.7)}
+.clock small{font-size:14px;color:var(--silver);margin-left:2px}
+.spine-track{width:2px;height:34vh;background:rgba(242,234,217,.18);border-radius:2px;overflow:hidden}
+.spine-fill{width:100%;height:100%;background:linear-gradient(180deg,var(--silver),var(--amber));transform-origin:top;transform:scaleY(0)}
+.spine-label{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--silver);writing-mode:vertical-rl;transform:rotate(180deg)}
+
+main{position:relative;z-index:10}
+section{min-height:118vh;display:flex;align-items:center;padding:120px clamp(18px,4vw,48px) 120px clamp(110px,13vw,190px)}
+.copy{max-width:620px}
+.copy .time{font-size:13px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--amber);margin-bottom:22px;font-variant-numeric:tabular-nums}
+h1,h2{font-family:'Fraunces',serif;font-weight:480;line-height:.98;letter-spacing:-.015em;text-wrap:balance;text-shadow:0 3px 30px rgba(0,0,0,.65)}
+h1{font-size:clamp(52px,7.6vw,118px)}
+h2{font-size:clamp(44px,5.6vw,84px)}
+h1 em,h2 em{font-style:italic;font-weight:380;color:var(--amber2)}
+.lede{margin-top:26px;font-size:clamp(17px,1.5vw,20px);line-height:1.55;color:#e6ddcb;max-width:48ch;text-wrap:pretty;text-shadow:0 2px 16px rgba(0,0,0,.8)}
+.lede b{color:#fff}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:15px 28px;border-radius:999px;
+  font-weight:700;font-size:16px;text-decoration:none;border:1px solid transparent;cursor:pointer;
+  transition:transform 160ms var(--ease-out),background 160ms ease,border-color 160ms ease}
+.btn:active{transform:scale(.97)}
+.btn-amber{background:var(--amber);color:#1a1206}
+.btn-amber:hover{background:var(--amber2)}
+.btn-ghost{background:rgba(7,18,30,.45);color:var(--bone);border-color:rgba(242,234,217,.4);backdrop-filter:blur(6px)}
+.btn-ghost:hover{border-color:var(--bone)}
+.proof{margin-top:30px;display:flex;align-items:center;gap:10px;font-size:15px;color:var(--silver)}
+.proof .stars{color:var(--amber);letter-spacing:3px}
+.proof b{color:var(--bone)}
+.drag-note{margin-top:44px;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(185,201,212,.75);display:flex;align-items:center;gap:10px}
+.drag-note::before{content:"";width:34px;height:1px;background:rgba(185,201,212,.5)}
+
+.steps{margin-top:38px;display:grid;gap:0;max-width:520px}
+.step{display:grid;grid-template-columns:74px 1fr;gap:18px;padding:20px 0;border-top:1px solid rgba(242,234,217,.16)}
+.step:last-child{border-bottom:1px solid rgba(242,234,217,.16)}
+.step .when{font-family:'Fraunces',serif;font-style:italic;font-size:19px;color:var(--amber2);font-variant-numeric:tabular-nums;padding-top:2px}
+.step p{font-size:16.5px;line-height:1.55;color:#e6ddcb}
+.step p b{color:#fff;display:block;font-size:17px;margin-bottom:3px}
+
+.services{margin-top:38px;max-width:540px}
+.services li{list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:20px;
+  padding:18px 2px;border-top:1px solid rgba(242,234,217,.16);font-size:17px}
+.services li:last-child{border-bottom:1px solid rgba(242,234,217,.16)}
+.services .what{font-family:'Fraunces',serif;font-size:24px;font-weight:500}
+.services .note{color:var(--silver);font-size:14.5px;text-align:right}
+
+/* dawn booking */
+#dawn{align-items:center}
+.book{margin-top:36px;max-width:520px;background:rgba(8,20,32,.72);border:1px solid rgba(244,196,124,.35);
+  border-radius:20px;padding:28px;backdrop-filter:blur(14px);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.book h3{font-family:'Fraunces',serif;font-size:27px;font-weight:550;margin-bottom:6px}
+.book .book-sub{font-size:15px;color:var(--silver);line-height:1.5;margin-bottom:20px}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:13px;font-weight:600;letter-spacing:.06em;margin-bottom:7px;color:#e6ddcb}
+.field input,.field select,.field textarea{width:100%;min-height:50px;padding:13px 15px;border-radius:12px;
+  background:rgba(242,234,217,.07);border:1px solid rgba(242,234,217,.25);color:var(--bone);
+  font-family:inherit;font-size:16px;transition:border-color 160ms ease}
+.field textarea{min-height:84px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--amber)}
+.field select option{color:#111}
+.book .btn{width:100%}
+.book .fine{margin-top:14px;font-size:13.5px;line-height:1.5;color:var(--silver);text-align:center}
+.book .fine a{color:var(--amber2);font-weight:600}
+
+footer{position:relative;z-index:10;padding:44px clamp(18px,4vw,48px) 130px clamp(110px,13vw,190px);
+  display:flex;flex-wrap:wrap;gap:14px 34px;align-items:baseline;font-size:14.5px;color:var(--silver);
+  background:linear-gradient(0deg,rgba(4,10,17,.88),rgba(4,10,17,0))}
+footer .f-name{font-family:'Fraunces',serif;font-size:20px;color:var(--bone)}
+footer a{color:var(--amber2);font-weight:600;text-decoration:none}
+
+.sticky-call{display:none}
+.reveal{opacity:0;transform:translateY(34px)}
+.no-js .reveal,.reduced .reveal{opacity:1;transform:none}
+.fallback-note{display:none}
+
+@media (max-width:820px){
+  .top-proof{display:none}
+  .wordmark .name{font-size:19px}
+  .phone-pill{font-size:13.5px;padding:10px 14px;min-height:46px;white-space:nowrap}
+  .spine{left:auto;right:18px;top:86px;transform:none;align-items:flex-end;gap:8px}
+  .clock{font-size:23px}
+  .spine-track{display:none}
+  .spine-label{display:none}
+  section{padding:104px 20px 104px;align-items:flex-end;min-height:112vh}
+  .proof{margin-top:20px}
+  .cta-row{margin-top:26px}
+  .lede{margin-top:16px;font-size:15.5px;line-height:1.5}
+  #hero{min-height:100dvh;padding-top:92px;padding-bottom:92px}
+  #hero .btn{min-height:52px;padding:13px 24px}
+  #hero .cta-row{gap:10px;margin-top:22px}
+  #hero .proof{margin-top:16px;font-size:14px}
+  .copy .time{margin-bottom:14px}
+  .scrim{background:linear-gradient(0deg,rgba(4,10,17,.9) 0%,rgba(4,10,17,.55) 42%,rgba(4,10,17,0) 68%)}
+  h1{font-size:clamp(42px,11.5vw,56px)}
+  h2{font-size:clamp(40px,11vw,56px)}
+  .lede{font-size:16.5px}
+  .cta-row .btn{flex:1 1 100%}
+  .drag-note{display:none}
+  .step{grid-template-columns:60px 1fr;gap:14px}
+  .services .what{font-size:21px}
+  .book{padding:22px}
+  footer{padding:40px 20px 150px}
+  .sticky-call{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:30;gap:10px}
+  .sticky-call a{flex:1;display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:16px;
+    font-weight:700;font-size:16px;text-decoration:none;box-shadow:0 14px 40px rgba(0,0,0,.55)}
+  .sticky-call .call{background:var(--amber);color:#1a1206;flex:1.35}
+  .sticky-call .est{background:rgba(10,24,38,.92);color:var(--bone);border:1px solid rgba(242,234,217,.35)}
+}
+@media (prefers-reduced-motion:reduce){
+  .grain{animation:none}
+  .btn,.phone-pill{transition:none}
+}
+</style>
+</head>
+<body>
+<div id="scene" aria-hidden="true"></div>
+<div class="scrim" aria-hidden="true"></div>
+<div class="vignette" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="wordmark" href="#top" aria-label="Lorenzo's Professional Tree Service, Knoxville Tennessee">
+    <span class="name">Lorenzo's</span>
+    <span class="sub">Professional Tree Service</span>
+  </a>
+  <div class="top-proof"><span class="stars" aria-hidden="true">★★★★★</span><span><b>4.9 on Angi</b> · Knoxville, TN</span></div>
+  <a class="phone-pill" href="tel:+18658674843">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    865-867-4843
+  </a>
+</header>
+
+<div class="spine" aria-hidden="true">
+  <div class="clock"><span id="clockTime">2:14</span><small id="clockAmpm">am</small></div>
+  <div class="spine-track"><div class="spine-fill" id="spineFill"></div></div>
+  <div class="spine-label">Storm to dawn</div>
+</div>
+
+<main id="top">
+  <section id="hero">
+    <div class="copy">
+      <p class="time reveal">2:14 am · Knoxville, Tennessee</p>
+      <h1 class="reveal">The tree is leaning. <em>The roof is under it.</em></h1>
+      <p class="lede reveal">That sound in the wind is not going to get better by morning. Lorenzo's does tree work and <b>24 hour emergency tree service</b> in Knoxville. Call now, and the worrying part is handled.</p>
+      <div class="cta-row reveal">
+        <a class="btn btn-amber" href="tel:+18658674843">Call 865-867-4843</a>
+        <a class="btn btn-ghost" href="#dawn">Get a free estimate</a>
+      </div>
+      <p class="proof reveal"><span class="stars" aria-hidden="true">★★★★★</span><span><b>4.9 stars on Angi</b>, verified October 2026</span></p>
+      <p class="drag-note reveal">Drag to look around · Scroll for dawn</p>
+    </div>
+  </section>
+
+  <section id="call">
+    <div class="copy">
+      <p class="time reveal">3:02 am · The call</p>
+      <h2 class="reveal">One call. Then you can stop <em>watching it sway.</em></h2>
+      <p class="lede reveal">You do not need to know what kind of tree it is, or how bad the lean is. Say where you are and what you see. That is enough to start.</p>
+      <div class="steps reveal">
+        <div class="step"><span class="when">First</span><p><b>Call or text a photo</b>A picture of the lean tells more than a description at 3 in the morning.</p></div>
+        <div class="step"><span class="when">Then</span><p><b>You get a straight answer</b>What it needs, what it does not, and a free estimate before any work starts.</p></div>
+        <div class="step"><span class="when">After</span><p><b>The weight comes off the roof</b>Emergency work first, cleanup and the rest once everybody can see straight.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="copy">
+      <p class="time reveal">4:47 am · The work</p>
+      <h2 class="reveal">Taken down in pieces. <em>Not dropped on your house.</em></h2>
+      <p class="lede reveal">A leaning tree over a roof comes apart section by section, lowered under control. Watch the canopy over the house as you scroll. That is the order it goes in.</p>
+      <ul class="services reveal">
+        <li><span class="what">Emergency tree work</span><span class="note">24 hour service</span></li>
+        <li><span class="what">Tree removal</span><span class="note">Free estimate first</span></li>
+        <li><span class="what">Pruning and trimming</span><span class="note">Before it leans</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="dawn">
+    <div class="copy">
+      <p class="time reveal">6:48 am · Dawn</p>
+      <h2 class="reveal">By morning, it is <em>just a yard again.</em></h2>
+      <p class="lede reveal">Lorenzo's Professional Tree Service is run by Delfino Lorenzo here in Knoxville. Storm damage or a tree you have been meaning to deal with, the estimate is free either way.</p>
+      <form class="book reveal" id="bookForm">
+        <h3>Free estimate</h3>
+        <p class="book-sub">Tell us what the tree is doing. We will take it from there.</p>
+        <div class="field">
+          <label for="fName">Your name</label>
+          <input id="fName" name="name" type="text" autocomplete="name" placeholder="First and last">
+        </div>
+        <div class="field">
+          <label for="fPhone">Phone number</label>
+          <input id="fPhone" name="phone" type="tel" autocomplete="tel" placeholder="Your best number">
+        </div>
+        <div class="field">
+          <label for="fNeed">What do you need?</label>
+          <select id="fNeed" name="need">
+            <option>Emergency. A tree is leaning or down</option>
+            <option>Tree removal</option>
+            <option>Pruning or trimming</option>
+            <option>Not sure. Come look at it</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="fMsg">Anything we should know?</label>
+          <textarea id="fMsg" name="message" placeholder="Where in Knoxville, how close to the house, gates, dogs, that kind of thing."></textarea>
+        </div>
+        <button class="btn btn-amber" type="submit">Text Lorenzo's for a free estimate</button>
+        <p class="fine">This opens a text on your phone with your details filled in. Nothing is booked until they reply. Prefer to talk? <a href="tel:+18658674843">Call 865-867-4843</a>.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span class="f-name">Lorenzo's Professional Tree Service</span>
+  <span>Knoxville, Tennessee</span>
+  <span>Angi 4.9 stars</span>
+  <a href="tel:+18658674843">865-867-4843</a>
+</footer>
+
+<nav class="sticky-call" aria-label="Quick contact">
+  <a class="call" href="tel:+18658674843">Call now</a>
+  <a class="est" href="#dawn">Free estimate</a>
+</nav>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+<script type="importmap">
+{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const params = new URLSearchParams(location.search);
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches || params.has('rm');
+const isMobile = Math.min(innerWidth, innerHeight) < 700 || /Mobi|Android/i.test(navigator.userAgent);
+if (reduced) document.body.classList.add('reduced');
+const forcedP = params.has('p') ? Math.min(1, Math.max(0, parseFloat(params.get('p')))) : null;
+
+/* seeded random so the tree is the same every load */
+let seed = 1877;
+const rand = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+const rr = (a, b) => a + rand() * (b - a);
+const clamp01 = v => Math.min(1, Math.max(0, v));
+const smooth = (a, b, v) => { const t = clamp01((v - a) / (b - a)); return t * t * (3 - 2 * t); };
+const lerp = (a, b, t) => a + (b - a) * t;
+
+/* ---------- canvas textures ---------- */
+function canvasTex(w, h, draw, rx = 1, ry = 1) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h;
+  draw(c.getContext('2d'), w, h);
+  const t = new THREE.CanvasTexture(c);
+  t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(rx, ry);
+  t.anisotropy = 4; t.colorSpace = THREE.SRGBColorSpace;
+  return t;
+}
+function normalFrom(tex, strength = 2) {
+  const img = tex.image, w = img.width, h = img.height;
+  const src = document.createElement('canvas'); src.width = w; src.height = h;
+  const sg = src.getContext('2d'); sg.drawImage(img, 0, 0);
+  const data = sg.getImageData(0, 0, w, h).data;
+  const out = document.createElement('canvas'); out.width = w; out.height = h;
+  const og = out.getContext('2d'); const od = og.createImageData(w, h);
+  const lum = (x, y) => { const i = (((y + h) % h) * w + ((x + w) % w)) * 4; return (data[i] + data[i+1] + data[i+2]) / 765; };
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    const dx = (lum(x-1,y) - lum(x+1,y)) * strength;
+    const dy = (lum(x,y-1) - lum(x,y+1)) * strength;
+    const inv = 1 / Math.hypot(dx, dy, 1);
+    const i = (y * w + x) * 4;
+    od.data[i] = (dx * inv * .5 + .5) * 255;
+    od.data[i+1] = (dy * inv * .5 + .5) * 255;
+    od.data[i+2] = inv * 255; od.data[i+3] = 255;
+  }
+  og.putImageData(od, 0, 0);
+  const t = new THREE.CanvasTexture(out);
+  t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.copy(tex.repeat);
+  return t;
+}
+const barkTex = canvasTex(256, 512, (g, w, h) => {
+  g.fillStyle = '#3a2e26'; g.fillRect(0, 0, w, h);
+  for (let i = 0; i < 1400; i++) {
+    const x = rand() * w, y = rand() * h, len = rr(20, 110);
+    g.strokeStyle = ['#2a2019', '#4a3a2e', '#57463a', '#211812'][Math.floor(rand() * 4)];
+    g.lineWidth = rr(1, 5); g.globalAlpha = rr(.35, .9);
+    g.beginPath(); g.moveTo(x, y);
+    g.quadraticCurveTo(x + rr(-6, 6), y + len / 2, x + rr(-9, 9), y + len); g.stroke();
+  }
+  g.globalAlpha = .16; g.fillStyle = '#8fa5b2';
+  for (let i = 0; i < 130; i++) g.fillRect(rand() * w, rand() * h, rr(1, 3), rr(14, 60));
+  g.globalAlpha = 1;
+}, 2, 3);
+const shingleTex = canvasTex(512, 512, (g, w, h) => {
+  g.fillStyle = '#232b33'; g.fillRect(0, 0, w, h);
+  const rows = 10, rh = h / rows;
+  for (let r = 0; r < rows; r++) {
+    const off = (r % 2) * 32;
+    for (let x = -1; x < 9; x++) {
+      const tone = rr(-9, 13);
+      g.fillStyle = `rgb(${40 + tone},${49 + tone},${58 + tone})`;
+      g.fillRect(x * 64 + off + 1, r * rh + 1, 62, rh - 2);
+      for (let s = 0; s < 60; s++) {
+        g.fillStyle = rand() > .5 ? 'rgba(190,205,215,.13)' : 'rgba(8,12,16,.22)';
+        g.fillRect(x * 64 + off + rand() * 62, r * rh + rand() * rh, 1.6, 1.6);
+      }
+    }
+    g.fillStyle = 'rgba(0,0,0,.5)'; g.fillRect(0, r * rh + rh - 3, w, 3);
+  }
+}, 4, 2);
+const sidingTex = canvasTex(512, 512, (g, w, h) => {
+  g.fillStyle = '#8d8578'; g.fillRect(0, 0, w, h);
+  const rows = 14, rh = h / rows;
+  for (let r = 0; r < rows; r++) {
+    const tone = rr(-7, 7);
+    g.fillStyle = `rgb(${141 + tone},${133 + tone},${120 + tone})`;
+    g.fillRect(0, r * rh, w, rh - 2);
+    g.fillStyle = 'rgba(30,26,20,.55)'; g.fillRect(0, r * rh + rh - 3, w, 3);
+    g.fillStyle = 'rgba(255,250,238,.14)'; g.fillRect(0, r * rh, w, 2);
+    for (let s = 0; s < 90; s++) {
+      g.fillStyle = `rgba(60,54,44,${rr(.03, .12)})`;
+      g.fillRect(rand() * w, r * rh + rand() * rh, rr(4, 26), 1.4);
+    }
+  }
+}, 3, 1);
+const groundTex = canvasTex(512, 512, (g, w, h) => {
+  g.fillStyle = '#2a3d2f'; g.fillRect(0, 0, w, h);
+  for (let i = 0; i < 26000; i++) {
+    g.fillStyle = ['#33493a', '#1e3025', '#3d5743', '#18271d', '#47624d'][Math.floor(rand() * 5)];
+    g.globalAlpha = rr(.4, 1);
+    g.fillRect(rand() * w, rand() * h, rr(1, 2.6), rr(2, 5));
+  }
+  g.globalAlpha = 1;
+}, 26, 18);
+const leafTex = canvasTex(256, 256, (g, w, h) => {
+  g.clearRect(0, 0, w, h);
+  const cx = w / 2, cy = h / 2;
+  for (let i = 0; i < 26; i++) {
+    const a = rand() * Math.PI * 2;
+    g.strokeStyle = 'rgba(46,36,28,.85)'; g.lineWidth = rr(.8, 1.8);
+    g.beginPath(); g.moveTo(cx, cy);
+    g.quadraticCurveTo(cx + Math.cos(a) * w * .24, cy + Math.sin(a) * h * .24,
+      cx + Math.cos(a + rr(-.3,.3)) * w * rr(.36,.5), cy + Math.sin(a) * h * rr(.36,.5));
+    g.stroke();
+  }
+  for (let i = 0; i < 900; i++) {
+    const a = rand() * Math.PI * 2, d = Math.pow(rand(), .6) * w * .49;
+    const x = cx + Math.cos(a) * d, y = cy + Math.sin(a) * d * .94;
+    const edge = 1 - d / (w * .52);
+    const sz = rr(4.5, 10.5) * (.45 + edge * .75);
+    g.save(); g.translate(x, y); g.rotate(rand() * Math.PI);
+    g.fillStyle = ['#1d3a28','#274d33','#162e20','#32603c','#22452e','#3d6b42'][Math.floor(rand() * 6)];
+    g.globalAlpha = Math.min(1, rr(.5, 1) * (0.25 + edge));
+    g.beginPath(); g.ellipse(0, 0, sz, sz * .38, 0, 0, Math.PI * 2); g.fill();
+    g.restore();
+  }
+  g.globalAlpha = 1;
+});
+leafTex.wrapS = leafTex.wrapT = THREE.ClampToEdgeWrapping;
+
+/* ---------- renderer / scene ---------- */
+const holder = document.getElementById('scene');
+let renderer;
+try {
+  renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance', preserveDrawingBuffer: forcedP !== null });
+} catch (e) {
+  document.body.classList.add('reduced');
+  holder.style.background = 'linear-gradient(180deg,#2b4258 0%,#7d6a58 55%,#16241c 56%)';
+  throw e;
+}
+renderer.setPixelRatio(params.has('lite') ? 1 : Math.min(devicePixelRatio, isMobile ? 1.35 : 1.6));
+renderer.setSize(innerWidth, innerHeight);
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.05;
+holder.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.fog = new THREE.FogExp2(0x0a1622, 0.026);
+const camera = new THREE.PerspectiveCamera(42, innerWidth / innerHeight, .1, 300);
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(), .04).texture;
+scene.environmentIntensity = .22;
+
+const world = new THREE.Group();
+scene.add(world);
+
+/* ---------- sky dome ---------- */
+const skyUni = {
+  topColor: { value: new THREE.Color(0x050d18) },
+  midColor: { value: new THREE.Color(0x102334) },
+  horizonColor: { value: new THREE.Color(0x1d3448) },
+  sunDir: { value: new THREE.Vector3(-.55, .06, -.8).normalize() },
+  sunColor: { value: new THREE.Color(0xe8a34c) },
+  sunStrength: { value: 0 },
+  flash: { value: 0 }
+};
+const sky = new THREE.Mesh(
+  new THREE.SphereGeometry(160, 32, 20),
+  new THREE.ShaderMaterial({
+    side: THREE.BackSide, depthWrite: false, fog: false, uniforms: skyUni,
+    vertexShader: 'varying vec3 vDir; void main(){ vDir = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
+    fragmentShader: `
+      varying vec3 vDir;
+      uniform vec3 topColor, midColor, horizonColor, sunColor, sunDir;
+      uniform float sunStrength, flash;
+      void main(){
+        float h = clamp(vDir.y, -0.08, 1.0);
+        vec3 col = mix(horizonColor, midColor, smoothstep(0.0, 0.22, h));
+        col = mix(col, topColor, smoothstep(0.18, 0.65, h));
+        float s = max(dot(normalize(vDir), normalize(sunDir)), 0.0);
+        col += sunColor * (pow(s, 90.0) * 1.5 + pow(s, 7.0) * 0.38) * sunStrength;
+        col += vec3(0.75, 0.83, 0.95) * flash * (0.35 + 0.65 * smoothstep(0.0, 0.5, h));
+        gl_FragColor = vec4(col, 1.0);
+      }`
+  })
+);
+scene.add(sky);
+
+/* stars, night only */
+{
+  const n = isMobile ? 260 : 520, pos = new Float32Array(n * 3);
+  for (let i = 0; i < n; i++) {
+    const a = rand() * Math.PI * 2, e = rr(.18, 1.35), r = 145;
+    pos.set([Math.cos(a) * Math.cos(e) * r, Math.sin(e) * r, Math.sin(a) * Math.cos(e) * r - 30], i * 3);
+  }
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  var starMat = new THREE.PointsMaterial({ color: 0xcfe0ee, size: 1.15, sizeAttenuation: false, transparent: true, opacity: .5, fog: false, depthWrite: false });
+  scene.add(new THREE.Points(geo, starMat));
+}
+
+/* ---------- lights ---------- */
+const hemi = new THREE.HemisphereLight(0x35506e, 0x101a14, .55);
+scene.add(hemi);
+const key = new THREE.DirectionalLight(0x9db8d8, 1.15);
+key.position.set(-16, 22, 10);
+key.castShadow = !params.has('lite');
+key.shadow.mapSize.set(1024, 1024);
+key.shadow.camera.left = -20; key.shadow.camera.right = 20;
+key.shadow.camera.top = 20; key.shadow.camera.bottom = -8;
+key.shadow.camera.far = 70; key.shadow.bias = -0.0006; key.shadow.radius = 4;
+scene.add(key);
+const rim = new THREE.DirectionalLight(0x6f93b8, .8);
+rim.position.set(14, 12, -18);
+scene.add(rim);
+const windowLight = new THREE.PointLight(0xffb45e, 14, 13, 1.9);
+windowLight.position.set(-1.2, 1.9, 4.6);
+world.add(windowLight);
+const workLight = new THREE.SpotLight(0xffd9a0, 0, 46, .62, .55, 1.1);
+workLight.position.set(13.5, 2.6, 11);
+workLight.target.position.set(3.4, 7.5, 0);
+world.add(workLight, workLight.target);
+const flashLight = new THREE.DirectionalLight(0xcfe0f5, 0);
+flashLight.position.set(-8, 26, -14);
+scene.add(flashLight);
+
+/* ---------- Smoky Mountain ridges ---------- */
+function ridge(z, height, color, seedOff) {
+  const shape = new THREE.Shape();
+  shape.moveTo(-95, -2);
+  let y = height * .62;
+  for (let x = -95; x <= 95; x += 6) {
+    y += Math.sin(x * .055 + seedOff) * height * .16 + rr(-height * .1, height * .1);
+    y = Math.min(height, Math.max(height * .34, y));
+    shape.lineTo(x, y);
+  }
+  shape.lineTo(95, -2); shape.closePath();
+  const mesh = new THREE.Mesh(
+    new THREE.ShapeGeometry(shape),
+    new THREE.MeshBasicMaterial({ color, fog: true })
+  );
+  mesh.position.z = z;
+  return mesh;
+}
+const ridgeFar = ridge(-58, 17, 0x16293e, 3.1);
+const ridgeMid = ridge(-42, 12.5, 0x12222f, 7.7);
+const ridgeNear = ridge(-29, 8.5, 0x0e1e24, 12.3);
+world.add(ridgeFar, ridgeMid, ridgeNear);
+
+/* ---------- ground and puddles ---------- */
+const ground = new THREE.Mesh(
+  new THREE.PlaneGeometry(150, 95),
+  new THREE.MeshStandardMaterial({ map: groundTex, normalMap: normalFrom(groundTex, 1.4), normalScale: new THREE.Vector2(.7,.7), roughnessMap: groundTex, roughness: .52, metalness: .05, color: 0xa9bda2, envMapIntensity: .9 })
+);
+ground.rotation.x = -Math.PI / 2;
+ground.position.z = -8;
+ground.receiveShadow = true;
+world.add(ground);
+
+const puddleMat = new THREE.MeshStandardMaterial({
+  color: 0x2c465e, roughness: .03, metalness: .12,
+  transparent: true, opacity: .84, envMapIntensity: 1.9 });
+function puddleShape() {
+  const shape = new THREE.Shape();
+  const pts = [];
+  for (let i = 0; i < 14; i++) {
+    const a = (i / 14) * Math.PI * 2, rad = rr(.62, 1);
+    pts.push(new THREE.Vector2(Math.cos(a) * rad, Math.sin(a) * rad * .55));
+  }
+  shape.moveTo(pts[0].x, pts[0].y);
+  for (let i = 1; i <= pts.length; i++) {
+    const p0 = pts[i % pts.length], p1 = pts[(i + 1) % pts.length];
+    shape.quadraticCurveTo(p0.x, p0.y, (p0.x + p1.x) / 2, (p0.y + p1.y) / 2);
+  }
+  return new THREE.ShapeGeometry(shape, 20);
+}
+const puddleSpots = [[-3.5, 8.5, 2.1], [4.5, 10.5, 1.7], [8.8, 6.2, 1.35], [-8.5, 6.8, 1.6], [1.2, 13.5, 2.3], [-6.8, 11.8, 1.4]];
+puddleSpots.forEach(([x, z, sc]) => {
+  const p = new THREE.Mesh(puddleShape(), puddleMat);
+  p.rotation.x = -Math.PI / 2;
+  p.rotation.z = rand() * Math.PI;
+  p.position.set(x, .018, z);
+  p.scale.setScalar(sc);
+  p.receiveShadow = true;
+  world.add(p);
+});
+/* rain ripple rings on the puddles */
+const ripples = [];
+{
+  const ringGeo = new THREE.RingGeometry(.82, 1, 28);
+  for (let i = 0; i < (isMobile ? 18 : 34); i++) {
+    const spot = puddleSpots[Math.floor(rand() * puddleSpots.length)];
+    const m = new THREE.Mesh(ringGeo, new THREE.MeshBasicMaterial({
+      color: 0xc4d8e6, transparent: true, opacity: 0, depthWrite: false, side: THREE.DoubleSide }));
+    m.rotation.x = -Math.PI / 2;
+    m.position.set(spot[0] + rr(-.9, .9) * spot[2] * .55, .03, spot[1] + rr(-.45, .45) * spot[2] * .55);
+    m.userData.phase = rand();
+    world.add(m);
+    ripples.push(m);
+  }
+}
+
+/* soft contact shadow under house and tree */
+function blobShadow(x, z, sx, sz, opacity) {
+  const tex = canvasTex(128, 128, (g, w, h) => {
+    const grad = g.createRadialGradient(64, 64, 6, 64, 64, 62);
+    grad.addColorStop(0, 'rgba(0,0,0,.85)'); grad.addColorStop(1, 'rgba(0,0,0,0)');
+    g.fillStyle = grad; g.fillRect(0, 0, w, h);
+  });
+  tex.wrapS = tex.wrapT = THREE.ClampToEdgeWrapping;
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(1, 1),
+    new THREE.MeshBasicMaterial({ map: tex, transparent: true, opacity, depthWrite: false }));
+  m.rotation.x = -Math.PI / 2; m.position.set(x, .03, z); m.scale.set(sx, sz, 1);
+  world.add(m);
+}
+blobShadow(-1.5, 1.2, 15, 11, .5);
+blobShadow(6.4, 1.4, 8, 6.5, .55);
+
+/* ---------- house ---------- */
+const house = new THREE.Group();
+house.position.set(-1.6, 0, 0);
+world.add(house);
+const wallMat = new THREE.MeshStandardMaterial({ map: sidingTex, normalMap: normalFrom(sidingTex, 1.6), normalScale: new THREE.Vector2(.8,.8), roughness: .5, metalness: .02, color: 0x87919e, envMapIntensity: .5 });
+const walls = new THREE.Mesh(new THREE.BoxGeometry(10, 3.25, 7), wallMat);
+walls.position.y = 1.625;
+walls.castShadow = walls.receiveShadow = true;
+house.add(walls);
+const foundation = new THREE.Mesh(new THREE.BoxGeometry(10.25, .5, 7.25),
+  new THREE.MeshStandardMaterial({ color: 0x4a4d4c, roughness: .8 }));
+foundation.position.y = .25;
+foundation.castShadow = foundation.receiveShadow = true;
+house.add(foundation);
+
+/* gable roof: two slabs plus gable ends */
+const roofMat = new THREE.MeshStandardMaterial({ map: shingleTex, normalMap: normalFrom(shingleTex, 2.4), normalScale: new THREE.Vector2(1,1), roughnessMap: shingleTex, roughness: .26, metalness: .1, envMapIntensity: 1.25 });
+const roofH = 2.7, halfD = 3.95, slopeLen = Math.hypot(halfD, roofH), slopeAng = Math.atan2(roofH, halfD);
+[-1, 1].forEach(side => {
+  const slab = new THREE.Mesh(new THREE.BoxGeometry(10.9, .14, slopeLen), roofMat);
+  slab.position.set(0, 3.25 + roofH / 2, side * halfD / 2);
+  slab.rotation.x = side * slopeAng;
+  slab.castShadow = slab.receiveShadow = true;
+  house.add(slab);
+});
+const ridgeCap = new THREE.Mesh(new THREE.BoxGeometry(10.95, .16, .5),
+  new THREE.MeshStandardMaterial({ color: 0x2b333c, roughness: .4 }));
+ridgeCap.position.y = 3.25 + roofH + .03;
+ridgeCap.castShadow = true;
+house.add(ridgeCap);
+[-5, 5].forEach(x => {
+  const tri = new THREE.Shape();
+  tri.moveTo(-3.5, 0); tri.lineTo(3.5, 0); tri.lineTo(0, roofH); tri.closePath();
+  const gable = new THREE.Mesh(new THREE.ShapeGeometry(tri), wallMat);
+  gable.rotation.y = Math.PI / 2;
+  gable.position.set(x, 3.25, 0);
+  gable.castShadow = true;
+  house.add(gable);
+});
+/* chimney */
+const chimney = new THREE.Mesh(new THREE.BoxGeometry(.85, 2.1, .85),
+  new THREE.MeshStandardMaterial({ color: 0x5c4a42, roughness: .85 }));
+chimney.position.set(-3.4, 5.6, -.6);
+chimney.castShadow = true;
+house.add(chimney);
+
+/* windows: dark reflective glass, one warm */
+const frameMat = new THREE.MeshStandardMaterial({ color: 0xd8d2c4, roughness: .55 });
+const glassMat = new THREE.MeshStandardMaterial({ color: 0x101e2c, roughness: .06, metalness: .55 });
+const warmGlassMat = new THREE.MeshStandardMaterial({
+  color: 0xffb45e, emissive: 0xff9a3c, emissiveIntensity: 1.9, roughness: .4
+});
+function windowUnit(x, y, w, h, warm) {
+  const grp = new THREE.Group();
+  const frame = new THREE.Mesh(new THREE.BoxGeometry(w + .16, h + .16, .1), frameMat);
+  const glass = new THREE.Mesh(new THREE.PlaneGeometry(w, h), warm ? warmGlassMat : glassMat);
+  glass.position.z = .06;
+  const mullV = new THREE.Mesh(new THREE.BoxGeometry(.05, h, .04), frameMat);
+  mullV.position.z = .08;
+  const mullH = new THREE.Mesh(new THREE.BoxGeometry(w, .05, .04), frameMat);
+  mullH.position.z = .08;
+  grp.add(frame, glass, mullV, mullH);
+  grp.position.set(x, y, 3.53);
+  house.add(grp);
+  return grp;
+}
+windowUnit(-2.85, 1.95, 1.5, 1.55, false);
+windowUnit(.4, 1.95, 1.5, 1.55, true);
+windowUnit(3.35, 1.95, 1.3, 1.55, false);
+/* door with small porch light off, storm night */
+const door = new THREE.Mesh(new THREE.BoxGeometry(1.05, 2.25, .1),
+  new THREE.MeshStandardMaterial({ color: 0x27382e, roughness: .5 }));
+door.position.set(-4.35, 1.42, 3.53);
+door.castShadow = true;
+house.add(door);
+const step = new THREE.Mesh(new THREE.BoxGeometry(1.7, .22, .9),
+  new THREE.MeshStandardMaterial({ color: 0x555856, roughness: .85 }));
+step.position.set(-4.35, .11, 4.05);
+step.receiveShadow = true;
+house.add(step);
+
+/* ---------- the storm tree ---------- */
+const tree = new THREE.Group();
+tree.position.set(6.6, 0, .4);
+world.add(tree);
+const barkMat = new THREE.MeshStandardMaterial({ map: barkTex, normalMap: normalFrom(barkTex, 2.6), normalScale: new THREE.Vector2(1.1,1.1), roughnessMap: barkTex, roughness: .3, metalness: .05, color: 0xb9a894, envMapIntensity: .95 });
+
+/* leaning trunk as a tapered tube along a curve */
+const trunkCurve = new THREE.CatmullRomCurve3([
+  new THREE.Vector3(0, -.2, 0),
+  new THREE.Vector3(-.25, 2.2, .1),
+  new THREE.Vector3(-.85, 4.6, -.05),
+  new THREE.Vector3(-1.7, 6.8, .15),
+  new THREE.Vector3(-2.6, 8.6, 0)
+]);
+const trunkGeo = new THREE.TubeGeometry(trunkCurve, 24, .42, 10, false);
+{
+  const pos = trunkGeo.attributes.position, ring = 11;
+  for (let i = 0; i < pos.count; i++) {
+    const t = Math.floor(i / ring) / 24;
+    const c = trunkCurve.getPoint(Math.min(1, t));
+    const s = lerp(1.25, .34, Math.pow(t, .8));
+    pos.setXYZ(i, c.x + (pos.getX(i) - c.x) * s, pos.getY(i), c.z + (pos.getZ(i) - c.z) * s);
+  }
+  trunkGeo.computeVertexNormals();
+}
+const trunk = new THREE.Mesh(trunkGeo, barkMat);
+trunk.castShadow = trunk.receiveShadow = true;
+tree.add(trunk);
+/* root flare */
+for (let i = 0; i < 6; i++) {
+  const a = (i / 6) * Math.PI * 2 + .4;
+  const root = new THREE.Mesh(new THREE.CylinderGeometry(.07, .2, 1.15, 6), barkMat);
+  root.position.set(Math.cos(a) * .5, .22, Math.sin(a) * .5);
+  root.rotation.z = Math.cos(a) * .85;
+  root.rotation.x = -Math.sin(a) * .85;
+  root.castShadow = true;
+  tree.add(root);
+}
+
+/* recursive branches, endpoints feed the canopy */
+const branchEnds = [];
+function branch(from, dir, len, rad, depth) {
+  const end = from.clone().addScaledVector(dir, len);
+  end.y += len * .12;
+  const geo = new THREE.CylinderGeometry(rad * .62, rad, len, 7);
+  const mesh = new THREE.Mesh(geo, barkMat);
+  mesh.position.copy(from).lerp(end, .5);
+  mesh.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0),
+    end.clone().sub(from).normalize());
+  mesh.castShadow = true;
+  tree.add(mesh);
+  if (depth <= 0 || rad < .035) { branchEnds.push(end); return; }
+  const kids = depth > 2 ? 3 : 2;
+  for (let i = 0; i < kids; i++) {
+    const nd = dir.clone();
+    nd.x += rr(-.55, .55); nd.z += rr(-.55, .55); nd.y += rr(-.05, .42);
+    nd.normalize();
+    branch(end, nd, len * rr(.62, .8), rad * .64, depth - 1);
+  }
+  if (depth === 1) branchEnds.push(end);
+}
+branch(new THREE.Vector3(-1.7, 6.8, .15), new THREE.Vector3(-.5, .8, .1).normalize(), 2.5, .21, 3);
+branch(new THREE.Vector3(-2.15, 7.7, .05), new THREE.Vector3(-.85, .45, -.3).normalize(), 2.4, .18, 3);
+branch(new THREE.Vector3(-2.6, 8.6, 0), new THREE.Vector3(-.25, 1, .15).normalize(), 2.3, .16, 3);
+branch(new THREE.Vector3(-1.15, 5.7, 0), new THREE.Vector3(.55, .75, -.45).normalize(), 2.2, .17, 3);
+branch(new THREE.Vector3(-.85, 4.6, -.05), new THREE.Vector3(-.9, .35, .5).normalize(), 2.0, .15, 2);
+branch(new THREE.Vector3(-2.3, 8.1, .1), new THREE.Vector3(.5, .8, .4).normalize(), 2.1, .14, 3);
+
+/* fallen limb on the lawn */
+{
+  const limb = new THREE.Mesh(new THREE.CylinderGeometry(.09, .15, 3.1, 7), barkMat);
+  limb.position.set(2.2, .1, 6.4);
+  limb.rotation.set(0, .7, Math.PI / 2 - .06);
+  limb.castShadow = limb.receiveShadow = true;
+  world.add(limb);
+}
+
+/* layered foliage: three removable sections */
+const leafGeo = new THREE.PlaneGeometry(1.7, 1.7);
+function makeCanopy(points, count) {
+  const mat = new THREE.MeshStandardMaterial({
+    map: leafTex, alphaTest: .16, side: THREE.DoubleSide,
+    roughness: .82, metalness: 0, transparent: true, envMapIntensity: .6, emissive: 0x0c1d12, emissiveIntensity: .55
+  });
+  const mesh = new THREE.InstancedMesh(leafGeo, mat, count);
+  const dummy = new THREE.Object3D(), col = new THREE.Color();
+  for (let i = 0; i < count; i++) {
+    const p = points[Math.floor(rand() * points.length)];
+    dummy.position.set(
+      p.x + rr(-1.15, 1.15), p.y + rr(-.85, .95), p.z + rr(-1.15, 1.15));
+    dummy.rotation.set(rand() * Math.PI, rand() * Math.PI, rand() * Math.PI);
+    const s = rr(.8, 1.65);
+    dummy.scale.set(s, s * rr(.8, 1), s);
+    dummy.updateMatrix();
+    mesh.setMatrixAt(i, dummy.matrix);
+    col.setHSL(rr(.29, .4), rr(.32, .55), rr(.38, .66));
+    mesh.setColorAt(i, col);
+  }
+  mesh.castShadow = true;
+  mesh.instanceMatrix.needsUpdate = true;
+  if (mesh.instanceColor) mesh.instanceColor.needsUpdate = true;
+  tree.add(mesh);
+  return mesh;
+}
+const overRoof = branchEnds.filter(p => p.x < -2.4);
+const lowSide = branchEnds.filter(p => p.x >= -2.4 && p.y < 9.3);
+const topCrown = branchEnds.filter(p => p.y >= 8.1);
+const density = isMobile ? .55 : 1;
+const canopyA = makeCanopy(overRoof.length ? overRoof : branchEnds, Math.round(420 * density));
+const canopyB = makeCanopy(lowSide.length ? lowSide : branchEnds, Math.round(360 * density));
+const canopyC = makeCanopy(topCrown.length ? topCrown : branchEnds, Math.round(560 * density));
+
+/* background pines: layered foliage billboards, no cones */
+const pineTrunkMat = new THREE.MeshStandardMaterial({ map: barkTex, roughness: .5, color: 0x6b5a4a });
+const pineLeafMat = new THREE.MeshStandardMaterial({
+  map: leafTex, alphaTest: .16, side: THREE.DoubleSide, roughness: .9,
+  color: 0x39543f, envMapIntensity: .3 });
+function pine(x, z, h) {
+  const g = new THREE.Group();
+  const t = new THREE.Mesh(new THREE.CylinderGeometry(.08, .17, h * .42, 7), pineTrunkMat);
+  t.position.y = h * .21;
+  t.castShadow = true;
+  g.add(t);
+  const tiers = 9;
+  for (let i = 0; i < tiers; i++) {
+    const f = i / (tiers - 1);
+    const y = h * (.3 + f * .66);
+    const rad = h * .2 * (1 - f * .78);
+    const per = 5;
+    for (let j = 0; j < per; j++) {
+      const a = (j / per) * Math.PI * 2 + i * .7 + rand() * .5;
+      const leaf = new THREE.Mesh(leafGeo, pineLeafMat);
+      leaf.position.set(Math.cos(a) * rad * rr(.4, .95), y + rr(-.25, .25), Math.sin(a) * rad * rr(.4, .95));
+      leaf.rotation.set(rand() * .9 - .45, rand() * Math.PI, rand() * .9 - .45);
+      const sc = (1.5 - f * .8) * rr(.85, 1.25);
+      leaf.scale.set(sc, sc * 1.15, sc);
+      leaf.castShadow = true;
+      g.add(leaf);
+    }
+  }
+  g.position.set(x, 0, z);
+  g.rotation.y = rand() * Math.PI;
+  world.add(g);
+}
+pine(-14.5, -9, 10.5); pine(-17.5, -5, 8); pine(15.5, -10, 11.5);
+pine(18, -6, 8.5); pine(-11, -13, 12); pine(12, -14.5, 13); pine(-20, -11, 13);
+
+/* ---------- rain ---------- */
+const rainCount = isMobile ? 340 : 950;
+const rainPos = new Float32Array(rainCount * 6);
+const rainSeed = [];
+for (let i = 0; i < rainCount; i++) {
+  rainSeed.push({ x: rr(-24, 24), y: rr(0, 22), z: rr(-14, 16), s: rr(15, 23) });
+}
+const rainGeo = new THREE.BufferGeometry();
+rainGeo.setAttribute('position', new THREE.BufferAttribute(rainPos, 3));
+const rainMat = new THREE.LineBasicMaterial({ color: 0x93aec2, transparent: true, opacity: .3 });
+const rain = new THREE.LineSegments(rainGeo, rainMat);
+rain.frustumCulled = false;
+world.add(rain);
+function updateRain(dt, wind) {
+  for (let i = 0; i < rainCount; i++) {
+    const d = rainSeed[i];
+    d.y -= d.s * dt;
+    d.x += wind * dt;
+    if (d.y < 0) { d.y = rr(17, 22); d.x = rr(-24, 24); }
+    if (d.x > 26) d.x = -24;
+    const j = i * 6, slant = wind * .045;
+    rainPos[j] = d.x; rainPos[j + 1] = d.y; rainPos[j + 2] = d.z;
+    rainPos[j + 3] = d.x - slant; rainPos[j + 4] = d.y + .44; rainPos[j + 5] = d.z;
+  }
+  rainGeo.attributes.position.needsUpdate = true;
+}
+
+/* work light glow sprite */
+const glowTex = canvasTex(128, 128, (g) => {
+  const grad = g.createRadialGradient(64, 64, 2, 64, 64, 62);
+  grad.addColorStop(0, 'rgba(255,214,150,1)');
+  grad.addColorStop(.35, 'rgba(255,180,90,.45)');
+  grad.addColorStop(1, 'rgba(255,160,60,0)');
+  g.fillStyle = grad; g.fillRect(0, 0, 128, 128);
+});
+glowTex.wrapS = glowTex.wrapT = THREE.ClampToEdgeWrapping;
+const workGlow = new THREE.Sprite(new THREE.SpriteMaterial({
+  map: glowTex, transparent: true, opacity: 0, depthWrite: false }));
+workGlow.position.copy(workLight.position);
+workGlow.scale.set(4.2, 4.2, 1);
+world.add(workGlow);
+
+/* ---------- night to dawn state ---------- */
+const C = h => new THREE.Color(h);
+const palette = {
+  skyTop: [C(0x050d18), C(0x5f87ad)], skyMid: [C(0x102334), C(0xa8b6bd)],
+  skyHor: [C(0x1d3448), C(0xf0b26e)], fog: [C(0x0a1622), C(0x9aa78f)],
+  hemiSky: [C(0x35506e), C(0xbcd3e8)], hemiGround: [C(0x101a14), C(0x4a5a44)],
+  key: [C(0x9db8d8), C(0xffc98a)], ridgeFar: [C(0x16293e), C(0x4a657c)],
+  ridgeMid: [C(0x12222f), C(0x38505e)], ridgeNear: [C(0x0e1e24), C(0x243f3a)]
+};
+const clockEl = document.getElementById('clockTime');
+const ampmEl = document.getElementById('clockAmpm');
+const fillEl = document.getElementById('spineFill');
+let progress = reduced ? 1 : 0;
+let displayP = progress;
+
+function applyState(p) {
+  const dawn = smooth(.34, 1, p);
+  const early = smooth(.12, .5, p);
+  skyUni.topColor.value.lerpColors(palette.skyTop[0], palette.skyTop[1], dawn);
+  skyUni.midColor.value.lerpColors(palette.skyMid[0], palette.skyMid[1], dawn);
+  skyUni.horizonColor.value.lerpColors(palette.skyHor[0], palette.skyHor[1], dawn);
+  skyUni.sunStrength.value = smooth(.62, 1, p);
+  skyUni.sunDir.value.set(lerp(-.55, -.72, dawn), lerp(.02, .14, dawn), -.8).normalize();
+  scene.fog.color.lerpColors(palette.fog[0], palette.fog[1], dawn);
+  scene.fog.density = lerp(.026, .011, dawn);
+  hemi.color.lerpColors(palette.hemiSky[0], palette.hemiSky[1], dawn);
+  hemi.groundColor.lerpColors(palette.hemiGround[0], palette.hemiGround[1], dawn);
+  hemi.intensity = lerp(.72, 1.25, dawn);
+  key.color.lerpColors(palette.key[0], palette.key[1], dawn);
+  key.intensity = lerp(1.15, 2.5, dawn);
+  key.position.set(lerp(-16, -22, dawn), lerp(22, 9, dawn), lerp(10, 6, dawn));
+  rim.intensity = lerp(.8, .35, dawn);
+  scene.environmentIntensity = lerp(.22, .5, dawn);
+  ridgeFar.material.color.lerpColors(palette.ridgeFar[0], palette.ridgeFar[1], dawn);
+  ridgeMid.material.color.lerpColors(palette.ridgeMid[0], palette.ridgeMid[1], dawn);
+  ridgeNear.material.color.lerpColors(palette.ridgeNear[0], palette.ridgeNear[1], dawn);
+  starMat.opacity = .5 * (1 - smooth(.25, .6, p));
+  puddleMat.color.lerpColors(C(0x243d52), C(0x7d7466), dawn);
+  puddleMat.opacity = lerp(.8, .52, dawn);
+  rainMat.opacity = .3 * (1 - smooth(.5, .82, p));
+  rain.visible = rainMat.opacity > .01 && !reduced;
+
+  /* the lean: worse before it gets better, then pruned clear */
+  const swayBase = lerp(.055, .012, smooth(.45, .9, p));
+  tree.userData.lean = swayBase + .02 * smooth(0, .3, p) * (1 - smooth(.45, .9, p));
+  tree.userData.swayAmp = lerp(1, .25, smooth(.4, .9, p));
+
+  /* canopy sections come down in order */
+  const cutA = smooth(.52, .68, p), cutB = smooth(.66, .82, p);
+  canopyA.position.set(-cutA * 1.6, -cutA * 4.6, cutA * 1.2);
+  canopyA.material.opacity = 1 - cutA;
+  canopyA.visible = cutA < .98;
+  canopyB.position.set(cutB * 1.4, -cutB * 4.2, cutB * 1.6);
+  canopyB.material.opacity = 1 - cutB;
+  canopyB.visible = cutB < .98;
+  const prune = smooth(.7, .95, p);
+  canopyC.scale.setScalar(lerp(1, .9, prune));
+  canopyC.position.y = prune * .5;
+
+  /* crew work light arrives, then dawn takes over */
+  const crew = smooth(.26, .4, p) * (1 - smooth(.8, .96, p));
+  workLight.intensity = crew * 260;
+  workGlow.material.opacity = crew * .85;
+  windowLight.intensity = lerp(14, 5, dawn);
+  warmGlassMat.emissiveIntensity = lerp(1.9, .8, dawn);
+
+  /* clock spine: 2:14am to 6:48am */
+  const mins = Math.round(lerp(134, 408, p));
+  const hh = Math.floor(mins / 60), mm = mins % 60;
+  clockEl.textContent = hh + ':' + String(mm).padStart(2, '0');
+  ampmEl.textContent = 'am';
+  fillEl.style.transform = 'scaleY(' + p + ')';
+}
+
+/* ---------- camera and drag ---------- */
+let dragAz = 0, dragVel = 0, dragging = false, lastX = 0;
+const cvs = renderer.domElement;
+cvs.addEventListener('pointerdown', e => { dragging = true; lastX = e.clientX; dragVel = 0; });
+addEventListener('pointermove', e => {
+  if (!dragging) return;
+  const dx = e.clientX - lastX; lastX = e.clientX;
+  dragVel = dx * .00022;
+  dragAz = Math.max(-.55, Math.min(.55, dragAz + dx * .0016));
+});
+addEventListener('pointerup', () => { dragging = false; });
+addEventListener('pointercancel', () => { dragging = false; });
+
+function placeCamera(p, t) {
+  const az = lerp(-.14, .16, smooth(0, 1, p)) + dragAz;
+  const radius = (isMobile ? 34 : 28.5) + Math.sin(p * Math.PI) * -2.2;
+  const height = lerp(3.6, 5.6, smooth(.3, 1, p));
+  const cx = Math.sin(az) * radius, cz = Math.cos(az) * radius;
+  camera.position.set(cx, height, cz);
+  camera.lookAt(isMobile ? .4 : .2, lerp(4.1, 3.7, p), 0);
+  world.position.x = isMobile ? 0 : lerp(3.4, 2.6, p);
+  world.position.y = isMobile ? 1.1 : 0;
+}
+
+/* ---------- scroll wiring ---------- */
+gsap.registerPlugin(ScrollTrigger);
+let lenis = null;
+if (!reduced && forcedP === null && window.Lenis) {
+  lenis = new Lenis({ lerp: .075, wheelMultiplier: 1, smoothWheel: true });
+  lenis.on('scroll', ScrollTrigger.update);
+  gsap.ticker.add(time => lenis.raf(time * 1000));
+  gsap.ticker.lagSmoothing(0);
+}
+if (forcedP !== null) { progress = forcedP; displayP = forcedP; }
+applyState(progress);
+
+if (!reduced && forcedP === null) {
+  const state = { p: 0 };
+  gsap.to(state, {
+    p: 1, ease: 'none',
+    scrollTrigger: { trigger: document.body, start: 'top top', end: 'bottom bottom', scrub: .6 },
+    onUpdate: () => { progress = state.p; }
+  });
+  document.querySelectorAll('.reveal').forEach(el => {
+    gsap.to(el, {
+      opacity: 1, y: 0, duration: 1.05, ease: 'power3.out',
+      scrollTrigger: { trigger: el, start: 'top 88%' }
+    });
+  });
+} else {
+  document.querySelectorAll('.reveal').forEach(el => { el.style.opacity = 1; el.style.transform = 'none'; });
+}
+
+/* anchor jumps that respect lenis */
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const target = document.querySelector(a.getAttribute('href'));
+    if (!target) return;
+    e.preventDefault();
+    if (lenis) lenis.scrollTo(target, { offset: 0, duration: 1.6 });
+    else target.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth' });
+  });
+});
+
+/* ---------- lightning, subtle, night only ---------- */
+let nextFlash = performance.now() + rr(2600, 6000), flashT = -1;
+function lightning(now) {
+  if (reduced || displayP > .42) { skyUni.flash.value = 0; flashLight.intensity = 0; return; }
+  if (flashT < 0 && now > nextFlash) flashT = now;
+  if (flashT >= 0) {
+    const dt = (now - flashT) / 1000;
+    const env = Math.max(0, Math.exp(-dt * 9) * (0.7 + 0.3 * Math.sin(dt * 55)));
+    skyUni.flash.value = env * .5;
+    flashLight.intensity = env * 2.4;
+    if (dt > .8) { flashT = -1; nextFlash = now + rr(4200, 9500); skyUni.flash.value = 0; flashLight.intensity = 0; }
+  }
+}
+
+/* ---------- render loop ---------- */
+const clock = new THREE.Clock();
+let running = true;
+document.addEventListener('visibilitychange', () => {
+  running = !document.hidden;
+  if (running) clock.getDelta();
+});
+let frameCount = 0;
+function frame() {
+  frameCount++;
+  if (forcedP === null || frameCount < 3) requestAnimationFrame(frame);
+  if (!running) return;
+  const dt = Math.min(clock.getDelta(), .05);
+  const t = clock.elapsedTime;
+  if (!dragging) {
+    dragAz = Math.max(-.55, Math.min(.55, dragAz + dragVel));
+    dragVel *= .94;
+    dragAz *= .9985;
+  }
+  const sway = reduced ? 0 : Math.sin(t * .9) * .011 * (tree.userData.swayAmp ?? 1)
+    + Math.sin(t * 2.3) * .004 * (tree.userData.swayAmp ?? 1);
+  tree.rotation.z = (tree.userData.lean ?? .055) + sway;
+  canopyA.rotation.z = reduced ? 0 : Math.sin(t * 1.15) * .008 * (tree.userData.swayAmp ?? 1);
+  canopyB.rotation.z = reduced ? 0 : Math.sin(t * 1.3 + 1) * .008 * (tree.userData.swayAmp ?? 1);
+  if (!reduced && forcedP === null) {
+    displayP += (progress - displayP) * (1 - Math.exp(-dt * 3.6));
+    if (Math.abs(progress - displayP) > .00004) applyState(displayP);
+  }
+  if (rain.visible && !reduced) updateRain(dt, lerp(4.6, 1.2, displayP));
+  if (!reduced) {
+    const rainAmt = 1 - smooth(.5, .82, displayP);
+    for (const r of ripples) {
+      const ph = (t * .55 + r.userData.phase) % 1;
+      const sc = .06 + ph * .34;
+      r.scale.set(sc, sc, sc);
+      r.material.opacity = rainAmt * .34 * (1 - ph) * smooth(0, .18, ph);
+    }
+  }
+  lightning(performance.now());
+  placeCamera(displayP, t);
+  renderer.render(scene, camera);
+}
+frame();
+
+addEventListener('resize', () => {
+  camera.aspect = innerWidth / innerHeight;
+  camera.updateProjectionMatrix();
+  renderer.setSize(innerWidth, innerHeight);
+});
+
+/* ---------- booking form composes a text ---------- */
+document.getElementById('bookForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const name = document.getElementById('fName').value.trim();
+  const phone = document.getElementById('fPhone').value.trim();
+  const need = document.getElementById('fNeed').value;
+  const msg = document.getElementById('fMsg').value.trim();
+  const lines = [
+    "Hi Lorenzo's, I would like a free estimate.",
+    'Need: ' + need,
+    name ? 'Name: ' + name : '',
+    phone ? 'My number: ' + phone : '',
+    msg ? 'Details: ' + msg : ''
+  ].filter(Boolean).join('\n');
+  location.href = 'sms:+18658674843?&body=' + encodeURIComponent(lines);
+});
+</script>
+</body>
+</html>

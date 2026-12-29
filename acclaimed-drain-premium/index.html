@@ -1,0 +1,686 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Acclaimed Drain and Plumbing | Tucson Drain and Sewer</title>
+<meta name="description" content="Tucson drain clearing, sewer repair, hydro-jetting, repiping and water heaters. Roughly 337 hires on Thumbtack. Call (520) 200-1089.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#05090f;--navy:#0a1420;--panel:rgba(8,17,28,.82);--line:rgba(120,200,190,.22);--copper:#d08a4a;--copper2:#f0b27a;--aqua:#35e0c8;--paper:#eef4f2;--mut:#9db4b8;--ease:cubic-bezier(.23,1,.32,1)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:auto}body{background:var(--ink);color:var(--paper);font-family:Archivo,system-ui,sans-serif;overflow-x:hidden}
+::selection{background:var(--aqua);color:#04231e}a{color:inherit}:focus-visible{outline:2px solid var(--aqua);outline-offset:3px}
+.mono{font-family:"IBM Plex Mono",monospace}
+#gl{position:fixed;inset:0;z-index:0;width:100%;height:100dvh;display:block;touch-action:pan-y}
+#fallback{position:fixed;inset:0;z-index:0;display:none;background:linear-gradient(#1b2b47 0 34%,#8a5a35 34% 46%,#6e4526 46% 58%,#4c3423 58% 72%,#2c2a33 72%)}
+body.nogl #fallback{display:block}body.nogl #gl{display:none}
+.grain{position:fixed;inset:0;z-index:40;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E")}
+.vig{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(120% 90% at 50% 42%,transparent 55%,rgba(2,5,9,.55) 100%)}
+/* terminal nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:60;height:54px;display:flex;align-items:center;gap:22px;padding:0 20px;background:rgba(5,10,16,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);font-family:"IBM Plex Mono",monospace}
+.brand{font-weight:600;letter-spacing:.08em;font-size:13px;white-space:nowrap}.brand b{color:var(--copper2);font-weight:600}
+.brand small{display:block;font-size:9px;letter-spacing:.28em;color:var(--mut);font-weight:400}
+.navlinks{display:flex;gap:20px;margin-left:auto;font-size:11px;letter-spacing:.18em}
+.navlinks a{text-decoration:none;color:var(--mut);padding:8px 2px}.navlinks a:hover{color:var(--aqua)}
+.navcall{margin-left:auto;display:flex;align-items:center;gap:9px;background:var(--copper);color:#1c0f04;text-decoration:none;font-weight:600;font-size:13px;padding:11px 16px;min-height:44px;transition:transform 160ms var(--ease),background 160ms}
+.navcall:hover{background:var(--copper2)}.navcall:active{transform:scale(.97)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--aqua);box-shadow:0 0 10px var(--aqua);animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.35}}
+/* HUD */
+#hud{position:fixed;inset:66px 16px 16px;z-index:5;pointer-events:none;font-family:"IBM Plex Mono",monospace}
+.corner{position:absolute;width:26px;height:26px;border:1.5px solid rgba(53,224,200,.55)}
+.c-tl{top:0;left:0;border-right:0;border-bottom:0}.c-tr{top:0;right:0;border-left:0;border-bottom:0}
+.c-bl{bottom:0;left:0;border-right:0;border-top:0}.c-br{bottom:0;right:0;border-left:0;border-top:0}
+#hudRead{position:absolute;right:14px;top:16px;background:rgba(4,10,16,.55);padding:10px 12px;text-align:right;font-size:11px;line-height:1.9;letter-spacing:.14em;color:#cfe8e2;text-shadow:0 1px 8px #000}
+#hudRead b{color:var(--aqua);font-weight:600;font-variant-numeric:tabular-nums}
+#hudStatus{position:absolute;left:14px;bottom:12px;background:rgba(4,10,16,.55);padding:8px 10px;font-size:11px;letter-spacing:.16em;color:#cfe8e2;text-shadow:0 1px 8px #000}
+#hudStatus b{color:var(--copper2)}
+#depthRail{position:absolute;right:14px;top:34%;height:34%;width:1px;background:rgba(160,220,210,.3)}
+#depthMark{position:absolute;right:-4px;width:9px;height:9px;background:var(--copper);transform:rotate(45deg);top:0}
+/* journey */
+main{position:relative;z-index:2}
+.beat{min-height:118dvh;display:flex;align-items:center;padding:84px 6vw;pointer-events:none}
+#hero{background:linear-gradient(90deg,rgba(4,9,15,.72),rgba(4,9,15,.28) 52%,transparent 75%)}
+.beat a,.beat button{pointer-events:auto}
+.panel{max-width:560px;background:linear-gradient(160deg,rgba(6,13,22,.88),rgba(6,13,22,.62));border:1px solid var(--line);border-left:3px solid var(--copper);padding:30px 32px;backdrop-filter:blur(10px)}
+.beat.right{justify-content:flex-end}.beat.right .panel{border-left:1px solid var(--line);border-right:3px solid var(--aqua)}
+.tag{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.26em;color:var(--aqua);margin-bottom:16px}
+h1,h2{font-stretch:118%;font-weight:850;line-height:.96;letter-spacing:-.01em;text-transform:uppercase;text-wrap:balance}
+h1{font-size:clamp(44px,6.1vw,88px)}h2{font-size:clamp(34px,4.6vw,62px)}
+h1 .cu{color:var(--copper2)}h1 .aq{color:var(--aqua)}
+.sub{margin-top:20px;font-size:17px;line-height:1.55;color:#d5e2df;max-width:46ch;text-wrap:pretty}
+.proof{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.1em}
+.proof span{border:1px solid var(--line);padding:9px 12px;background:rgba(5,12,20,.6)}
+.proof b{color:var(--aqua);font-weight:600}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:14px 22px;text-decoration:none;font-weight:750;letter-spacing:.04em;font-size:15px;transition:transform 160ms var(--ease),background 160ms,color 160ms}
+.btn:active{transform:scale(.97)}
+.btn-cu{background:var(--copper);color:#1c0f04}.btn-cu:hover{background:var(--copper2)}
+.btn-ghost{border:1px solid var(--aqua);color:var(--aqua);background:rgba(4,20,18,.45)}.btn-ghost:hover{background:rgba(53,224,200,.14)}
+.scrollhint{display:none;margin-top:22px;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.24em;color:var(--mut)}
+.scrollhint i{display:block;width:1px;height:30px;background:linear-gradient(var(--aqua),transparent);margin-top:10px;animation:drop 2.2s var(--ease) infinite;transform-origin:top}
+@keyframes drop{0%{transform:scaleY(0)}55%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+/* solid sections */
+.solid{position:relative;z-index:3;background:linear-gradient(#05090f,#07111c 30%,#05090f);border-top:1px solid var(--line);padding:0 6vw}
+.solid:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 119px,rgba(120,200,190,.045) 119px 120px);pointer-events:none}
+section{position:relative;padding:96px 0;max-width:1240px;margin:0 auto}
+.sec-head{display:flex;align-items:end;justify-content:space-between;gap:28px;flex-wrap:wrap;margin-bottom:42px}
+.sec-head p{color:var(--mut);max-width:42ch;line-height:1.55}
+/* status board */
+.board{border:1px solid var(--line);background:rgba(8,17,28,.72);font-family:"IBM Plex Mono",monospace}
+.board-top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:16px 20px;border-bottom:1px solid var(--line);font-size:11px;letter-spacing:.22em;color:var(--mut)}
+.board-top b{color:var(--aqua)}
+.row{display:grid;grid-template-columns:1.2fr 1fr auto;gap:18px;align-items:center;padding:18px 20px;border-bottom:1px solid rgba(120,200,190,.12);font-size:14px}
+.row:last-child{border-bottom:0}.row .k{letter-spacing:.14em;color:var(--mut);font-size:11px}
+.row .v{font-weight:600}.row .s{color:var(--aqua);font-size:11px;letter-spacing:.18em}
+/* channel tiles */
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.tile{position:relative;border:1px solid var(--line);background:linear-gradient(165deg,rgba(13,26,40,.9),rgba(7,14,24,.9));padding:26px;min-height:230px;display:flex;flex-direction:column;overflow:hidden;text-decoration:none;transition:border-color 180ms,transform 180ms var(--ease)}
+.tile:before{content:"";position:absolute;left:0;right:0;top:-40%;height:38%;background:linear-gradient(transparent,rgba(53,224,200,.13),transparent);transition:transform 500ms var(--ease)}
+.tile:hover{border-color:rgba(53,224,200,.6);transform:translateY(-3px)}.tile:hover:before{transform:translateY(380%)}
+.tile .ch{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.26em;color:var(--copper2);display:flex;justify-content:space-between}
+.tile h3{font-size:25px;font-weight:800;text-transform:uppercase;font-stretch:112%;line-height:1.05;margin:18px 0 10px}
+.tile p{color:var(--mut);line-height:1.55;font-size:15px}
+.tile .go{margin-top:auto;padding-top:20px;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.2em;color:var(--aqua)}
+/* numbers + process */
+.nums{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line)}
+.num{padding:34px 26px;border-right:1px solid var(--line);background:rgba(8,17,28,.6)}
+.num:last-child{border-right:0}.num b{display:block;font-size:clamp(38px,4.4vw,60px);font-weight:850;font-stretch:118%;color:var(--copper2);font-variant-numeric:tabular-nums}
+.num span{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.16em;color:var(--mut);line-height:1.7;display:block;margin-top:8px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:14px}
+.step{border-top:2px solid var(--copper);padding:22px 4px 0}
+.step .mono{color:var(--aqua);font-size:11px;letter-spacing:.24em}
+.step h3{font-size:20px;text-transform:uppercase;margin:12px 0 8px}
+.step p{color:var(--mut);line-height:1.55;font-size:15px}
+/* booking */
+.book{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:start}
+form{display:grid;gap:14px}
+label{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.2em;color:var(--mut);display:grid;gap:8px}
+input,select,textarea{background:#0a1624;border:1px solid var(--line);color:var(--paper);padding:15px 16px;font:inherit;font-size:16px;min-height:52px;border-radius:0;width:100%}
+input:focus,select:focus,textarea:focus{border-color:var(--aqua);outline:none;box-shadow:0 0 0 2px rgba(53,224,200,.35)}
+.urg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.urg button{min-height:52px;background:#0a1624;border:1px solid var(--line);color:var(--mut);font:inherit;font-weight:700;cursor:pointer;transition:all 160ms}
+.urg button[aria-pressed="true"]{border-color:var(--copper);color:var(--copper2);background:rgba(208,138,74,.12)}
+.submit{background:var(--copper);color:#1c0f04;border:0;min-height:58px;font:inherit;font-weight:850;font-size:16px;letter-spacing:.04em;cursor:pointer;transition:transform 160ms var(--ease),background 160ms}
+.submit:hover{background:var(--copper2)}.submit:active{transform:scale(.98)}
+.fine{font-size:13px;color:var(--mut);line-height:1.6}
+footer{border-top:1px solid var(--line);padding:44px 0 120px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.12em;color:var(--mut);line-height:2}
+footer a{color:var(--copper2);text-decoration:none;font-size:16px;font-weight:600}
+/* sticky mobile */
+#sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;grid-template-columns:1.25fr 1fr;padding-bottom:env(safe-area-inset-bottom);background:rgba(5,10,16,.92);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+#sticky a{min-height:58px;display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:800}
+#sticky .call{background:var(--copper);color:#1c0f04}#sticky .est{color:var(--aqua)}
+.reveal{opacity:0;transform:translateY(26px)}
+@media(max-width:900px){.tiles{grid-template-columns:1fr 1fr}.nums,.steps{grid-template-columns:1fr 1fr}.num{border-bottom:1px solid var(--line)}.book{grid-template-columns:1fr}.navlinks{display:none}}
+@media(max-width:640px){
+ nav{padding:0 14px;gap:12px}.brand{font-size:11px}.navcall{font-size:12px;padding:10px 12px}
+ .beat{padding:92px 18px 104px;align-items:flex-end}.beat:first-child{align-items:center}
+ .panel{padding:24px 22px;background:linear-gradient(160deg,rgba(6,13,22,.92),rgba(6,13,22,.78))}
+ h1{font-size:clamp(40px,12vw,54px)}h2{font-size:clamp(30px,9vw,40px)} .sub{font-size:15px;margin-top:14px}
+ .proof{gap:7px;margin-top:16px}.proof span{padding:7px 9px;font-size:10px}
+ .ctas{gap:9px;margin-top:18px}.btn{min-height:48px;padding:12px 15px;font-size:14px}
+ .scrollhint{display:none}.tag{margin-bottom:10px}
+ #hud{inset:64px 10px 74px}#hudStatus{top:12px;bottom:auto;left:12px}#hudRead{font-size:10px}#depthRail{display:none}
+ .tiles{grid-template-columns:1fr}.tile{min-height:0}
+ .row{grid-template-columns:1fr auto}.row .k{grid-column:1/-1}
+ section{padding:72px 0}.solid{padding:0 18px}
+ #sticky{display:grid}
+}
+@media(prefers-reduced-motion:reduce){.dot,.scrollhint i{animation:none}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<canvas id="gl" aria-label="Cutaway view of a Tucson home sewer line. Scroll to travel along the pipe as a root blockage is cleared."></canvas>
+<div id="fallback" aria-hidden="true"></div>
+<div class="vig"></div><div class="grain"></div>
+
+<nav>
+  <div class="brand">ACCLAIMED <b>DRAIN</b> + PLUMBING<small>TUCSON, ARIZONA</small></div>
+  <div class="navlinks"><a href="#board">STATUS</a><a href="#services">SERVICES</a><a href="#proof">PROOF</a><a href="#book">BOOK</a></div>
+  <a class="navcall" href="tel:+15202001089"><span class="dot"></span>(520) 200-1089</a>
+</nav>
+
+<div id="hud" aria-hidden="true">
+  <span class="corner c-tl"></span><span class="corner c-tr"></span><span class="corner c-bl"></span><span class="corner c-br"></span>
+  <div id="hudRead">CAM 04 · SEWER MAIN<br>DEPTH <b id="hDepth">-5.8 FT</b><br>DIST <b id="hDist">0.0 FT</b><br>FLOW <b id="hFlow">0.4 GPM</b></div>
+  <div id="depthRail"><div id="depthMark"></div></div>
+  <div id="hudStatus">LINE STATUS · <b id="hStatus">SCANNING</b></div>
+</div>
+
+<main>
+  <div class="beat" id="hero">
+    <div class="panel" style="border:0;background:none;backdrop-filter:none;padding-left:0">
+      <div class="tag">TUCSON DRAIN + SEWER CREW</div>
+      <h1>Find the clog.<br><span class="cu">Clear</span> the <span class="aq">line.</span></h1>
+      <p class="sub">Slow drains, sewer backups, roots in the main. Acclaimed Drain and Plumbing tracks the blockage down and clears it, day or night.</p>
+      <div class="proof"><span><b>~337</b> HIRES ON THUMBTACK</span><span>TOP PRO <b>2024 + 2025</b></span><span><b>24/7</b> EMERGENCY PLUMBING</span></div>
+      <div class="ctas"><a class="btn btn-cu" href="tel:+15202001089">Call (520) 200-1089</a><a class="btn btn-ghost" href="#book">Free estimate</a></div>
+      <div class="scrollhint">SCROLL TO RUN THE LINE<i></i></div>
+    </div>
+  </div>
+
+  <div class="beat right">
+    <div class="panel reveal">
+      <div class="tag">DIST 24 FT · OBSTRUCTION</div>
+      <h2>Roots found the pipe first.</h2>
+      <p class="sub">In Tucson soil, roots hunt for water and a cracked joint is an open door. They mat up inside the main until every drain in the house slows down at once.</p>
+      <div class="proof"><span>SYMPTOM <b>ALL DRAINS SLOW</b></span><span>CAUSE <b>ROOT INTRUSION</b></span></div>
+    </div>
+  </div>
+
+  <div class="beat">
+    <div class="panel reveal">
+      <div class="tag">DIST 38 FT · HYDRO-JET</div>
+      <h2>Jet it out. Roots and all.</h2>
+      <p class="sub">High-pressure water scours the pipe wall clean instead of just punching a hole through the middle. Grease, scale and root mats flush downstream.</p>
+      <div class="proof"><span>TOOL <b>HYDRO-JETTER</b></span><span>RESULT <b>FULL-BORE FLOW</b></span></div>
+    </div>
+  </div>
+
+  <div class="beat right">
+    <div class="panel reveal">
+      <div class="tag">DIST 52 FT · LINE CLEAR</div>
+      <h2>Water moving like it should.</h2>
+      <p class="sub">When the line is open, we test it before we leave. If the pipe itself is failing, sewer liners and repiping are on the truck too.</p>
+      <div class="ctas"><a class="btn btn-cu" href="tel:+15202001089">Call the crew</a><a class="btn btn-ghost" href="#book">Free estimate</a></div>
+    </div>
+  </div>
+
+  <div class="solid" id="solid">
+    <section id="board">
+      <div class="sec-head"><div><div class="tag">LIVE BOARD</div><h2>Crew status</h2></div>
+      <p>One number for the whole board. Emergency plumbing runs around the clock in Tucson.</p></div>
+      <div class="board reveal">
+        <div class="board-top"><span>ACCLAIMED DISPATCH · TUCSON AZ</span><span>LOCAL TIME <b id="clock">--:--</b></span></div>
+        <div class="row"><span class="k">EMERGENCY LINE</span><span class="v">(520) 200-1089</span><span class="s">OPEN 24/7</span></div>
+        <div class="row"><span class="k">SERVICE AREA</span><span class="v">Tucson, Arizona</span><span class="s">LOCAL CREW</span></div>
+        <div class="row"><span class="k">THUMBTACK HIRES</span><span class="v">Roughly 337 jobs</span><span class="s">TOP PRO</span></div>
+        <div class="row"><span class="k">TEAM</span><span class="v">10 people, 14 years in</span><span class="s">STAFFED</span></div>
+        <div class="row"><span class="k">ESTIMATES</span><span class="v">Free to request</span><span class="s">NO OBLIGATION</span></div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="sec-head"><div><div class="tag">CHANNELS</div><h2>Pick your problem</h2></div>
+      <p>Tap a channel to call about it. Not sure which one fits? Describe the symptom and the crew will sort it out.</p></div>
+      <div class="tiles">
+        <a class="tile reveal" href="tel:+15202001089"><span class="ch"><span>CH-01</span><span>DRAIN</span></span><h3>Drain clearing</h3><p>Kitchen, bath and main-line clogs cleared and tested before the crew packs up.</p><span class="go">CALL ABOUT A CLOG</span></a>
+        <a class="tile reveal" href="tel:+15202001089"><span class="ch"><span>CH-02</span><span>SEWER</span></span><h3>Sewer + liners</h3><p>Failing sewer lines repaired or relined so roots stop coming back season after season.</p><span class="go">CALL ABOUT SEWER</span></a>
+        <a class="tile reveal" href="tel:+15202001089"><span class="ch"><span>CH-03</span><span>JET</span></span><h3>Hydro-jetting</h3><p>High-pressure scouring for root mats, grease and scale that a cable only pokes through.</p><span class="go">CALL ABOUT JETTING</span></a>
+        <a class="tile reveal" href="tel:+15202001089"><span class="ch"><span>CH-04</span><span>PIPE</span></span><h3>Repiping</h3><p>Whole-home repipes when the old lines are done, planned around your house and schedule.</p><span class="go">CALL ABOUT REPIPING</span></a>
+        <a class="tile reveal" href="tel:+15202001089"><span class="ch"><span>CH-05</span><span>HEAT</span></span><h3>Water heaters</h3><p>No hot water or a tank on its last legs. Replacement sized to the house, not a guess.</p><span class="go">CALL ABOUT HEATERS</span></a>
+        <a class="tile reveal" href="tel:+15202001089"><span class="ch"><span>CH-06</span><span>24/7</span></span><h3>Emergency plumbing</h3><p>Backups and bursts do not wait for business hours. Neither does this crew.</p><span class="go">CALL NOW</span></a>
+      </div>
+    </section>
+
+    <section id="proof">
+      <div class="sec-head"><div><div class="tag">PROOF</div><h2>Numbers on record</h2></div>
+      <p>Hire counts and team size from the crew's public Thumbtack profile.</p></div>
+      <div class="nums reveal">
+        <div class="num"><b>~337</b><span>HIRES ON THUMBTACK</span></div>
+        <div class="num"><b>10</b><span>PEOPLE ON THE TEAM</span></div>
+        <div class="num"><b>14</b><span>YEARS IN BUSINESS</span></div>
+        <div class="num"><b>24/7</b><span>EMERGENCY PLUMBING</span></div>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><span class="mono">STEP 1</span><h3>Call or text</h3><p>Tell us what the drains are doing. Gurgling, backing up, or dead stopped all point somewhere.</p></div>
+        <div class="step reveal"><span class="mono">STEP 2</span><h3>Pinpoint it</h3><p>The crew locates the blockage or break so the fix targets the real problem, not a guess.</p></div>
+        <div class="step reveal"><span class="mono">STEP 3</span><h3>Clear or repair</h3><p>Jetting, clearing, lining or repiping, matched to what the pipe actually needs.</p></div>
+        <div class="step reveal"><span class="mono">STEP 4</span><h3>Test the line</h3><p>Water runs before anyone leaves. You see the flow come back with your own eyes.</p></div>
+      </div>
+    </section>
+
+    <section id="book">
+      <div class="book">
+        <div>
+          <div class="tag">FREE ESTIMATE</div>
+          <h2>Get on the board.</h2>
+          <p class="sub">Send the request by text and the crew replies to confirm a time. For a backup happening right now, skip the form and call.</p>
+          <div class="ctas"><a class="btn btn-cu" href="tel:+15202001089">Call (520) 200-1089</a></div>
+          <p class="fine" style="margin-top:22px">Serving Tucson, Arizona. Emergency plumbing advertised 24/7.</p>
+        </div>
+        <form id="bookForm">
+          <label>YOUR NAME<input name="name" autocomplete="name" required placeholder="Full name"></label>
+          <label>PHONE<input name="phone" type="tel" autocomplete="tel" required placeholder="(520) 555-0100"></label>
+          <label>WHAT IS GOING ON
+            <select name="issue">
+              <option>Main line backup</option><option>Slow or clogged drain</option><option>Sewer repair or liner</option>
+              <option>Hydro-jetting</option><option>Repiping</option><option>Water heater</option><option>Something else</option>
+            </select></label>
+          <label>HOW URGENT
+            <span class="urg"><button type="button" id="urgNow" aria-pressed="false">Emergency now</button><button type="button" id="urgSoon" aria-pressed="true">This week</button></span></label>
+          <label>ANYTHING ELSE<textarea name="notes" rows="3" placeholder="Address area, what you have tried, best time"></textarea></label>
+          <button class="submit" type="submit">Text my free estimate request</button>
+          <p class="fine">This opens your text app with the details filled in. Your visit is confirmed when Acclaimed Drain replies.</p>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div>ACCLAIMED DRAIN AND PLUMBING SOLUTIONS<br>TUCSON, ARIZONA · 24/7 EMERGENCY PLUMBING</div>
+      <div><a href="tel:+15202001089">(520) 200-1089</a><br><a href="#book" style="font-size:12px;color:var(--aqua)">REQUEST A FREE ESTIMATE</a></div>
+    </footer>
+  </div>
+</main>
+
+<div id="sticky"><a class="call" href="tel:+15202001089">Call (520) 200-1089</a><a class="est" href="#book">Free estimate</a></div>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+<script>window.THREE||document.write('<script src="https://unpkg.com/three@0.128.0/build/three.min.js"><\/script>')</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script>window.gsap||document.write('<script src="https://unpkg.com/gsap@3.12.5/dist/gsap.min.js"><\/script>')</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script>window.ScrollTrigger||document.write('<script src="https://unpkg.com/gsap@3.12.5/dist/ScrollTrigger.min.js"><\/script>')</script>
+<script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+<script>
+(function(){
+"use strict";
+var reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
+var mobile=innerWidth<760;
+var inspect=new URLSearchParams(location.search).get("inspect");
+/* clock */
+function tick(){try{document.getElementById("clock").textContent=new Date().toLocaleTimeString("en-US",{hour:"numeric",minute:"2-digit",timeZone:"America/Phoenix"})+" MST";}catch(e){}}
+tick();setInterval(tick,30000);
+/* form */
+var urgency="This week";
+var bN=document.getElementById("urgNow"),bS=document.getElementById("urgSoon");
+function setU(v){urgency=v;bN.setAttribute("aria-pressed",v==="Emergency now");bS.setAttribute("aria-pressed",v==="This week");}
+bN.onclick=function(){setU("Emergency now")};bS.onclick=function(){setU("This week")};
+document.getElementById("bookForm").addEventListener("submit",function(e){e.preventDefault();
+ var f=new FormData(e.target);
+ var body="Hi Acclaimed Drain, free estimate request.\nName: "+f.get("name")+"\nPhone: "+f.get("phone")+"\nIssue: "+f.get("issue")+"\nUrgency: "+urgency+(f.get("notes")?"\nNotes: "+f.get("notes"):"");
+ location.href="sms:+15202001089?&body="+encodeURIComponent(body);});
+
+/* ---------- 3D ---------- */
+var progress={p:reduced?1:0},targetP=progress.p;
+try{ initGL(); }catch(err){ window.__glerr=String(err&&err.stack||err); document.body.classList.add("nogl"); }
+function noiseTex(base,speck,streak){
+ var c=document.createElement("canvas");c.width=c.height=512;var x=c.getContext("2d");
+ x.fillStyle=base;x.fillRect(0,0,512,512);
+ for(var i=0;i<9000;i++){x.fillStyle=speck[Math.floor(Math.random()*speck.length)];x.globalAlpha=.12+Math.random()*.5;
+  x.fillRect(Math.random()*512,Math.random()*512,1+Math.random()*3,1+Math.random()*2);}
+ x.globalAlpha=.16;for(var j=0;j<46;j++){x.strokeStyle=streak;x.lineWidth=1+Math.random()*2;x.beginPath();
+  var y=Math.random()*512;x.moveTo(0,y);x.bezierCurveTo(150,y+Math.random()*14-7,360,y+Math.random()*14-7,512,y);x.stroke();}
+ x.globalAlpha=1;var t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;return t;
+}
+function initGL(){
+ var canvas=document.getElementById("gl");
+ var renderer=new THREE.WebGLRenderer({canvas:canvas,antialias:true,preserveDrawingBuffer:inspect!==null});
+ renderer.setPixelRatio(inspect!==null?1:Math.min(devicePixelRatio,mobile?1.5:1.75));
+ renderer.setSize(innerWidth,innerHeight);
+ renderer.shadowMap.enabled=inspect===null;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+ renderer.outputEncoding=THREE.sRGBEncoding;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=.94;
+ renderer.localClippingEnabled=true;
+ var scene=new THREE.Scene();scene.background=new THREE.Color(0x05090f);scene.fog=new THREE.Fog(0x0a1626,34,78);
+ /* sky */
+ var sc=document.createElement("canvas");sc.width=16;sc.height=512;var sx=sc.getContext("2d");
+ var g=sx.createLinearGradient(0,0,0,512);
+ g.addColorStop(0,"#040912");g.addColorStop(.42,"#0e2238");g.addColorStop(.68,"#4a2e2c");g.addColorStop(.82,"#a35f34");g.addColorStop(1,"#1c130c");
+ sx.fillStyle=g;sx.fillRect(0,0,16,512);
+ var sky=new THREE.Mesh(new THREE.PlaneGeometry(190,80),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(sc),fog:false}));
+ sky.position.set(0,14,-42);scene.add(sky);
+ var moon=new THREE.Mesh(new THREE.CircleGeometry(1.5,40),new THREE.MeshBasicMaterial({color:0xf3ead2,fog:false}));
+ moon.position.set(-19,17,-40);scene.add(moon);
+ var starGeo=new THREE.BufferGeometry(),sp=[];
+ for(var i=0;i<(mobile?220:520);i++)sp.push((Math.random()-.5)*150,8+Math.random()*30,-39);
+ starGeo.setAttribute("position",new THREE.Float32BufferAttribute(sp,3));
+ scene.add(new THREE.Points(starGeo,new THREE.PointsMaterial({color:0xcfe4ff,size:.13,fog:false,transparent:true,opacity:.8})));
+ /* mountains */
+ var ridge=new THREE.Shape();ridge.moveTo(-60,0);
+ var peaks=[[-44,5],[-34,2.4],[-24,7.5],[-14,3.4],[-4,9],[6,4],[16,8],[27,3],[38,6.4],[48,2.6],[60,5]];
+ peaks.forEach(function(p){ridge.lineTo(p[0],p[1])});ridge.lineTo(60,0);ridge.closePath();
+ var mts=new THREE.Mesh(new THREE.ShapeGeometry(ridge),new THREE.MeshBasicMaterial({color:0x0c1a2c}));
+ mts.position.set(0,-.2,-26);scene.add(mts);
+ var mts2=mts.clone();mts2.material=new THREE.MeshBasicMaterial({color:0x12263c});mts2.scale.set(1.25,.62,1);mts2.position.set(-6,-.2,-20);scene.add(mts2);
+
+ /* lights */
+ scene.add(new THREE.HemisphereLight(0x5f82a6,0x3a2818,.42));
+ var sun=new THREE.DirectionalLight(0xe8935a,1.05);sun.position.set(24,10,14);sun.castShadow=true;
+ sun.shadow.mapSize.set(mobile?1024:2048,mobile?1024:2048);
+ sun.shadow.camera.left=-26;sun.shadow.camera.right=26;sun.shadow.camera.top=18;sun.shadow.camera.bottom=-14;sun.shadow.bias=-0.0004;
+ scene.add(sun);
+ var rim=new THREE.DirectionalLight(0x35e0c8,.4);rim.position.set(-20,4,18);scene.add(rim);
+ var pipeGlow=new THREE.PointLight(0x1f9a8a,.55,10);pipeGlow.position.set(2.5,-3.2,3.4);scene.add(pipeGlow);
+ var warm=new THREE.PointLight(0xffb45e,.45,9);warm.position.set(-10.6,2.2,3);scene.add(warm);
+
+ try{var envFaces=[];for(var ef=0;ef<6;ef++){var ec=document.createElement('canvas');ec.width=ec.height=128;
+ var ex=ec.getContext('2d');var eg=ex.createLinearGradient(0,0,0,128);
+ eg.addColorStop(0,'#0d2138');eg.addColorStop(.55,'#3d5a74');eg.addColorStop(.72,'#e08d4e');eg.addColorStop(.8,'#6e4526');eg.addColorStop(1,'#1c130c');
+ ex.fillStyle=eg;ex.fillRect(0,0,128,128);
+ if(ef===0){var rg=ex.createRadialGradient(88,86,2,88,86,42);rg.addColorStop(0,'rgba(255,214,160,1)');rg.addColorStop(1,'rgba(255,160,80,0)');ex.fillStyle=rg;ex.fillRect(0,0,128,128);}
+ envFaces.push(ec);}
+ var cubeTex=new THREE.CubeTexture(envFaces);cubeTex.needsUpdate=true;
+ window.__envTex=cubeTex;}catch(e){}
+ var world=new THREE.Group();scene.add(world);
+ /* earth strata */
+ var strata=[
+  [1.5,"#7d5633",["#b98a58","#7c5230","#c9a06b"],"#6e4526"],
+  [1.7,"#633d22",["#96643c","#5f3a20","#a87a4c"],"#4c2f1a"],
+  [1.5,"#857050",["#d8c49c","#a68d62","#e6d6ae"],"#96805c"],
+  [2.1,"#4a301e",["#77522f","#46301f","#8a6844"],"#38261a"],
+  [6.5,"#232830",["#4c5462","#2b2f38","#5d6675"],"#23262e"]];
+ var yTop=0;
+ strata.forEach(function(s){
+  var tex=noiseTex(s[1],s[2],s[3]);tex.repeat.set(7,1);
+  var bump=noiseTex("#808080",["#666","#999","#555"],"#777");bump.repeat.set(7,1);
+  var m=new THREE.Mesh(new THREE.BoxGeometry(46,s[0],5.4),
+   new THREE.MeshStandardMaterial({map:tex,bumpMap:bump,bumpScale:.09,roughnessMap:bump,roughness:1,envMapIntensity:.35}));
+  m.position.set(0,yTop-s[0]/2,-3.1);m.receiveShadow=true;world.add(m);yTop-=s[0];
+ });
+ /* grade + copper cut edge */
+ var gradeTex=noiseTex("#86603a",["#c49a66","#8a5f38","#d8b47e"],"#7c5230");gradeTex.repeat.set(10,2);
+ var grade=new THREE.Mesh(new THREE.BoxGeometry(46,.34,7.6),new THREE.MeshStandardMaterial({map:gradeTex,roughness:1}));
+ grade.position.set(0,.17,-1.9);grade.receiveShadow=true;world.add(grade);
+ var edgeMat=new THREE.MeshStandardMaterial({color:0xc47a3d,roughness:.35,metalness:.85});
+ var trim=new THREE.Mesh(new THREE.BoxGeometry(46,.07,.07),edgeMat);trim.position.set(0,.36,1.92);world.add(trim);
+ /* embedded rocks on cut face */
+ var rockMat=new THREE.MeshStandardMaterial({color:0x6b5844,roughness:1,flatShading:true});
+ for(var r=0;r<(mobile?36:70);r++){
+  var rock=new THREE.Mesh(new THREE.IcosahedronGeometry(.06+Math.random()*.15,0),rockMat);
+  rock.position.set((Math.random()-.5)*42,-.5-Math.random()*9.6,-.42);rock.scale.z=.45;
+  if(Math.abs(rock.position.y+3.4)<1.35)rock.position.y-=2.2;
+  rock.rotation.set(Math.random()*3,Math.random()*3,Math.random()*3);world.add(rock);
+ }
+ /* trench shadow behind pipe */
+ var trench=new THREE.Mesh(new THREE.BoxGeometry(31,2.5,.15),new THREE.MeshStandardMaterial({color:0x1c130c,roughness:1}));
+ trench.position.set(0,-3.4,-.42);world.add(trench);
+
+ var peb=new THREE.InstancedMesh(new THREE.IcosahedronGeometry(.05,0),
+  new THREE.MeshStandardMaterial({color:0x7d6547,roughness:1,flatShading:true}),mobile?90:220);
+ var pd=new THREE.Object3D();
+ for(var pi=0;pi<peb.count;pi++){pd.position.set((Math.random()-.5)*36,.38,-3.4+Math.random()*5);
+  if(Math.abs(pd.position.x+10.5)<3.6&&pd.position.z>-3.6)pd.position.x+=7;
+  pd.rotation.set(Math.random()*3,Math.random()*3,0);
+  var ps=.5+Math.random()*1.5;pd.scale.set(ps,ps*.55,ps);pd.updateMatrix();peb.setMatrixAt(pi,pd.matrix);}
+ peb.receiveShadow=true;world.add(peb);
+ /* house */
+ var house=new THREE.Group();house.position.set(-14.6,.34,-3.1);house.scale.setScalar(.8);
+ var wall=new THREE.MeshStandardMaterial({color:0xb99a72,roughness:.92});
+ var body=new THREE.Mesh(new THREE.BoxGeometry(6.4,3.1,4.2),wall);body.position.y=1.55;body.castShadow=body.receiveShadow=true;house.add(body);
+ var roof=new THREE.Mesh(new THREE.BoxGeometry(6.9,.34,4.7),new THREE.MeshStandardMaterial({color:0x8a4f30,roughness:.8}));
+ roof.position.y=3.27;roof.castShadow=true;house.add(roof);
+ var parapet=new THREE.Mesh(new THREE.BoxGeometry(6.9,.12,.12),edgeMat);parapet.position.set(0,3.5,2.36);house.add(parapet);
+ var winDark=new THREE.MeshStandardMaterial({color:0x10202e,roughness:.15,metalness:.4});
+ var winWarm=new THREE.MeshStandardMaterial({color:0xffc06a,emissive:0xff9a3c,emissiveIntensity:.95});
+ [[-2,1.9,winWarm],[.1,1.9,winDark],[2.1,1.9,winDark]].forEach(function(w){
+  var win=new THREE.Mesh(new THREE.BoxGeometry(1.05,1.25,.08),w[2]);win.position.set(w[0],w[1],2.13);house.add(win);
+  var sill=new THREE.Mesh(new THREE.BoxGeometry(1.2,.09,.16),edgeMat);sill.position.set(w[0],w[1]-.68,2.15);house.add(sill);});
+ var door=new THREE.Mesh(new THREE.BoxGeometry(.95,2.1,.08),new THREE.MeshStandardMaterial({color:0x5d3a24,roughness:.7}));
+ door.position.set(1.05,1.05,2.13);house.add(door);
+ world.add(house);
+ /* saguaros */
+ function saguaro(x,z,s){
+  var grp=new THREE.Group();
+  var ribC=document.createElement('canvas');ribC.width=256;ribC.height=64;var rx=ribC.getContext('2d');
+  for(var rib=0;rib<16;rib++){var rg2=rx.createLinearGradient(rib*16,0,rib*16+16,0);
+   rg2.addColorStop(0,'#143626');rg2.addColorStop(.5,'#2c5f42');rg2.addColorStop(1,'#122e20');
+   rx.fillStyle=rg2;rx.fillRect(rib*16,0,16,64);}
+  rx.fillStyle='rgba(230,240,210,.75)';
+  for(var sp2=0;sp2<260;sp2++)rx.fillRect(Math.random()*256,Math.random()*64,1.4,1.4);
+  var ribTex=new THREE.CanvasTexture(ribC);ribTex.wrapS=ribTex.wrapT=THREE.RepeatWrapping;ribTex.repeat.set(2,3);
+  var gm=new THREE.MeshStandardMaterial({map:ribTex,bumpMap:ribTex,bumpScale:.05,roughness:.72});
+  var trunk=new THREE.Mesh(new THREE.CylinderGeometry(.3,.36,3.6,14),gm);trunk.position.y=1.8;trunk.castShadow=true;grp.add(trunk);
+  var cap=new THREE.Mesh(new THREE.SphereGeometry(.3,14,10),gm);cap.position.y=3.6;grp.add(cap);
+  [[-1,2.2],[1,2.7]].forEach(function(a){
+   var horiz=new THREE.Mesh(new THREE.CylinderGeometry(.17,.17,.85,10),gm);
+   horiz.rotation.z=Math.PI/2;horiz.position.set(a[0]*.62,a[1],0);grp.add(horiz);
+   var up=new THREE.Mesh(new THREE.CylinderGeometry(.17,.19,1.25,10),gm);
+   up.position.set(a[0]*1.02,a[1]+.55,0);up.castShadow=true;grp.add(up);
+   var tip=new THREE.Mesh(new THREE.SphereGeometry(.17,10,8),gm);tip.position.set(a[0]*1.02,a[1]+1.18,0);grp.add(tip);});
+  grp.position.set(x,.34,z);grp.scale.setScalar(s);world.add(grp);
+ }
+ saguaro(9.5,-1.8,1.05);saguaro(14.5,-2.6,.78);saguaro(-16,-2.4,.9);
+ /* mesquite near blockage */
+ var tree=new THREE.Group();tree.position.set(3.4,.34,-1.2);
+ var bark=new THREE.MeshStandardMaterial({color:0x4c3423,roughness:1});
+ var trunkT=new THREE.Mesh(new THREE.CylinderGeometry(.1,.24,2.6,10),bark);trunkT.position.y=1.3;trunkT.rotation.z=.12;trunkT.castShadow=true;tree.add(trunkT);
+ var leafGeo=new THREE.PlaneGeometry(.27,.055);
+ var leafMat=new THREE.MeshStandardMaterial({color:0x3a6134,roughness:.92,side:THREE.DoubleSide});
+ var leaves=new THREE.InstancedMesh(leafGeo,leafMat,mobile?260:620);
+ var dummy=new THREE.Object3D(),leafCol=new THREE.Color();
+ var branchEnds=[];
+ for(var br=0;br<9;br++){
+  var ang=(br/9)*Math.PI*2+Math.random()*.5,tilt=.55+Math.random()*.6,len=1.5+Math.random()*1.1;
+  var from=new THREE.Vector3(0,2.35,0);
+  var to=new THREE.Vector3(Math.cos(ang)*Math.sin(tilt)*len,2.35+Math.cos(tilt)*len+.55,Math.sin(ang)*Math.sin(tilt)*len*.7);
+  var mid=from.clone().lerp(to,.5);mid.y+=.28;
+  tree.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([from,mid,to]),10,.045,6),bark));
+  branchEnds.push(to);
+  var to2=to.clone();to2.x+=(Math.random()-.5)*1.1;to2.y+=.35+Math.random()*.4;to2.z+=(Math.random()-.5)*.8;
+  tree.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([to,to.clone().lerp(to2,.5),to2]),8,.025,5),bark));
+  branchEnds.push(to2);
+ }
+ for(var lf=0;lf<leaves.count;lf++){
+  var c=branchEnds[Math.floor(Math.random()*branchEnds.length)];
+  dummy.position.set(c.x+(Math.random()-.5)*1.5,c.y+(Math.random()-.5)*.75,c.z+(Math.random()-.5)*1.1);
+  dummy.rotation.set(Math.random()*3.1,Math.random()*3.1,Math.random()*3.1);
+  var ls=.75+Math.random()*.9;dummy.scale.set(ls,ls,ls);dummy.updateMatrix();
+  leaves.setMatrixAt(lf,dummy.matrix);
+  leafCol.setHSL(.26+Math.random()*.06,.38+Math.random()*.22,.16+Math.random()*.13);
+  leaves.setColorAt(lf,leafCol);
+ }
+ leaves.castShadow=true;tree.add(leaves);
+ world.add(tree);
+
+ /* pipe */
+ var pipeY=-3.4,pipeZ=.55,pipeR=1.14;
+ var clip=new THREE.Plane(new THREE.Vector3(0,0,-1),pipeZ+.22);
+ var pipeGeo=new THREE.CylinderGeometry(pipeR,pipeR,31,56,1,true);
+ var outer=new THREE.Mesh(pipeGeo,new THREE.MeshStandardMaterial({color:0xb9c4c2,roughness:.3,metalness:.35,envMapIntensity:1.1,clippingPlanes:[clip],side:THREE.FrontSide}));
+ outer.rotation.z=Math.PI/2;outer.position.set(0,pipeY,pipeZ);outer.castShadow=true;world.add(outer);
+ var innerTex=noiseTex("#33554e",["#1e3a36","#4a7a6e","#6e5636"],"#16281f");innerTex.repeat.set(10,2);
+ var inner=new THREE.Mesh(pipeGeo,new THREE.MeshStandardMaterial({map:innerTex,roughness:.16,metalness:.05,envMapIntensity:1.35,clippingPlanes:[clip],side:THREE.BackSide}));
+ inner.rotation.z=Math.PI/2;inner.position.copy(outer.position);world.add(inner);
+ /* cut rims */
+ [.99,-.99].forEach(function(dy){
+  var rimEdge=new THREE.Mesh(new THREE.CylinderGeometry(.05,.05,31,10),edgeMat);
+  rimEdge.rotation.z=Math.PI/2;rimEdge.position.set(0,pipeY+dy*.99,pipeZ+.22);world.add(rimEdge);});
+ /* copper bands */
+ for(var bx=-14;bx<=14;bx+=4){
+  var band=new THREE.Mesh(new THREE.TorusGeometry(pipeR+.03,.09,12,44),
+   new THREE.MeshStandardMaterial({color:0xc47a3d,roughness:.32,metalness:.9,clippingPlanes:[clip]}));
+  band.rotation.y=Math.PI/2;band.position.set(bx,pipeY,pipeZ);world.add(band);}
+ /* vertical stack from house */
+ var stack=new THREE.Mesh(new THREE.CylinderGeometry(.34,.34,3.6,24,1,true),
+  new THREE.MeshStandardMaterial({color:0xb9c4c2,roughness:.4,metalness:.25,clippingPlanes:[clip]}));
+ stack.position.set(-10.5,-1.6,pipeZ);world.add(stack);
+ var elbow=new THREE.Mesh(new THREE.TorusGeometry(.55,.34,14,24,Math.PI/2),
+  new THREE.MeshStandardMaterial({color:0xaab6b4,roughness:.4,metalness:.25,clippingPlanes:[clip]}));
+ elbow.position.set(-9.95,pipeY+.55,pipeZ);elbow.rotation.z=Math.PI;world.add(elbow);
+ /* cleanout cap right */
+ var capEnd=new THREE.Mesh(new THREE.CylinderGeometry(.42,.42,.5,20),edgeMat);
+ capEnd.rotation.z=Math.PI/2;capEnd.position.set(15.6,pipeY,pipeZ);world.add(capEnd);
+
+ /* water shader strips */
+ function waterMat(color){
+  return new THREE.ShaderMaterial({transparent:true,depthWrite:false,
+   uniforms:{uTime:{value:0},uFlow:{value:.15},uColor:{value:new THREE.Color(color)},uAlpha:{value:.88}},
+   vertexShader:"varying vec2 vUv;void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}",
+   fragmentShader:"uniform float uTime,uFlow,uAlpha;uniform vec3 uColor;varying vec2 vUv;"+
+    "void main(){float n=sin(vUv.x*61.-uTime*(1.4+uFlow*17.)+sin(vUv.x*23.+vUv.y*31.)*2.6)*.5+.5;float w=n*(sin(vUv.x*173.-uTime*(3.+uFlow*38.)+vUv.y*47.)*.5+.5);"+
+    "float foam=smoothstep(.9,1.,w)*.22;float spec=pow(w,5.)*.38;vec3 c=uColor*(0.62+0.38*vUv.y)+foam+spec*vec3(.5,.9,.85);"+
+    "float edge=smoothstep(0.,.16,vUv.y)*smoothstep(1.,.82,vUv.y);"+
+    "gl_FragColor=vec4(c,uAlpha*edge*(.72+.28*w));}"});
+ }
+ var waterLMat=waterMat(0x37452a),waterRMat=waterMat(0x0d5560);
+ var waterL=new THREE.Mesh(new THREE.PlaneGeometry(17.6,1.05),waterLMat);
+ waterL.position.set(-6.3,pipeY-.34,pipeZ+.44);world.add(waterL);
+ var waterR=new THREE.Mesh(new THREE.PlaneGeometry(12.6,.62),waterRMat);
+ waterR.position.set(8.9,pipeY-.56,pipeZ+.44);world.add(waterR);
+ var surfMat=waterMat(0x1a8a94);
+ var surf=new THREE.Mesh(new THREE.PlaneGeometry(30.6,1.15),surfMat);
+ surf.rotation.x=-Math.PI/2;surf.position.set(0,pipeY-.62,pipeZ+.1);world.add(surf);
+
+ /* blockage: roots + debris */
+ var block=new THREE.Group();block.position.set(2.5,pipeY,pipeZ+.1);world.add(block);
+ var rootMat=new THREE.MeshStandardMaterial({color:0x4a3520,roughness:.98});
+ var rootMat2=new THREE.MeshStandardMaterial({color:0x5f452a,roughness:.98});
+ for(var ri=0;ri<26;ri++){
+  var a=Math.random()*Math.PI*2,rr=.25+Math.random()*.65;
+  var pts=[];for(var k=0;k<=4;k++){var t=k/4;
+   pts.push(new THREE.Vector3(-.9+t*1.8,Math.cos(a+t*3.2)*rr*(1-t*.35),Math.sin(a+t*3.2)*rr*.7));}
+  var tube=new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),20,.028+Math.random()*.04,6),ri%2?rootMat:rootMat2);
+  block.add(tube);
+ }
+ var debrisMat=new THREE.MeshStandardMaterial({color:0x2e2419,roughness:1,flatShading:true});
+ var debris=[];
+ for(var di=0;di<34;di++){
+  var d=new THREE.Mesh(new THREE.IcosahedronGeometry(.1+Math.random()*.24,0),debrisMat);
+  d.position.set((Math.random()-.5)*1.7,(Math.random()-.5)*1.25,(Math.random()-.5)*.8);
+  d.rotation.set(Math.random()*3,Math.random()*3,0);d.userData.home=d.position.clone();
+  block.add(d);debris.push(d);
+ }
+ /* roots from tree down to pipe crack */
+ for(var ti=0;ti<7;ti++){
+  var rp=[new THREE.Vector3(3.4+(Math.random()-.5)*.8,.3,-.7),
+          new THREE.Vector3(3.1+(Math.random()-.5)*1.2,-1.5,-.45),
+          new THREE.Vector3(2.6+(Math.random()-.5)*.9,-2.5,-.1),
+          new THREE.Vector3(2.5+(Math.random()-.5)*.7,pipeY+.95,pipeZ-.15)];
+  world.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(rp),24,.035+Math.random()*.03,6),rootMat));
+ }
+ /* jet nozzle + hose */
+ var jet=new THREE.Group();world.add(jet);
+ var nozzle=new THREE.Mesh(new THREE.ConeGeometry(.17,.55,18),new THREE.MeshStandardMaterial({color:0xd08a4a,roughness:.25,metalness:.95}));
+ nozzle.rotation.z=-Math.PI/2;jet.add(nozzle);
+ var hose=new THREE.Mesh(new THREE.CylinderGeometry(.075,.075,15,10),new THREE.MeshStandardMaterial({color:0x14202c,roughness:.6}));
+ hose.rotation.z=Math.PI/2;hose.position.x=-7.7;jet.add(hose);
+ jet.position.set(-7,pipeY+.1,pipeZ+.25);
+ /* spray particles */
+ var sprayN=mobile?260:620,sprayPos=new Float32Array(sprayN*3),spraySeed=[];
+ for(var si=0;si<sprayN;si++)spraySeed.push([Math.random(),(Math.random()-.5), (Math.random()-.5)]);
+ var sprayGeo=new THREE.BufferGeometry();sprayGeo.setAttribute("position",new THREE.BufferAttribute(sprayPos,3));
+ var spray=new THREE.Points(sprayGeo,new THREE.PointsMaterial({color:0xd8fff6,size:.055,transparent:true,opacity:.85,depthWrite:false}));
+ world.add(spray);
+ /* flow particles */
+ var flowN=mobile?300:750,flowPos=new Float32Array(flowN*3),flowSeed=[];
+ for(var fi=0;fi<flowN;fi++)flowSeed.push([Math.random(),(Math.random()-.5)*.85,.5+Math.random()]);
+ var flowGeo=new THREE.BufferGeometry();flowGeo.setAttribute("position",new THREE.BufferAttribute(flowPos,3));
+ var flow=new THREE.Points(flowGeo,new THREE.PointsMaterial({color:0x9ff5e6,size:.06,transparent:true,opacity:.7,depthWrite:false}));
+ world.add(flow);
+
+ if(window.__envTex)world.traverse(function(o){if(o.material&&o.material.metalness>.18){o.material.envMap=window.__envTex;o.material.needsUpdate=true;}});
+ /* camera path */
+ var camCurve=new THREE.CatmullRomCurve3([
+  new THREE.Vector3(-2.5,2.8,31),new THREE.Vector3(-6.5,.4,18.5),
+  new THREE.Vector3(-1.5,-1.7,12),new THREE.Vector3(2.2,-2.2,10.2),
+  new THREE.Vector3(7.5,-1.2,15),new THREE.Vector3(3,1.8,27)]);
+ var tgtCurve=new THREE.CatmullRomCurve3([
+  new THREE.Vector3(0,-1.7,0),new THREE.Vector3(-1,-2.9,0),
+  new THREE.Vector3(1.8,-3.3,.3),new THREE.Vector3(2.7,-3.4,.4),
+  new THREE.Vector3(4.5,-3.2,.2),new THREE.Vector3(.5,-2.4,0)]);
+ var camera=new THREE.PerspectiveCamera(mobile?52:42,innerWidth/innerHeight,.1,160);
+ /* drag rotate limited */
+ var dragYaw=0,dragPitch=0,velYaw=0,velPitch=0,dragging=false,lx=0,ly=0;
+ canvas.addEventListener("pointerdown",function(e){dragging=true;lx=e.clientX;ly=e.clientY;});
+ addEventListener("pointermove",function(e){if(!dragging)return;
+  velYaw=(e.clientX-lx)*.00045;velPitch=(e.clientY-ly)*.00035;
+  dragYaw=THREE.MathUtils.clamp(dragYaw+velYaw,-.22,.22);
+  dragPitch=THREE.MathUtils.clamp(dragPitch+velPitch,-.13,.13);lx=e.clientX;ly=e.clientY;});
+ addEventListener("pointerup",function(){dragging=false;});
+ addEventListener("resize",function(){camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);});
+
+ var hDepth=document.getElementById("hDepth"),hDist=document.getElementById("hDist"),
+     hFlow=document.getElementById("hFlow"),hStatus=document.getElementById("hStatus"),
+     mark=document.getElementById("depthMark");
+ var clock=new THREE.Clock(),visible=true,frozen=false;
+ var frameCount=0;
+ new IntersectionObserver(function(en){visible=en[0].isIntersecting;},{threshold:0}).observe(canvas);
+ function smooth(a,b,x){var t=THREE.MathUtils.clamp((x-a)/(b-a),0,1);return t*t*(3-2*t);}
+ function frame(){
+  if(inspect!==null){if(frameCount<16)setTimeout(frame,80);}else requestAnimationFrame(frame);
+  if(frozen)return;
+  if(inspect!==null&&(++frameCount%5)!==0)return;
+  if(!visible&&!inspect)return;
+  var t=clock.getElapsedTime();
+  progress.p+=(targetP-progress.p)*(reduced?1:.075);
+  var p=progress.p;
+  var clear=smooth(.52,.74,p), jetting=smooth(.4,.52,p)*(1-smooth(.68,.82,p));
+  /* blockage clears */
+  var bs=1-clear*.93;block.scale.set(bs*1.25,bs*1.25,bs*1.25);block.position.x=2.5+clear*2.6;
+  block.rotation.x=clear*1.4;block.visible=bs>.09;
+  debris.forEach(function(d,i){d.position.x=d.userData.home.x+clear*(2+(i%5));});
+  /* jet travels in, sprays, retracts */
+  var jetIn=smooth(.34,.52,p),jetOut=smooth(.7,.88,p);
+  jet.position.x=THREE.MathUtils.lerp(-7.5,.9,jetIn)+jetOut*-4.5;
+  jet.position.y=pipeY+.08+Math.sin(t*7)*.02*jetting;
+  spray.visible=jetting>.03;
+  if(spray.visible){for(var i=0;i<sprayN;i++){var s=spraySeed[i],ph=(s[0]+t*1.7)%1;
+    sprayPos[i*3]=jet.position.x+.3+ph*2.1;
+    sprayPos[i*3+1]=jet.position.y+s[1]*ph*1.5;
+    sprayPos[i*3+2]=pipeZ+.3+s[2]*ph*.9;}
+   sprayGeo.attributes.position.needsUpdate=true;
+   spray.material.opacity=.9*jetting;}
+  /* water */
+  var flowRate=.12+clear*.88;
+  waterLMat.uniforms.uTime.value=t;waterRMat.uniforms.uTime.value=t;surfMat.uniforms.uTime.value=t;
+  waterLMat.uniforms.uFlow.value=flowRate;waterRMat.uniforms.uFlow.value=flowRate;surfMat.uniforms.uFlow.value=flowRate;
+  waterL.scale.y=1-clear*.42;waterL.position.y=pipeY-.34-clear*.22;
+  waterLMat.uniforms.uColor.value.setHex(0x37452a).lerp(new THREE.Color(0x0d5560),clear);
+  waterR.scale.y=.75+clear*.5;surf.position.y=pipeY-.68+clear*.1;
+  pipeGlow.intensity=.4+jetting*.65+clear*.3;
+  /* flow particles: stall at blockage until clear */
+  for(var j=0;j<flowN;j++){var fs=flowSeed[j];
+   var speed=(.014+clear*.075)*fs[2];
+   var fx=((fs[0]+t*speed)%1)*30-15;
+   if(clear<.6&&fx>1.4&&fx<3.6)fx=1.4-((fx-1.4)*.12);
+   flowPos[j*3]=fx;flowPos[j*3+1]=pipeY-.62+fs[1]*.34+Math.sin(t*3+j)*.02;flowPos[j*3+2]=pipeZ+.32+fs[1]*.25;}
+  flowGeo.attributes.position.needsUpdate=true;
+  /* camera */
+  if(!dragging){dragYaw+=velYaw;dragPitch+=velPitch;velYaw*=.92;velPitch*=.92;
+   dragYaw*=.995;dragPitch*=.995;
+   dragYaw=THREE.MathUtils.clamp(dragYaw,-.22,.22);dragPitch=THREE.MathUtils.clamp(dragPitch,-.13,.13);}
+  var pos=camCurve.getPoint(p),tgt=tgtCurve.getPoint(p);
+  if(mobile){pos.z*=1.34;pos.y+=.7;}
+  var off=pos.clone().sub(tgt);
+  off.applyAxisAngle(new THREE.Vector3(0,1,0),dragYaw);
+  var right=new THREE.Vector3().crossVectors(off,new THREE.Vector3(0,1,0)).normalize();
+  off.applyAxisAngle(right,dragPitch);
+  camera.position.copy(tgt).add(off);
+  camera.lookAt(tgt);
+  /* HUD */
+  hDepth.textContent=(-(5.8+p*2.6)).toFixed(1)+" FT";
+  hDist.textContent=(p*52).toFixed(1)+" FT";
+  hFlow.textContent=(0.4+clear*7.8).toFixed(1)+" GPM";
+  hStatus.textContent=p<.3?"SCANNING":p<.48?"BLOCKAGE DETECTED":p<.72?"JETTING ROOTS":"LINE CLEAR";
+  hStatus.style.color=p>=.72?"#35e0c8":"#f0b27a";
+  mark.style.top=(p*100)+"%";
+  window.__frames=(window.__frames||0)+1;renderer.render(scene,camera);
+ }
+ frame();
+ window.__setProgress=function(v){targetP=v;progress.p=v;};
+}
+
+/* ---------- scroll ---------- */
+if(typeof gsap==="undefined"||typeof ScrollTrigger==="undefined"){document.querySelectorAll(".reveal").forEach(function(el){el.style.opacity=1;el.style.transform="none";});return;}
+gsap.registerPlugin(ScrollTrigger);
+var lenis=null;
+if(!reduced&&typeof Lenis!=="undefined"){
+ lenis=new Lenis({lerp:.09,smoothWheel:true});
+ lenis.on("scroll",ScrollTrigger.update);
+ gsap.ticker.add(function(time){lenis.raf(time*1000);});
+ gsap.ticker.lagSmoothing(0);
+}
+var beats=document.querySelectorAll(".beat");
+ScrollTrigger.create({trigger:beats[0],start:"top top",endTrigger:beats[beats.length-1],end:"bottom bottom",
+ onUpdate:function(self){if(!reduced)targetP=self.progress;}});
+gsap.to("#hud",{opacity:0,scrollTrigger:{trigger:"#solid",start:"top 78%",end:"top 40%",scrub:true}});
+document.querySelectorAll(".beat .reveal").forEach(function(el){
+ gsap.to(el,{opacity:1,y:0,duration:.9,ease:"power3.out",
+  scrollTrigger:{trigger:el,start:"top 78%"}});});
+document.querySelectorAll(".solid .reveal").forEach(function(el,i){
+ gsap.to(el,{opacity:1,y:0,duration:.8,delay:(i%3)*.07,ease:"power3.out",
+  scrollTrigger:{trigger:el,start:"top 88%"}});});
+if(inspect!==null){
+ var v=parseFloat(inspect)||0;
+ addEventListener("load",function(){setTimeout(function(){
+  var total=0;beats.forEach(function(b){total+=b.offsetHeight;});
+  scrollTo(0,Math.max(0,total*v-innerHeight*.4));
+  if(window.__setProgress)window.__setProgress(v);
+  document.querySelectorAll(".reveal").forEach(function(el){el.style.opacity=1;el.style.transform="none";});
+ },350);});
+}
+})();
+</script>
+</body>
+</html>
