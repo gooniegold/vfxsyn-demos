@@ -62,9 +62,11 @@ header .btn{min-height:46px;padding:11px 20px;font-size:15px}
 .stage-sticky{position:sticky;top:0;height:100dvh;overflow:hidden}
 #gl{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}
 #gl:active{cursor:grabbing}
+.glow{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;opacity:.55;
+  background:radial-gradient(46% 38% at 78% 18%,rgba(255,214,150,.5),rgba(255,214,150,0) 70%),radial-gradient(30% 24% at 88% 8%,rgba(255,240,205,.55),rgba(255,240,205,0) 70%)}
 .vignette{position:absolute;inset:0;pointer-events:none;
   background:radial-gradient(120% 90% at 50% 42%,transparent 55%,rgba(9,14,11,.34) 100%),
-             linear-gradient(90deg,rgba(9,14,11,.42),transparent 52%),linear-gradient(180deg,rgba(9,14,11,.30),transparent 22%,transparent 46%,rgba(9,14,11,.58))}
+             linear-gradient(90deg,rgba(9,14,11,.5),transparent 56%),linear-gradient(180deg,rgba(9,14,11,.34),transparent 22%,transparent 40%,rgba(9,14,11,.66))}
 .grain{position:absolute;inset:0;pointer-events:none;opacity:.05;mix-blend-mode:overlay;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E")}
 .scene{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;
@@ -170,7 +172,10 @@ footer a{color:var(--bone);font-weight:700;text-decoration:none}
   .svc p{grid-column:1/-1;order:3}
   .drag-hint{display:none}
   .progress-rail{display:none}
-  .scene{padding-bottom:118px}
+  .scene{padding-bottom:136px}
+  .model-note{display:none}
+  .scene[data-scene="1"] .kicker{visibility:hidden}
+  .scene p.lede{text-shadow:0 1px 22px rgba(9,14,11,.85),0 0 4px rgba(9,14,11,.6)}
   .sticky-bar{display:grid;grid-template-columns:1fr 1.35fr;gap:10px;position:fixed;left:12px;right:12px;
     bottom:calc(12px + env(safe-area-inset-bottom));z-index:110}
   .sticky-bar .btn{min-height:56px;box-shadow:0 16px 40px rgba(0,0,0,.4)}
@@ -209,7 +214,7 @@ footer a{color:var(--bone);font-weight:700;text-decoration:none}
 <div class="stage" id="stage">
   <div class="stage-sticky">
     <canvas id="gl" aria-label="Interactive 3D model of a Houston home. Drag sideways to rotate. Scroll to see the roof layers and gutters." role="img"></canvas>
-    <div class="vignette"></div><div class="grain"></div>
+    <div class="glow"></div><div class="vignette"></div><div class="grain"></div>
     <div class="progress-rail" aria-hidden="true"><i id="progressFill"></i></div>
     <div class="layer-label" data-layer="0">Shingles</div>
     <div class="layer-label" data-layer="1">Underlayment</div>
@@ -476,8 +481,8 @@ sun.shadow.camera.left=-23; sun.shadow.camera.right=23; sun.shadow.camera.top=23
 sun.shadow.radius=5;
 sun.shadow.camera.far=70; sun.shadow.bias=-0.0004; sun.shadow.normalBias=0.02;
 scene.add(sun);
-scene.add(new THREE.HemisphereLight(0xc4d9ea, 0x5d6b52, 0.55));
-var fill = new THREE.DirectionalLight(0xdceaf5, 0.35);
+scene.add(new THREE.HemisphereLight(0xc4d9ea, 0x6b7a5c, 0.68));
+var fill = new THREE.DirectionalLight(0xdceaf5, 0.62);
 fill.position.set(-14, 10, -8); scene.add(fill);
 var bounce = new THREE.DirectionalLight(0xffe0bb, 0.0);
 bounce.position.set(-6, -4, 14); scene.add(bounce);
@@ -554,11 +559,11 @@ var shingleC=canvasOf(1024,1024), shingleH=canvasOf(1024,1024);
       hx.fillRect(x+off+sw-4,y+2,3,rowH-4);
     }
   }
-  speckle(ctx,1024,1024,90000,["#8b97a1","#5a646e","#39414a","#a7b0b8","#6d6257","#20262c"],.12,.5,2.2);
+  speckle(ctx,1024,1024,120000,["#8b97a1","#5a646e","#39414a","#a7b0b8","#6d6257","#20262c"],.08,.34,1.3);
   speckle(hx,1024,1024,50000,["#a0a0a0","#606060","#c8c8c8"],.15,.5,2);
   blotch(ctx,1024,1024,46,["#1e2429","#4c4238","#5d6a66"],.13,40,170);
 })();
-var shingleTex=toTex(shingleC,7,3.2), shingleNorm=toTex(normalFromHeight(shingleH,2.4),7,3.2,false);
+var shingleTex=toTex(shingleC,10.5,4.8), shingleNorm=toTex(normalFromHeight(shingleH,1.7),10.5,4.8,false);
 
 /* brick */
 var brickC=canvasOf(1024,1024), brickH=canvasOf(1024,1024);
@@ -608,19 +613,19 @@ var stuccoTex=toTex(stuccoC,3,1.6), stuccoNorm=toTex(normalFromHeight(stuccoH,1.
 var grassC=canvasOf(1024,1024), grassH=canvasOf(512,512);
 (function(){
   var ctx=grassC.getContext("2d"), hx=grassH.getContext("2d");
-  ctx.fillStyle="#46622f"; ctx.fillRect(0,0,1024,1024);
-  blotch(ctx,1024,1024,320,["#55763a","#3a5628","#688548","#7a8a4a","#2f4a24"],.2,26,150);
-  for(var i=0;i<110000;i++){
-    var g=78+Math.random()*96;
-    ctx.strokeStyle="rgba("+((g*.52)|0)+","+(g|0)+","+((g*.4)|0)+","+(.35+Math.random()*.5)+")";
-    ctx.lineWidth=1.3;
-    var x=Math.random()*1024,y=Math.random()*1024,l=3+Math.random()*6,lean=Math.random()*3-1.5;
+  ctx.fillStyle="#3e5a2c"; ctx.fillRect(0,0,1024,1024);
+  blotch(ctx,1024,1024,420,["#4c6c36","#35502a","#5a7a42","#6a7d46","#2c4626"],.16,20,120);
+  for(var i=0;i<150000;i++){
+    var g=66+Math.random()*62;
+    ctx.strokeStyle="rgba("+((g*.55)|0)+","+(g|0)+","+((g*.42)|0)+","+(.16+Math.random()*.3)+")";
+    ctx.lineWidth=.8;
+    var x=Math.random()*1024,y=Math.random()*1024,l=2+Math.random()*3.5,lean=Math.random()*2-1;
     ctx.beginPath(); ctx.moveTo(x,y); ctx.lineTo(x+lean,y-l); ctx.stroke();
   }
   hx.fillStyle="#707070"; hx.fillRect(0,0,512,512);
   speckle(hx,512,512,30000,["#555","#999"],.2,.6,2.4);
 })();
-var grassTex=toTex(grassC,26,26), grassNorm=toTex(normalFromHeight(grassH,.8),26,26,false);
+var grassTex=toTex(grassC,72,72), grassNorm=toTex(normalFromHeight(grassH,.45),72,72,false);
 
 /* concrete with joints */
 var concC=canvasOf(512,512), concH=canvasOf(512,512);
@@ -673,11 +678,11 @@ var plywoodTex=toTex(plyC,5,2.2), plywoodNorm=toTex(normalFromHeight(plyH,1),5,2
 var feltC=canvasOf(512,512), feltH=canvasOf(512,512);
 (function(){
   var ctx=feltC.getContext("2d"), hx=feltH.getContext("2d");
-  ctx.fillStyle="#5b5f63"; ctx.fillRect(0,0,512,512);
-  blotch(ctx,512,512,90,["#2e3134","#484b4c","#55504a"],.18,24,110);
-  speckle(ctx,512,512,30000,["#5c6062","#232628","#77726a"],.12,.45,2);
+  ctx.fillStyle="#83888b"; ctx.fillRect(0,0,512,512);
+  blotch(ctx,512,512,90,["#6a6f72","#757a7c","#7d7a70"],.16,24,110);
+  speckle(ctx,512,512,30000,["#9aa0a2","#5c6062","#a8a294"],.1,.36,1.6);
   for(var y=0;y<512;y+=128){
-    ctx.fillStyle="rgba(0,0,0,.5)"; ctx.fillRect(0,y,512,4);
+    ctx.fillStyle="rgba(0,0,0,.34)"; ctx.fillRect(0,y,512,4);
     ctx.fillStyle="rgba(255,255,255,.14)"; ctx.fillRect(0,y+4,512,2);
     ctx.fillStyle="rgba(220,225,228,.34)";
     for(var x=18;x<512;x+=86) ctx.fillRect(x,y+52,44,5);
@@ -710,7 +715,7 @@ var leafC=canvasOf(512,512);
 (function(){
   var ctx=leafC.getContext("2d");
   ctx.clearRect(0,0,512,512);
-  var greens=["#22391a","#2c4a20","#38592a","#456b33","#527a3c","#1a2e14","#5f8647"];
+  var greens=["#2e4a28","#3a5c32","#476b3c","#547a46","#628851","#263f22","#6f945c"];
   for(var i=0;i<2600;i++){
     var a=Math.random()*Math.PI*2, rr=Math.pow(Math.random(),.55)*238;
     var x=256+Math.cos(a)*rr, y=256+Math.sin(a)*rr*.92;
@@ -719,7 +724,7 @@ var leafC=canvasOf(512,512);
     ctx.globalAlpha=.75+Math.random()*.25;
     ctx.fillStyle=greens[(Math.random()*greens.length)|0];
     ctx.beginPath(); ctx.ellipse(0,0,s,s*.42,0,0,7); ctx.fill();
-    ctx.globalAlpha=.35; ctx.strokeStyle="#1c3016"; ctx.lineWidth=1;
+    ctx.globalAlpha=.22; ctx.strokeStyle="#2c4a26"; ctx.lineWidth=1;
     ctx.beginPath(); ctx.moveTo(-s,0); ctx.lineTo(s,0); ctx.stroke();
     ctx.restore();
   }
@@ -727,21 +732,6 @@ var leafC=canvasOf(512,512);
 })();
 var leafTex=toTex(leafC,1,1); leafTex.wrapS=leafTex.wrapT=THREE.ClampToEdgeWrapping;
 
-/* grass blade tuft alpha */
-var tuftC=canvasOf(128,128);
-(function(){
-  var ctx=tuftC.getContext("2d");
-  ctx.clearRect(0,0,128,128);
-  for(var i=0;i<90;i++){
-    var x=14+Math.random()*100, g=84+Math.random()*80;
-    ctx.strokeStyle="rgba("+((g*.5)|0)+","+(g|0)+","+((g*.38)|0)+",.95)";
-    ctx.lineWidth=2.2;
-    ctx.beginPath(); ctx.moveTo(x,128);
-    ctx.quadraticCurveTo(x+(Math.random()*16-8),80,x+(Math.random()*34-17),26+Math.random()*44);
-    ctx.stroke();
-  }
-})();
-var tuftTex=toTex(tuftC,1,1); tuftTex.wrapS=tuftTex.wrapT=THREE.ClampToEdgeWrapping;
 
 /* mulch */
 var mulchC=canvasOf(256,256);
@@ -798,12 +788,12 @@ var M = {
   brick: std({map:brickTex, normalMap:brickNorm, normalScale:new THREE.Vector2(.85,.85), roughness:.93}),
   brickS: std({map:brickTexS, normalMap:brickNormS, normalScale:new THREE.Vector2(.85,.85), roughness:.93}),
   stucco: std({map:stuccoTex, normalMap:stuccoNorm, normalScale:new THREE.Vector2(.5,.5), roughness:.95}),
-  shingle: std({map:shingleTex, normalMap:shingleNorm, normalScale:new THREE.Vector2(1.15,1.15), roughness:.94}),
+  shingle: std({map:shingleTex, normalMap:shingleNorm, normalScale:new THREE.Vector2(.85,.85), roughness:.94}),
   shingleUnder: std({color:0x6e6050, roughness:.98}),
   shingleEdge: std({color:0x33383e, roughness:.95}),
   felt: std({map:feltTex, normalMap:feltNorm, normalScale:new THREE.Vector2(.6,.6), roughness:.97}),
-  feltUnder: std({color:0x7d7a6e, roughness:.98}),
-  feltEdge: std({color:0x2c2f31, roughness:.97}),
+  feltUnder: std({color:0x9a968a, roughness:.98}),
+  feltEdge: std({color:0x565a5c, roughness:.97}),
   deck: std({map:plywoodTex, normalMap:plywoodNorm, normalScale:new THREE.Vector2(.55,.55), roughness:.9}),
   deckUnder: std({color:0xb28c5c, roughness:.94}),
   deckEdge: std({color:0xb08a56, roughness:.92}),
@@ -812,21 +802,19 @@ var M = {
   stone: std({color:0xcfc6b2, roughness:.9}),
   copper: std({color:0x9a6132, metalness:.88, roughness:.34, envMapIntensity:1.15}),
   darkMetal: std({color:0x3a3f42, metalness:.7, roughness:.45, envMapIntensity:.9}),
-  glass: new THREE.MeshPhysicalMaterial({color:0x3e545f, metalness:.1, roughness:.06,
-    envMapIntensity:1.25, clearcoat:.7, clearcoatRoughness:.12,
-    emissive:0xffb45e, emissiveIntensity:.02}),
-  glassWarm: new THREE.MeshPhysicalMaterial({color:0x8a6f4d, metalness:.05, roughness:.1,
-    envMapIntensity:1.1, emissive:0xffa64d, emissiveIntensity:.34}),
+  glass: new THREE.MeshPhysicalMaterial({color:0x14222c, metalness:.85, roughness:.05,
+    envMapIntensity:1.7, clearcoat:.8, clearcoatRoughness:.08}),
+  glassWarm: new THREE.MeshPhysicalMaterial({color:0x4a3420, metalness:.3, roughness:.08,
+    envMapIntensity:1.2, emissive:0xff9a3d, emissiveIntensity:.55}),
   door: std({color:0x24382c, roughness:.42, envMapIntensity:.8}),
   shutter: std({map:shutterTex, roughness:.8}),
-  grass: std({color:0xb4bfa6,map:grassTex, normalMap:grassNorm, normalScale:new THREE.Vector2(.45,.45), roughness:1, envMapIntensity:.32}),
+  grass: std({color:0x9fb08e,map:grassTex, normalMap:grassNorm, normalScale:new THREE.Vector2(.25,.25), roughness:1, envMapIntensity:.3}),
   concrete: std({map:concreteTex, normalMap:concreteNorm, normalScale:new THREE.Vector2(.6,.6), roughness:.96}),
   walk: std({map:walkTex, normalMap:walkNorm, normalScale:new THREE.Vector2(.6,.6), roughness:.96}),
   asphalt: std({map:asphaltTex, roughness:.98, envMapIntensity:.3}),
   mulch: std({map:mulchTex, roughness:1, envMapIntensity:.25}),
   bark: std({map:barkTex, normalMap:barkNorm, normalScale:new THREE.Vector2(1,1), roughness:1, envMapIntensity:.3}),
-  leaf: std({map:leafTex, alphaTest:.42, side:THREE.DoubleSide, roughness:1, envMapIntensity:.38}),
-  tuft: std({map:tuftTex, alphaTest:.4, side:THREE.DoubleSide, roughness:1, envMapIntensity:.3}),
+  leaf: std({map:leafTex, alphaTest:.3, side:THREE.DoubleSide, roughness:.92, envMapIntensity:.62, emissive:0x1e3016, emissiveIntensity:.16}),
   lantern: std({color:0x2a2a26, metalness:.6, roughness:.5, emissive:0xffb45e, emissiveIntensity:1.4})
 };
 function box(w,h,d,mat,x,y,z,parent){
@@ -845,8 +833,8 @@ var ground=new THREE.Mesh(new THREE.CircleGeometry(150,56),M.grass);
 ground.rotation.x=-Math.PI/2; ground.receiveShadow=true; scene.add(ground);
 /* mowing stripes, subtle */
 var stripeC=canvasOf(64,256), stripeCtx=stripeC.getContext("2d");
-stripeCtx.fillStyle="rgba(255,255,240,.055)"; stripeCtx.fillRect(0,0,32,256);
-stripeCtx.fillStyle="rgba(10,30,8,.055)"; stripeCtx.fillRect(32,0,32,256);
+stripeCtx.fillStyle="rgba(255,255,240,.016)"; stripeCtx.fillRect(0,0,32,256);
+stripeCtx.fillStyle="rgba(10,30,8,.016)"; stripeCtx.fillRect(32,0,32,256);
 var stripeTex=toTex(stripeC,26,1);
 var stripes=new THREE.Mesh(new THREE.PlaneGeometry(46,30),
   new THREE.MeshBasicMaterial({map:stripeTex,transparent:true,depthWrite:false}));
@@ -873,7 +861,7 @@ var contact=new THREE.Mesh(new THREE.PlaneGeometry(17.5,13.5),
 contact.rotation.x=-Math.PI/2; contact.position.set(0,.025,.4); scene.add(contact);
 
 /* house body: Houston brick facade, stucco gables */
-var house=new THREE.Group(); scene.add(house);
+var house=new THREE.Group(); house.scale.set(.97,1.13,.99); scene.add(house);
 box(11,3.6,8,M.brick,0,1.8,0,house);
 box(11.34,.42,8.34,M.stone,0,.21,0,house);                 /* stone water table */
 box(11.16,.2,8.16,M.trim,0,3.52,0,house);                  /* frieze band */
@@ -914,7 +902,7 @@ windowUnit(-3.95,2.08,4.02,0,false);
 windowUnit(1.7,2.08,4.02,0,true);
 windowUnit(4.15,2.08,4.02,0,false);
 windowUnit(-5.52,2.08,1.3,-Math.PI/2,false,false);
-windowUnit(5.52,2.08,-1.3,Math.PI/2,true,false);
+windowUnit(5.52,2.08,-1.3,Math.PI/2,false,false);
 windowUnit(-2.6,2.08,-4.02,Math.PI,false,false);
 windowUnit(2.6,2.08,-4.02,Math.PI,false,false);
 /* gable vent, louvered */
@@ -929,7 +917,7 @@ var doorSlab=box(1.1,2.42,.1,M.door,-1.74,1.4,4.1,house);
   var inset=box(.64,.38,.02,M.door,p[0],p[1],4.18,house);
   inset.material=std({color:0x1c2c22,roughness:.5});
 });
-var sideGlass=box(.26,2.42,.06,M.glassWarm,-1.02,1.4,4.1,house); sideGlass.castShadow=false;
+var sideGlass=box(.26,2.42,.06,M.glass,-1.02,1.4,4.1,house); sideGlass.castShadow=false;
 var knob=new THREE.Mesh(new THREE.SphereGeometry(.06,14,12),M.copper);
 knob.position.set(-1.32,1.32,4.2); house.add(knob);
 [-2.62,-.58].forEach(function(x){
@@ -1066,7 +1054,7 @@ function foliage(cx,cy,cz,radius,count,parent,squash){
     var s=radius*(.5+Math.random()*.42);
     dummy.scale.set(s,s,s);
     dummy.updateMatrix(); inst.setMatrixAt(i,dummy.matrix);
-    col.setHSL(.27+Math.random()*.04,.34+Math.random()*.2,.34+Math.random()*.26);
+    col.setHSL(.26+Math.random()*.05,.32+Math.random()*.16,.43+Math.random()*.24);
     inst.setColorAt(i,col);
   }
   inst.castShadow=true; inst.receiveShadow=true;
@@ -1081,7 +1069,7 @@ function tree(x,z,s,lean){
     var br=cyl(.045,.1,1.9,M.bark,b[0]*.55,b[1]-.55,b[2]*.55,grp,8);
     br.rotation.z=b[3]; br.rotation.x=b[2]*.5;
   });
-  var n=isMobile?56:115;
+  var n=isMobile?74:150;
   foliage(0,4.55,0,1.95,n,grp,.85);
   foliage(-1.25,3.8,.35,1.25,(n*.55)|0,grp,.85);
   foliage(1.3,3.95,-.3,1.3,(n*.55)|0,grp,.85);
@@ -1094,7 +1082,7 @@ tree(-20,3.5,1.35,.02); tree(21.5,2,1.4,-.02); tree(-8.5,-13,1.5,0); tree(9,-14,
 /* shrubs along facade */
 [[-4.9,4.75,.62],[-3.1,4.8,.5],[.35,4.78,.58],[2.9,4.8,.52],[5.05,4.72,.64],
  [-6.15,2.6,.58],[6.15,-3.2,.58],[-6.15,-2.8,.5],[6.15,2.4,.5]].forEach(function(p){
-  foliage(p[0],p[2]*.78,p[1],p[2],isMobile?16:30,scene,.72);
+  foliage(p[0],p[2]*.78,p[1],p[2],isMobile?22:42,scene,.72);
 });
 /* flower accents in beds */
 var flowerGeo=new THREE.SphereGeometry(.045,8,6);
@@ -1108,20 +1096,6 @@ for(var fi=0;fi<flowers.count;fi++){
   flowers.setColorAt(fi,fcol);
 }
 scene.add(flowers);
-/* grass tufts near house and driveway edges */
-var tuftCount=isMobile?0:0;
-var tufts=new THREE.InstancedMesh(new THREE.PlaneGeometry(.3,.22),M.tuft,tuftCount);
-for(var gi=0;gi<tuftCount;gi++){
-  var gx,gz,tries=0;
-  do{
-    gx=-15+Math.random()*30; gz=-7+Math.random()*21; tries++;
-  }while(tries<8 && ((Math.abs(gx)<6.6&&Math.abs(gz)<5.6)||(gx>1.6&&gx<6.7&&gz>4)||(Math.abs(gx+1.6)<1.2&&gz>4)));
-  dummy.position.set(gx,.1,gz);
-  dummy.rotation.set(0,Math.random()*Math.PI,0);
-  dummy.scale.setScalar(.6+Math.random()*.7);
-  dummy.updateMatrix(); tufts.setMatrixAt(gi,dummy.matrix);
-}
-tufts.receiveShadow=true; scene.add(tufts);
 
 /* distant neighbor silhouettes + treeline for depth */
 function neighbor(x,z,ry,wallColor){
@@ -1136,8 +1110,6 @@ function neighbor(x,z,ry,wallColor){
   foliage(6.8,3.1,-1,1.6,22,grp,.85);
 }
 neighbor(-28,-9,.5,0xb9a894); neighbor(29,-11,-.45,0xa89a8c); neighbor(-31,10,.9,0xc2b096);
-box(.62,.34,.36,M.darkMetal,8.6,1.18,14.4,scene);
-box(.05,.3,.05,std({color:0xc23b2a,roughness:.6}),8.92,1.32,14.4,scene);
 
 /* gutter water particles */
 var waterCount=isMobile?260:520;
@@ -1154,9 +1126,9 @@ function updateWater(t,alpha){
   water.visible=true;
   for(var i=0;i<waterCount;i++){
     var u=(wSeed[i*2]+t*.14*wSeed[i*2+1])%1;
-    var x,y,z=4.94;
-    if(u<.78){ x=-5.7+ (u/.78)*11.4; y=3.60+Math.sin(u*40+t*6)*.015; }
-    else { var v=(u-.78)/.22; x=5.7; y=3.5-v*3.3; }
+    var x,y,z=4.9;
+    if(u<.78){ x=-5.55+ (u/.78)*11.1; y=4.05+Math.sin(u*40+t*6)*.015; }
+    else { var v=(u-.78)/.22; x=5.6; y=3.95-v*3.7; }
     wPos[i*3]=x; wPos[i*3+1]=y; wPos[i*3+2]=z;
   }
   wGeo.attributes.position.needsUpdate=true;
@@ -1164,10 +1136,10 @@ function updateWater(t,alpha){
 
 /* camera poses + scene windows */
 var poses=[
-  {p:new THREE.Vector3(14.6,3.85,19.6), l:new THREE.Vector3(-1.1,2.95,0)},
-  {p:new THREE.Vector3(-19.5,10.2,16.5), l:new THREE.Vector3(.6,5.7,0)},
-  {p:new THREE.Vector3(8.8,4.3,11.2), l:new THREE.Vector3(3.0,3.45,4.75)},
-  {p:new THREE.Vector3(-3.2,6.8,26.5), l:new THREE.Vector3(0,3.3,0)}
+  {p:new THREE.Vector3(14.6,4.1,19.6), l:new THREE.Vector3(-1.1,3.25,0)},
+  {p:new THREE.Vector3(-19.5,10.8,16.5), l:new THREE.Vector3(.6,6.3,0)},
+  {p:new THREE.Vector3(8.8,4.7,11.2), l:new THREE.Vector3(3.0,3.9,4.75)},
+  {p:new THREE.Vector3(-3.2,7.2,26.5), l:new THREE.Vector3(0,3.65,0)}
 ];
 var windows4=[[0,.16],[.30,.46],[.58,.74],[.86,1.01]];
 function smooth(a,b,x){ var t=Math.min(1,Math.max(0,(x-a)/(b-a))); return t*t*(3-2*t); }
@@ -1178,8 +1150,8 @@ function poseAt(p,outP,outL){
   outL.lerpVectors(poses[seg].l,poses[seg+1].l,local);
 }
 var labelAnchors=[
-  new THREE.Vector3(5.1,5.75,2.35), new THREE.Vector3(5.1,5.05,2.95),
-  new THREE.Vector3(5.1,4.4,3.55), new THREE.Vector3(5.1,3.95,1.9)
+  new THREE.Vector3(5.0,6.5,2.35), new THREE.Vector3(5.0,5.7,2.95),
+  new THREE.Vector3(5.0,5.0,3.55), new THREE.Vector3(5.0,4.45,1.9)
 ];
 
 /* scroll progress with inertia */
@@ -1296,8 +1268,8 @@ function frame(){
   var labelA=smooth(.31,.39,p)*(1-smooth(.47,.55,p));
   labels.forEach(function(el,i){
     if(labelA<=0.02){ el.style.opacity=0; return; }
-    tmpV.copy(labelAnchors[i]); if(camera.aspect<.8) tmpV.x=1.7;
-    tmpV.y+=ex*[4.85,3.2,1.75,.35][i]*.87; tmpV.z+=ex*[4.85,3.2,1.75,.35][i]*.48;
+    tmpV.copy(labelAnchors[i]); if(camera.aspect<.8){ tmpV.x=2.4; tmpV.y+=.35; }
+    tmpV.y+=ex*[4.85,3.2,1.75,.35][i]*.98; tmpV.z+=ex*[4.85,3.2,1.75,.35][i]*.48;
     tmpV.project(camera);
     el.style.left=((tmpV.x*.5+.5)*canvas.clientWidth)+"px";
     el.style.top=((-tmpV.y*.5+.5)*canvas.clientHeight)+"px";
