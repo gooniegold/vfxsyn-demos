@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smitty's SoLow Garage Door Service LLC — Charlotte, NC</title>
+<meta name="description" content="Garage door repair, installation and opener service in Charlotte, NC. Free estimates and financing. Call (704) 935-8020.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#f7edd8;--paper:#fffaf0;--red:#bf2118;--red-dark:#9c1a12;
+  --navy:#14213d;--ink:#1a2338;--muted:#4c5468;--line:#c9b995;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:"Barlow",system-ui,sans-serif;font-size:17px;line-height:1.55;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.mono{font-family:"IBM Plex Mono",monospace}
+
+/* top work-order bar */
+.topbar{position:relative;z-index:30;background:var(--navy);color:var(--cream);display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;justify-content:space-between;padding:10px clamp(16px,4vw,44px);font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.topbar a{color:#fff;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.topbar .dot{color:#ff7a6e}
+
+/* HERO — segmented door rolls up on scroll */
+.hero-wrap{height:195svh;position:relative}
+.hero-stage{position:sticky;top:0;height:100svh;min-height:560px;overflow:hidden;background:var(--cream)}
+.hero-behind{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:clamp(20px,5vw,64px);max-width:1180px;margin:0 auto;width:100%}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red-dark);display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:38px;height:3px;background:var(--red)}
+h1{font-family:"Anton",sans-serif;font-weight:400;text-transform:uppercase;line-height:.94;letter-spacing:.005em;font-size:clamp(52px,10.5vw,128px);color:var(--navy);margin:16px 0 18px;text-wrap:balance}
+h1 .red{color:var(--red)}
+.hero-behind p{max-width:56ch;font-size:clamp(17px,2.2vw,21px);color:var(--ink)}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:13px 26px;font-family:"Anton",sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:17px;text-decoration:none;border:3px solid var(--navy);transition:transform .18s ease-out,opacity .18s ease-out}
+.btn:active{transform:translateY(2px)}
+.btn-red{background:var(--red);border-color:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-dark)}
+.btn-ghost{background:transparent;color:var(--navy)}
+.btn-ghost:hover{background:var(--navy);color:var(--cream)}
+.hero-meta{margin-top:26px;font-family:"IBM Plex Mono",monospace;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.door{position:absolute;inset:0;z-index:5;pointer-events:none}
+.panel{position:absolute;left:0;right:0;height:20.2%;background:#e8dcc0;border-bottom:4px solid var(--navy);will-change:transform}
+.panel:nth-child(1){top:0}.panel:nth-child(2){top:20%}.panel:nth-child(3){top:40%}
+.panel:nth-child(4){top:60%}.panel:nth-child(5){top:80%}
+.panel .insets{position:absolute;inset:14% 4%;display:grid;grid-template-columns:repeat(4,1fr);gap:3%}
+.panel .insets i{border:3px solid #b7a67e;background:#efe4cb;display:block}
+.panel .windows i{background:var(--navy);border-color:var(--navy)}
+.door-plate{position:absolute;left:50%;top:47%;transform:translate(-50%,-50%);background:var(--navy);color:var(--cream);text-align:center;padding:18px 34px;border:3px solid var(--cream);outline:3px solid var(--navy);max-width:92vw}
+.door-plate .big{font-family:"Anton",sans-serif;text-transform:uppercase;font-size:clamp(28px,6vw,54px);line-height:1;white-space:nowrap}
+.door-plate .small{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#ffb3ab;margin-top:6px}
+.scrollcue{position:absolute;z-index:6;left:50%;bottom:22px;transform:translateX(-50%);background:var(--red);color:#fff;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:10px 18px;white-space:nowrap}
+
+/* marquee */
+.marquee{background:var(--red);color:#fff;overflow:hidden;border-top:4px solid var(--navy);border-bottom:4px solid var(--navy);padding:12px 0}
+.marquee-track{display:flex;width:max-content;animation:slide 26s linear infinite}
+.marquee span{font-family:"Anton",sans-serif;text-transform:uppercase;font-size:clamp(20px,3.4vw,32px);letter-spacing:.05em;padding:0 18px;white-space:nowrap}
+.marquee b{color:var(--navy)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* sections */
+section{max-width:1180px;margin:0 auto;padding:clamp(52px,8vw,92px) clamp(16px,4vw,44px)}
+.sec-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:14px;border-bottom:4px solid var(--navy);padding-bottom:18px;margin-bottom:8px}
+h2{font-family:"Anton",sans-serif;font-weight:400;text-transform:uppercase;line-height:.98;font-size:clamp(38px,6.5vw,72px);color:var(--navy);text-wrap:balance}
+h2 .red{color:var(--red)}
+.sec-head p{max-width:38ch;color:var(--muted)}
+
+/* work-order rows */
+.wo-row{display:grid;grid-template-columns:76px 1fr auto;gap:clamp(14px,3vw,34px);align-items:center;padding:26px 6px;border-bottom:2px dashed var(--line)}
+.wo-num{font-family:"Anton",sans-serif;font-size:34px;color:var(--red)}
+.wo-row h3{font-family:"Anton",sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(23px,3.6vw,36px);color:var(--navy);line-height:1.05}
+.wo-row p{color:var(--muted);max-width:62ch;margin-top:5px}
+.stamp{font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--red-dark);border:3px solid var(--red);padding:7px 12px;transform:rotate(-4deg);white-space:nowrap;text-align:center}
+.stamp.navy{color:var(--navy);border-color:var(--navy);transform:rotate(3deg)}
+
+/* proof strip */
+.proof{background:var(--navy);color:var(--cream)}
+.proof-inner{max-width:1180px;margin:0 auto;padding:clamp(44px,7vw,72px) clamp(16px,4vw,44px)}
+.proof h2{color:var(--cream)}
+.proof-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:36px;border:2px solid #3a4a73}
+.proof-cell{padding:24px 20px;border-right:2px solid #3a4a73}
+.proof-cell:last-child{border-right:0}
+.proof-cell .big{font-family:"Anton",sans-serif;font-size:clamp(30px,4.4vw,46px);line-height:1;color:#fff}
+.proof-cell .lab{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#c6cde0;margin-top:9px;line-height:1.6}
+.proof-note{margin-top:20px;color:#c6cde0;max-width:72ch}
+
+/* booking ticket */
+.ticket{background:var(--paper);border:3px solid var(--navy);position:relative;box-shadow:10px 10px 0 var(--navy)}
+.ticket-head{background:var(--red);color:#fff;padding:clamp(24px,4vw,40px);display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:end}
+.ticket-head h2{color:#fff}
+.ticket-head p{max-width:52ch}
+.ticket-head a{font-weight:700;color:#fff}
+.ticket-no{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;border:2px dashed #fff;padding:9px 14px;white-space:nowrap}
+.perf{position:relative;border-top:3px dashed var(--navy)}
+.perf::before,.perf::after{content:"";position:absolute;top:-15px;width:27px;height:27px;border-radius:50%;background:var(--cream);border:3px solid var(--navy)}
+.perf::before{left:-17px}.perf::after{right:-17px}
+.ticket form{display:grid;grid-template-columns:1fr 1fr;gap:0 34px;padding:clamp(24px,4vw,42px)}
+.full{grid-column:1/-1}
+label,.bk-label{display:block;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--navy);margin-bottom:9px}
+input,select,textarea{width:100%;min-height:52px;background:#fff;border:2px solid var(--navy);font:inherit;font-size:17px;padding:12px 14px;margin-bottom:24px;border-radius:0;color:var(--ink)}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--red);outline-offset:1px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.chip{min-height:52px;min-width:44px;padding:9px 16px;background:#fff;border:2px solid var(--navy);color:var(--navy);font:inherit;font-weight:700;font-size:15px;cursor:pointer;text-align:center;font-variant-numeric:tabular-nums}
+.chip small{display:block;font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.chip[aria-pressed="true"]{background:var(--navy);color:var(--cream)}
+.times .chip[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.chip:disabled{background:#e9e1cf;border-color:#a99a76;color:#6d6350;cursor:not-allowed;text-decoration:line-through}
+.chip:disabled small{text-decoration:none;color:var(--red-dark)}
+.submit{grid-column:1/-1;width:100%;min-height:58px;background:var(--red);color:#fff;border:3px solid var(--red);font-family:"Anton",sans-serif;text-transform:uppercase;letter-spacing:.07em;font-size:19px;cursor:pointer;padding:15px}
+.submit:hover{background:var(--red-dark)}
+.status{grid-column:1/-1;min-height:24px;color:var(--red-dark);font-weight:700;margin-top:12px}
+.fine{grid-column:1/-1;color:var(--muted);font-size:15px;margin-top:8px}
+.confirm{display:none;margin:0 clamp(24px,4vw,42px) clamp(24px,4vw,42px);border:3px dashed var(--red);padding:24px;background:var(--cream)}
+.confirm.show{display:block}
+.confirm h3{font-family:"Anton",sans-serif;font-weight:400;text-transform:uppercase;font-size:27px;color:var(--navy);margin-bottom:12px}
+.confirm table{width:100%;border-collapse:collapse;margin-bottom:14px}
+.confirm th,.confirm td{border-bottom:1px solid var(--line);padding:9px 4px;text-align:left;vertical-align:top}
+.confirm th{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);width:30%;font-weight:700}
+.send-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+
+footer{background:var(--navy);color:#c6cde0;padding:38px clamp(16px,4vw,44px) 46px;text-align:center}
+footer .fbig{font-family:"Anton",sans-serif;text-transform:uppercase;color:#fff;font-size:clamp(24px,4vw,38px);line-height:1.1}
+footer a{color:#fff;font-weight:700;display:inline-flex;align-items:center;min-height:44px}
+footer p{margin-top:12px;font-size:15px}
+.callbar{display:none}
+
+@media(max-width:820px){
+  .proof-grid{grid-template-columns:1fr 1fr}
+  .proof-cell{border-bottom:2px solid #3a4a73}
+  .ticket form{grid-template-columns:1fr}
+  .wo-row{grid-template-columns:52px 1fr}
+  .wo-row .stamp{grid-column:2;justify-self:start}
+  body{padding-bottom:62px}
+  .callbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;border-top:3px solid var(--navy)}
+  .callbar a{min-height:59px;display:flex;align-items:center;justify-content:center;text-decoration:none;font-family:"Anton",sans-serif;text-transform:uppercase;letter-spacing:.05em;font-size:16px;background:var(--cream);color:var(--navy);padding:8px;text-align:center}
+  .callbar a:last-child{background:var(--red);color:#fff}
+  .door-plate .big{white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .hero-wrap{height:auto}
+  .hero-stage{position:static;height:auto;min-height:92svh}
+  .door,.scrollcue{display:none}
+  .marquee-track{animation:none;flex-wrap:wrap;width:auto}
+  .btn{transition:none}
+}
+</style>
+<noscript><style>.hero-wrap{height:auto}.hero-stage{position:static;height:auto;min-height:92svh}.door,.scrollcue{display:none}.marquee-track{animation:none;flex-wrap:wrap;width:auto}</style></noscript>
+</head>
+<body>
+
+<div class="topbar">
+  <span>Charlotte, NC <span class="dot">●</span> Mon–Sat 7:30 AM–7:30 PM</span>
+  <a href="tel:+17049358020">Call (704) 935-8020</a>
+</div>
+
+<div class="hero-wrap" id="heroWrap">
+  <div class="hero-stage">
+    <header class="hero-behind">
+      <p class="eyebrow">Smitty's SoLow Garage Door Service LLC</p>
+      <h1>Charlotte's door, <span class="red">back up</span> and rolling.</h1>
+      <p>Family owned and operated garage door repair, installation and opener service in Charlotte, NC. Free estimates, financing with easy monthly payments, and a crew customers rate 5.0 across 70 Angi reviews.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-red" href="#book">Request a visit</a>
+        <a class="btn btn-ghost" href="tel:+17049358020">Call (704) 935-8020</a>
+      </div>
+      <p class="hero-meta">Free estimates · Financing available · In business since 2008</p>
+    </header>
+    <div class="door" id="door" aria-hidden="true">
+      <div class="panel"><div class="insets windows"><i></i><i></i><i></i><i></i></div></div>
+      <div class="panel"><div class="insets"><i></i><i></i><i></i><i></i></div></div>
+      <div class="panel"><div class="insets"><i></i><i></i><i></i><i></i></div>
+        <div class="door-plate"><div class="big">Smitty's SoLow</div><div class="small">Garage Door Service · Charlotte, NC</div></div>
+      </div>
+      <div class="panel"><div class="insets"><i></i><i></i><i></i><i></i></div></div>
+      <div class="panel"><div class="insets"><i></i><i></i><i></i><i></i></div></div>
+    </div>
+    <div class="scrollcue" id="scrollcue">Scroll — door rolls up</div>
+  </div>
+</div>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack">
+  <span>Garage door repair <b>★</b></span><span>New door install <b>★</b></span><span>Opener repair <b>★</b></span><span>Free estimates <b>★</b></span><span>Financing <b>★</b></span><span>Charlotte, NC <b>★</b></span>
+</div></div>
+
+<section id="services">
+  <div class="sec-head">
+    <div>
+      <p class="eyebrow">Work order</p>
+      <h2>What we <span class="red">fix &amp; fit</span></h2>
+    </div>
+    <p>Every job starts the same way: a free estimate at your home and a straight quote before work begins.</p>
+  </div>
+
+  <div class="wo-row"><div class="wo-num">01</div>
+    <div><h3>Garage door repair</h3><p>Door stuck, off track, noisy or not closing right? Repair service for residential doors, with the problem explained before the fix.</p></div>
+    <div class="stamp">Free estimate</div></div>
+
+  <div class="wo-row"><div class="wo-num">02</div>
+    <div><h3>Install or replace</h3><p>A full new door when repair no longer makes sense. Top brand materials, professional installation, financing with easy monthly payments.</p></div>
+    <div class="stamp navy">Financing</div></div>
+
+  <div class="wo-row"><div class="wo-num">03</div>
+    <div><h3>Opener install or replace</h3><p>New motor systems and openers fitted and set up, so the door runs smooth and quiet from day one.</p></div>
+    <div class="stamp">Free estimate</div></div>
+
+  <div class="wo-row"><div class="wo-num">04</div>
+    <div><h3>Opener repair or adjust</h3><p>Opener acting up, remote or keypad trouble, door reversing on its own — diagnosed and repaired or adjusted.</p></div>
+    <div class="stamp navy">Charlotte, NC</div></div>
+
+  <div class="wo-row"><div class="wo-num">05</div>
+    <div><h3>Commercial doors</h3><p>Garage door and opener repair and installation for businesses, plus flexible payment plans. Call for details on your building.</p></div>
+    <div class="stamp">For business</div></div>
+</section>
+
+<div class="proof">
+  <div class="proof-inner">
+    <p class="eyebrow" style="color:#ffb3ab">On the record</p>
+    <h2>Family owned. <span style="color:#ff7a6e">Proven in Charlotte.</span></h2>
+    <div class="proof-grid">
+      <div class="proof-cell"><div class="big">5.0 / 5</div><div class="lab">Angi rating<br>70 reviews</div></div>
+      <div class="proof-cell"><div class="big">A+</div><div class="lab">BBB rating<br>Accredited since 2021</div></div>
+      <div class="proof-cell"><div class="big">2008</div><div class="lab">In business since<br>per BBB</div></div>
+      <div class="proof-cell"><div class="big">$0</div><div class="lab">Estimate cost<br>Free quotes</div></div>
+    </div>
+    <p class="proof-note">Smitty's SoLow is family owned and operated, with customer satisfaction as the number one priority. Financing and flexible payment plans are available — ask when you book your free estimate.</p>
+  </div>
+</div>
+
+<section id="book">
+  <div class="ticket">
+    <div class="ticket-head">
+      <div>
+        <p class="mono" style="font-size:12px;letter-spacing:.16em;text-transform:uppercase">Service ticket — tear here, pick a time</p>
+        <h2>Request your visit</h2>
+        <p>Pick a day and an open time, then send the request by text or email. This is a request only — nothing is booked until Smitty's replies to confirm. Rather talk? Call <a href="tel:+17049358020">(704) 935-8020</a>.</p>
+      </div>
+      <div class="ticket-no">No. CLT-704<br>Free estimate</div>
+    </div>
+    <div class="perf"></div>
+    <form id="bkForm" novalidate>
+      <div class="full">
+        <label for="bkService">What does the door need?</label>
+        <select id="bkService" name="service" required>
+          <option>Garage door repair</option>
+          <option>Garage door install or replace</option>
+          <option>Opener install or replace</option>
+          <option>Opener repair or adjust</option>
+          <option>Commercial garage door service</option>
+          <option>Free estimate — not sure yet</option>
+        </select>
+      </div>
+      <div class="full">
+        <span class="bk-label" id="bkDayLabel">Day — Monday to Saturday</span>
+        <div class="chips" id="bkDays" role="group" aria-labelledby="bkDayLabel"></div>
+      </div>
+      <div class="full">
+        <span class="bk-label" id="bkTimeLabel">Open times</span>
+        <div class="chips times" id="bkTimes" role="group" aria-labelledby="bkTimeLabel"></div>
+      </div>
+      <div><label for="bkName">Your name</label><input id="bkName" name="name" autocomplete="name" required></div>
+      <div><label for="bkPhone">Phone</label><input id="bkPhone" name="phone" type="tel" autocomplete="tel" required></div>
+      <div class="full"><label for="bkAddr">Home address in the Charlotte area</label><input id="bkAddr" name="address" autocomplete="street-address" required></div>
+      <div class="full"><label for="bkNotes">What is the door doing? (optional)</label><textarea id="bkNotes" name="notes" placeholder="Stuck halfway, spring snapped, opener grinding — whatever you are seeing."></textarea></div>
+      <button class="submit" type="submit">Review my request</button>
+      <p class="status" id="bkStatus" role="status" aria-live="polite"></p>
+      <p class="fine">Demo note: the live version syncs with Smitty's calendar, so taken times close automatically and only real open times show. Times above are a sample schedule, not live availability. Nothing is booked until they reply.</p>
+    </form>
+    <div class="confirm" id="bkConfirm" aria-live="polite">
+      <h3>Ready to send</h3>
+      <table id="bkTable"></table>
+      <p>Send it by text or email — both open with everything filled in. Smitty's will reply to confirm your visit.</p>
+      <div class="send-row">
+        <a class="btn btn-red" id="bkSms" href="#book">Text request to Smitty's</a>
+        <a class="btn btn-ghost" id="bkMail" href="#book">Email request</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="fbig">Smitty's SoLow Garage Door Service LLC</div>
+  <p>Charlotte, NC · Monday–Saturday 7:30 AM–7:30 PM · <a href="tel:+17049358020">(704) 935-8020</a> · <a href="mailto:solowgaragesrvs@gmail.com">solowgaragesrvs@gmail.com</a></p>
+  <p>© Smitty's SoLow Garage Door Service LLC · Charlotte, NC — Demo by VFXSYN Web Design</p>
+</footer>
+
+<nav class="callbar" aria-label="Quick actions">
+  <a href="tel:+17049358020">Call (704) 935-8020</a>
+  <a href="#book">Request a visit</a>
+</nav>
+
+<script>
+(function(){
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* Marquee: duplicate track content once for a seamless loop */
+  var track = document.getElementById("marqueeTrack");
+  if(track && !reduced){ track.innerHTML += track.innerHTML; }
+
+  /* Hero door: panels roll up on scroll (transform/opacity only) */
+  var wrap = document.getElementById("heroWrap");
+  var panels = document.querySelectorAll(".panel");
+  var cue = document.getElementById("scrollcue");
+  function doorUpdate(){
+    if(reduced || !wrap) return;
+    var rect = wrap.getBoundingClientRect();
+    var total = wrap.offsetHeight - window.innerHeight;
+    var progress = total > 0 ? Math.min(1, Math.max(0, -rect.top / total)) : 1;
+    panels.forEach(function(panel, i){
+      /* bottom panel (index 4) rolls first, top panel last */
+      var order = panels.length - 1 - i;
+      var local = Math.min(1, Math.max(0, progress * 1.9 - order * 0.22));
+      panel.style.transform = "translateY(" + (-local * 105) + "%)";
+    });
+    if(cue) cue.style.opacity = progress > 0.08 ? "0" : "1";
+  }
+  if(!reduced){
+    window.addEventListener("scroll", doorUpdate, {passive:true});
+    window.addEventListener("resize", doorUpdate);
+    doorUpdate();
+  }
+
+  /* ===== BOOKING AVAILABILITY CONFIG =====
+     Demo schedule only. These are not real open times.
+     Live version: replace AVAILABILITY with a calendar free/busy feed
+     (Google Calendar, Cal.com, or GoHighLevel). No UI change needed.
+     hours: day of week (0 Sunday to 6 Saturday) to [openMinutes, closeMinutes],
+            null is closed. Mon-Sat 7:30 AM-7:30 PM per the business site.
+     slotMinutes / bufferMinutes / leadMinutes: visit length, gap, same-day lead.
+     blackouts: ISO dates with no bookings. taken: ISO date to booked start minutes.
+     fullyBookedOffsets: demo days (by position in the day list) shown fully booked. */
+  var AVAILABILITY = {
+    hours: {0:null, 1:[450,1170], 2:[450,1170], 3:[450,1170], 4:[450,1170], 5:[450,1170], 6:[450,1170]},
+    slotMinutes: 120,
+    bufferMinutes: 30,
+    leadMinutes: 60,
+    daysShown: 14,
+    blackouts: [],
+    taken: {},
+    fullyBookedOffsets: [3]
+  };
+
+  var bkDay = null, bkTime = null;
+  var dayBox = document.getElementById("bkDays");
+  var timeBox = document.getElementById("bkTimes");
+  var status = document.getElementById("bkStatus");
+  var dayNames = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  var months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+
+  function iso(dt){ return dt.getFullYear() + "-" + String(dt.getMonth()+1).padStart(2,"0") + "-" + String(dt.getDate()).padStart(2,"0"); }
+  function fmt(mins){
+    var h = Math.floor(mins/60), m = mins % 60, ap = h >= 12 ? "PM" : "AM", hh = h % 12;
+    if(hh === 0) hh = 12;
+    return hh + ":" + String(m).padStart(2,"0") + " " + ap;
+  }
+  function seededTaken(dt, index){
+    var seed = dt.getFullYear()*372 + (dt.getMonth()+1)*31 + dt.getDate();
+    return ((seed*31 + index*17) % 5) === 0;
+  }
+  function slotsFor(dt, position){
+    var hrs = AVAILABILITY.hours[dt.getDay()];
+    if(!hrs) return [];
+    var key = iso(dt), now = new Date(), isToday = iso(now) === key;
+    var nowMins = now.getHours()*60 + now.getMinutes();
+    var blackout = AVAILABILITY.blackouts.indexOf(key) > -1;
+    var fully = AVAILABILITY.fullyBookedOffsets.indexOf(position) > -1;
+    var booked = AVAILABILITY.taken[key] || [];
+    var slots = [], start = hrs[0], index = 0;
+    while(start + AVAILABILITY.slotMinutes <= hrs[1]){
+      var state = "open";
+      if(blackout || fully || booked.indexOf(start) > -1 || seededTaken(dt, index)) state = "taken";
+      else if(isToday && start <= nowMins + AVAILABILITY.leadMinutes) state = "past";
+      slots.push({start:start, label:fmt(start) + " to " + fmt(start + AVAILABILITY.slotMinutes), state:state});
+      start += AVAILABILITY.slotMinutes + AVAILABILITY.bufferMinutes;
+      index++;
+    }
+    return slots;
+  }
+  function renderTimes(dt, position){
+    bkTime = null;
+    timeBox.innerHTML = "";
+    slotsFor(dt, position).forEach(function(slot){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "chip"; b.setAttribute("aria-pressed","false");
+      if(slot.state === "open"){
+        b.textContent = slot.label;
+        b.setAttribute("aria-label", slot.label + ", open");
+        b.addEventListener("click", function(){
+          bkTime = slot.label;
+          timeBox.querySelectorAll(".chip").forEach(function(c){ c.setAttribute("aria-pressed","false"); });
+          b.setAttribute("aria-pressed","true");
+          status.textContent = "";
+        });
+      } else {
+        var word = slot.state === "past" ? "Past" : "Taken";
+        b.innerHTML = slot.label + "<small>" + word + "</small>";
+        b.disabled = true;
+        b.setAttribute("aria-label", slot.label + ", " + word.toLowerCase());
+      }
+      timeBox.appendChild(b);
+    });
+  }
+  function selectDay(btn, dt, label, position){
+    bkDay = label;
+    dayBox.querySelectorAll(".chip").forEach(function(c){ c.setAttribute("aria-pressed","false"); });
+    btn.setAttribute("aria-pressed","true");
+    renderTimes(dt, position);
+  }
+
+  var added = 0, cursor = new Date(), firstOpen = null;
+  while(added < AVAILABILITY.daysShown){
+    if(AVAILABILITY.hours[cursor.getDay()]){
+      (function(dt, position){
+        var label = dayNames[dt.getDay()] + ", " + months[dt.getMonth()] + " " + dt.getDate();
+        var open = slotsFor(dt, position).some(function(s){ return s.state === "open"; });
+        var b = document.createElement("button");
+        b.type = "button"; b.className = "chip"; b.setAttribute("aria-pressed","false");
+        if(open){
+          b.innerHTML = "<small>" + dayNames[dt.getDay()].slice(0,3) + "</small>" + months[dt.getMonth()] + " " + dt.getDate();
+          b.setAttribute("aria-label", label);
+          b.addEventListener("click", function(){ selectDay(b, dt, label, position); });
+          if(!firstOpen) firstOpen = {btn:b, dt:dt, label:label, position:position};
+        } else {
+          b.innerHTML = "<small>" + dayNames[dt.getDay()].slice(0,3) + "</small>" + months[dt.getMonth()] + " " + dt.getDate() + "<small>Fully booked</small>";
+          b.disabled = true;
+          b.setAttribute("aria-label", label + ", fully booked");
+        }
+        dayBox.appendChild(b);
+      })(new Date(cursor), added);
+      added++;
+    }
+    cursor.setDate(cursor.getDate() + 1);
+  }
+  if(firstOpen) selectDay(firstOpen.btn, firstOpen.dt, firstOpen.label, firstOpen.position);
+
+  document.getElementById("bkForm").addEventListener("submit", function(ev){
+    ev.preventDefault();
+    var f = new FormData(ev.target);
+    if(!bkDay || !bkTime){ status.textContent = "Pick a day and an open time first."; return; }
+    if(!f.get("name") || !f.get("phone") || !f.get("address")){
+      status.textContent = "Add your name, phone and address so Smitty's can reply.";
+      return;
+    }
+    status.textContent = "";
+    var rows = [["Service", f.get("service")], ["Day", bkDay], ["Time", bkTime],
+                ["Name", f.get("name")], ["Phone", f.get("phone")], ["Address", f.get("address")]];
+    if(f.get("notes")) rows.push(["Notes", f.get("notes")]);
+    document.getElementById("bkTable").innerHTML =
+      rows.map(function(r){ return "<tr><th>" + r[0] + "</th><td></td></tr>"; }).join("");
+    var tds = document.querySelectorAll("#bkTable td");
+    rows.forEach(function(r, i){ tds[i].textContent = r[1]; });
+    var body = "Hi Smitty's SoLow, garage door visit request. " +
+      rows.map(function(r){ return r[0] + ": " + r[1]; }).join(". ") +
+      ". Please reply to confirm if that time works.";
+    document.getElementById("bkSms").href = "sms:+17049358020?&body=" + encodeURIComponent(body);
+    document.getElementById("bkMail").href = "mailto:solowgaragesrvs@gmail.com?subject=" +
+      encodeURIComponent("Garage door visit request — " + bkDay) + "&body=" + encodeURIComponent(body);
+    var confirm = document.getElementById("bkConfirm");
+    confirm.classList.add("show");
+    confirm.scrollIntoView({behavior: reduced ? "auto" : "smooth", block:"start"});
+  });
+})();
+</script>
+</body>
+</html>

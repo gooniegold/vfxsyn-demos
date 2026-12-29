@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mag Selva Inc — Roofing, Gutters, Siding &amp; Decks | Alpharetta / Johns Creek, GA</title>
+<meta name="description" content="Mag Selva Inc: roofing, gutters, siding and decks in Alpharetta and Johns Creek, GA. Free estimates. Call (678) 755-8426.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f1ebdd; --paper2:#e9e1cf; --ink:#152a42; --ink2:#2c435f;
+  --terra:#a8431f; --terra-bright:#c0532f; --line:rgba(21,42,66,.28);
+  --grid:rgba(21,42,66,.075); --ok:#1e5c3a;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Archivo",system-ui,sans-serif;color:var(--ink);background:var(--paper);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Cpath d='M28 0H0v28' fill='none' stroke='%23152a42' stroke-opacity='.08'/%3E%3C/svg%3E");line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+.mono{font-family:"IBM Plex Mono",monospace}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+
+/* ---------- layout: sheet + sticky spec rail ---------- */
+.sheet{max-width:1240px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:minmax(0,1fr) 248px;gap:0}
+main{border-left:1.5px solid var(--ink);border-right:1.5px solid var(--ink);min-width:0;background:rgba(241,235,221,.55)}
+section{padding:56px 44px}
+.rail{position:sticky;top:0;height:100dvh;border-right:1.5px solid var(--ink);padding:26px 20px;display:flex;flex-direction:column;gap:22px;background:var(--paper)}
+.rail .rlabel{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--terra);border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:8px}
+.rail .rval{font-weight:800;font-size:17px;line-height:1.25}
+.rail .rsub{font-size:13px;color:var(--ink2)}
+.rail a.tel{display:block;text-decoration:none}
+.rail a.tel:hover .rval{color:var(--terra)}
+.rail .cta{margin-top:auto;display:block;background:var(--ink);color:var(--paper);text-decoration:none;text-align:center;
+  font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:16px 10px;min-height:52px}
+.rail .cta:hover{background:var(--terra)}
+.rail .callnow{display:block;background:var(--terra);color:#fff;text-decoration:none;text-align:center;font-weight:800;
+  font-size:16px;padding:15px 10px;min-height:52px}
+.rail .callnow:hover{background:var(--ink)}
+
+/* ---------- title block / hero ---------- */
+.titleblock{display:flex;flex-wrap:wrap;border-bottom:1.5px solid var(--ink);font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.titleblock div{padding:10px 16px;border-right:1px solid var(--line)}
+.titleblock div:last-child{border-right:0;margin-left:auto;color:var(--terra);font-weight:600}
+.hero{padding-top:44px}
+.kicker{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--terra);font-weight:600}
+h1{font-size:clamp(52px,9.5vw,118px);font-weight:900;line-height:.92;letter-spacing:-.02em;text-transform:uppercase;text-wrap:balance;margin:14px 0 6px}
+h1 .thin{display:block;color:transparent;-webkit-text-stroke:2px var(--ink)}
+.roofline{width:100%;height:auto;display:block;margin:10px 0 4px}
+.roofline path{fill:none;stroke:var(--ink);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.roofline .accent{stroke:var(--terra-bright)}
+.roofline .dim{stroke:var(--line);stroke-width:1}
+.roofline text{font-family:"IBM Plex Mono",monospace;font-size:11px;fill:var(--terra);letter-spacing:.14em}
+.lede{font-size:clamp(17px,2.2vw,21px);font-weight:500;max-width:34em;text-wrap:pretty}
+.lede strong{color:var(--terra)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:14px 24px;text-decoration:none;font-weight:800;font-size:16px;border:1.5px solid var(--ink)}
+.btn.primary{background:var(--terra);border-color:var(--terra);color:#fff}
+.btn.primary:hover{background:var(--ink);border-color:var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--paper)}
+.spec-strip{display:grid;grid-template-columns:repeat(4,1fr);border:1.5px solid var(--ink);margin-top:38px;background:var(--paper)}
+.spec-strip div{padding:16px 18px;border-right:1px solid var(--line)}
+.spec-strip div:last-child{border-right:0}
+.spec-strip .n{font-size:30px;font-weight:900;line-height:1;font-variant-numeric:tabular-nums}
+.spec-strip .l{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);margin-top:6px}
+
+/* diagonal roof-pitch break */
+.pitch{height:34px;background:var(--ink);clip-path:polygon(0 100%,38% 0,100% 100%);margin:0 -1px}
+.pitch.flip{clip-path:polygon(0 0,62% 100%,100% 0);background:var(--terra-bright)}
+
+/* ---------- section heads ---------- */
+.shead{display:flex;align-items:baseline;gap:16px;border-bottom:1.5px solid var(--ink);padding-bottom:14px;margin-bottom:8px;flex-wrap:wrap}
+.shead .no{font-family:"IBM Plex Mono",monospace;color:var(--terra);font-weight:600;font-size:14px;letter-spacing:.14em}
+h2{font-size:clamp(30px,4.6vw,48px);font-weight:900;text-transform:uppercase;letter-spacing:-.015em;line-height:1;text-wrap:balance}
+.shead .note{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2)}
+
+/* ---------- services spec table ---------- */
+.spec-row{display:grid;grid-template-columns:64px minmax(0,1fr) minmax(0,1.15fr);gap:20px;padding:26px 0 22px;position:relative}
+.spec-row+.spec-row{border-top:1px dashed var(--line)}
+.spec-row .idx{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--terra);font-weight:600;padding-top:8px}
+.spec-row h3{font-size:clamp(24px,3.4vw,36px);font-weight:900;text-transform:uppercase;line-height:1.02}
+.spec-row .scope{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);margin-top:8px}
+.spec-row ul{list-style:none}
+.spec-row li{padding:7px 0 7px 20px;position:relative;font-size:15.5px;border-bottom:1px dotted var(--line)}
+.spec-row li:last-child{border-bottom:0}
+.spec-row li::before{content:"—";position:absolute;left:0;color:var(--terra);font-weight:700}
+/* dimension line under each row */
+.dimline{display:flex;align-items:center;gap:8px;color:var(--terra);font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.16em;text-transform:uppercase;margin-top:2px}
+.dimline::before,.dimline::after{content:"";height:1px;background:var(--terra);flex:1;opacity:.55}
+.dimline i{width:7px;height:7px;border-left:1.5px solid var(--terra);border-bottom:1.5px solid var(--terra);transform:rotate(45deg);flex:none}
+.dimline i:last-child{transform:rotate(-135deg)}
+
+/* ---------- notes / warranty ---------- */
+.notes{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1.5px solid var(--ink);background:var(--paper)}
+.notes article{padding:26px 28px}
+.notes article:first-child{border-right:1px solid var(--line)}
+.notes h3{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--terra);margin-bottom:12px}
+.notes p{font-size:16px;text-wrap:pretty}
+.notes p+p{margin-top:10px}
+.hours{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+.hours td{padding:6px 0;border-bottom:1px dotted var(--line)}
+.hours td:last-child{text-align:right;font-family:"IBM Plex Mono",monospace;font-size:13.5px}
+.hours tr:last-child td{border-bottom:0}
+
+/* ---------- booking ---------- */
+.booking{background:var(--ink);color:var(--paper);margin:0 -1px}
+.booking .shead{border-bottom-color:var(--paper)}
+.booking .shead .note{color:#b9c6d4}
+.booking .intro{max-width:42em;font-size:16.5px;color:#d8e0ea;text-wrap:pretty}
+.booking .intro strong{color:#fff}
+.step-label{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:#e8a07e;margin:30px 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{min-height:48px;padding:12px 18px;background:transparent;color:var(--paper);border:1.5px solid rgba(241,235,221,.45);
+  font-family:"Archivo",sans-serif;font-weight:700;font-size:15px;cursor:pointer}
+.chip:hover{border-color:var(--paper)}
+.chip[aria-pressed="true"]{background:var(--terra-bright);border-color:var(--terra-bright);color:#fff}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.day{min-height:76px;padding:10px 6px;background:transparent;color:var(--paper);border:1.5px solid rgba(241,235,221,.45);
+  cursor:pointer;font-family:"Archivo",sans-serif;text-align:center}
+.day .dow{display:block;font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#b9c6d4}
+.day .dnum{display:block;font-size:24px;font-weight:900;line-height:1.15;font-variant-numeric:tabular-nums}
+.day .dstate{display:block;font-family:"IBM Plex Mono",monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:#8fd0a8}
+.day:hover:not(:disabled){border-color:var(--paper)}
+.day[aria-pressed="true"]{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.day[aria-pressed="true"] .dow{color:var(--terra)}
+.day[aria-pressed="true"] .dstate{color:var(--ok)}
+.day:disabled{opacity:.42;cursor:not-allowed}
+.day:disabled .dstate{color:#e8a07e}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:8px}
+.slot{min-height:54px;padding:10px 8px;background:transparent;color:var(--paper);border:1.5px solid rgba(241,235,221,.45);
+  cursor:pointer;font-family:"IBM Plex Mono",monospace;font-size:14px;font-variant-numeric:tabular-nums}
+.slot small{display:block;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;margin-top:2px;color:#8fd0a8}
+.slot:hover:not(:disabled){border-color:var(--paper)}
+.slot[aria-pressed="true"]{background:var(--terra-bright);border-color:var(--terra-bright);color:#fff}
+.slot[aria-pressed="true"] small{color:#fff}
+.slot:disabled{opacity:.4;cursor:not-allowed;text-decoration:line-through}
+.slot:disabled small{color:#e8a07e;text-decoration:none}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fields label{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#b9c6d4;display:block}
+.fields input,.fields textarea{width:100%;margin-top:7px;min-height:52px;padding:13px 14px;background:rgba(241,235,221,.08);
+  border:1.5px solid rgba(241,235,221,.45);color:#fff;font-family:"Archivo",sans-serif;font-size:16px;border-radius:0}
+.fields textarea{min-height:84px;resize:vertical}
+.fields .wide{grid-column:1/-1}
+.summary{border:1.5px dashed rgba(241,235,221,.55);padding:18px 20px;margin-top:26px;font-size:16px}
+.summary .mono{color:#e8a07e;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;display:block;margin-bottom:6px}
+.send-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.send{display:inline-flex;align-items:center;min-height:56px;padding:15px 26px;font-weight:800;font-size:16px;text-decoration:none;border:1.5px solid var(--paper)}
+.send.sms{background:var(--terra-bright);border-color:var(--terra-bright);color:#fff}
+.send.mail{background:transparent;color:var(--paper)}
+.send[aria-disabled="true"]{opacity:.4;pointer-events:none}
+.honest{margin-top:22px;font-size:14.5px;color:#b9c6d4;max-width:46em;text-wrap:pretty}
+.honest strong{color:#fff}
+
+/* ---------- footer ---------- */
+footer{padding:38px 44px 46px;border-top:1.5px solid var(--ink)}
+footer .big{font-size:clamp(26px,4vw,40px);font-weight:900;text-transform:uppercase;line-height:1.05}
+footer .big a{color:var(--terra);text-decoration:none}
+footer .big a:hover{text-decoration:underline}
+.foot-meta{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:22px;font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2)}
+.foot-meta a{display:inline-flex;align-items:center;min-height:44px}
+.legal{margin-top:18px;padding-top:16px;border-top:1px dashed var(--line);font-size:13px;color:var(--ink2)}
+
+/* mobile call bar */
+.callbar{display:none}
+
+/* reveal: transform/opacity only */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .55s ease-out,transform .55s ease-out}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:900px){
+  .sheet{grid-template-columns:minmax(0,1fr);padding:0}
+  main{border-left:0;border-right:0}
+  .rail{display:none}
+  section{padding:44px 20px}
+  footer{padding:34px 20px 110px}
+  .spec-strip{grid-template-columns:1fr 1fr}
+  .spec-strip div{border-bottom:1px solid var(--line)}
+  .spec-strip div:nth-child(2n){border-right:0}
+  .spec-strip div:nth-child(n+3){border-bottom:0}
+  .spec-row{grid-template-columns:44px minmax(0,1fr)}
+  .spec-row ul{grid-column:2}
+  .notes{grid-template-columns:1fr}
+  .notes article:first-child{border-right:0;border-bottom:1px solid var(--line)}
+  .days{grid-template-columns:repeat(4,1fr)}
+  .fields{grid-template-columns:1fr}
+  .titleblock div{padding:9px 12px}
+  .callbar{display:grid;grid-template-columns:1.25fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:50;
+    padding-bottom:env(safe-area-inset-bottom);background:var(--ink)}
+  .callbar a{min-height:58px;display:flex;align-items:center;justify-content:center;text-decoration:none;font-weight:800;font-size:16px;color:#fff}
+  .callbar a:first-child{background:var(--terra)}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+<div class="sheet">
+<main>
+  <div class="titleblock" aria-label="Job sheet header">
+    <div>Mag Selva Inc</div><div>Alpharetta / Johns Creek, GA</div><div>Est. scope: exterior</div><div>Sheet 01 / 01</div>
+  </div>
+
+  <section class="hero">
+    <p class="kicker">Roofing · Gutters · Siding · Decks — Fulton County &amp; surrounding areas</p>
+    <h1>Mag Selva<span class="thin">Exterior Co.</span></h1>
+
+    <svg class="roofline" viewBox="0 0 900 190" role="img" aria-label="Line drawing of a house roofline with gutter and deck">
+      <path class="dim" d="M20 168 H880"/>
+      <path id="roofPath" d="M30 168 V96 L250 34 L470 96 V168 M470 96 L640 52 L810 96 V168 M30 96 H470 M470 96 H810"/>
+      <path class="accent" id="gutterPath" d="M18 108 H482 M458 108 H822 M482 108 V168 M822 108 V168"/>
+      <path id="deckPath" d="M560 168 H880 M600 168 V140 M660 168 V140 M720 168 V140 M780 168 V140 M840 168 V140 M585 140 H880"/>
+      <text x="205" y="24">ROOF PLANE</text>
+      <text x="700" y="132">DECK</text>
+      <text x="36" y="88">GUTTER LINE</text>
+    </svg>
+
+    <p class="lede">Family owned and locally operated. We analyze exterior damage and handle the <strong>repair, replacement or remodel</strong> — from small repairs to full replacements, for homes and businesses. Free estimates, emergency service, and a written warranty on labor and material.</p>
+
+    <div class="hero-actions">
+      <a class="btn primary" href="tel:+16787558426">Call (678) 755-8426</a>
+      <a class="btn ghost" href="#book">Request an estimate time ↓</a>
+    </div>
+
+    <div class="spec-strip" aria-label="At a glance">
+      <div><div class="n">4.9★</div><div class="l">103 reviews · HomeAdvisor / Angi</div></div>
+      <div><div class="n">Free</div><div class="l">Project estimates</div></div>
+      <div><div class="n">24/7</div><div class="l">Emergency services</div></div>
+      <div><div class="n">ES</div><div class="l">Se habla español</div></div>
+    </div>
+  </section>
+
+  <div class="pitch" aria-hidden="true"></div>
+
+  <section id="services" class="rv">
+    <div class="shead"><span class="no">01 /</span><h2>Scope of work</h2><span class="note">Repair · Replace · Remodel</span></div>
+
+    <div class="spec-row">
+      <div class="idx">S-01</div>
+      <div><h3>Roofing</h3><p class="scope">Residential + commercial</p></div>
+      <ul>
+        <li>Asphalt shingle roof repair</li>
+        <li>Tile roof repair — traditional &amp; clay</li>
+        <li>Wood shake / composite roof repair</li>
+        <li>Leak and exterior damage evaluation</li>
+        <li>Insurance claims assistance</li>
+      </ul>
+    </div>
+    <div class="dimline" aria-hidden="true"><i></i><span>Roof plane</span><i></i></div>
+
+    <div class="spec-row">
+      <div class="idx">S-02</div>
+      <div><h3>Gutters</h3><p class="scope">Install · Repair · Covers</p></div>
+      <ul>
+        <li>Seamless metal gutters — install &amp; repair</li>
+        <li>Copper gutters — install &amp; repair</li>
+        <li>Gutter covers and accessories</li>
+        <li>Gutter cleaning</li>
+      </ul>
+    </div>
+    <div class="dimline" aria-hidden="true"><i></i><span>Gutter run</span><i></i></div>
+
+    <div class="spec-row">
+      <div class="idx">S-03</div>
+      <div><h3>Siding</h3><p class="scope">Repair · Partial replace</p></div>
+      <ul>
+        <li>Wood siding repair or partial replacement</li>
+        <li>Fiber-cement siding repair or partial replacement</li>
+        <li>Trim, paint and siding matching</li>
+      </ul>
+    </div>
+    <div class="dimline" aria-hidden="true"><i></i><span>Wall elevation</span><i></i></div>
+
+    <div class="spec-row">
+      <div class="idx">S-04</div>
+      <div><h3>Decks</h3><p class="scope">Build · Repair</p></div>
+      <ul>
+        <li>Deck or porch repair</li>
+        <li>New deck builds</li>
+        <li>Gazebo / freestanding porch repair</li>
+      </ul>
+    </div>
+    <div class="dimline" aria-hidden="true"><i></i><span>Deck span</span><i></i></div>
+  </section>
+
+  <div class="pitch flip" aria-hidden="true"></div>
+
+  <section class="rv" aria-label="Warranty and hours">
+    <div class="shead"><span class="no">02 /</span><h2>General notes</h2><span class="note">Read before calling</span></div>
+    <div class="notes">
+      <article>
+        <h3>Warranty — in writing</h3>
+        <p>Every service carries a written warranty on labor and material, and it is <strong>fully transferable</strong> to any future owner of the property.</p>
+        <p>Licensed &amp; insured, family owned and locally operated out of Johns Creek — serving Fulton County and surrounding areas, with work across Georgia.</p>
+        <p>Small repair or full replacement: you know exactly what to expect before work starts.</p>
+      </article>
+      <article>
+        <h3>Hours of operation</h3>
+        <table class="hours">
+          <tr><td>Monday</td><td>7:00 AM – 7:00 PM</td></tr>
+          <tr><td>Tuesday – Thursday</td><td>7:00 AM – 6:00 PM</td></tr>
+          <tr><td>Friday</td><td>7:00 AM – 7:00 PM</td></tr>
+          <tr><td>Saturday – Sunday</td><td>8:00 AM – 5:00 PM</td></tr>
+          <tr><td>Emergencies</td><td>24 / 7</td></tr>
+        </table>
+      </article>
+    </div>
+  </section>
+
+  <section class="booking" id="book">
+    <div class="shead"><span class="no">03 /</span><h2>Book an estimate</h2><span class="note">Free · No obligation</span></div>
+    <p class="intro">Pick the work, pick an open time, send the request. <strong>Nothing is booked until Mag Selva replies and confirms</strong> — the request goes straight to their phone and inbox.</p>
+
+    <p class="step-label">Step 1 — What needs work?</p>
+    <div class="chips" id="serviceChips" role="group" aria-label="Choose a service"></div>
+
+    <p class="step-label">Step 2 — Pick a day <span style="color:#b9c6d4">(next 14 days)</span></p>
+    <div class="days" id="dayGrid" role="group" aria-label="Choose a day"></div>
+
+    <p class="step-label">Step 3 — Pick an open time</p>
+    <div class="slots" id="slotGrid" role="group" aria-label="Choose a time"></div>
+
+    <p class="step-label">Step 4 — Your details</p>
+    <div class="fields">
+      <label>Your name<input id="fName" type="text" autocomplete="name" placeholder="First and last name"></label>
+      <label>Property address / area<input id="fAddr" type="text" autocomplete="street-address" placeholder="Street, city"></label>
+      <label class="wide">What is going on?<textarea id="fNotes" placeholder="Leak over the garage, sagging gutter, soft deck boards — whatever you are seeing."></textarea></label>
+    </div>
+
+    <div class="summary" aria-live="polite">
+      <span class="mono">Your request</span>
+      <span id="summaryText">Choose a service, a day, and an open time above.</span>
+    </div>
+
+    <div class="send-row">
+      <a class="send sms" id="sendSms" aria-disabled="true">Text this request →</a>
+      <a class="send mail" id="sendMail" aria-disabled="true">Email this request →</a>
+    </div>
+
+    <p class="honest"><strong>How this works:</strong> on the live site, this calendar syncs with Mag Selva's own calendar — when they are booked or off, those times close automatically, and only real open times show. Times marked Taken are already spoken for. Sending a request does not confirm an appointment; Mag Selva replies to lock it in. Need help right now? Emergency service is available 24/7 — call <a href="tel:+16787558426" style="color:#fff;font-weight:700">(678) 755-8426</a>.</p>
+  </section>
+
+  <footer>
+    <p class="big">Talk to Mag Selva<br><a href="tel:+16787558426">(678) 755-8426</a></p>
+    <div class="foot-meta">
+      <span>Alt: <a href="tel:+14704182333">(470) 418-2333</a></span>
+      <span><a href="mailto:magselva28@gmail.com">magselva28@gmail.com</a></span>
+      <span>Alpharetta / Johns Creek, GA</span>
+      <span>Se habla español</span>
+    </div>
+    <p class="legal">© Mag Selva Inc · Alpharetta, GA — Demo by VFXSYN Web Design</p>
+  </footer>
+</main>
+
+<aside class="rail" aria-label="Quick contact">
+  <div>
+    <p class="rlabel">Call / text</p>
+    <a class="tel" href="tel:+16787558426"><span class="rval">(678) 755-8426</span></a>
+    <a class="tel" href="tel:+14704182333"><span class="rsub">(470) 418-2333</span></a>
+  </div>
+  <div>
+    <p class="rlabel">Service area</p>
+    <p class="rval">Alpharetta · Johns Creek</p>
+    <p class="rsub">Fulton County &amp; surrounding areas</p>
+  </div>
+  <div>
+    <p class="rlabel">Rating</p>
+    <p class="rval">4.9 ★ — 103 reviews</p>
+    <p class="rsub">HomeAdvisor / Angi</p>
+  </div>
+  <div>
+    <p class="rlabel">Scope</p>
+    <p class="rsub">Roofing / Gutters<br>Siding / Decks<br>Free estimates · 24/7 emergency</p>
+  </div>
+  <a class="callnow" href="tel:+16787558426">Call now</a>
+  <a class="cta" href="#book">Book estimate →</a>
+</aside>
+</div>
+
+<nav class="callbar" aria-label="Quick actions">
+  <a href="tel:+16787558426">Call (678) 755-8426</a>
+  <a href="#book">Book estimate</a>
+</nav>
+
+<script>
+"use strict";
+/* ============ BOOKING CONFIG — edit this one object ============ */
+var BOOKING = {
+  phoneSms: "+16787558426",
+  email: "magselva28@gmail.com",
+  slotMinutes: 60,          /* length of one estimate slot */
+  leadHours: 2,             /* earliest bookable time from now */
+  daysAhead: 14,            /* how many days to show */
+  /* hours per weekday: [openHour, closeHour] in 24h, null = closed. 0=Sun */
+  hours: {0:[8,17],1:[7,19],2:[7,18],3:[7,18],4:[7,18],5:[7,19],6:[8,17]},
+  /* day offsets (0 = today) that are fully booked / blacked out */
+  fullyBookedOffsets: [5],
+  blackoutOffsets: [],
+  /* taken slots by day offset: list of "HH:MM" start times already spoken for.
+     On the live site these come from the synced calendar instead. */
+  takenByOffset: {
+    0:["09:00","13:00"], 1:["08:00","10:00","15:00"], 2:["11:00","14:00"],
+    3:["07:00","09:00","12:00","16:00"], 4:["10:00"], 6:["09:00","11:00"],
+    7:["08:00","13:00","15:00"], 8:["12:00"], 9:["09:00","14:00"],
+    10:["10:00","16:00"], 11:["11:00"], 12:["09:00","13:00"], 13:["15:00"]
+  },
+  services: ["Roofing","Gutters","Siding","Decks","Not sure — take a look"]
+};
+/* =============================================================== */
+
+var state = { service:null, dayOffset:null, date:null, slot:null };
+var $ = function(id){ return document.getElementById(id); };
+
+function pad(n){ return (n<10?"0":"")+n; }
+function fmtTime(h,m){
+  var ap = h>=12 ? "PM" : "AM", hh = h%12; if(hh===0) hh=12;
+  return hh + ":" + pad(m) + " " + ap;
+}
+function dayDate(offset){
+  var d = new Date(); d.setHours(0,0,0,0); d.setDate(d.getDate()+offset); return d;
+}
+function slotsFor(offset){
+  var d = dayDate(offset), hrs = BOOKING.hours[d.getDay()];
+  if(!hrs) return [];
+  var taken = BOOKING.takenByOffset[offset] || [];
+  var fully = BOOKING.fullyBookedOffsets.indexOf(offset) !== -1;
+  var blackout = BOOKING.blackoutOffsets.indexOf(offset) !== -1;
+  var earliest = new Date(Date.now() + BOOKING.leadHours*3600*1000);
+  var out = [];
+  for(var mins = hrs[0]*60; mins + BOOKING.slotMinutes <= hrs[1]*60; mins += BOOKING.slotMinutes){
+    var h = Math.floor(mins/60), m = mins%60;
+    var when = new Date(d); when.setHours(h,m,0,0);
+    var key = pad(h)+":"+pad(m);
+    var status = "open";
+    if(blackout) status = "closed";
+    else if(fully || taken.indexOf(key) !== -1) status = "taken";
+    else if(when <= earliest) status = "past";
+    out.push({key:key, label:fmtTime(h,m), when:when, status:status});
+  }
+  return out;
+}
+function dayState(offset){
+  var slots = slotsFor(offset);
+  if(!slots.length) return "closed";
+  if(slots.every(function(s){return s.status==="taken"||s.status==="closed";})) return "full";
+  if(slots.every(function(s){return s.status!=="open";})) return "full";
+  return "open";
+}
+
+function renderServices(){
+  var wrap = $("serviceChips"); wrap.innerHTML = "";
+  BOOKING.services.forEach(function(name){
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "chip"; b.textContent = name;
+    b.setAttribute("aria-pressed", state.service===name ? "true" : "false");
+    b.addEventListener("click", function(){ state.service = name; renderServices(); updateSummary(); });
+    wrap.appendChild(b);
+  });
+}
+function renderDays(){
+  var wrap = $("dayGrid"); wrap.innerHTML = "";
+  var dow = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+  for(var i=0;i<BOOKING.daysAhead;i++){
+    (function(offset){
+      var d = dayDate(offset), st = dayState(offset);
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "day";
+      b.setAttribute("aria-pressed", state.dayOffset===offset ? "true" : "false");
+      b.setAttribute("aria-label", d.toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"}) +
+        (st==="full" ? " — fully booked" : st==="closed" ? " — closed" : " — open times available"));
+      b.innerHTML = '<span class="dow">'+(offset===0?"Today":dow[d.getDay()])+'</span>' +
+        '<span class="dnum">'+d.getDate()+'</span>' +
+        '<span class="dstate">'+(st==="full"?"Fully booked":st==="closed"?"Closed":"Open")+'</span>';
+      if(st!=="open") b.disabled = true;
+      b.addEventListener("click", function(){
+        state.dayOffset = offset; state.date = d; state.slot = null;
+        renderDays(); renderSlots(); updateSummary();
+      });
+      wrap.appendChild(b);
+    })(i);
+  }
+}
+function renderSlots(){
+  var wrap = $("slotGrid"); wrap.innerHTML = "";
+  if(state.dayOffset===null){
+    wrap.innerHTML = '<p style="color:#b9c6d4;font-size:15px">Pick a day above to see open times.</p>';
+    return;
+  }
+  slotsFor(state.dayOffset).forEach(function(s){
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "slot";
+    var tag = s.status==="open" ? "Open" : s.status==="taken" ? "Taken" : s.status==="past" ? "Passed" : "Closed";
+    b.innerHTML = s.label + "<small>" + tag + "</small>";
+    b.setAttribute("aria-pressed", state.slot===s.key ? "true" : "false");
+    b.setAttribute("aria-label", s.label + " — " + tag);
+    if(s.status!=="open") b.disabled = true;
+    b.addEventListener("click", function(){ state.slot = s.key; renderSlots(); updateSummary(); });
+    wrap.appendChild(b);
+  });
+}
+function requestText(){
+  var d = state.date;
+  var dateStr = d.toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"});
+  var slot = slotsFor(state.dayOffset).filter(function(s){return s.key===state.slot;})[0];
+  var lines = [
+    "Hi Mag Selva, I would like a free estimate.",
+    "Service: " + state.service,
+    "Requested time: " + dateStr + " at " + (slot ? slot.label : state.slot)
+  ];
+  var name = $("fName").value.trim(), addr = $("fAddr").value.trim(), notes = $("fNotes").value.trim();
+  if(name) lines.push("Name: " + name);
+  if(addr) lines.push("Property: " + addr);
+  if(notes) lines.push("Details: " + notes);
+  lines.push("Please reply to confirm. Thanks!");
+  return lines.join("\n");
+}
+function updateSummary(){
+  var ready = state.service && state.dayOffset!==null && state.slot;
+  var sms = $("sendSms"), mail = $("sendMail");
+  if(!ready){
+    $("summaryText").textContent = "Choose a service, a day, and an open time above.";
+    sms.setAttribute("aria-disabled","true"); mail.setAttribute("aria-disabled","true");
+    sms.removeAttribute("href"); mail.removeAttribute("href");
+    return;
+  }
+  var d = state.date;
+  var slot = slotsFor(state.dayOffset).filter(function(s){return s.key===state.slot;})[0];
+  $("summaryText").textContent = state.service + " estimate — " +
+    d.toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"}) +
+    " at " + (slot ? slot.label : state.slot) + ". Send it by text or email; Mag Selva replies to confirm.";
+  var body = encodeURIComponent(requestText());
+  sms.href = "sms:" + BOOKING.phoneSms + "?&body=" + body;
+  mail.href = "mailto:" + BOOKING.email +
+    "?subject=" + encodeURIComponent("Free estimate request — " + state.service) +
+    "&body=" + body;
+  sms.removeAttribute("aria-disabled"); mail.removeAttribute("aria-disabled");
+}
+["fName","fAddr","fNotes"].forEach(function(id){
+  $(id).addEventListener("input", updateSummary);
+});
+renderServices(); renderDays(); renderSlots(); updateSummary();
+
+/* roofline draws itself as the hero scrolls */
+(function(){
+  var paths = ["roofPath","gutterPath","deckPath"].map($).filter(Boolean);
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  paths.forEach(function(p){
+    var len = p.getTotalLength();
+    p.style.strokeDasharray = len;
+    p.style.strokeDashoffset = reduced ? 0 : len;
+  });
+  if(reduced) return;
+  function draw(){
+    var hero = document.querySelector(".hero");
+    var r = hero.getBoundingClientRect();
+    var progress = Math.min(1, Math.max(0, (window.innerHeight*0.85 - r.top) / (r.height*0.9)));
+    paths.forEach(function(p){
+      var len = p.getTotalLength();
+      p.style.strokeDashoffset = len * (1 - progress);
+    });
+  }
+  window.addEventListener("scroll", draw, {passive:true});
+  window.addEventListener("resize", draw);
+  draw();
+})();
+
+/* section reveals */
+(function(){
+  var els = document.querySelectorAll(".rv");
+  if(window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)){
+    els.forEach(function(e){ e.classList.add("in"); }); return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
+    });
+  }, {threshold:0.08});
+  els.forEach(function(e){ io.observe(e); });
+})();
+</script>
+</body>
+</html>

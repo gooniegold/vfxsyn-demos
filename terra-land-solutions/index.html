@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terra Land Solutions — Tree, Land Clearing &amp; Septic | Greenville, SC &amp; Western NC</title>
+<meta name="description" content="Terra Land Solutions: tree removal, tree trimming, grading and land clearing, emergency tree service, and septic install and repair in Greenville, Upstate SC and Western NC. Schedule a free estimate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Libre+Franklin:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#faf5e9; --cream:#f3ecdd; --cream2:#ece1c9;
+  --forest:#173d2a; --forest2:#0f2c1e; --moss:#5c7040;
+  --bark:#5b3a26; --ink:#1e241c; --muted:#4d5546;
+  --rule:#c9bda0; --rule-dark:#8a7a5c;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --sans:"Libre Franklin",Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%}
+a{color:var(--forest)}
+:focus-visible{outline:3px solid var(--bark);outline-offset:3px}
+::selection{background:var(--forest);color:var(--paper)}
+
+/* ---------- side rail ---------- */
+.rail{position:fixed;inset:0 auto 0 0;width:248px;background:var(--forest2);color:var(--cream);display:flex;flex-direction:column;padding:34px 30px 28px;z-index:40}
+.rail .mast{font-family:var(--serif);font-weight:800;font-size:30px;line-height:1.02;letter-spacing:.01em;text-wrap:balance}
+.rail .mast em{display:block;font-style:italic;font-weight:400;font-size:19px;color:#d8c9a3;margin-top:6px}
+.rail .vol{margin-top:18px;padding-top:14px;border-top:1px solid #3c5a47;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#cdbf9e;line-height:1.9}
+.rail nav{margin-top:34px;display:flex;flex-direction:column}
+.rail nav a{color:var(--cream);text-decoration:none;font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;padding:13px 2px;border-top:1px solid #33503e;display:flex;justify-content:space-between;align-items:baseline;min-height:44px}
+.rail nav a span{font-family:var(--serif);font-style:italic;text-transform:none;letter-spacing:0;color:#cdbf9e;font-size:14px}
+.rail nav a:hover{color:#fff}
+.rail .rail-foot{margin-top:auto}
+.rail .rail-call{display:block;background:var(--cream);color:var(--forest2);text-decoration:none;text-align:center;font-weight:700;font-size:16px;padding:15px 10px;min-height:44px}
+.rail .rail-call small{display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--bark);margin-bottom:3px}
+.rail .rail-addr{font-size:12.5px;color:#cdbf9e;line-height:1.7;margin:16px 0 0}
+.topbar{display:none}
+main{margin-left:248px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 clamp(22px,5vw,72px)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;background:var(--cream);border-bottom:2px solid var(--forest)}
+.topo{position:absolute;inset:0;width:100%;height:100%;opacity:.5;pointer-events:none}
+.hero-in{position:relative;padding:clamp(44px,7vw,92px) 0 clamp(40px,6vw,72px)}
+.kicker{display:flex;flex-wrap:wrap;gap:10px 26px;font-size:11.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--bark);border-top:2px solid var(--forest);border-bottom:1px solid var(--rule-dark);padding:12px 0}
+h1{font-family:var(--serif);font-weight:850;font-size:clamp(58px,10.5vw,138px);line-height:.92;letter-spacing:-.015em;margin:34px 0 0;color:var(--forest2);text-wrap:balance}
+h1 .thin{display:block;font-weight:340;font-style:italic;color:var(--bark)}
+.hero-lede{font-family:var(--serif);font-size:clamp(20px,2.6vw,27px);line-height:1.45;max-width:34em;margin:30px 0 0;text-wrap:pretty}
+.hero-lede strong{color:var(--forest)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 28px;font-weight:700;font-size:15px;letter-spacing:.04em;text-decoration:none;border:2px solid var(--forest)}
+.btn-solid{background:var(--forest);color:var(--paper)}
+.btn-solid:hover{background:var(--forest2)}
+.btn-ghost{background:transparent;color:var(--forest)}
+.btn-ghost:hover{background:var(--cream2)}
+.hero-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:52px;border-top:1px solid var(--rule-dark)}
+.hero-facts div{padding:18px 22px 4px 0}
+.hero-facts dt{font-size:10.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--bark)}
+.hero-facts dd{margin:6px 0 0;font-family:var(--serif);font-size:20px;line-height:1.3;color:var(--forest2)}
+
+/* ---------- section markers ---------- */
+section{padding:clamp(56px,8vw,104px) 0}
+.marker{display:flex;align-items:baseline;gap:22px;border-bottom:2px solid var(--forest);padding-bottom:16px;margin-bottom:14px}
+.marker .no{font-family:var(--serif);font-weight:850;font-size:clamp(56px,8vw,96px);line-height:.85;color:transparent;-webkit-text-stroke:2px var(--bark)}
+.marker h2{font-family:var(--serif);font-weight:750;font-size:clamp(34px,5vw,56px);line-height:1.02;margin:0;color:var(--forest2);text-wrap:balance}
+.marker .tag{margin-left:auto;text-align:right;font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);line-height:1.9;flex:none}
+.intro{font-family:var(--serif);font-size:clamp(19px,2.3vw,23px);line-height:1.55;max-width:38em;text-wrap:pretty}
+
+/* ---------- canopy to clearing ---------- */
+.canopy-sec{background:var(--forest2);color:var(--cream);padding:0}
+.canopy-track{height:240vh;position:relative}
+.canopy-sticky{position:sticky;top:0;height:100dvh;overflow:hidden;display:flex;flex-direction:column}
+.canopy-head{padding:clamp(26px,4vw,48px) clamp(22px,5vw,72px) 0;display:flex;align-items:baseline;gap:22px;flex-wrap:wrap}
+.canopy-head .no{font-family:var(--serif);font-weight:850;font-size:clamp(44px,6vw,72px);line-height:.85;color:transparent;-webkit-text-stroke:2px #cdbf9e}
+.canopy-head h2{font-family:var(--serif);font-weight:750;font-size:clamp(30px,4.4vw,50px);margin:0;line-height:1.05}
+.canopy-head p{margin:0 0 0 auto;font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#cdbf9e}
+.canopy-stage{position:relative;flex:1;min-height:0}
+.canopy-stage svg{position:absolute;inset:0;width:100%;height:100%}
+.layer{will-change:transform,opacity}
+.canopy-caps{position:relative;padding:0 clamp(22px,5vw,72px) clamp(30px,5vw,54px);min-height:118px}
+.cap{position:absolute;left:clamp(22px,5vw,72px);right:clamp(22px,5vw,72px);bottom:clamp(30px,5vw,54px);opacity:0;transform:translateY(14px)}
+.cap:first-child{opacity:1;transform:none}
+.cap .cap-no{font-size:11px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:#d8c9a3}
+.cap p{font-family:var(--serif);font-size:clamp(21px,3vw,30px);line-height:1.35;margin:8px 0 0;max-width:30em;text-wrap:pretty}
+
+/* ---------- field guide index ---------- */
+.guide{border-top:1px solid var(--rule-dark)}
+.entry{display:grid;grid-template-columns:92px 1fr 240px;gap:clamp(16px,3.5vw,44px);padding:34px 0;border-bottom:1px solid var(--rule);align-items:start}
+.entry .idx{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--bark);padding-top:6px}
+.entry h3{font-family:var(--serif);font-weight:750;font-size:clamp(28px,3.6vw,40px);line-height:1.05;margin:0 0 10px;color:var(--forest2);text-wrap:balance}
+.entry p{margin:0;max-width:36em;color:#333a2f;text-wrap:pretty}
+.entry .field-note{border-left:3px solid var(--moss);padding:2px 0 2px 18px;font-size:14.5px;color:var(--muted);line-height:1.65}
+.entry .field-note b{display:block;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--bark);margin-bottom:5px}
+.guide-foot{margin-top:26px;font-family:var(--serif);font-style:italic;font-size:19px;color:var(--bark)}
+
+/* ---------- about / territory ---------- */
+.about{background:var(--cream);border-top:2px solid var(--forest);border-bottom:2px solid var(--forest)}
+.about-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(30px,5vw,72px)}
+.about p{max-width:38em;text-wrap:pretty}
+.about .pull{font-family:var(--serif);font-size:clamp(24px,3vw,32px);line-height:1.35;color:var(--forest2);border-top:2px solid var(--bark);padding-top:22px;margin-top:30px}
+.territory h3{font-size:11.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--bark);margin:6px 0 14px}
+.towns{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule-dark)}
+.towns li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:11px 2px;border-bottom:1px solid var(--rule);font-family:var(--serif);font-size:21px;color:var(--forest2)}
+.towns li span{font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.offices{margin-top:28px;display:grid;gap:16px}
+.office{border:1px solid var(--rule-dark);padding:18px 20px;background:var(--paper)}
+.office b{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--bark);display:block;margin-bottom:6px}
+.office address{font-style:normal;font-family:var(--serif);font-size:19px;line-height:1.45;color:var(--forest2)}
+.office a{font-weight:700;text-decoration:none;font-variant-numeric:tabular-nums}
+
+/* ---------- booking ---------- */
+.book-note{border:2px solid var(--bark);background:#fffaf0;padding:20px 24px;max-width:52em;margin:26px 0 40px}
+.book-note b{color:var(--bark)}
+.book-note p{margin:0}
+.book-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(30px,5vw,64px);align-items:start}
+.step-label{font-size:11.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--bark);margin:0 0 14px;display:flex;align-items:center;gap:14px}
+.step-label::after{content:"";flex:1;border-top:1px solid var(--rule-dark)}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-bottom:34px}
+.day{min-height:64px;border:1.5px solid var(--rule-dark);background:var(--paper);color:var(--ink);font-family:var(--sans);cursor:pointer;padding:8px 2px;text-align:center}
+.day small{display:block;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.day b{font-family:var(--serif);font-size:21px;line-height:1.15;display:block}
+.day .day-state{display:block;font-size:9.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--bark);min-height:13px}
+.day:hover:not(:disabled){border-color:var(--forest)}
+.day[aria-pressed="true"]{background:var(--forest);color:var(--paper);border-color:var(--forest)}
+.day[aria-pressed="true"] small,.day[aria-pressed="true"] .day-state{color:#d8c9a3}
+.day:disabled{opacity:.45;cursor:not-allowed;background:var(--cream)}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:10px;margin-bottom:12px}
+.slot{min-height:56px;border:1.5px solid var(--forest);background:var(--paper);color:var(--forest2);font-family:var(--sans);font-weight:600;font-size:15px;cursor:pointer;padding:10px;font-variant-numeric:tabular-nums}
+.slot small{display:block;font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.slot:hover:not(:disabled){background:var(--cream2)}
+.slot[aria-pressed="true"]{background:var(--forest);color:var(--paper)}
+.slot:disabled{border-color:var(--rule);background:var(--cream);color:var(--muted);cursor:not-allowed;text-decoration:line-through}
+.slot:disabled small{color:var(--bark);text-decoration:none}
+.slot-msg{font-family:var(--serif);font-style:italic;font-size:18px;color:var(--bark);margin:6px 0 0}
+.legend{display:flex;flex-wrap:wrap;gap:8px 26px;font-size:13px;color:var(--muted);margin-top:16px}
+.legend i{display:inline-block;width:14px;height:14px;border:1.5px solid var(--forest);vertical-align:-2px;margin-right:7px;background:var(--paper)}
+.legend .lg-taken i{background:var(--cream);border-color:var(--rule)}
+.legend .lg-sel i{background:var(--forest)}
+.request{border:2px solid var(--forest);background:var(--cream);padding:clamp(22px,3vw,34px)}
+.request h3{font-family:var(--serif);font-size:28px;margin:0 0 4px;color:var(--forest2)}
+.request .sub{margin:0 0 22px;color:var(--muted);font-size:15px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--bark);margin-bottom:7px}
+.field input,.field select,.field textarea{width:100%;min-height:50px;border:1.5px solid var(--rule-dark);background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;padding:12px 14px;border-radius:0}
+.field textarea{min-height:84px;resize:vertical}
+.picked{border-top:1px solid var(--rule-dark);border-bottom:1px solid var(--rule-dark);padding:14px 0;margin:20px 0;font-family:var(--serif);font-size:19px;color:var(--forest2)}
+.picked span{display:block;font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--bark)}
+.send-row{display:grid;gap:10px}
+.send-row .btn{width:100%}
+.send-row .btn[aria-disabled="true"]{opacity:.45;pointer-events:none}
+.form-msg{font-size:14.5px;color:var(--bark);font-weight:600;margin:14px 0 0;min-height:22px}
+.or-call{margin:18px 0 0;font-size:15px;color:var(--muted)}
+.or-call a{font-weight:700;font-variant-numeric:tabular-nums}
+
+/* ---------- footer ---------- */
+footer{background:var(--forest2);color:var(--cream);padding:clamp(48px,7vw,80px) 0 40px}
+.foot-big{font-family:var(--serif);font-weight:800;font-size:clamp(40px,7vw,84px);line-height:.98;margin:0 0 30px;text-wrap:balance}
+.foot-big em{font-weight:350;color:#d8c9a3}
+.foot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;border-top:1px solid #3c5a47;padding-top:28px;font-size:15px;line-height:1.75}
+.foot-grid b{display:block;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:#cdbf9e;margin-bottom:8px}
+.foot-grid a{color:var(--cream);font-weight:700;text-decoration:none;font-variant-numeric:tabular-nums}
+.foot-grid address{font-style:normal}
+.colophon{margin-top:44px;padding-top:20px;border-top:1px solid #3c5a47;font-size:13px;color:#cdbf9e;display:flex;flex-wrap:wrap;gap:8px 30px;justify-content:space-between}
+
+@media (max-width:1020px){
+  .rail{display:none}
+  main{margin-left:0}
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;background:var(--forest2);color:var(--cream);padding:14px 20px;position:sticky;top:0;z-index:40}
+  .topbar .tb-name{font-family:var(--serif);font-weight:800;font-size:20px;line-height:1.1}
+  .topbar .tb-name em{display:block;font-weight:400;font-size:13px;color:#d8c9a3}
+  .topbar a.tb-call{background:var(--cream);color:var(--forest2);text-decoration:none;font-weight:700;padding:12px 16px;min-height:44px;display:inline-flex;align-items:center;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .entry{grid-template-columns:64px 1fr}
+  .entry .field-note{grid-column:2}
+  .about-grid,.book-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .hero-facts{grid-template-columns:1fr}
+  .hero-facts div{padding:14px 0 2px;border-top:1px solid var(--rule)}
+  .hero-facts div:first-child{border-top:0}
+  .marker .tag{display:none}
+  .days{grid-template-columns:repeat(4,1fr)}
+  .slots{grid-template-columns:1fr 1fr}
+  .entry{grid-template-columns:1fr;gap:8px}
+  .entry .field-note{grid-column:1}
+  .foot-grid{grid-template-columns:1fr}
+  .canopy-track{height:200vh}
+  .btn{width:100%}
+  .send-row .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .canopy-track{height:auto}
+  .canopy-sticky{position:static;height:auto;min-height:70dvh}
+  .cap{position:static;opacity:1;transform:none;margin-bottom:18px}
+  .canopy-caps{min-height:0}
+}
+</style>
+</head>
+<body>
+
+<header class="rail">
+  <div class="mast">Terra<em>Land Solutions</em></div>
+  <div class="vol">Field notes from the Carolinas<br>Greenville, SC · Cashiers, NC<br>Est. work since 2017</div>
+  <nav aria-label="Page">
+    <a href="#canopy">The Work <span>No. 01</span></a>
+    <a href="#services">Services <span>No. 02</span></a>
+    <a href="#about">Territory <span>No. 03</span></a>
+    <a href="#book">Free Estimate <span>No. 04</span></a>
+  </nav>
+  <div class="rail-foot">
+    <a class="rail-call" href="tel:+18647344923"><small>Upstate SC — call</small>(864) 734-4923</a>
+    <p class="rail-addr">122 N. Laurens St, Greenville, SC 29601<br>549 NC-107, Cashiers, NC 28717</p>
+  </div>
+</header>
+
+<header class="topbar">
+  <div class="tb-name">Terra<em>Land Solutions</em></div>
+  <a class="tb-call" href="tel:+18647344923">Call (864) 734-4923</a>
+</header>
+
+<main>
+  <!-- HERO -->
+  <div class="hero">
+    <svg class="topo" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g fill="none" stroke="#b7a67f" stroke-width="1.4">
+        <path d="M-40 620 C220 520 340 660 620 560 S1040 470 1260 560"/>
+        <path d="M-40 560 C220 460 340 600 620 500 S1040 410 1260 500"/>
+        <path d="M-40 500 C220 400 340 540 620 440 S1040 350 1260 440"/>
+        <path d="M-40 440 C220 340 340 480 620 380 S1040 290 1260 380"/>
+        <path d="M-40 380 C220 280 340 420 620 320 S1040 230 1260 320"/>
+        <path d="M-40 320 C220 220 340 360 620 260 S1040 170 1260 260"/>
+        <path d="M-40 260 C220 160 340 300 620 200 S1040 110 1260 200"/>
+        <path d="M-40 200 C220 100 340 240 620 140 S1040 50 1260 140"/>
+        <ellipse cx="980" cy="150" rx="150" ry="62"/>
+        <ellipse cx="980" cy="150" rx="105" ry="42"/>
+        <ellipse cx="980" cy="150" rx="60" ry="24"/>
+        <ellipse cx="150" cy="600" rx="170" ry="66"/>
+        <ellipse cx="150" cy="600" rx="118" ry="44"/>
+        <ellipse cx="150" cy="600" rx="66" ry="24"/>
+      </g>
+    </svg>
+    <div class="wrap hero-in">
+      <div class="kicker"><span>Greenville · Upstate SC</span><span>Western NC</span><span>Tree — Land — Septic</span></div>
+      <h1>The land,<span class="thin">handled right.</span></h1>
+      <p class="hero-lede">Terra Land Solutions is a <strong>family-owned</strong> crew providing tree care, tree removal, grading, land clearing, and septic services across the Carolinas <strong>since 2017</strong> — from the tallest limbs down to the stumps, and from raw ground to build-ready.</p>
+      <div class="hero-cta">
+        <a class="btn btn-solid" href="#book">Schedule a free estimate</a>
+        <a class="btn btn-ghost" href="tel:+18647344923">Call (864) 734-4923</a>
+      </div>
+      <dl class="hero-facts">
+        <div><dt>Upstate SC</dt><dd><a href="tel:+18647344923" style="text-decoration:none">(864) 734-4923</a></dd></div>
+        <div><dt>Western NC</dt><dd><a href="tel:+18286046189" style="text-decoration:none">(828) 604-6189</a></dd></div>
+        <div><dt>Estimates</dt><dd>Free quote, assessed in person</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <!-- NO. 01 CANOPY TO CLEARING -->
+  <section class="canopy-sec" id="canopy" aria-label="From canopy to clearing">
+    <div class="canopy-track" id="canopyTrack">
+      <div class="canopy-sticky">
+        <div class="canopy-head">
+          <span class="no">01</span>
+          <h2>Canopy to clearing</h2>
+          <p>Keep scrolling</p>
+        </div>
+        <div class="canopy-stage" aria-hidden="true">
+          <svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice">
+            <!-- sky sun revealed as trees thin -->
+            <g id="layerSun" class="layer" opacity="0">
+              <circle cx="880" cy="150" r="72" fill="#e8cf96"/>
+              <circle cx="880" cy="150" r="104" fill="none" stroke="#cdbf9e" stroke-width="1.5"/>
+              <circle cx="880" cy="150" r="138" fill="none" stroke="#8a7a5c" stroke-width="1.2"/>
+            </g>
+            <!-- distant ridge -->
+            <path d="M0 430 L180 350 L360 405 L560 330 L760 400 L960 345 L1200 410 L1200 560 L0 560 Z" fill="#1d4a33"/>
+            <!-- clearing field revealed -->
+            <g id="layerField" class="layer" opacity="0">
+              <path d="M0 560 L0 470 C300 430 620 455 900 440 C1040 433 1140 445 1200 455 L1200 560 Z" fill="#d9c48f"/>
+              <g stroke="#b39b5e" stroke-width="2" fill="none">
+                <path d="M60 560 C240 505 420 490 640 488"/>
+                <path d="M40 535 C260 485 500 468 760 470"/>
+                <path d="M120 560 C340 520 600 505 880 502"/>
+                <path d="M700 560 C860 515 1020 500 1180 498"/>
+              </g>
+              <g stroke="#5b3a26" stroke-width="3">
+                <path d="M330 478 v-26 M470 470 v-26 M610 466 v-26 M750 464 v-26"/>
+                <path d="M318 464 H762" stroke-width="2.5"/>
+              </g>
+            </g>
+            <!-- back trees -->
+            <g id="layerBack" class="layer" fill="#24513a">
+              <path d="M90 560 L130 300 L170 560 Z"/><path d="M230 560 L275 260 L320 560 Z"/>
+              <path d="M430 560 L470 290 L510 560 Z"/><path d="M640 560 L685 250 L730 560 Z"/>
+              <path d="M850 560 L890 300 L930 560 Z"/><path d="M1030 560 L1075 265 L1120 560 Z"/>
+            </g>
+            <!-- mid trees -->
+            <g id="layerMid" class="layer" fill="#173d2a">
+              <path d="M150 560 L205 210 L260 560 Z"/><path d="M360 560 L410 240 L460 560 Z"/>
+              <path d="M560 560 L618 195 L676 560 Z"/><path d="M770 560 L820 235 L870 560 Z"/>
+              <path d="M950 560 L1005 205 L1060 560 Z"/>
+              <rect x="198" y="500" width="14" height="60" fill="#3c2817"/>
+              <rect x="611" y="495" width="14" height="65" fill="#3c2817"/>
+              <rect x="998" y="500" width="14" height="60" fill="#3c2817"/>
+            </g>
+            <!-- front canopy -->
+            <g id="layerFront" class="layer">
+              <g fill="#0b2417">
+                <circle cx="120" cy="150" r="150"/><circle cx="330" cy="95" r="170"/>
+                <circle cx="560" cy="140" r="160"/><circle cx="790" cy="90" r="175"/>
+                <circle cx="1020" cy="140" r="165"/><circle cx="1180" cy="100" r="140"/>
+              </g>
+              <g fill="#081b11">
+                <path d="M40 560 L95 240 L150 560 Z"/><path d="M500 560 L560 225 L620 560 Z"/>
+                <path d="M900 560 L958 235 L1016 560 Z"/>
+              </g>
+            </g>
+            <!-- ground line -->
+            <path d="M0 556 H1200" stroke="#cdbf9e" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="canopy-caps">
+          <div class="cap" data-cap="0"><span class="cap-no">Stage one — the canopy</span>
+            <p>Trees over the roof, brush over the lot line, ground you cannot build on yet.</p></div>
+          <div class="cap" data-cap="1"><span class="cap-no">Stage two — the work</span>
+            <p>Trimming, complete removal, grading, and clearing — done with professionalism and safety first.</p></div>
+          <div class="cap" data-cap="2"><span class="cap-no">Stage three — build-ready</span>
+            <p>Level, drained, cleared ground, with septic in place for whatever comes next.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NO. 02 SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="marker"><span class="no">02</span><h2>Field guide<br>to services</h2>
+        <span class="tag">Five entries<br>Free estimates</span></div>
+      <p class="intro">What started as a tree care company has grown into a full land services partner. Formerly Terra Tree Works, now Terra Land Solutions — same commitment, wider scope.</p>
+
+      <div class="guide">
+        <article class="entry">
+          <div class="idx">No. 1</div>
+          <div><h3>Tree Removal</h3>
+            <p>Complete tree removal for safety or construction — safely taking trees down from the tallest limbs to the stumps. A specialty of the house since 2017.</p></div>
+          <div class="field-note"><b>Field note</b>Assessed in person first, so the quote fits the tree and the ground around it.</div>
+        </article>
+        <article class="entry">
+          <div class="idx">No. 2</div>
+          <div><h3>Tree Trimming</h3>
+            <p>Regular trimming to maintain healthy growth and curb appeal, keeping properties pruned and pristine season after season.</p></div>
+          <div class="field-note"><b>Field note</b>Trees are an investment in a property&rsquo;s appeal and value — treated that way.</div>
+        </article>
+        <article class="entry">
+          <div class="idx">No. 3</div>
+          <div><h3>Grading &amp; Land Clearing</h3>
+            <p>Raw land transformed into build-ready sites for builders and individual property owners alike, with proper drainage, level surfaces, and cleared space to your project&rsquo;s specifications.</p></div>
+          <div class="field-note"><b>Field note</b>They know the land before and after you build.</div>
+        </article>
+        <article class="entry">
+          <div class="idx">No. 4</div>
+          <div><h3>Emergency Tree Service</h3>
+            <p>When severe weather brings trees down on homes, driveways, or power lines: rapid storm cleanup, hazardous tree removal, and damage assessment to restore safety and access.</p></div>
+          <div class="field-note"><b>Field note</b>Storm down right now? Skip the form and call <a href="tel:+18647344923">(864) 734-4923</a>.</div>
+        </article>
+        <article class="entry">
+          <div class="idx">No. 5</div>
+          <div><h3>Septic Install &amp; Repair</h3>
+            <p>Septic system installation and repair — the essential underground infrastructure a property needs, whether breaking ground on a new home or preparing land for future development.</p></div>
+          <div class="field-note"><b>Field note</b>One crew from clearing through septic, start to finish.</div>
+        </article>
+      </div>
+      <p class="guide-foot">Not sure which entry your property falls under? That is what the free estimate is for.</p>
+    </div>
+  </section>
+
+  <!-- NO. 03 TERRITORY -->
+  <section class="about" id="about">
+    <div class="wrap">
+      <div class="marker"><span class="no">03</span><h2>Territory &amp;<br>the crew</h2>
+        <span class="tag">Upstate SC<br>Western NC</span></div>
+      <div class="about-grid">
+        <div>
+          <p class="intro" style="margin-top:0">Family-owned and operated right here in Upstate, SC, serving the community with professional tree, grading, and septic services since 2017.</p>
+          <p>In an industry where professionalism and safety are paramount, Terra Land Solutions has made a commitment to do things right. When you reach out, the owner personally comes out to assess your situation, provides a fast, free quote, and oversees the experienced team throughout the entire process.</p>
+          <p class="pull">&ldquo;I will personally come out to assess your situation to provide a fast, free quote.&rdquo;</p>
+        </div>
+        <div class="territory">
+          <h3>Now serving</h3>
+          <ul class="towns">
+            <li>Greenville <span>SC</span></li>
+            <li>Spartanburg <span>SC</span></li>
+            <li>Anderson <span>SC</span></li>
+            <li>Clemson <span>SC</span></li>
+            <li>Lake Keowee <span>SC</span></li>
+            <li>Hendersonville <span>NC</span></li>
+            <li>Cashiers <span>NC</span></li>
+            <li>Asheville <span>NC</span></li>
+          </ul>
+          <div class="offices">
+            <div class="office"><b>Greenville office</b>
+              <address>122 N. Laurens St<br>Greenville, SC 29601</address>
+              <a href="tel:+18647344923">(864) 734-4923</a></div>
+            <div class="office"><b>Cashiers office</b>
+              <address>549 NC-107<br>Cashiers, NC 28717</address>
+              <a href="tel:+18286046189">(828) 604-6189</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NO. 04 BOOKING -->
+  <section id="book">
+    <div class="wrap">
+      <div class="marker"><span class="no">04</span><h2>Schedule a<br>free estimate</h2>
+        <span class="tag">Pick a day<br>Pick a time</span></div>
+      <p class="intro">Choose an open time below and send the request. Terra Land Solutions will reply to confirm — that reply is what locks your estimate visit in.</p>
+
+      <div class="book-note">
+        <p><b>How booking works here:</b> the times shown on this demo page are a sample schedule, not live availability. On the live site, this calendar syncs with the Terra Land Solutions calendar, so taken times close automatically and only real open times can be picked. Nothing is booked until they reply and confirm.</p>
+      </div>
+
+      <div class="book-grid">
+        <div>
+          <p class="step-label">Step 1 — choose a day</p>
+          <div class="days" id="days" role="group" aria-label="Choose a day"></div>
+          <p class="step-label">Step 2 — choose a time</p>
+          <div class="slots" id="slots" role="group" aria-label="Choose a time"></div>
+          <p class="slot-msg" id="slotMsg" aria-live="polite"></p>
+          <div class="legend" aria-hidden="true">
+            <span><i></i>Open</span>
+            <span class="lg-sel"><i></i>Your pick</span>
+            <span class="lg-taken"><i></i>Taken / past</span>
+          </div>
+        </div>
+
+        <form class="request" id="requestForm" novalidate>
+          <h3>Step 3 — your details</h3>
+          <p class="sub">Sending opens your own text or email app with the request filled in. Nothing is booked until Terra Land Solutions replies to confirm.</p>
+          <div class="field">
+            <label for="fName">Your name</label>
+            <input id="fName" name="name" type="text" autocomplete="name" placeholder="Full name">
+          </div>
+          <div class="field">
+            <label for="fPhone">Your phone</label>
+            <input id="fPhone" name="phone" type="tel" autocomplete="tel" placeholder="(864) 555-0100">
+          </div>
+          <div class="field">
+            <label for="fService">Service needed</label>
+            <select id="fService" name="service">
+              <option>Tree Removal</option>
+              <option>Tree Trimming</option>
+              <option>Grading &amp; Land Clearing</option>
+              <option>Emergency Tree Service</option>
+              <option>Septic Install &amp; Repair</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fNotes">Property notes (optional)</label>
+            <textarea id="fNotes" name="notes" placeholder="Town, what the tree or land looks like, gate or driveway notes..."></textarea>
+          </div>
+          <div class="picked"><span>Requested time</span><span id="pickedText" style="font-family:var(--serif);font-size:19px;letter-spacing:0;text-transform:none;color:var(--forest2)">Pick a day and an open time first.</span></div>
+          <div class="send-row">
+            <a class="btn btn-solid" id="sendText" href="#book" aria-disabled="true">Text the request</a>
+            <a class="btn btn-ghost" id="sendEmail" href="#book" aria-disabled="true">Email the request</a>
+          </div>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+          <p class="or-call">Prefer to talk? Upstate SC <a href="tel:+18647344923">(864) 734-4923</a> · Western NC <a href="tel:+18286046189">(828) 604-6189</a><br>
+          Email: <a href="mailto:James@TerraLandSolutions.com">James@TerraLandSolutions.com</a></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <p class="foot-big">Got trees?<br><em>We&rsquo;ve got you covered.</em></p>
+      <div class="foot-grid">
+        <div><b>Call</b>
+          Upstate SC — <a href="tel:+18647344923">(864) 734-4923</a><br>
+          Western NC — <a href="tel:+18286046189">(828) 604-6189</a><br>
+          <a href="mailto:James@TerraLandSolutions.com">James@TerraLandSolutions.com</a></div>
+        <div><b>Greenville</b>
+          <address>122 N. Laurens St<br>Greenville, SC 29601</address></div>
+        <div><b>Cashiers</b>
+          <address>549 NC-107<br>Cashiers, NC 28717</address></div>
+      </div>
+      <div class="colophon">
+        <span>© Terra Land Solutions · Greenville, SC — Demo by VFXSYN Web Design</span>
+        <span>Tree · Land Clearing · Septic — since 2017</span>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ===== canopy-to-clearing scroll moment (transform/opacity only) ===== */
+  var track = document.getElementById("canopyTrack");
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (track && !reduce) {
+    var front = document.getElementById("layerFront"),
+        mid   = document.getElementById("layerMid"),
+        back  = document.getElementById("layerBack"),
+        sun   = document.getElementById("layerSun"),
+        field = document.getElementById("layerField"),
+        caps  = track.querySelectorAll(".cap"),
+        ticking = false;
+    function clamp01(v){ return Math.max(0, Math.min(1, v)); }
+    function fade(p, a, b){ return clamp01((p - a) / (b - a)); }
+    function render(){
+      ticking = false;
+      var rect = track.getBoundingClientRect();
+      var total = rect.height - window.innerHeight;
+      var p = total > 0 ? clamp01(-rect.top / total) : 0;
+      front.style.opacity = String(1 - fade(p, 0.05, 0.45));
+      front.style.transform = "translateY(" + (-70 * fade(p, 0.05, 0.45)) + "px)";
+      mid.style.opacity = String(1 - fade(p, 0.3, 0.7));
+      mid.style.transform = "translateY(" + (46 * fade(p, 0.3, 0.7)) + "px)";
+      back.style.opacity = String(1 - 0.75 * fade(p, 0.5, 0.9));
+      sun.style.opacity = String(fade(p, 0.45, 0.85));
+      sun.style.transform = "translateY(" + (40 - 40 * fade(p, 0.45, 0.85)) + "px)";
+      field.style.opacity = String(fade(p, 0.55, 0.95));
+      var active = p < 0.36 ? 0 : (p < 0.72 ? 1 : 2);
+      caps.forEach(function(cap, i){
+        var on = i === active;
+        cap.style.opacity = on ? "1" : "0";
+        cap.style.transform = on ? "translateY(0)" : "translateY(14px)";
+      });
+    }
+    window.addEventListener("scroll", function(){
+      if (!ticking) { ticking = true; window.requestAnimationFrame(render); }
+    }, { passive: true });
+    window.addEventListener("resize", render);
+    render();
+  }
+
+  /* ===== estimate booking availability engine =====
+     One config drives everything. On the live site this same shape is
+     fed by the owner's synced calendar: busy times land in `taken`,
+     days off land in `fullyBooked`, and those slots close on their own.
+     Demo values below are a sample schedule, not real availability. */
+  var BOOKING = {
+    businessPhone: "+18647344923",            // Upstate SC line from their contact page
+    businessEmail: "James@TerraLandSolutions.com",
+    slotMinutes: 90,                          // length of an estimate visit window
+    bufferMinutes: 30,                        // travel buffer between visits
+    leadMinutes: 120,                         // earliest bookable time from now
+    daysShown: 14,
+    hours: {                                  // per weekday, [open, close] in 24h; null = closed
+      0: null,                                // Sunday closed (sample)
+      1: [8, 17], 2: [8, 17], 3: [8, 17],
+      4: [8, 17], 5: [8, 17],
+      6: [8, 12]                              // Saturday morning (sample)
+    },
+    taken: {},                                // "YYYY-MM-DD": [startMinutes, ...] from synced calendar
+    fullyBooked: [],                          // ["YYYY-MM-DD", ...] blackout / fully booked days
+    /* Demo-only sample data so the demo shows realistic taken times.
+       Removed on the live site, where `taken` / `fullyBooked` come from
+       the synced calendar instead. */
+    demoTakenPattern: { 1: [600], 2: [480, 720], 3: [600, 840], 4: [480], 5: [720, 840], 6: [480] },
+    demoFullyBookedOffsets: [3, 9]            // days from today shown fully booked in the demo
+  };
+
+  var daysEl = document.getElementById("days"),
+      slotsEl = document.getElementById("slots"),
+      slotMsg = document.getElementById("slotMsg"),
+      pickedText = document.getElementById("pickedText"),
+      formMsg = document.getElementById("formMsg"),
+      sendText = document.getElementById("sendText"),
+      sendEmail = document.getElementById("sendEmail"),
+      fName = document.getElementById("fName"),
+      fPhone = document.getElementById("fPhone"),
+      fService = document.getElementById("fService"),
+      fNotes = document.getElementById("fNotes");
+
+  var picked = { date: null, start: null, label: "" };
+
+  function isoOf(d){
+    return d.getFullYear() + "-" +
+      String(d.getMonth() + 1).padStart(2, "0") + "-" +
+      String(d.getDate()).padStart(2, "0");
+  }
+  function fmtTime(mins){
+    var h = Math.floor(mins / 60), m = mins % 60,
+        ap = h >= 12 ? "PM" : "AM", h12 = h % 12 === 0 ? 12 : h % 12;
+    return h12 + ":" + String(m).padStart(2, "0") + " " + ap;
+  }
+  function dayLabel(d){
+    return d.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" });
+  }
+  function isFullyBooked(d, offset){
+    return BOOKING.fullyBooked.indexOf(isoOf(d)) > -1 ||
+           BOOKING.demoFullyBookedOffsets.indexOf(offset) > -1;
+  }
+  function slotsFor(d, offset){
+    var hrs = BOOKING.hours[d.getDay()];
+    if (!hrs) return { closed: true, slots: [] };
+    var takenList = (BOOKING.taken[isoOf(d)] || [])
+      .concat(BOOKING.demoTakenPattern[d.getDay()] || []);
+    var full = isFullyBooked(d, offset);
+    var now = new Date();
+    var earliest = new Date(now.getTime() + BOOKING.leadMinutes * 60000);
+    var slots = [], start = hrs[0] * 60, close = hrs[1] * 60;
+    while (start + BOOKING.slotMinutes <= close) {
+      var slotDate = new Date(d.getFullYear(), d.getMonth(), d.getDate(),
+                              Math.floor(start / 60), start % 60);
+      var state = "open";
+      if (full || takenList.indexOf(start) > -1) state = "taken";
+      else if (slotDate <= earliest) state = "past";
+      slots.push({ start: start, state: state,
+                   label: fmtTime(start) + " – " + fmtTime(start + BOOKING.slotMinutes) });
+      start += BOOKING.slotMinutes + BOOKING.bufferMinutes;
+    }
+    return { closed: false, full: full, slots: slots };
+  }
+
+  function renderSlots(d, offset){
+    slotsEl.innerHTML = "";
+    var result = slotsFor(d, offset);
+    if (result.closed) {
+      slotMsg.textContent = "Closed that day in this sample schedule — pick another day, or call (864) 734-4923.";
+      return;
+    }
+    var openCount = 0;
+    result.slots.forEach(function(slot){
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "slot";
+      if (slot.state === "open") {
+        openCount++;
+        b.textContent = slot.label;
+        b.setAttribute("aria-pressed", "false");
+        b.setAttribute("aria-label", slot.label + ", open");
+        b.addEventListener("click", function(){
+          slotsEl.querySelectorAll(".slot").forEach(function(s){ s.setAttribute("aria-pressed", "false"); });
+          b.setAttribute("aria-pressed", "true");
+          picked.date = d; picked.start = slot.start; picked.label = slot.label;
+          updateRequest();
+        });
+      } else {
+        var word = slot.state === "past" ? "Past" : "Taken";
+        b.disabled = true;
+        b.innerHTML = slot.label + "<small>" + word + "</small>";
+        b.setAttribute("aria-label", slot.label + ", " + word.toLowerCase() + ", not available");
+      }
+      slotsEl.appendChild(b);
+    });
+    if (result.full) {
+      slotMsg.textContent = "Fully booked that day — every time is taken. Try the next open day.";
+    } else if (openCount === 0) {
+      slotMsg.textContent = "No open times left that day. Try another day, or call (864) 734-4923.";
+    } else {
+      slotMsg.textContent = openCount + (openCount === 1 ? " open time" : " open times") + " on " + dayLabel(d) + ". Taken times cannot be picked.";
+    }
+  }
+
+  function renderDays(){
+    var today = new Date();
+    var firstOpenBtn = null, firstOpen = null;
+    for (var i = 0; i < BOOKING.daysShown; i++) {
+      (function(offset){
+        var d = new Date(today.getFullYear(), today.getMonth(), today.getDate() + offset);
+        var result = slotsFor(d, offset);
+        var hasOpen = result.slots.some(function(s){ return s.state === "open"; });
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "day";
+        var stateText = result.closed ? "Closed" : (result.full ? "Fully booked" : (hasOpen ? "" : "No times"));
+        b.innerHTML = "<small>" + d.toLocaleDateString("en-US", { weekday: "short" }) + "</small>" +
+                      "<b>" + d.getDate() + "</b>" +
+                      "<span class=\"day-state\">" + stateText + "</span>";
+        b.setAttribute("aria-label", dayLabel(d) + (stateText ? ", " + stateText.toLowerCase() : ", open times available"));
+        if (result.closed || !hasOpen) {
+          b.disabled = true;
+        } else {
+          b.setAttribute("aria-pressed", "false");
+          b.addEventListener("click", function(){
+            daysEl.querySelectorAll(".day").forEach(function(x){ x.setAttribute("aria-pressed", "false"); });
+            b.setAttribute("aria-pressed", "true");
+            picked.date = null; picked.start = null; picked.label = "";
+            renderSlots(d, offset);
+            updateRequest();
+          });
+          if (!firstOpenBtn) { firstOpenBtn = b; firstOpen = { d: d, offset: offset }; }
+        }
+        daysEl.appendChild(b);
+      })(i);
+    }
+    if (firstOpenBtn) {
+      firstOpenBtn.setAttribute("aria-pressed", "true");
+      renderSlots(firstOpen.d, firstOpen.offset);
+    } else {
+      slotMsg.textContent = "No open times in this sample schedule — call (864) 734-4923 to set up your free estimate.";
+    }
+  }
+
+  function composeBody(){
+    var lines = [
+      "Hi Terra Land Solutions, I'd like to request a free estimate.",
+      "",
+      "Name: " + fName.value.trim(),
+      "Phone: " + fPhone.value.trim(),
+      "Service: " + fService.value,
+      "Requested time: " + dayLabel(picked.date) + ", " + picked.label
+    ];
+    if (fNotes.value.trim()) lines.push("Notes: " + fNotes.value.trim());
+    lines.push("", "Please reply to confirm. Thanks!");
+    return lines.join("\n");
+  }
+
+  function updateRequest(){
+    var ready = !!(picked.date && picked.start !== null &&
+                   fName.value.trim() && fPhone.value.trim());
+    if (picked.date && picked.start !== null) {
+      pickedText.textContent = dayLabel(picked.date) + " · " + picked.label;
+    } else {
+      pickedText.textContent = "Pick a day and an open time first.";
+    }
+    if (ready) {
+      var body = composeBody();
+      sendText.href = "sms:" + BOOKING.businessPhone + "?&body=" + encodeURIComponent(body);
+      sendEmail.href = "mailto:" + BOOKING.businessEmail +
+        "?subject=" + encodeURIComponent("Free estimate request — " + fService.value + " — " + dayLabel(picked.date)) +
+        "&body=" + encodeURIComponent(body);
+      sendText.setAttribute("aria-disabled", "false");
+      sendEmail.setAttribute("aria-disabled", "false");
+      formMsg.textContent = "Ready — sending opens your app with this request filled in. Nothing is booked until they reply to confirm.";
+    } else {
+      sendText.href = "#book";
+      sendEmail.href = "#book";
+      sendText.setAttribute("aria-disabled", "true");
+      sendEmail.setAttribute("aria-disabled", "true");
+      if (picked.date && picked.start !== null) {
+        formMsg.textContent = "Add your name and phone so they can reply to confirm.";
+      } else {
+        formMsg.textContent = "";
+      }
+    }
+  }
+
+  [fName, fPhone, fService, fNotes].forEach(function(el){
+    el.addEventListener("input", updateRequest);
+    el.addEventListener("change", updateRequest);
+  });
+  document.getElementById("requestForm").addEventListener("submit", function(e){ e.preventDefault(); });
+
+  renderDays();
+  updateRequest();
+})();
+</script>
+</body>
+</html>

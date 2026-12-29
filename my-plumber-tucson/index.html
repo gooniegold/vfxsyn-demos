@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Plumber Plumbing Services LLC — Tucson, AZ | Family Owned Plumbers</title>
+<meta name="description" content="My Plumber Plumbing Services LLC is a family owned and operated plumbing company in Tucson, AZ. Drain cleaning, sewer repair, water heaters, leak detection, repipes and more. Call (520) 313-7513 or request a booking online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700;6..12,900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sand:#f6ead6; --sand2:#fdf6e9; --card:#fffaf0;
+  --teal:#0d3b3a; --teal2:#14504c; --ink:#17322f;
+  --copper:#9a471c; --copper-bright:#c06a33; --clay:#b4552d;
+  --line:#e2cfae; --muted:#5c4a33;
+  --radius:26px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Nunito Sans",system-ui,sans-serif;background:var(--sand);color:var(--ink);line-height:1.55;overflow-x:hidden}
+h1,h2,h3,.display{font-family:"Fredoka",system-ui,sans-serif;line-height:1.04;text-wrap:balance}
+p{text-wrap:pretty}
+a{color:var(--copper)}
+:focus-visible{outline:3px solid var(--copper);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px 0 64px;position:relative}
+@media(max-width:640px){.wrap{padding:0 16px 0 40px}}
+
+/* ---------- copper pipeline running down the page ---------- */
+.pipe{position:absolute;left:30px;top:0;bottom:0;width:10px;pointer-events:none}
+@media(max-width:640px){.pipe{left:15px}}
+.pipe .track{position:absolute;inset:0;background:#e8d3ae;border-radius:6px;border:1px solid #d9bd8a}
+.pipe .flow{position:absolute;left:2px;right:2px;top:0;height:100%;background:var(--copper-bright);border-radius:6px;transform-origin:top;transform:scaleY(0)}
+.node{position:absolute;left:-40px;top:8px;width:26px;height:26px;border-radius:50%;background:var(--sand2);border:5px solid var(--copper);z-index:2}
+@media(max-width:640px){.node{left:-32px;width:22px;height:22px;border-width:4px}}
+.node::after{content:"";position:absolute;inset:-13px;border:3px solid var(--copper);border-radius:50%;opacity:.45}
+section{position:relative;padding:64px 0}
+.eyebrow{font-weight:900;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--copper);margin-bottom:12px}
+h2{font-size:clamp(2rem,5.4vw,3.4rem);font-weight:600;color:var(--teal);margin-bottom:14px}
+.lede{font-size:1.12rem;max-width:62ch;color:#3d3222}
+
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:50;background:var(--sand2);border-bottom:2px solid var(--line)}
+.bar{max-width:1120px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--teal);min-height:44px}
+.brand .mark{width:46px;height:46px;flex:none}
+.brand b{font-family:"Fredoka",sans-serif;font-size:1.25rem;font-weight:600;display:block;line-height:1}
+.brand span{font-size:.72rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:var(--copper)}
+nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:var(--teal);text-decoration:none;font-weight:800;padding:12px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:999px}
+nav a:hover{background:var(--sand)}
+.callbtn{background:var(--copper);color:#fff!important;padding:12px 20px!important;border-radius:999px;font-family:"Fredoka",sans-serif;font-weight:600}
+.callbtn:hover{background:#843c15}
+
+/* ---------- hero ---------- */
+.hero{padding:56px 0 72px;overflow:hidden}
+.sunarc{position:absolute;right:-140px;top:-90px;width:560px;height:560px;pointer-events:none}
+@media(max-width:640px){.sunarc{width:380px;height:380px;right:-150px;top:-70px}}
+.hero h1{font-size:clamp(2.9rem,9vw,6.2rem);font-weight:700;color:var(--teal);max-width:11ch}
+.hero h1 em{font-style:normal;color:var(--copper)}
+.hero .sub{font-size:clamp(1.05rem,2.4vw,1.3rem);max-width:52ch;margin:22px 0 30px;color:#3d3222}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:14px 28px;border-radius:999px;font-family:"Fredoka",sans-serif;font-size:1.08rem;font-weight:600;text-decoration:none;border:3px solid var(--teal);transition:transform .18s ease-out,opacity .18s ease-out}
+.btn:active{transform:scale(.98)}
+.btn.solid{background:var(--copper);border-color:var(--copper);color:#fff}
+.btn.solid:hover{background:#843c15}
+.btn.line{color:var(--teal);background:transparent}
+.btn.line:hover{background:var(--sand2)}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px;list-style:none}
+.chips li{background:var(--sand2);border:2px solid var(--line);border-radius:999px;padding:9px 16px;font-weight:800;font-size:.92rem;color:var(--teal)}
+.chips li b{color:var(--copper)}
+.mountains{display:block;width:100%;height:auto;margin-top:48px}
+
+/* ---------- services deck ---------- */
+.deck{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+@media(max-width:900px){.deck{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.deck{grid-template-columns:1fr}}
+.svc{background:var(--card);border:2px solid var(--line);border-top:10px solid var(--copper-bright);border-radius:var(--radius);padding:26px 24px 24px;opacity:0;transform:translateY(34px) rotate(var(--tilt,0deg));transition:transform .55s ease-out,opacity .55s ease-out}
+.svc:nth-child(3n+2){border-top-color:var(--teal2)}
+.svc:nth-child(3n){border-top-color:var(--clay)}
+.deck.fanned .svc{opacity:1;transform:translateY(0) rotate(0deg)}
+.deck.fanned .svc:nth-child(1){transition-delay:.02s}.deck.fanned .svc:nth-child(2){transition-delay:.09s}
+.deck.fanned .svc:nth-child(3){transition-delay:.16s}.deck.fanned .svc:nth-child(4){transition-delay:.23s}
+.deck.fanned .svc:nth-child(5){transition-delay:.30s}.deck.fanned .svc:nth-child(6){transition-delay:.37s}
+.svc .num{font-family:"Fredoka",sans-serif;color:var(--copper);font-weight:700;font-size:.95rem;letter-spacing:.1em}
+.svc h3{font-size:1.45rem;font-weight:600;color:var(--teal);margin:8px 0 10px}
+.svc p{color:#463a28}
+.svc ul{list-style:none;margin-top:14px;display:flex;flex-wrap:wrap;gap:7px}
+.svc ul li{background:var(--sand);border-radius:999px;padding:5px 12px;font-size:.85rem;font-weight:800;color:var(--teal)}
+
+/* ---------- family ---------- */
+.family{background:var(--teal);border-radius:36px;padding:52px clamp(22px,5vw,56px);color:#f3e7cf}
+.family h2{color:#fdf6e9}
+.family .eyebrow{color:#e8a06a}
+.family .lede{color:#e9dcc0}
+.fam-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+@media(max-width:820px){.fam-grid{grid-template-columns:1fr}}
+.fam-grid article{border:2px solid #2a615c;border-radius:22px;padding:24px}
+.fam-grid h3{color:#fdf6e9;font-size:1.3rem;font-weight:600;margin-bottom:8px}
+.fam-grid p{color:#e9dcc0}
+.fam-grid .big{font-family:"Fredoka",sans-serif;font-size:2rem;font-weight:700;color:#e8a06a;display:block;margin-bottom:6px}
+
+/* ---------- dispatch board booking ---------- */
+.board{background:var(--teal);border-radius:36px;padding:clamp(22px,4.5vw,48px);color:#f3e7cf;box-shadow:0 24px 0 -12px #d9bd8a}
+.board-head{display:flex;align-items:flex-start;gap:18px;flex-wrap:wrap;border-bottom:2px dashed #2a615c;padding-bottom:22px;margin-bottom:26px}
+.board-head h2{color:#fdf6e9;margin-bottom:6px}
+.board-head .lede{color:#e9dcc0}
+.lights{margin-left:auto;display:flex;gap:10px;padding-top:10px}
+.lights i{width:16px;height:16px;border-radius:50%;background:#2a615c;display:block}
+.lights i.on{background:#e8a06a}
+.step{font-family:"Fredoka",sans-serif;font-weight:600;font-size:1.15rem;color:#fdf6e9;margin:26px 0 12px}
+.step span{color:#e8a06a}
+.days{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 12px;scrollbar-width:thin}
+.day{flex:1 0 104px;min-height:76px;border-radius:18px;border:2px solid #2a615c;background:#11403d;color:#f3e7cf;font-family:inherit;cursor:pointer;padding:10px 8px;text-align:center;transition:transform .15s ease-out,opacity .15s ease-out}
+.day b{display:block;font-family:"Fredoka",sans-serif;font-size:1.05rem;font-weight:600}
+.day small{font-weight:800;font-size:.78rem;color:#cdbd97}
+.day[aria-pressed="true"]{background:var(--copper);border-color:#e8a06a;color:#fff}
+.day[aria-pressed="true"] small{color:#ffe3cc}
+.day:disabled{opacity:.45;cursor:not-allowed}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+@media(max-width:640px){.slots{grid-template-columns:repeat(2,1fr)}}
+.slot{min-height:64px;border-radius:16px;border:2px solid #2a615c;background:#11403d;color:#fdf6e9;font-family:"Fredoka",sans-serif;font-size:1.05rem;font-weight:600;cursor:pointer;padding:10px 6px;transition:transform .15s ease-out,opacity .15s ease-out}
+.slot em{display:block;font-family:"Nunito Sans",sans-serif;font-style:normal;font-size:.72rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase;color:#cdbd97}
+.slot[aria-pressed="true"]{background:var(--copper);border-color:#e8a06a;color:#fff}
+.slot[aria-pressed="true"] em{color:#ffe3cc}
+.slot:disabled{opacity:.45;cursor:not-allowed;text-decoration:line-through}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){.fields{grid-template-columns:1fr}}
+label{font-weight:900;font-size:.9rem;color:#fdf6e9;display:block}
+input,select,textarea{width:100%;margin-top:7px;min-height:52px;border-radius:14px;border:2px solid #2a615c;background:#fdf6e9;color:var(--ink);font:inherit;padding:12px 14px}
+textarea{min-height:84px;resize:vertical}
+.full{grid-column:1/-1}
+.summary{margin-top:24px;background:#11403d;border:2px dashed #2a615c;border-radius:18px;padding:18px 20px;font-weight:800;color:#fdf6e9;min-height:60px}
+.sendrow{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.sendrow .btn{flex:1 1 220px}
+.btn.sand{background:var(--sand2);border-color:var(--sand2);color:var(--teal)}
+.btn.ghosty{background:transparent;border-color:#e8a06a;color:#fdf6e9}
+.honest{margin-top:20px;color:#e9dcc0;font-size:.96rem;max-width:70ch}
+.honest b{color:#fdf6e9}
+
+/* ---------- contact / footer ---------- */
+.contact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:start}
+@media(max-width:820px){.contact-grid{grid-template-columns:1fr}}
+.bigphone{font-family:"Fredoka",sans-serif;font-size:clamp(2rem,6vw,3.4rem);font-weight:700;color:var(--copper);text-decoration:none;display:inline-block;padding:8px 0;min-height:44px}
+.area{background:var(--sand2);border:2px solid var(--line);border-radius:var(--radius);padding:26px}
+.area h3{color:var(--teal);font-size:1.3rem;font-weight:600;margin-bottom:10px}
+.area p{color:#463a28}
+footer{border-top:2px solid var(--line);background:var(--sand2);padding:30px 20px 110px;text-align:center;color:var(--muted);font-weight:700}
+footer a{color:var(--copper)}
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;background:var(--teal);padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:10px}
+.callbar a{flex:1;min-height:52px;display:flex;align-items:center;justify-content:center;border-radius:14px;font-family:"Fredoka",sans-serif;font-weight:600;text-decoration:none;color:#fdf6e9;border:2px solid #2a615c}
+.callbar a.hot{background:var(--copper);border-color:var(--copper);color:#fff}
+@media(max-width:760px){.callbar{display:flex}nav a:not(.callbtn){display:none}}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+  .svc{opacity:1;transform:none}
+  .pipe .flow{transform:scaleY(1)}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a class="brand" href="#top" aria-label="My Plumber Plumbing Services LLC, home">
+      <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#0d3b3a"/><path d="M12 32a12 12 0 0 1 24 0" fill="none" stroke="#e8a06a" stroke-width="4" stroke-linecap="round"/><path d="M17 32a7 7 0 0 1 14 0" fill="none" stroke="#fdf6e9" stroke-width="4" stroke-linecap="round"/><rect x="9" y="32" width="30" height="4" rx="2" fill="#c06a33"/></svg>
+      <span><b>My Plumber</b><span>Plumbing Services LLC</span></span>
+    </a>
+    <nav aria-label="Page">
+      <a href="#services">Services</a>
+      <a href="#family">Family owned</a>
+      <a href="#book">Book</a>
+      <a class="callbtn" href="tel:+15203137513">Call (520) 313-7513</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+  <div class="pipe" aria-hidden="true"><div class="track"></div><div class="flow" id="flow"></div></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="h1">
+    <span class="node" aria-hidden="true"></span>
+    <svg class="sunarc" viewBox="0 0 200 200" aria-hidden="true">
+      <circle cx="100" cy="100" r="96" fill="none" stroke="#e2cfae" stroke-width="3"/>
+      <circle cx="100" cy="100" r="74" fill="none" stroke="#d9a05f" stroke-width="3"/>
+      <circle cx="100" cy="100" r="52" fill="#eec27f"/>
+      <circle cx="100" cy="100" r="34" fill="#e09a4e"/>
+    </svg>
+    <p class="eyebrow">Family owned &amp; operated · Tucson, Arizona</p>
+    <h1 id="h1">Plumbing done <em>like family.</em></h1>
+    <p class="sub">My Plumber Plumbing Services LLC is Joe, Tanya &amp; Sons — a Tucson family crew for everything from a blocked drain to a full repipe. Emergency plumbing, sewer lines, water heaters and leak detection, handled with prompt communication from the first call.</p>
+    <div class="cta">
+      <a class="btn solid" href="tel:+15203137513">Call (520) 313-7513</a>
+      <a class="btn line" href="#book">Request a booking</a>
+    </div>
+    <ul class="chips">
+      <li><b>Emergency</b> plumbing in Tucson</li>
+      <li>Licensed · <b>ROC #337614</b></li>
+      <li>Drains to <b>sewer lines</b></li>
+      <li><b>307 E Grant Rd</b>, Tucson</li>
+    </ul>
+    <svg class="mountains" viewBox="0 0 1000 150" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 150 L140 60 L260 118 L400 34 L540 110 L680 48 L820 116 L1000 56 L1000 150 Z" fill="#14504c"/>
+      <path d="M0 150 L180 96 L340 138 L520 82 L700 132 L880 92 L1000 126 L1000 150 Z" fill="#0d3b3a"/>
+      <g fill="#0d3b3a"><path d="M856 150 v-58 a7 7 0 0 1 14 0 v20 h10 v-14 a6 6 0 0 1 12 0 v30 a6 6 0 0 1 -6 6 h-16 v16 Z"/></g>
+      <g fill="#14504c"><path d="M96 150 v-44 a6 6 0 0 1 12 0 v14 h8 v-10 a5 5 0 0 1 10 0 v24 a5 5 0 0 1 -5 5 h-13 v11 Z"/></g>
+    </svg>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" aria-labelledby="svc-h">
+    <span class="node" aria-hidden="true"></span>
+    <p class="eyebrow">What we fix</p>
+    <h2 id="svc-h">One crew, the whole pipe run.</h2>
+    <p class="lede">From the kitchen drain to the sewer line under the street — these are the jobs My Plumber handles across Tucson and the surrounding areas.</p>
+    <div class="deck" id="deck">
+      <article class="svc" style="--tilt:-2.5deg">
+        <span class="num">01 / DRAINS</span>
+        <h3>Drain cleaning &amp; hydro jetting</h3>
+        <p>Blocked drains cleared and restored to full working order, with hydro jetting to scour built-up gunk out of the line.</p>
+        <ul><li>Drain cleaning</li><li>Hydro jetting</li><li>Garbage disposals</li></ul>
+      </article>
+      <article class="svc" style="--tilt:2deg">
+        <span class="num">02 / SEWER</span>
+        <h3>Sewer repair &amp; Perma Liner</h3>
+        <p>Sewer line repair and replacement, plus trenchless Perma Liner pipelining that restores a buried line without digging up the yard.</p>
+        <ul><li>Sewer repair</li><li>Sewer replacement</li><li>Perma Liner</li></ul>
+      </article>
+      <article class="svc" style="--tilt:-1.5deg">
+        <span class="num">03 / WATER HEATERS</span>
+        <h3>Water heater install &amp; service</h3>
+        <p>Installation and yearly maintenance — tank flushing to clear sediment, and burner or element inspection so the hot water keeps coming.</p>
+        <ul><li>Installation</li><li>Yearly maintenance</li><li>Tank flushing</li></ul>
+      </article>
+      <article class="svc" style="--tilt:2.5deg">
+        <span class="num">04 / LEAKS</span>
+        <h3>Leak detection &amp; camera inspections</h3>
+        <p>Leak detection and location with modern equipment, and digital camera inspections that show exactly what is happening inside the line.</p>
+        <ul><li>Leak detection</li><li>Camera inspections</li><li>Repair estimates</li></ul>
+      </article>
+      <article class="svc" style="--tilt:-2deg">
+        <span class="num">05 / LINES</span>
+        <h3>Gas lines, water lines &amp; repipes</h3>
+        <p>Gas line service by certified technicians, water line wraps, repairs and replacements, and full repipes for aging homes.</p>
+        <ul><li>Gas line services</li><li>Water lines</li><li>Repipe specialist</li></ul>
+      </article>
+      <article class="svc" style="--tilt:1.5deg">
+        <span class="num">06 / BACKFLOW</span>
+        <h3>Backflow prevention &amp; certification</h3>
+        <p>Annual certification with precision pressure gauges, and repairs with new seals and valves to meet local municipal codes.</p>
+        <ul><li>Annual certification</li><li>Valve repairs</li><li>Code compliance</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAMILY -->
+  <section id="family" aria-labelledby="fam-h">
+    <span class="node" aria-hidden="true"></span>
+    <div class="family">
+      <p class="eyebrow">Joe / Tanya &amp; Sons</p>
+      <h2 id="fam-h">Family first, on every call.</h2>
+      <p class="lede">In their own words, the mission is the highest standards of quality, integrity and compassion — peace of mind through prompt communication, ethical workmanship and family-first beliefs.</p>
+      <div class="fam-grid">
+        <article>
+          <span class="big">Family</span>
+          <h3>Owned &amp; operated</h3>
+          <p>A Tucson family business, not a franchise call center. The people who answer are the people who stand behind the work.</p>
+        </article>
+        <article>
+          <span class="big">ROC #337614</span>
+          <h3>Licensed in Arizona</h3>
+          <p>Licensed, bonded and insured, with the Arizona Registrar of Contractors license number right up front where you can check it.</p>
+        </article>
+        <article>
+          <span class="big">Tucson</span>
+          <h3>Based on E Grant Rd</h3>
+          <p>Home base at 307 E Grant Rd, serving Tucson and surrounding areas — drain, sewer, water heater and emergency work.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section id="book" aria-labelledby="book-h">
+    <span class="node" aria-hidden="true"></span>
+    <div class="board">
+      <div class="board-head">
+        <div>
+          <p class="eyebrow" style="color:#e8a06a">Dispatch board</p>
+          <h2 id="book-h">Pick a window. We will confirm.</h2>
+          <p class="lede">Choose a day and an open arrival window, tell us what is going on, and send the request by text or email. Nothing is booked until My Plumber replies and confirms your time.</p>
+        </div>
+        <div class="lights" aria-hidden="true"><i class="on"></i><i></i><i class="on"></i></div>
+      </div>
+
+      <p class="step"><span>1.</span> Pick a day</p>
+      <div class="days" id="days" role="group" aria-label="Choose a day"></div>
+
+      <p class="step"><span>2.</span> Pick an arrival window</p>
+      <div class="slots" id="slots" role="group" aria-label="Choose an arrival window"></div>
+
+      <p class="step"><span>3.</span> Your details</p>
+      <form id="bookform" novalidate>
+        <div class="fields">
+          <label>Your name
+            <input name="name" autocomplete="name" placeholder="Full name">
+          </label>
+          <label>Best phone
+            <input name="phone" type="tel" autocomplete="tel" placeholder="(520) 555-0100">
+          </label>
+          <label class="full">What do you need?
+            <select name="service">
+              <option>Drain cleaning</option>
+              <option>Emergency plumbing</option>
+              <option>Sewer line repair / replacement</option>
+              <option>Water heater install or service</option>
+              <option>Leak detection</option>
+              <option>Camera inspection</option>
+              <option>Gas line service</option>
+              <option>Water line repair / replacement</option>
+              <option>Repipe</option>
+              <option>Hydro jetting</option>
+              <option>Perma Liner</option>
+              <option>Garbage disposal</option>
+              <option>Backflow certification</option>
+              <option>Something else</option>
+            </select>
+          </label>
+          <label class="full">Anything we should know?
+            <textarea name="notes" placeholder="Where is the problem, how bad is it, gate or dog notes..."></textarea>
+          </label>
+        </div>
+      </form>
+
+      <div class="summary" id="summary" aria-live="polite">Pick a day and an open window above, and your request will be ready to send.</div>
+      <div class="sendrow">
+        <a class="btn sand" id="sendtext" href="sms:+15203137513">Text this request</a>
+        <a class="btn ghosty" id="sendmail" href="mailto:support@myplumberps.com">Email this request</a>
+      </div>
+      <p class="honest"><b>How booking works:</b> this page sends a request — it does not lock in a time by itself. On the live site, the board syncs with the My Plumber calendar, so taken times close automatically and only real open windows show. Your visit is booked only when they reply to confirm. Water pouring out right now? Skip the board and call <a href="tel:+15203137513" style="color:#e8a06a;font-weight:900">(520) 313-7513</a>.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section aria-labelledby="contact-h">
+    <span class="node" aria-hidden="true"></span>
+    <div class="contact-grid">
+      <div>
+        <p class="eyebrow">Talk to the family</p>
+        <h2 id="contact-h">Call My Plumber.</h2>
+        <a class="bigphone" href="tel:+15203137513">(520) 313-7513</a>
+        <p class="lede">Prefer to write it out? Email <a href="mailto:support@myplumberps.com"><b>support@myplumberps.com</b></a> or send a booking request from the dispatch board above.</p>
+      </div>
+      <div class="area">
+        <h3>Tucson &amp; surrounding areas</h3>
+        <p>My Plumber Plumbing Services LLC<br>307 E Grant Rd<br>Tucson, AZ 85705</p>
+        <p style="margin-top:12px">Family owned &amp; operated · Licensed, bonded &amp; insured · ROC #337614</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © My Plumber Plumbing Services LLC · Tucson, AZ — Demo by VFXSYN Web Design<br>
+  <a href="tel:+15203137513">(520) 313-7513</a> · <a href="mailto:support@myplumberps.com">support@myplumberps.com</a>
+</footer>
+
+<div class="callbar">
+  <a href="tel:+15203137513">Call now</a>
+  <a href="sms:+15203137513">Text us</a>
+  <a class="hot" href="#book">Book</a>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Pipeline fill follows scroll (transform only) */
+  var flow=document.getElementById("flow");
+  var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function onScroll(){
+    if(reduced||!flow)return;
+    var max=document.documentElement.scrollHeight-window.innerHeight;
+    var p=max>0?Math.min(1,Math.max(0,window.scrollY/max)):0;
+    flow.style.transform="scaleY("+p+")";
+  }
+  window.addEventListener("scroll",onScroll,{passive:true});
+  onScroll();
+
+  /* Services deck fans out when it scrolls into view */
+  var deck=document.getElementById("deck");
+  if(reduced||!("IntersectionObserver" in window)){deck.classList.add("fanned");}
+  else{
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){if(e.isIntersecting){deck.classList.add("fanned");io.disconnect();}});
+    },{threshold:0.12});
+    io.observe(deck);
+  }
+
+  /* ===== Availability engine =====
+     One config drives the whole board. On the live site this same
+     board reads the owner's real calendar: busy times arrive as
+     taken slots and close automatically. Hours are set with the
+     owner at setup; the seed data below is demo data only. */
+  var AVAILABILITY={
+    timezone:"America/Phoenix",
+    hours:{0:null,1:[8,17],2:[8,17],3:[8,17],4:[8,17],5:[8,17],6:[8,17]}, /* Sun closed, Mon-Sat 8-5 */
+    slotMinutes:90,
+    bufferMinutes:30,
+    leadMinutes:120,
+    daysAhead:7,
+    blackouts:[],              /* day offsets closed entirely */
+    taken:{1:[0,2],2:[1],5:[0,3]}, /* demo seed: day offset -> slot indexes */
+    fullDays:[3]               /* demo seed: fully booked day offsets */
+  };
+
+  var dayBox=document.getElementById("days");
+  var slotBox=document.getElementById("slots");
+  var summary=document.getElementById("summary");
+  var form=document.getElementById("bookform");
+  var sendText=document.getElementById("sendtext");
+  var sendMail=document.getElementById("sendmail");
+  var selDay=null, selSlot=null;
+
+  function fmt(mins){
+    var h=Math.floor(mins/60), m=mins%60;
+    var ap=h>=12?"PM":"AM"; var hh=h%12; if(hh===0)hh=12;
+    return hh+":"+(m<10?"0":"")+m+" "+ap;
+  }
+  function dayDate(offset){
+    var d=new Date(); d.setHours(0,0,0,0); d.setDate(d.getDate()+offset); return d;
+  }
+  function dayLabel(d){
+    return d.toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"});
+  }
+  function slotsFor(offset){
+    var d=dayDate(offset), hrs=AVAILABILITY.hours[d.getDay()];
+    if(!hrs||AVAILABILITY.blackouts.indexOf(offset)>=0)return{closed:true,slots:[]};
+    var out=[], i=0, now=new Date();
+    for(var start=hrs[0]*60; start+AVAILABILITY.slotMinutes<=hrs[1]*60;
+        start+=AVAILABILITY.slotMinutes+AVAILABILITY.bufferMinutes){
+      var when=new Date(d); when.setMinutes(start);
+      var past=when.getTime() < now.getTime()+AVAILABILITY.leadMinutes*60000;
+      var taken=(AVAILABILITY.taken[offset]||[]).indexOf(i)>=0
+             || AVAILABILITY.fullDays.indexOf(offset)>=0;
+      out.push({index:i,start:start,end:start+AVAILABILITY.slotMinutes,
+                label:fmt(start)+" – "+fmt(start+AVAILABILITY.slotMinutes),
+                taken:taken,past:past,open:!taken&&!past});
+      i++;
+    }
+    return{closed:false,slots:out};
+  }
+
+  function renderDays(){
+    dayBox.innerHTML="";
+    for(var off=0;off<AVAILABILITY.daysAhead;off++){
+      (function(offset){
+        var d=dayDate(offset), info=slotsFor(offset);
+        var open=info.slots.filter(function(s){return s.open;}).length;
+        var b=document.createElement("button");
+        b.type="button"; b.className="day";
+        var top=offset===0?"Today":d.toLocaleDateString("en-US",{weekday:"short"});
+        var sub=info.closed?"Closed":(open===0?"Fully booked":open+" open");
+        b.innerHTML="<b>"+top+"</b>"+d.toLocaleDateString("en-US",{month:"short",day:"numeric"})+"<br><small>"+sub+"</small>";
+        b.setAttribute("aria-label",dayLabel(d)+", "+sub);
+        b.setAttribute("aria-pressed",selDay===offset?"true":"false");
+        if(info.closed||open===0){b.disabled=true;}
+        else{b.addEventListener("click",function(){selDay=offset;selSlot=null;renderDays();renderSlots();update();});}
+        dayBox.appendChild(b);
+      })(off);
+    }
+  }
+
+  function renderSlots(){
+    slotBox.innerHTML="";
+    if(selDay===null){
+      slotBox.innerHTML="<p style='grid-column:1/-1;color:#e9dcc0;font-weight:800'>Pick a day first and the open windows will show here.</p>";
+      return;
+    }
+    slotsFor(selDay).slots.forEach(function(slot){
+      var b=document.createElement("button");
+      b.type="button"; b.className="slot";
+      var tag=slot.open?"Open":(slot.past?"Past":"Taken");
+      b.innerHTML=slot.label+"<em>"+tag+"</em>";
+      b.setAttribute("aria-label",slot.label+", "+tag);
+      b.setAttribute("aria-pressed",selSlot===slot.index?"true":"false");
+      if(!slot.open){b.disabled=true;}
+      else{b.addEventListener("click",function(){selSlot=slot.index;renderSlots();update();});}
+      slotBox.appendChild(b);
+    });
+  }
+
+  function chosen(){
+    if(selDay===null||selSlot===null)return null;
+    var slot=slotsFor(selDay).slots[selSlot];
+    if(!slot||!slot.open)return null;
+    return{day:dayLabel(dayDate(selDay)),window:slot.label};
+  }
+
+  function update(){
+    var c=chosen();
+    var f=new FormData(form);
+    var service=f.get("service")||"Plumbing service";
+    if(!c){
+      summary.textContent="Pick a day and an open window above, and your request will be ready to send.";
+      sendText.href="sms:+15203137513";
+      sendMail.href="mailto:support@myplumberps.com";
+      return;
+    }
+    summary.textContent="Requesting: "+service+" — "+c.day+", "+c.window+" arrival window. My Plumber confirms by reply before anything is booked.";
+    var lines=[
+      "Hi My Plumber, booking request from your website.",
+      "",
+      "Service: "+service,
+      "Day: "+c.day,
+      "Arrival window: "+c.window,
+      "Name: "+(f.get("name")||""),
+      "Phone: "+(f.get("phone")||""),
+      "Notes: "+(f.get("notes")||""),
+      "",
+      "Please reply to confirm if that window works. Thank you!"
+    ];
+    var body=lines.join("\n");
+    sendText.href="sms:+15203137513?&body="+encodeURIComponent(body);
+    sendMail.href="mailto:support@myplumberps.com?subject="
+      +encodeURIComponent("Booking request: "+service+" — "+c.day)
+      +"&body="+encodeURIComponent(body);
+  }
+
+  form.addEventListener("input",update);
+  form.addEventListener("change",update);
+  renderDays();
+  renderSlots();
+  update();
+})();
+</script>
+</body>
+</html>

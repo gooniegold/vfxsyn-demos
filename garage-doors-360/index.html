@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garage Doors 360 — 24/7 Garage Door Repair in Willow Springs, IL</title>
+<meta name="description" content="Veteran-owned, family-operated garage door repair and installation in Willow Springs, IL and Chicago's southwest suburbs. 24/7 emergency service. Call or text 708-377-9797.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#141311; --panel:#1d1b17; --panel2:#24211b; --line:#3d382e;
+  --ink:#f4f0e6; --muted:#d8d0be; --faint:#b8b09c;
+  --amber:#ffb000; --amber-ink:#1a1400; --red:#ff5a3c;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+  --sans:"Space Grotesk",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.55;padding-bottom:72px;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.mono{font-family:var(--mono)}
+
+/* dispatch strip */
+.strip{background:var(--amber);color:var(--amber-ink);font-family:var(--mono);font-size:.82rem;font-weight:600}
+.strip .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;justify-content:space-between;padding-top:8px;padding-bottom:8px}
+.strip a{display:inline-flex;align-items:center;min-height:44px;font-size:1rem;text-decoration:none}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--red);margin-right:8px;vertical-align:middle}
+
+/* header */
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+.brand{font-weight:900;font-size:1.35rem;letter-spacing:.02em;text-decoration:none;line-height:1}
+.brand span{color:var(--amber)}
+.brand small{display:block;font-family:var(--mono);font-weight:500;font-size:.68rem;color:var(--faint);letter-spacing:.14em;margin-top:5px}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{font-family:var(--mono);font-size:.82rem;text-decoration:none;color:var(--muted);padding:12px 12px;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{color:var(--amber)}
+
+/* hero */
+.hero{position:relative;border-bottom:1px solid var(--line);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center;padding-top:56px;padding-bottom:56px}
+.eyebrow{font-family:var(--mono);color:var(--amber);font-size:.85rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+h1{font-size:clamp(2.7rem,7vw,5.2rem);font-weight:900;line-height:.98;letter-spacing:-.01em;text-wrap:balance;margin:16px 0 18px;text-transform:uppercase}
+h1 .amber{color:var(--amber)}
+.lede{color:var(--muted);font-size:1.12rem;max-width:34rem;text-wrap:pretty}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:14px 24px;font-weight:800;font-size:1.02rem;text-decoration:none;border:2px solid var(--amber);cursor:pointer;font-family:var(--sans)}
+.btn-solid{background:var(--amber);color:var(--amber-ink)}
+.btn-solid:hover{background:#ffc233}
+.btn-ghost{background:transparent;color:var(--amber)}
+.btn-ghost:hover{background:var(--panel2)}
+.hero-facts{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:30px;font-family:var(--mono);font-size:.85rem;color:var(--muted)}
+.hero-facts b{color:var(--ink)}
+
+/* the 360 dial */
+.dial-box{position:relative;width:min(430px,100%);aspect-ratio:1;margin:0 auto}
+.dial-box svg{width:100%;height:100%;display:block}
+#dialRot{transform-origin:50% 50%}
+.dial-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;pointer-events:none}
+.dial-center .big{font-size:clamp(4.2rem,10vw,6.4rem);font-weight:900;line-height:.9;color:var(--ink)}
+.dial-center .big span{color:var(--amber)}
+.dial-center .cap{font-family:var(--mono);font-size:.78rem;letter-spacing:.22em;color:var(--muted);margin-top:8px;text-transform:uppercase}
+
+/* booking console */
+section{padding:64px 0}
+.sec-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px 24px;margin-bottom:26px}
+h2{font-size:clamp(1.9rem,4.5vw,2.9rem);font-weight:900;text-transform:uppercase;line-height:1.05;text-wrap:balance}
+.sec-head p{color:var(--muted);max-width:30rem}
+.console{background:var(--panel);border:1px solid var(--line);border-top:6px solid var(--amber)}
+.console-bar{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:.82rem;color:var(--muted)}
+.console-bar b{color:var(--amber);letter-spacing:.1em}
+.console-body{display:grid;grid-template-columns:1.25fr .75fr;gap:0}
+.console-main{padding:22px 20px 26px}
+.console-side{border-left:1px solid var(--line);padding:22px 20px 26px;background:var(--panel2)}
+.step-label{font-family:var(--mono);font-size:.8rem;font-weight:600;letter-spacing:.12em;color:var(--amber);text-transform:uppercase;margin:22px 0 12px}
+.step-label:first-child{margin-top:0}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.day{background:var(--bg);border:1px solid var(--line);color:var(--ink);font-family:var(--mono);padding:10px 4px;min-height:64px;cursor:pointer;text-align:center}
+.day .dow{display:block;font-size:.7rem;letter-spacing:.1em;color:var(--faint);text-transform:uppercase}
+.day .dnum{display:block;font-size:1.15rem;font-weight:600;margin:2px 0}
+.day .dstat{display:block;font-size:.66rem;color:var(--amber)}
+.day[aria-pressed="true"]{border-color:var(--amber);background:#2b2413}
+.day:disabled{opacity:.45;cursor:not-allowed}
+.day:disabled .dstat{color:var(--faint)}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:8px}
+.slot{background:var(--bg);border:1px solid var(--line);color:var(--ink);font-family:var(--mono);font-size:.95rem;min-height:52px;padding:8px;cursor:pointer}
+.slot em{display:block;font-style:normal;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+.slot:hover:not(:disabled){border-color:var(--amber)}
+.slot[aria-pressed="true"]{background:var(--amber);color:var(--amber-ink);border-color:var(--amber);font-weight:600}
+.slot:disabled{opacity:.5;cursor:not-allowed;text-decoration:line-through}
+label{display:block;font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:16px 0 6px}
+input,select,textarea{width:100%;min-height:48px;background:var(--bg);border:1px solid var(--line);color:var(--ink);font-family:var(--sans);font-size:1rem;padding:12px}
+textarea{min-height:76px;resize:vertical}
+.readout{font-family:var(--mono);font-size:.88rem;background:var(--bg);border:1px dashed var(--line);padding:14px;margin-top:20px;color:var(--muted);white-space:pre-wrap;word-break:break-word}
+.readout b{color:var(--amber)}
+.send-row{display:grid;gap:10px;margin-top:16px}
+.send-row .btn{width:100%}
+.btn[aria-disabled="true"]{opacity:.55}
+.honest{font-size:.92rem;color:var(--muted);margin-top:18px}
+.honest b{color:var(--ink)}
+.emergency-note{border:1px solid var(--red);padding:14px 16px;margin-top:18px;font-size:.95rem}
+.emergency-note b{color:#ff8a70}
+.emergency-note a{color:var(--ink);font-weight:800}
+
+/* services as door panels */
+.panels{border:1px solid var(--line)}
+.panel-row{display:grid;grid-template-columns:14px 64px 1fr auto;gap:18px;align-items:center;background:var(--panel);border-bottom:1px solid var(--line);padding:22px 20px 22px 0;text-decoration:none;min-height:44px}
+.panel-row:last-child{border-bottom:0}
+.panel-row .seg{align-self:stretch;background:var(--line)}
+.panel-row:hover .seg,.panel-row:focus-visible .seg{background:var(--amber)}
+.panel-row .num{font-family:var(--mono);color:var(--amber);font-weight:600}
+.panel-row h3{font-size:1.3rem;font-weight:800;text-transform:uppercase}
+.panel-row p{color:var(--muted);margin-top:4px;max-width:44rem}
+.panel-row .go{font-family:var(--mono);color:var(--amber);font-size:.85rem;white-space:nowrap}
+
+/* proof strip */
+.proof{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);background:var(--panel)}
+.proof div{padding:24px 20px;border-right:1px solid var(--line)}
+.proof div:last-child{border-right:0}
+.proof .v{font-size:1.9rem;font-weight:900;color:var(--amber);line-height:1}
+.proof .k{font-family:var(--mono);font-size:.78rem;color:var(--muted);margin-top:8px;text-transform:uppercase;letter-spacing:.06em}
+
+/* towns */
+.towns{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}
+.town{border:1px solid var(--line);background:var(--panel);font-family:var(--mono);padding:16px;min-height:52px;display:flex;align-items:center;gap:10px}
+.town::before{content:"";width:8px;height:8px;background:var(--amber);flex:none}
+.town.home{border-color:var(--amber);color:var(--amber);font-weight:600}
+
+/* protocol */
+.proto{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.proto div{border:1px solid var(--line);background:var(--panel);padding:24px 20px}
+.proto .n{font-family:var(--mono);color:var(--amber);font-weight:600}
+.proto h3{margin:10px 0 6px;font-size:1.15rem;text-transform:uppercase}
+.proto p{color:var(--muted)}
+.proto a{color:var(--amber);font-weight:700}
+
+footer{border-top:1px solid var(--line);padding:40px 0 28px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:18px 32px;justify-content:space-between;align-items:flex-start}
+footer .fbrand{font-weight:900;font-size:1.2rem}
+footer .fbrand span{color:var(--amber)}
+footer p,footer a{color:var(--muted);font-size:.95rem}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+.copy{font-family:var(--mono);font-size:.8rem;color:var(--faint);margin-top:26px}
+
+/* sticky call bar */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:1fr 1fr 1fr;background:#0e0d0b;border-top:2px solid var(--amber);padding-bottom:env(safe-area-inset-bottom)}
+.callbar a{display:flex;align-items:center;justify-content:center;min-height:60px;font-weight:800;text-decoration:none;font-size:.98rem;padding:8px 4px;text-align:center}
+.callbar a.hot{background:var(--amber);color:var(--amber-ink)}
+.callbar a:not(.hot):hover{color:var(--amber)}
+
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr;padding-top:40px;padding-bottom:44px}
+  .dial-box{width:min(300px,86vw)}
+  .console-body{grid-template-columns:1fr}
+  .console-side{border-left:0;border-top:1px solid var(--line)}
+  .proof{grid-template-columns:1fr 1fr}
+  .proof div{border-bottom:1px solid var(--line)}
+  .proto{grid-template-columns:1fr}
+  nav{display:none}
+}
+@media (max-width:520px){
+  .days{grid-template-columns:repeat(4,1fr)}
+  .panel-row{grid-template-columns:10px 40px 1fr;padding-right:14px;gap:12px}
+  .panel-row .go{display:none}
+  .strip .wrap{justify-content:flex-start}
+  section{padding:48px 0}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+
+<div class="strip"><div class="wrap">
+  <span><span class="dot" aria-hidden="true"></span>24/7 EMERGENCY SERVICE — WILLOW SPRINGS, IL</span>
+  <a href="tel:+17083779797">CALL / TEXT 708-377-9797</a>
+</div></div>
+
+<header><div class="wrap">
+  <a class="brand" href="#top">GARAGE DOORS <span>360</span><small>VETERAN-OWNED · FAMILY-OPERATED</small></a>
+  <nav aria-label="Page">
+    <a href="#book">Book a visit</a>
+    <a href="#services">Services</a>
+    <a href="#area">Service area</a>
+    <a href="tel:+17083779797">708-377-9797</a>
+  </nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow">Residential garage door repair &amp; installation</p>
+    <h1>Door stuck?<br>We answer<br><span class="amber">around the clock.</span></h1>
+    <p class="lede">Broken springs, damaged cables, dead openers, new doors. Garage Doors 360 is a veteran-owned, husband-and-wife company based in Willow Springs, serving Chicago&rsquo;s southwest suburbs — with 24/7 emergency service and free estimates.</p>
+    <div class="cta-row">
+      <a class="btn btn-solid" href="tel:+17083779797">Call 708-377-9797</a>
+      <a class="btn btn-ghost" href="#book">Request a visit &darr;</a>
+    </div>
+    <div class="hero-facts">
+      <span><b>24/7</b> emergency service</span>
+      <span><b>Free</b> estimates</span>
+      <span><b>5.0</b> Google rating</span>
+      <span>Call <b>or text</b></span>
+    </div>
+  </div>
+  <div class="dial-box" aria-hidden="true">
+    <svg viewBox="0 0 400 400" role="presentation">
+      <circle cx="200" cy="200" r="188" fill="none" stroke="#3d382e" stroke-width="2"/>
+      <circle cx="200" cy="200" r="140" fill="none" stroke="#3d382e" stroke-width="1"/>
+      <g id="dialRot">
+        <circle cx="200" cy="200" r="164" fill="none" stroke="#ffb000" stroke-width="10" stroke-dasharray="4 24.8"/>
+        <circle cx="200" cy="36" r="11" fill="#ff5a3c"/>
+        <text x="200" y="82" fill="#d8d0be" font-family="IBM Plex Mono,monospace" font-size="15" text-anchor="middle">24H</text>
+        <text x="330" y="206" fill="#b8b09c" font-family="IBM Plex Mono,monospace" font-size="14" text-anchor="middle">90&deg;</text>
+        <text x="200" y="338" fill="#b8b09c" font-family="IBM Plex Mono,monospace" font-size="14" text-anchor="middle">180&deg;</text>
+        <text x="70" y="206" fill="#b8b09c" font-family="IBM Plex Mono,monospace" font-size="14" text-anchor="middle">270&deg;</text>
+      </g>
+    </svg>
+    <div class="dial-center"><div class="big">360<span>&deg;</span></div><div class="cap">Every hour covered</div></div>
+  </div>
+</div></div>
+
+<!-- BOOKING -->
+<section id="book"><div class="wrap">
+  <div class="sec-head">
+    <h2>Dispatch board:<br>request a visit</h2>
+    <p>Pick a day and an open time — early and late estimate-visit slots included. Your request goes straight to Garage Doors 360 by text or email.</p>
+  </div>
+
+  <div class="console">
+    <div class="console-bar"><span><b>&#9679; REQUEST CONSOLE</b></span><span>AMERICA/CHICAGO · ESTIMATE VISITS</span><span id="consoleClock">--:--</span></div>
+    <div class="console-body">
+      <div class="console-main">
+        <p class="step-label">01 / Pick a day</p>
+        <div class="days" id="dayRow" role="group" aria-label="Choose a day"></div>
+        <p class="step-label">02 / Pick an open time</p>
+        <div class="slots" id="slotRow" role="group" aria-label="Choose a time"></div>
+        <p class="honest">Times shown are <b>estimate-visit windows</b>, not emergency dispatch. Early and late slots are for getting an estimate scheduled around work — for a door that will not move tonight, call direct.</p>
+      </div>
+      <div class="console-side">
+        <p class="step-label">03 / Your details</p>
+        <label for="fService">Service needed</label>
+        <select id="fService">
+          <option>Garage door repair</option>
+          <option>Broken spring replacement</option>
+          <option>Cable repair</option>
+          <option>Opener installation / repair</option>
+          <option>New garage door installation</option>
+          <option>Custom garage door</option>
+          <option>Free estimate</option>
+        </select>
+        <label for="fName">Your name</label>
+        <input id="fName" type="text" autocomplete="name" placeholder="Name">
+        <label for="fTown">Town</label>
+        <input id="fTown" type="text" autocomplete="address-level2" placeholder="e.g. Orland Park">
+        <label for="fNotes">What is the door doing?</label>
+        <textarea id="fNotes" placeholder="e.g. Spring snapped, door will not open"></textarea>
+
+        <div class="readout" id="readout" aria-live="polite">Select a day and time to build your request.</div>
+
+        <div class="send-row">
+          <a class="btn btn-solid" id="sendText" href="#book" aria-disabled="true">Select a time first</a>
+          <a class="btn btn-ghost" id="sendMail" href="#book" aria-disabled="true">Select a time first</a>
+        </div>
+
+        <p class="honest"><b>How this works:</b> this page builds your request — nothing is booked until Garage Doors 360 replies and confirms. In the live version, this board syncs with their calendar, so taken times close automatically and only real open times show.</p>
+        <div class="emergency-note"><b>Emergency right now?</b> Do not wait on a form. Call or text <a href="tel:+17083779797">708-377-9797</a> — 24/7 emergency service.</div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- SERVICES -->
+<section id="services" style="padding-top:0"><div class="wrap">
+  <div class="sec-head">
+    <h2>What we fix<br>&amp; install</h2>
+    <p>Residential garage door specialists. Honest recommendations, transparent pricing, free estimates — directly from the owners.</p>
+  </div>
+  <div class="panels">
+    <a class="panel-row" href="#book" data-service="Broken spring replacement"><span class="seg"></span><span class="num">S-01</span><span><h3>Broken springs</h3><p>Spring replacement when the door gets heavy, crooked, or will not lift at all.</p></span><span class="go">REQUEST &rarr;</span></a>
+    <a class="panel-row" href="#book" data-service="Cable repair"><span class="seg"></span><span class="num">S-02</span><span><h3>Damaged cables</h3><p>Professional door and cable repairs to get the door tracking straight and safe again.</p></span><span class="go">REQUEST &rarr;</span></a>
+    <a class="panel-row" href="#book" data-service="Opener installation / repair"><span class="seg"></span><span class="num">S-03</span><span><h3>Garage door openers</h3><p>New opener installation, plus repair when the opener quits before the door does.</p></span><span class="go">REQUEST &rarr;</span></a>
+    <a class="panel-row" href="#book" data-service="New garage door installation"><span class="seg"></span><span class="num">S-04</span><span><h3>New garage doors</h3><p>Complete garage door replacement and installation, custom doors included.</p></span><span class="go">REQUEST &rarr;</span></a>
+    <a class="panel-row" href="#book" data-service="Free estimate"><span class="seg"></span><span class="num">S-05</span><span><h3>Free estimates</h3><p>Not sure what it needs? Request a free estimate for your repair or installation.</p></span><span class="go">REQUEST &rarr;</span></a>
+    <a class="panel-row" href="tel:+17083779797"><span class="seg"></span><span class="num">S-06</span><span><h3>24/7 emergency service</h3><p>Door down after hours? Emergency service is available around the clock — call or text.</p></span><span class="go">CALL NOW &rarr;</span></a>
+  </div>
+
+  <div class="proof" style="margin-top:8px">
+    <div><div class="v">24/7</div><div class="k">Emergency service available</div></div>
+    <div><div class="v">5.0</div><div class="k">Google rating — hundreds of local homeowners</div></div>
+    <div><div class="v">Veteran</div><div class="k">Owned · husband-and-wife operated</div></div>
+    <div><div class="v">Free</div><div class="k">Estimates on repair &amp; installation</div></div>
+  </div>
+  <p class="honest">Garage Doors 360 is a locally owned, veteran-owned and family-operated residential garage door company based in Willow Springs, Illinois. As a husband-and-wife business, they provide honest recommendations, quality workmanship and personalized service directly from the owners.</p>
+</div></section>
+
+<!-- AREA -->
+<section id="area" style="padding-top:0"><div class="wrap">
+  <div class="sec-head">
+    <h2>Southwest suburbs<br>coverage board</h2>
+    <p>Based in Willow Springs, serving Chicago&rsquo;s southwest suburbs — including these communities and the surrounding area.</p>
+  </div>
+  <div class="towns">
+    <div class="town home">Willow Springs (home base)</div>
+    <div class="town">Orland Park</div>
+    <div class="town">Homer Glen</div>
+    <div class="town">La Grange</div>
+    <div class="town">Westmont</div>
+    <div class="town">Burr Ridge</div>
+    <div class="town">Hinsdale</div>
+    <div class="town">Western Springs</div>
+    <div class="town">Clarendon Hills</div>
+    <div class="town">Willowbrook</div>
+    <div class="town">Oak Brook</div>
+    <div class="town">+ surrounding communities</div>
+  </div>
+
+  <div class="proto" style="margin-top:8px">
+    <div><span class="n">STEP 01</span><h3>Emergency? Call direct</h3><p>For a door that will not open or close tonight, call or text <a href="tel:+17083779797">708-377-9797</a>. That line runs 24 hours a day, 7 days a week.</p></div>
+    <div><span class="n">STEP 02</span><h3>Planning work? Request a visit</h3><p>Pick an open estimate-visit time on the dispatch board above and send it by text or email in one tap.</p></div>
+    <div><span class="n">STEP 03</span><h3>They reply to confirm</h3><p>Nothing is booked until Garage Doors 360 replies. You talk directly with the owners — no call center in between.</p></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div>
+    <p class="fbrand">GARAGE DOORS <span>360</span></p>
+    <p>8459 Archer Ave, Willow Springs, IL 60480</p>
+    <p>Veteran-owned · family-operated · 24/7 emergency service</p>
+  </div>
+  <div>
+    <p><a href="tel:+17083779797">Call / text 708-377-9797</a></p>
+    <p><a href="mailto:info@garagedoors360.com">info@garagedoors360.com</a></p>
+    <p><a href="#book">Request an estimate visit</a></p>
+  </div>
+</div>
+<div class="wrap"><p class="copy">&copy; Garage Doors 360 &middot; Willow Springs, IL — Demo by VFXSYN Web Design</p></div>
+</footer>
+
+<div class="callbar">
+  <a href="tel:+17083779797">Call now</a>
+  <a href="sms:+17083779797">Text us</a>
+  <a class="hot" href="#book">Book a visit</a>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  /* One config drives the whole availability board.
+     Live version: this same board reads the owner's synced calendar,
+     so taken times close automatically. Demo slots are illustrative. */
+  var BOOKING_CONFIG = {
+    timezone: "America/Chicago",
+    slotMinutes: 90,
+    bufferMinutes: 30,
+    leadMinutes: 60,
+    daysToShow: 7,
+    /* estimate-visit hours per weekday (0=Sun): early/late windows included */
+    hours: {0:[7,21],1:[6,22],2:[6,22],3:[6,22],4:[6,22],5:[6,22],6:[7,21]},
+    blackouts: [],               /* day offsets closed entirely */
+    fullDays: [4],               /* day offsets fully booked */
+    taken: {0:[1],1:[0,3],2:[2],3:[5],5:[1,4],6:[0]} /* slot indexes taken, by day offset */
+  };
+  var PHONE = "+17083779797", EMAIL = "info@garagedoors360.com";
+  var dayRow = document.getElementById("dayRow"),
+      slotRow = document.getElementById("slotRow"),
+      readout = document.getElementById("readout"),
+      sendText = document.getElementById("sendText"),
+      sendMail = document.getElementById("sendMail");
+  var sel = {offset:null, dateLabel:"", timeLabel:""};
+
+  function fmt(mins){
+    var h = Math.floor(mins/60), m = mins%60, ap = h >= 12 ? "PM" : "AM", h12 = h%12 || 12;
+    return h12 + ":" + (m<10?"0":"") + m + " " + ap;
+  }
+  function dayDate(offset){ var d = new Date(); d.setDate(d.getDate()+offset); return d; }
+  function slotsFor(offset){
+    var d = dayDate(offset), hrs = BOOKING_CONFIG.hours[d.getDay()], out = [], i = 0, now = new Date();
+    if(!hrs) return out;
+    for(var start = hrs[0]*60; start + BOOKING_CONFIG.slotMinutes <= hrs[1]*60;
+        start += BOOKING_CONFIG.slotMinutes + BOOKING_CONFIG.bufferMinutes){
+      var when = new Date(d); when.setHours(Math.floor(start/60), start%60, 0, 0);
+      var past = when.getTime() <= now.getTime() + BOOKING_CONFIG.leadMinutes*60000;
+      var taken = (BOOKING_CONFIG.taken[offset]||[]).indexOf(i) >= 0
+               || BOOKING_CONFIG.fullDays.indexOf(offset) >= 0
+               || BOOKING_CONFIG.blackouts.indexOf(offset) >= 0;
+      out.push({label: fmt(start), taken: taken, past: past, open: !taken && !past});
+      i++;
+    }
+    return out;
+  }
+  function dateLabel(d){
+    return d.toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"});
+  }
+
+  function renderDays(){
+    dayRow.innerHTML = "";
+    for(var off = 0; off < BOOKING_CONFIG.daysToShow; off++){
+      (function(offset){
+        var d = dayDate(offset), slots = slotsFor(offset),
+            open = slots.filter(function(s){return s.open;}).length,
+            closed = BOOKING_CONFIG.blackouts.indexOf(offset) >= 0;
+        var b = document.createElement("button");
+        b.type = "button"; b.className = "day";
+        b.setAttribute("aria-pressed", sel.offset === offset ? "true" : "false");
+        b.innerHTML = '<span class="dow">' + d.toLocaleDateString("en-US",{weekday:"short"}) + '</span>'
+                    + '<span class="dnum">' + d.getDate() + '</span>'
+                    + '<span class="dstat">' + (closed ? "Closed" : open === 0 ? "Fully booked" : open + " open") + '</span>';
+        b.setAttribute("aria-label", dateLabel(d) + (closed ? ", closed" : open === 0 ? ", fully booked" : ", " + open + " open times"));
+        if(closed || open === 0){ b.disabled = true; }
+        else b.addEventListener("click", function(){
+          sel.offset = offset; sel.dateLabel = dateLabel(d); sel.timeLabel = "";
+          renderDays(); renderSlots(); update();
+        });
+        dayRow.appendChild(b);
+      })(off);
+    }
+  }
+  function renderSlots(){
+    slotRow.innerHTML = "";
+    if(sel.offset === null){
+      slotRow.innerHTML = '<p class="honest" style="margin:0">Pick a day above to see open times.</p>';
+      return;
+    }
+    slotsFor(sel.offset).forEach(function(slot){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "slot";
+      b.setAttribute("aria-pressed", sel.timeLabel === slot.label ? "true" : "false");
+      b.innerHTML = slot.label + (slot.open ? "" : "<em>" + (slot.past ? "Past" : "Taken") + "</em>");
+      b.setAttribute("aria-label", slot.label + (slot.open ? ", open" : slot.past ? ", past" : ", taken"));
+      if(!slot.open){ b.disabled = true; }
+      else b.addEventListener("click", function(){
+        sel.timeLabel = slot.label; renderSlots(); update();
+      });
+      slotRow.appendChild(b);
+    });
+  }
+  function field(id){ return document.getElementById(id).value.trim(); }
+  function update(){
+    if(!sel.timeLabel){
+      readout.textContent = "Select a day and time to build your request.";
+      [sendText, sendMail].forEach(function(a){
+        a.textContent = "Select a time first"; a.href = "#book"; a.setAttribute("aria-disabled","true");
+      });
+      return;
+    }
+    var rows = [
+      ["Service", field("fService")],
+      ["Requested visit", sel.dateLabel + " at " + sel.timeLabel],
+      ["Name", field("fName") || "(add your name)"],
+      ["Town", field("fTown") || "(add your town)"]
+    ];
+    if(field("fNotes")) rows.push(["Details", field("fNotes")]);
+    var esc = function(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;"); };
+    readout.innerHTML = "<b>REQUEST READY</b>\n" + rows.map(function(r){ return esc(r[0]) + ": " + esc(r[1]); }).join("\n")
+      + "\n\nNothing is booked until Garage Doors 360 replies to confirm.";
+    var body = "Hi Garage Doors 360, I would like to request a visit. "
+      + rows.map(function(r){ return r[0] + ": " + r[1]; }).join(". ")
+      + ". Please reply to confirm if that time works.";
+    sendText.textContent = "Send request by text";
+    sendText.href = "sms:" + PHONE + "?&body=" + encodeURIComponent(body);
+    sendText.removeAttribute("aria-disabled");
+    sendMail.textContent = "Send request by email";
+    sendMail.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent("Visit request — " + sel.dateLabel + " " + sel.timeLabel)
+      + "&body=" + encodeURIComponent(body);
+    sendMail.removeAttribute("aria-disabled");
+  }
+  ["fService","fName","fTown","fNotes"].forEach(function(id){
+    document.getElementById(id).addEventListener("input", update);
+    document.getElementById(id).addEventListener("change", update);
+  });
+  document.querySelectorAll("[data-service]").forEach(function(row){
+    row.addEventListener("click", function(){
+      document.getElementById("fService").value = row.getAttribute("data-service");
+      update();
+    });
+  });
+
+  /* console clock (Chicago) */
+  function tick(){
+    try{
+      document.getElementById("consoleClock").textContent =
+        new Date().toLocaleTimeString("en-US",{timeZone:BOOKING_CONFIG.timezone,hour:"numeric",minute:"2-digit"}) + " CT";
+    }catch(e){}
+  }
+  tick(); setInterval(tick, 30000);
+
+  /* 360 dial rotates with scroll progress (transform only) */
+  var dial = document.getElementById("dialRot");
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if(dial && !reduce){
+    var ticking = false;
+    function onScroll(){
+      if(ticking) return; ticking = true;
+      requestAnimationFrame(function(){
+        var max = document.documentElement.scrollHeight - window.innerHeight;
+        var p = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+        dial.style.transform = "rotate(" + (p * 360) + "deg)";
+        ticking = false;
+      });
+    }
+    window.addEventListener("scroll", onScroll, {passive:true});
+    onScroll();
+  }
+
+  /* preselect first day with open slots */
+  for(var off = 0; off < BOOKING_CONFIG.daysToShow; off++){
+    if(slotsFor(off).some(function(s){return s.open;})){
+      sel.offset = off; sel.dateLabel = dateLabel(dayDate(off)); break;
+    }
+  }
+  renderDays(); renderSlots(); update();
+})();
+</script>
+</body>
+</html>
