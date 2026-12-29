@@ -2,331 +2,248 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Lalos Roofing LLC — Roofing, Siding &amp; Gutters in Des Moines, Iowa</title>
-<meta name="description" content="Lalos Roofing LLC protects Iowa homes one project at a time. Roof replacement and repair, siding, gutters, decking, and windows in Des Moines and surrounding areas. Free inspections. Call or text Brayan at (945) 350-6129.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lalos Roofing LLC — Roofing, Siding &amp; Gutters in Des Moines</title>
+<meta name="description" content="Lalos Roofing LLC — family owned, licensed and insured roofing, siding, gutters, decking and windows in Des Moines and surrounding areas. Free inspections and estimates. Call or text Brayan at (945) 350-6129.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --black:#0b0a08; --panel:#14120e; --panel-2:#1a1712;
-  --cream:#f2ead8; --muted:#a89e88; --line:#2c2820; --gold:#c39a2b; --gold-ink:#141005;
-  --radius:4px; --max:1200px;
+  --black:#0b0a08;--cream:#f2ead8;--muted:#a89e88;--gold:#c39a2b;
+  --line:rgba(195,154,43,.32);--hair:rgba(242,234,216,.14);
+  --serif:"Fraunces",Georgia,serif;--sans:"Archivo",Helvetica,Arial,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:"Archivo",system-ui,-apple-system,sans-serif;background:var(--black);color:var(--cream);line-height:1.55;-webkit-font-smoothing:antialiased}
-h1,h2,h3{text-wrap:balance;line-height:1.05}
+body{background:var(--black);color:var(--cream);font-family:var(--sans);font-variant-numeric:tabular-nums;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::selection{background:var(--gold);color:var(--black)}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{text-wrap:balance;font-weight:300}
 p{text-wrap:pretty}
-a{color:inherit}
-.num{font-variant-numeric:tabular-nums}
-.wrap{max-width:var(--max);margin:0 auto;padding-left:clamp(20px,4vw,48px);padding-right:clamp(20px,4vw,48px)}
-.eyebrow{display:block;text-align:left;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
-.serif{font-family:"Fraunces",Georgia,serif}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:var(--radius);font-weight:700;font-size:16px;text-decoration:none;border:1px solid var(--gold);transition:transform 160ms ease-out,opacity 160ms ease-out}
-.btn:active{transform:translateY(1px)}
-.btn-gold{background:var(--gold);color:var(--gold-ink)}
-.btn-gold:hover{opacity:.92}
-.btn-outline{background:transparent;color:var(--cream);border-color:#4a4335}
-.btn-outline:hover{border-color:var(--gold);color:var(--gold)}
-
-header{border-bottom:1px solid var(--line)}
-.topbar{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:20px;padding-bottom:20px}
-.logo{text-decoration:none;line-height:1.1}
-.logo strong{font-family:"Fraunces",Georgia,serif;font-size:26px;font-weight:600;display:block}
-.logo strong em{color:var(--gold);font-style:normal}
-.logo span{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
-nav{display:flex;gap:28px}
-nav a{text-decoration:none;font-weight:600;font-size:15px;color:var(--muted)}
-nav a:hover{color:var(--gold)}
-.header-cta{display:flex;align-items:center;gap:20px}
-.header-phone{font-weight:800;font-size:17px;text-decoration:none;white-space:nowrap}
-.header-phone small{display:block;font-family:"IBM Plex Mono",monospace;font-weight:500;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.header-btn{padding:12px 20px;font-size:15px}
-
-.hero{padding-top:clamp(56px,8vw,110px);padding-bottom:clamp(48px,7vw,88px)}
-.hero-rule{width:72px;height:3px;background:var(--gold);margin-bottom:32px}
-.hero h1{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:clamp(46px,7vw,96px);line-height:1.02;max-width:11em}
-.hero h1 em{font-style:italic;color:var(--gold)}
-.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(32px,5vw,72px);align-items:end;margin-top:40px}
-.hero-sub{font-size:clamp(17px,1.6vw,20px);color:var(--muted);max-width:34em}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
-.hero-card{border:1px solid var(--line);background:var(--panel);border-radius:6px;padding:28px}
-.hero-card .eyebrow{margin-bottom:18px}
-.hero-card dl{display:grid;gap:0}
-.hero-card .row{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
-.hero-card .row:last-child{border-bottom:none}
-.hero-card dt{color:var(--muted)}
-.hero-card dd{font-weight:700;text-align:right}
-.trust-strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.trust-strip ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr)}
-.trust-strip li{padding:20px 24px;font-weight:700;font-size:15px;border-left:1px solid var(--line);display:flex;align-items:center;gap:12px}
-.trust-strip li:first-child{border-left:none;padding-left:0}
-.trust-strip li::before{content:"";width:7px;height:7px;background:var(--gold);transform:rotate(45deg);flex:none}
-
-section{padding-top:clamp(64px,9vw,112px);padding-bottom:clamp(64px,9vw,112px)}
-.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:end;margin-bottom:clamp(36px,5vw,56px)}
-.sec-head h2{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:clamp(34px,4.6vw,58px);margin-top:14px}
-.sec-head>p{color:var(--muted);font-size:17px;max-width:32em;justify-self:end}
-.services{border-top:1px solid var(--line)}
-.service{display:grid;grid-template-columns:80px 1fr 1.2fr;gap:24px;align-items:baseline;padding:30px 0;border-bottom:1px solid var(--line)}
-.service .no{font-family:"Fraunces",Georgia,serif;font-style:italic;font-size:22px;color:var(--gold)}
-.service h3{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:clamp(24px,2.8vw,34px)}
-.service p{color:var(--muted);font-size:16px}
-
-.storm{background-color:var(--gold);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.16'/%3E%3C/svg%3E");color:var(--gold-ink)}
-.storm-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(32px,5vw,72px);align-items:center}
-.storm .eyebrow{color:var(--gold-ink);opacity:.75}
-.storm h2{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:clamp(36px,5vw,64px);margin:16px 0 18px}
-.storm p{font-size:18px;max-width:32em}
-.storm .btn{border-color:var(--gold-ink);background:var(--gold-ink);color:var(--cream);margin-top:8px}
-.storm-card{border:1px solid rgba(20,16,5,.35);border-radius:6px;padding:28px}
-.storm-card h3{font-family:"Fraunces",Georgia,serif;font-size:24px;font-weight:600;margin-bottom:14px}
-.storm-card ul{list-style:none;display:grid;gap:10px;font-weight:600;font-size:15px}
-.storm-card li{display:flex;gap:10px;align-items:baseline}
-.storm-card li::before{content:"—";font-weight:800}
-
-.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(36px,6vw,80px);align-items:start}
-.about-grid h2{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:clamp(34px,4.6vw,56px);margin-top:14px}
-.about-grid h2 em{font-style:italic;color:var(--gold)}
-.about-copy p{color:var(--muted);font-size:17px;margin-bottom:20px;max-width:36em}
-.about-copy p strong{color:var(--cream)}
-.reviews-note{border:1px dashed #4a4335;border-radius:6px;padding:clamp(28px,4vw,44px);display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
-.reviews-note h3{font-family:"Fraunces",Georgia,serif;font-size:26px;font-weight:600;margin-bottom:8px}
-.reviews-note p{color:var(--muted);max-width:36em}
-
-.estimate{background:var(--panel);border-top:1px solid var(--line)}
-.estimate-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,80px)}
-.estimate h2{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:clamp(38px,5vw,64px);margin:16px 0 20px}
-.estimate .lead{color:var(--muted);font-size:18px;max-width:30em;margin-bottom:36px}
-.big-phone{display:block;font-family:"Fraunces",Georgia,serif;font-size:clamp(32px,4.2vw,50px);font-weight:600;text-decoration:none;margin-bottom:8px}
-.big-phone:hover{color:var(--gold)}
-.estimate-email{color:var(--muted);text-decoration:none;font-size:17px;border-bottom:1px solid var(--line);padding-bottom:2px}
-.estimate-email:hover{color:var(--cream)}
-.area{margin-top:36px;font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-form{display:grid;gap:16px}
-.field label{display:block;font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
-.field input,.field select,.field textarea{width:100%;background:var(--panel-2);border:1px solid var(--line);border-radius:var(--radius);color:var(--cream);font:inherit;font-size:16px;padding:14px 16px}
-.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:transparent}
-.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.form-note{font-size:14px;color:var(--muted)}
-
-footer{padding-top:40px;padding-bottom:calc(40px + env(safe-area-inset-bottom))}
-.footer-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;font-size:14px;color:var(--muted)}
-.footer-grid strong{color:var(--cream)}
-
+:focus-visible{outline:1px solid var(--gold);outline-offset:4px}
+body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E")}
+.frame{position:fixed;inset:14px;border:1px solid var(--line);z-index:80;pointer-events:none}
+.corner{position:fixed;top:34px;z-index:85;font-family:var(--mono);font-size:11px;letter-spacing:.34em;text-transform:uppercase;background:rgba(11,10,8,.72);padding:6px 2px}
+.corner.left{left:40px}
+.corner.left b{font-weight:500}
+.corner.left span{color:var(--gold)}
+.corner.right{right:40px;letter-spacing:.18em;text-align:right}
+.corner.right a{color:var(--cream);border-bottom:1px solid var(--line);padding-bottom:3px;transition:color .3s,border-color .3s}
+.corner.right a:hover{color:var(--gold);border-color:var(--gold)}
+.corner small{display:block;margin-top:6px;color:var(--muted);letter-spacing:.3em;font-size:9px}
+.hero-track{height:200vh;position:relative}
+.hero{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center;padding:0 9vw}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.38em;text-transform:uppercase;color:var(--muted);margin-bottom:5vh}
+.eyebrow i{font-style:normal;color:var(--gold)}
+.hero h1{font-family:var(--serif);font-size:clamp(3.4rem,9.2vw,9rem);line-height:.98;letter-spacing:-.015em;max-width:11ch;position:relative;z-index:2;will-change:transform,opacity}
+.hero h1 em{font-style:italic;color:var(--cream)}
+.hero h1 .gold{font-style:italic;color:var(--gold)}
+.roofline{position:absolute;left:-4vw;right:-4vw;top:50%;width:108vw;height:min(34vh,300px);transform:translateY(-42%);z-index:1;overflow:visible}
+.roofline path{fill:none;stroke:var(--gold);stroke-width:1.5;vector-effect:non-scaling-stroke}
+.roofline circle{fill:var(--gold)}
+.hero-foot{position:absolute;left:9vw;right:9vw;bottom:7vh;z-index:2;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;will-change:opacity,transform}
+.hero-foot p{color:var(--muted);font-size:15px;line-height:1.65;max-width:34ch}
+.hero-foot p strong{color:var(--cream);font-weight:500}
+.scroll-cue{font-family:var(--mono);font-size:10px;letter-spacing:.34em;text-transform:uppercase;color:var(--muted);text-align:right;white-space:nowrap}
+.scroll-cue::after{content:"";display:block;width:1px;height:44px;background:var(--gold);margin:12px 0 0 auto;opacity:.7}
+.chapter{position:relative;padding:22vh 9vw;overflow:hidden}
+.ghost{position:absolute;top:4vh;right:2vw;font-family:var(--serif);font-style:italic;font-size:clamp(14rem,30vw,30rem);line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(195,154,43,.22);pointer-events:none;user-select:none;will-change:transform}
+.chapter.flip .ghost{right:auto;left:2vw}
+.chapter .inner{position:relative;z-index:2;max-width:640px}
+.chapter.flip .inner{margin-left:auto}
+.ch-kicker{font-family:var(--mono);font-size:11px;letter-spacing:.38em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:18px;margin-bottom:34px}
+.ch-kicker::after{content:"";height:1px;width:72px;background:var(--line)}
+.chapter h2{font-family:var(--serif);font-size:clamp(2.6rem,5.6vw,5rem);line-height:1.04;margin-bottom:30px}
+.chapter h2 em{font-style:italic;color:var(--gold)}
+.chapter .lede{color:var(--muted);font-size:17px;line-height:1.8;max-width:52ch}
+.chapter .lede strong{color:var(--cream);font-weight:500}
+.detail-list{list-style:none;margin-top:52px;border-top:1px solid var(--hair)}
+.detail-list li{display:flex;justify-content:space-between;gap:24px;padding:18px 2px;border-bottom:1px solid var(--hair);font-size:15px}
+.detail-list li span:first-child{color:var(--cream)}
+.detail-list li span:last-child{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);text-align:right;padding-top:3px}
+.text-link{display:inline-block;margin-top:44px;font-family:var(--mono);font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--cream);border-bottom:1px solid var(--gold);padding-bottom:6px;transition:color .3s}
+.text-link:hover{color:var(--gold)}
+.services{margin-top:10vh;position:relative;z-index:2}
+.services-head{font-family:var(--mono);font-size:11px;letter-spacing:.38em;text-transform:uppercase;color:var(--muted);margin-bottom:20px}
+.svc{list-style:none;border-top:1px solid var(--hair)}
+.svc li{border-bottom:1px solid var(--hair)}
+.svc a{display:flex;align-items:baseline;gap:28px;padding:26px 4px;transition:transform .45s cubic-bezier(.22,1,.36,1)}
+.svc a:hover{transform:translateX(14px)}
+.svc .no{font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--gold)}
+.svc .name{font-family:var(--serif);font-size:clamp(1.9rem,4.4vw,3.6rem);line-height:1.05;font-weight:300;transition:color .3s}
+.svc a:hover .name{color:var(--gold);font-style:italic}
+.svc .note{margin-left:auto;font-family:var(--mono);font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);text-align:right;white-space:nowrap}
+.statement{padding:20vh 9vw;text-align:center}
+.statement .rule{width:1px;height:72px;background:var(--line);margin:0 auto 8vh}
+.statement p{font-family:var(--serif);font-size:clamp(2rem,4.6vw,4.2rem);line-height:1.22;font-weight:300;max-width:20ch;margin:0 auto}
+.statement p em{font-style:italic;color:var(--gold)}
+.statement .sub{margin:44px auto 0;color:var(--muted);font-size:16px;line-height:1.8;max-width:56ch;font-family:var(--sans)}
+.statement .sub strong{color:var(--cream);font-weight:500}
+.reviews{margin:0 9vw;padding:64px 0;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);text-align:center}
+.reviews .tag{font-family:var(--mono);font-size:10px;letter-spacing:.38em;text-transform:uppercase;color:var(--gold);margin-bottom:22px}
+.reviews p{font-family:var(--serif);font-style:italic;font-size:clamp(1.3rem,2.6vw,1.9rem);line-height:1.45;color:var(--cream);max-width:34ch;margin:0 auto}
+.reviews p a{border-bottom:1px solid var(--line)}
+.reviews p a:hover{color:var(--gold)}
+.estimate{padding:20vh 9vw 16vh;text-align:center}
+.estimate .tag{font-family:var(--mono);font-size:11px;letter-spacing:.38em;text-transform:uppercase;color:var(--gold);margin-bottom:28px}
+.estimate h2{font-family:var(--serif);font-size:clamp(2.8rem,6vw,5.4rem);line-height:1.02}
+.estimate h2 em{font-style:italic;color:var(--gold)}
+.estimate .lede{color:var(--muted);font-size:16px;line-height:1.8;max-width:48ch;margin:28px auto 0}
+.estimate .lede a{color:var(--cream);border-bottom:1px solid var(--line)}
+form{max-width:560px;margin:64px auto 0;text-align:left}
+.field{margin-bottom:38px}
+label{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+input,select,textarea{width:100%;background:transparent;border:0;border-bottom:1px solid var(--hair);color:var(--cream);font-family:var(--sans);font-size:17px;padding:10px 2px 14px;border-radius:0;appearance:none}
+textarea{resize:vertical;min-height:84px;line-height:1.6}
+select option{background:var(--black);color:var(--cream)}
+input:focus,select:focus,textarea:focus{outline:none;border-bottom-color:var(--gold)}
+input::placeholder,textarea::placeholder{color:rgba(168,158,136,.55)}
+button{width:100%;background:var(--gold);color:var(--black);border:1px solid var(--gold);font-family:var(--mono);font-size:12px;letter-spacing:.32em;text-transform:uppercase;padding:20px;cursor:pointer;transition:background .3s,color .3s}
+button:hover{background:transparent;color:var(--gold)}
+.form-note{margin-top:18px;text-align:center;color:var(--muted);font-size:13px;line-height:1.6}
+footer{padding:56px 9vw 72px;border-top:1px solid var(--hair);display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-family:var(--mono);font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+footer a:hover{color:var(--gold)}
 .callbar{display:none}
-@media (max-width:900px){
-  nav{display:none}
-  .hero-grid,.sec-head,.storm-grid,.about-grid,.estimate-grid{grid-template-columns:1fr}
-  .sec-head>p{justify-self:start}
-  .trust-strip ul{grid-template-columns:1fr 1fr}
-  .trust-strip li{border-left:none;padding:16px 0}
-  .service{grid-template-columns:48px 1fr}
-  .service p{grid-column:2}
-  .reviews-note{grid-template-columns:1fr}
+html.js .reveal{opacity:0;transform:translateY(34px);transition:opacity 1s ease,transform 1.1s cubic-bezier(.22,1,.36,1)}
+html.js .reveal.in{opacity:1;transform:none}
+@media (max-width:760px){
+  .frame{inset:10px;bottom:calc(74px + env(safe-area-inset-bottom))}
+  .corner{top:26px}
+  .corner.left{left:28px}
+  .corner.right{right:28px}
+  .corner small{display:none}
+  .hero{padding:0 8vw}
+  .hero h1{font-size:clamp(3rem,14.5vw,4.6rem)}
+  .roofline{top:56%}
+  .hero-foot{left:8vw;right:8vw;bottom:9vh}
+  .hero-foot p{font-size:14px;max-width:26ch}
+  .scroll-cue{display:none}
+  .chapter{padding:16vh 8vw}
+  .ghost{font-size:52vw;top:2vh;opacity:.8}
+  .svc a{gap:16px;padding:20px 2px}
+  .svc .note{display:none}
+  .statement,.estimate{padding-left:8vw;padding-right:8vw}
+  .reviews{margin:0 8vw}
+  footer{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:95;background:var(--black);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+  .callbar a{flex:1;text-align:center;padding:19px 8px;font-family:var(--mono);font-size:11px;letter-spacing:.24em;text-transform:uppercase}
+  .callbar a:first-child{color:var(--cream);border-right:1px solid var(--hair)}
+  .callbar a:last-child{background:var(--gold);color:var(--black)}
 }
-@media (max-width:640px){
-  .header-phone{display:none}
-  .form-row{grid-template-columns:1fr}
-  body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
-  .callbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--black);border-top:1px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom));gap:12px}
-  .callbar a{text-align:center;padding:14px 8px;border-radius:var(--radius);font-weight:800;font-size:16px;text-decoration:none}
-  .callbar .call{background:var(--gold);color:var(--gold-ink)}
-  .callbar .est{border:1px solid #4a4335;color:var(--cream)}
-}
-
-/* scroll moment: roofline draws through the headline */
-.hero{position:relative}
-.roofline{position:absolute;left:0;right:0;top:clamp(150px,24vw,300px);width:100%;height:clamp(90px,14vw,170px);pointer-events:none;z-index:2}
-.hero h1{position:relative;z-index:1}
-.reveal{opacity:0;transform:translateY(18px);transition:opacity 400ms ease-out,transform 400ms ease-out}
-.reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  *,*::before,*::after{transition:none!important;animation:none!important}
+  .hero-track{height:auto}
+  .hero{position:relative;min-height:100svh}
+  html.js .reveal{opacity:1;transform:none;transition:none}
+  .svc a,button,.text-link{transition:none}
 }
 </style>
 </head>
 <body>
-
-<header>
-  <div class="wrap topbar">
-    <a class="logo" href="#top" aria-label="Lalos Roofing LLC — back to top">
-      <strong>Lalos <em>Roofing</em></strong>
-      <span>Des Moines, Iowa</span>
-    </a>
-    <nav aria-label="Page sections">
-      <a href="#services">Services</a>
-      <a href="#storm">Storm Damage</a>
-      <a href="#about">About</a>
-    </nav>
-    <div class="header-cta">
-      <a class="header-phone num" href="tel:+19453506129"><small>Call or text Brayan</small>(945) 350-6129</a>
-      <a class="btn btn-gold header-btn" href="#estimate">Free Inspection</a>
-    </div>
-  </div>
-</header>
-
-<main id="top">
-  <div class="wrap hero">
-    <div class="hero-rule" aria-hidden="true"></div>
-    <p class="eyebrow">Roofing · Siding · Gutters — Des Moines &amp; Surrounding Areas</p>
-    <h1>Protecting Iowa homes, <em>one project at a time.</em></h1>
-    <svg class="roofline" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true">
-      <path id="roofline-path" d="M-20 170 L420 60 L760 150 L1080 40 L1460 140" fill="none" stroke="#c39a2b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-      <circle id="roofline-tip" r="7" cx="-20" cy="170" fill="#c39a2b" opacity="0"/>
-    </svg>
-
-    <div class="hero-grid">
-      <div>
-        <p class="hero-sub">Lalos Roofing is a family-owned crew handling roof replacement and repair, siding, gutters, decking, and windows across Des Moines and the surrounding areas — starting with a free inspection.</p>
-        <div class="hero-ctas">
-          <a class="btn btn-gold" href="tel:+19453506129">Call or Text <span class="num">(945) 350-6129</span></a>
-          <a class="btn btn-outline" href="#estimate">Get an Estimate</a>
-        </div>
+<div class="frame" aria-hidden="true"></div>
+<header class="corner left"><b>LALOS</b> <span>—</span> ROOFING LLC</header>
+<div class="corner right">
+  <a href="tel:+19453506129" aria-label="Call or text Brayan at Lalos Roofing, (945) 350-6129">(945) 350-6129</a>
+  <small>Call or text Brayan</small>
+</div>
+<main>
+  <section class="hero-track" id="top" aria-label="Lalos Roofing LLC, Des Moines">
+    <div class="hero">
+      <svg class="roofline" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true">
+        <path id="roofPath" d="M-20 190 L330 190 L600 34 L870 190 L1220 190"/>
+        <circle id="roofTip" r="4" cx="-20" cy="190"/>
+      </svg>
+      <p class="eyebrow">Roofing <i>·</i> Siding <i>·</i> Gutters — Des Moines</p>
+      <h1 id="heroTitle">Protecting <em>Iowa homes,</em> one project <span class="gold">at a time.</span></h1>
+      <div class="hero-foot" id="heroFoot">
+        <p><strong>Family owned. Licensed and insured.</strong><br>Free inspections and free estimates across Des Moines and surrounding areas.</p>
+        <p class="scroll-cue" aria-hidden="true">Scroll</p>
       </div>
-      <aside class="hero-card" aria-label="Lalos Roofing at a glance">
-        <p class="eyebrow">At a glance</p>
-        <dl>
-          <div class="row"><dt>Inspections</dt><dd>Free</dd></div>
-          <div class="row"><dt>Estimates</dt><dd>Free</dd></div>
-          <div class="row"><dt>Licensed &amp; insured</dt><dd>Yes</dd></div>
-          <div class="row"><dt>Family owned</dt><dd>Yes</dd></div>
-          <div class="row"><dt>Service area</dt><dd>Des Moines + surrounding</dd></div>
-        </dl>
-      </aside>
     </div>
-  </div>
+  </section>
 
-  <div class="wrap">
-    <div class="trust-strip">
-      <ul>
-        <li>Free inspections</li>
-        <li>Free estimates</li>
-        <li>Licensed &amp; insured</li>
-        <li>Family owned</li>
+  <section class="chapter" aria-labelledby="ch1">
+    <div class="ghost" data-parallax aria-hidden="true">01</div>
+    <div class="inner reveal">
+      <p class="ch-kicker">Chapter 01 — Inspect</p>
+      <h2 id="ch1">Start with a <em>free inspection.</em></h2>
+      <p class="lede">Before anyone talks about a new roof, Brayan looks at the one you have. A free inspection covers the roof, the siding, and the gutters — and you get a straight answer on <strong>what needs attention now, and what can wait.</strong></p>
+      <ul class="detail-list">
+        <li><span>Roof surface &amp; condition</span><span>Checked</span></li>
+        <li><span>Leak points &amp; storm damage</span><span>Checked</span></li>
+        <li><span>Siding &amp; gutters</span><span>Checked</span></li>
+        <li><span>Honest next step</span><span>Free estimate</span></li>
+      </ul>
+      <a class="text-link" href="#estimate">Book a free inspection</a>
+    </div>
+  </section>
+
+  <section class="chapter flip" aria-labelledby="ch2">
+    <div class="ghost" data-parallax aria-hidden="true">02</div>
+    <div class="inner reveal">
+      <p class="ch-kicker">Chapter 02 — Repair</p>
+      <h2 id="ch2">A leak is <em>not always</em> a new roof.</h2>
+      <p class="lede">Water finds the smallest opening — after a storm, around aging shingles, where the roof meets the wall. Lalos handles <strong>roof repair and leak detection</strong>, including storm damage, so the fix matches the problem instead of overshooting it.</p>
+      <ul class="detail-list">
+        <li><span>Leak detection</span><span>Find the source</span></li>
+        <li><span>Storm damage</span><span>Repair</span></li>
+        <li><span>Roof repair</span><span>Before replacement</span></li>
+      </ul>
+      <a class="text-link" href="tel:+19453506129" aria-label="Call or text Brayan about a roof repair, (945) 350-6129">Call or text Brayan</a>
+    </div>
+  </section>
+
+  <section class="chapter" aria-labelledby="ch3">
+    <div class="ghost" data-parallax aria-hidden="true">03</div>
+    <div class="inner reveal">
+      <p class="ch-kicker">Chapter 03 — Protect</p>
+      <h2 id="ch3">When it is time, <em>do it once,</em> do it right.</h2>
+      <p class="lede">Full roof replacement and the exterior work around it — siding, gutters, decking, windows — handled by one family-owned crew, <strong>licensed and insured</strong>, based right here in Des Moines. You call or text Brayan directly. No call center, no hand-offs.</p>
+    </div>
+    <div class="services reveal">
+      <p class="services-head">The work</p>
+      <ul class="svc">
+        <li><a href="#estimate"><span class="no">01</span><span class="name">Roof Replacement</span><span class="note">Free estimate</span></a></li>
+        <li><a href="#estimate"><span class="no">02</span><span class="name">Roof Repair &amp; Leak Detection</span><span class="note">Storm damage too</span></a></li>
+        <li><a href="#estimate"><span class="no">03</span><span class="name">Siding</span><span class="note">Exterior</span></a></li>
+        <li><a href="#estimate"><span class="no">04</span><span class="name">Gutters</span><span class="note">Exterior</span></a></li>
+        <li><a href="#estimate"><span class="no">05</span><span class="name">Decking</span><span class="note">Exterior</span></a></li>
+        <li><a href="#estimate"><span class="no">06</span><span class="name">Windows</span><span class="note">Exterior</span></a></li>
       </ul>
     </div>
-  </div>
-
-  <section id="services">
-    <div class="wrap">
-      <div class="sec-head">
-        <div>
-          <p class="eyebrow">Services</p>
-          <h2>The whole exterior, handled.</h2>
-        </div>
-        <p>Roof, siding, gutters, decking, windows — one crew for the parts of your home that take the weather, so nothing falls between trades.</p>
-      </div>
-      <div class="services">
-        <article class="service">
-          <span class="no num">01</span>
-          <h3>Roof Replacement</h3>
-          <p>Full roof replacement when repairs are no longer enough — torn off, dried in, and finished clean.</p>
-        </article>
-        <article class="service">
-          <span class="no num">02</span>
-          <h3>Roof Repair &amp; Leak Detection</h3>
-          <p>Tracking down where the water is actually getting in, then fixing the source — not just the stain.</p>
-        </article>
-        <article class="service">
-          <span class="no num">03</span>
-          <h3>Siding</h3>
-          <p>Siding installation and repair that keeps the walls of your home sealed against Iowa wind and rain.</p>
-        </article>
-        <article class="service">
-          <span class="no num">04</span>
-          <h3>Gutters</h3>
-          <p>Gutter work that moves water off the roof and away from your siding and foundation.</p>
-        </article>
-        <article class="service">
-          <span class="no num">05</span>
-          <h3>Decking</h3>
-          <p>Deck building and repair, framed solid and finished to match the house.</p>
-        </article>
-        <article class="service">
-          <span class="no num">06</span>
-          <h3>Windows</h3>
-          <p>Window installation and replacement as part of a full exterior refresh or on its own.</p>
-        </article>
-      </div>
-    </div>
   </section>
 
-  <section class="storm" id="storm">
-    <div class="wrap storm-grid">
-      <div>
-        <p class="eyebrow">Storm Damage</p>
-        <h2>Hail or wind hit your roof?</h2>
-        <p>After a storm, the damage you can see from the ground is rarely all of it. Lalos Roofing offers free inspections so you know exactly where your roof stands before a small problem becomes a leak.</p>
-        <a class="btn" href="tel:+19453506129">Call or Text Brayan — <span class="num">(945) 350-6129</span></a>
-      </div>
-      <div class="storm-card">
-        <h3>Free inspection includes</h3>
-        <ul>
-          <li>A look at the full roof surface</li>
-          <li>Leak and damage check</li>
-          <li>Straight answers on repair vs. replace</li>
-          <li>A free estimate for the work</li>
-        </ul>
-      </div>
-    </div>
+  <section class="statement reveal" aria-label="About Lalos Roofing">
+    <div class="rule" aria-hidden="true"></div>
+    <p>Family owned. Des Moines based. <em>Licensed and insured.</em></p>
+    <p class="sub">Lalos Roofing LLC serves <strong>Des Moines and surrounding areas</strong>. Every project starts the same way — a free inspection, a free estimate, and a direct line to Brayan at <strong>(945) 350-6129</strong>, by call or text.</p>
   </section>
 
-  <section id="about">
-    <div class="wrap about-grid">
-      <div>
-        <p class="eyebrow">About Lalos</p>
-        <h2>Family owned. <em>Des Moines based.</em></h2>
-      </div>
-      <div class="about-copy">
-        <p><strong>Lalos Roofing LLC</strong> is a family-owned roofing and exterior company serving Des Moines and the surrounding areas. The crew handles roofing replacement and repairs, leak detection, siding, gutters, decking, and windows.</p>
-        <p>Every job starts the same way: a <strong>free inspection</strong> and a <strong>free estimate</strong>, so you know what your home needs and what it will take before any work begins. Licensed and insured.</p>
-        <p>Call or text <strong>Brayan</strong> directly — no call center, no runaround.</p>
-      </div>
-    </div>
+  <section class="reviews reveal" aria-label="Customer reviews">
+    <p class="tag">Customer Reviews</p>
+    <p>Customer reviews coming soon — in the meantime, <a href="tel:+19453506129" aria-label="Call or text Brayan and ask about recent work, (945) 350-6129">call or text Brayan</a> and ask about recent work.</p>
   </section>
 
-  <section style="padding-top:0">
-    <div class="wrap">
-      <div class="reviews-note">
-        <div>
-          <h3>Customer reviews coming soon</h3>
-          <p>This page is new, and real reviews from Lalos customers will live here. In the meantime, call or text Brayan and ask about recent work around Des Moines.</p>
-        </div>
-        <a class="btn btn-outline" href="tel:+19453506129">Call or Text <span class="num">(945) 350-6129</span></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="estimate" id="estimate">
-    <div class="wrap estimate-grid">
-      <div>
-        <p class="eyebrow">Free Inspection &amp; Estimate</p>
-        <h2>Start with a free look.</h2>
-        <p class="lead">Call or text Brayan directly, or send the form and it opens an email to Lalos Roofing with your details filled in.</p>
-        <a class="big-phone num" href="tel:+19453506129">(945) 350-6129</a>
-        <a class="estimate-email" href="mailto:Lalosroofing09@gmail.com?subject=Free%20inspection%20request">Lalosroofing09@gmail.com</a>
-        <p class="area">Serving Des Moines &amp; surrounding areas</p>
-      </div>
-      <form id="estimate-form">
-        <div class="form-row">
-          <div class="field">
-            <label for="f-name">Your name</label>
-            <input id="f-name" name="name" type="text" autocomplete="name" required>
-          </div>
-          <div class="field">
-            <label for="f-phone">Phone</label>
-            <input id="f-phone" name="phone" type="tel" autocomplete="tel">
-          </div>
+  <section class="estimate" id="estimate" aria-labelledby="estimateTitle">
+    <div class="reveal">
+      <p class="tag">Free Estimate</p>
+      <h2 id="estimateTitle">Tell Brayan <em>what you need.</em></h2>
+      <p class="lede">Send the details below, or reach him directly — call or text <a href="tel:+19453506129" aria-label="Call or text Brayan, (945) 350-6129">(945) 350-6129</a>, or email <a href="mailto:Lalosroofing09@gmail.com">Lalosroofing09@gmail.com</a>.</p>
+      <form id="estimateForm" novalidate>
+        <div class="field">
+          <label for="f-name">Your name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Name" required>
         </div>
         <div class="field">
-          <label for="f-type">What do you need?</label>
-          <select id="f-type" name="type">
-            <option>Free roof inspection</option>
+          <label for="f-phone">Phone</label>
+          <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="(515) 555-0100" required>
+        </div>
+        <div class="field">
+          <label for="f-need">What do you need?</label>
+          <select id="f-need" name="need">
+            <option>Free inspection</option>
             <option>Roof replacement</option>
             <option>Roof repair / leak</option>
             <option>Storm damage</option>
@@ -334,84 +251,98 @@ footer{padding-top:40px;padding-bottom:calc(40px + env(safe-area-inset-bottom))}
             <option>Gutters</option>
             <option>Decking</option>
             <option>Windows</option>
+            <option>Something else</option>
           </select>
         </div>
         <div class="field">
-          <label for="f-msg">About the job</label>
-          <textarea id="f-msg" name="message" rows="4" placeholder="Address or neighborhood, what happened, timeline…"></textarea>
+          <label for="f-about">About the project</label>
+          <textarea id="f-about" name="about" placeholder="Where in the Des Moines area, what you are seeing, how soon it matters…"></textarea>
         </div>
-        <button class="btn btn-gold" type="submit" style="justify-content:center">Email My Request</button>
-        <p class="form-note">This opens your email app with the message ready to send to Lalos Roofing. Prefer to talk? Call or text <a href="tel:+19453506129" class="num" style="color:var(--cream)">(945) 350-6129</a>.</p>
+        <button type="submit">Send to Lalos Roofing</button>
+        <p class="form-note">This opens your email app with the message addressed to Lalosroofing09@gmail.com — nothing is sent until you hit send there.</p>
       </form>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap footer-grid">
-    <p><strong>Lalos Roofing LLC</strong> · Des Moines, Iowa</p>
-    <p>Roofing · Siding · Gutters · Decking · Windows</p>
-    <p>© Lalos Roofing LLC · Des Moines, Iowa — Demo by VFXSYN Web Design</p>
-  </div>
+  <span>© Lalos Roofing LLC · Des Moines, Iowa — Demo by VFXSYN Web Design</span>
+  <span><a href="tel:+19453506129" aria-label="Call or text Lalos Roofing, (945) 350-6129">(945) 350-6129</a> · <a href="mailto:Lalosroofing09@gmail.com">Lalosroofing09@gmail.com</a></span>
 </footer>
 
-<div class="callbar">
-  <a class="call num" href="tel:+19453506129" aria-label="Call or text Lalos Roofing at (945) 350-6129">Call or Text</a>
-  <a class="est" href="#estimate">Free Inspection</a>
-</div>
+<nav class="callbar" aria-label="Quick contact">
+  <a href="tel:+19453506129" aria-label="Call or text Brayan at Lalos Roofing, (945) 350-6129">Call or Text</a>
+  <a href="#estimate" aria-label="Request a free inspection from Lalos Roofing">Free Inspection</a>
+</nav>
 
 <script>
-document.getElementById('estimate-form').addEventListener('submit', function (e) {
-  e.preventDefault();
-  var name = document.getElementById('f-name').value.trim();
-  var phone = document.getElementById('f-phone').value.trim();
-  var type = document.getElementById('f-type').value;
-  var msg = document.getElementById('f-msg').value.trim();
-  var subject = 'Free inspection request — ' + type;
-  var body = 'Name: ' + name + '\nPhone: ' + phone + '\nJob: ' + type + '\n\n' + msg;
-  window.location.href = 'mailto:Lalosroofing09@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-});
-
+document.documentElement.classList.add('js');
 (function(){
-  var path=document.getElementById('roofline-path');
-  var tip=document.getElementById('roofline-tip');
-  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if(path){
-    var len=path.getTotalLength();
-    path.style.strokeDasharray=len;
-    path.style.strokeDashoffset=len;
-    if(reduced){ path.style.strokeDashoffset=0; }
-    else{
-      var target=0,current=0,raf=null;
-      var draw=function(v){
-        var e=v*v*(3-2*v);
-        path.style.strokeDashoffset=len*(1-e);
-        if(tip){
-          var pt=path.getPointAtLength(len*e);
-          tip.setAttribute('cx',pt.x); tip.setAttribute('cy',pt.y);
-          tip.setAttribute('opacity', e>0.005&&e<0.995 ? 1 : 0);
-        }
-      };
-      var loop=function(){
-        current+=(target-current)*0.14;
-        if(Math.abs(target-current)<0.0004) current=target;
-        draw(current);
-        raf=Math.abs(target-current)>0.0004?requestAnimationFrame(loop):null;
-      };
-      var kick=function(){
-        /* complete early, while the headline is still fully on screen */
-        var span=Math.min(170,window.innerHeight*0.22);
-        target=Math.min(1,Math.max(0,window.scrollY/span));
-        if(!raf) raf=requestAnimationFrame(loop);
-      };
-      window.addEventListener('scroll',kick,{passive:true});
-      kick();
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var path = document.getElementById('roofPath');
+  var tip = document.getElementById('roofTip');
+  var title = document.getElementById('heroTitle');
+  var foot = document.getElementById('heroFoot');
+  var track = document.querySelector('.hero-track');
+  var ghosts = Array.prototype.slice.call(document.querySelectorAll('[data-parallax]'));
+  var len = path.getTotalLength();
+  function draw(p){
+    path.style.strokeDasharray = len;
+    path.style.strokeDashoffset = len * (1 - p);
+    var pt = path.getPointAtLength(len * p);
+    tip.setAttribute('cx', pt.x);
+    tip.setAttribute('cy', pt.y);
+    tip.style.opacity = (p > 0.002 && p < 0.999) ? 1 : 0;
+  }
+  if (reduced) {
+    draw(1); tip.style.opacity = 0;
+  } else {
+    var target = 0, current = 0;
+    function measure(){
+      var total = track.offsetHeight - window.innerHeight;
+      var raw = total > 0 ? window.scrollY / total : 1;
+      target = Math.min(1, Math.max(0, raw / 0.68));
     }
+    measure();
+    window.addEventListener('scroll', measure, {passive:true});
+    window.addEventListener('resize', measure);
+    (function loop(){
+      current += (target - current) * 0.085;
+      if (Math.abs(target - current) < 0.0004) current = target;
+      draw(current);
+      title.style.transform = 'translateY(' + (-26 * current) + 'px)';
+      title.style.opacity = 1 - 0.18 * current;
+      foot.style.opacity = 0.35 + 0.65 * current;
+      foot.style.transform = 'translateY(' + (14 * (1 - current)) + 'px)';
+      for (var i = 0; i < ghosts.length; i++){
+        var r = ghosts[i].parentElement.getBoundingClientRect();
+        if (r.bottom > 0 && r.top < window.innerHeight){
+          var prog = (window.innerHeight - r.top) / (window.innerHeight + r.height);
+          ghosts[i].style.transform = 'translateY(' + ((prog - 0.5) * -70) + 'px)';
+        }
+      }
+      requestAnimationFrame(loop);
+    })();
   }
-  if(!reduced && 'IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.15});
-    document.querySelectorAll('.service,.storm-card,.reviews-note').forEach(function(el){el.classList.add('reveal');io.observe(el);});
-  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, {threshold: 0.14});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  document.getElementById('estimateForm').addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var name = document.getElementById('f-name').value.trim();
+    var phone = document.getElementById('f-phone').value.trim();
+    var need = document.getElementById('f-need').value;
+    var about = document.getElementById('f-about').value.trim();
+    var subject = 'Free estimate request — ' + need + (name ? ' (' + name + ')' : '');
+    var body = 'Hi Brayan,\n\nI would like a free estimate.\n\n' +
+      'Name: ' + name + '\nPhone: ' + phone + '\nNeed: ' + need +
+      (about ? '\n\nAbout the project:\n' + about : '') + '\n';
+    window.location.href = 'mailto:Lalosroofing09@gmail.com?subject=' +
+      encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  });
 })();
 </script>
 </body>

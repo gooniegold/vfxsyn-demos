@@ -1,228 +1,140 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Smuv's Auto Detailing: Mobile Detailing in Des Moines</title>
-<meta name="description" content="Smuv's Auto Detailing is mobile detailing in Des Moines by Jordan Johnson. Appointments only, open 7 days a week. Call or text 515-865-5874.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="description" content="Smuv's Auto Detailing is mobile in Des Moines, Iowa. Exterior washes and interior cleans, appointments only, open 7 days a week. Call or text 515-865-5874.">
 <style>
-:root{--bg:#0e1113;--panel:#171c1f;--ink:#f2f4f0;--muted:#a7b0a8;--line:#2b3338;--accent:#c8f31d;--accent-ink:A#f2f4f0;--radius:4px;--max:1180px}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:"Archivo",system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E")}
-h1,h2,h3{text-wrap:balance;line-height:1.02;font-family:"Archivo",serif}
-p{text-wrap:pretty}
-a{color:inherit}
-.num{font-variant-numeric:tabular-nums}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(20px,4vw,48px)}
-.eyebrow{display:block;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:var(--radius);font-weight:700;font-size:16px;text-decoration:none;border:1px solid var(--ink);transition:transform 160ms ease-out,opacity 160ms ease-out}
-.btn:active{transform:translateY(1px)}
-.btn-solid{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);box-shadow:0 10px 24px rgba(0,0,0,.45)}
-.btn-solid:hover{opacity:.92}
-.btn-ghost{background:transparent;color:var(--ink)}
-.btn-ghost:hover{opacity:.75}
-header{border-bottom:1px solid var(--line);background:var(--bg);position:relative;z-index:5}
-.topbar{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:18px;padding-bottom:18px}
-.logo{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
-.logo-mark{width:42px;height:42px;flex:none;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;border-radius:var(--radius);font-weight:900;font-size:15px;font-family:"Archivo",serif}
-.logo-text{line-height:1.1}
-.logo-text strong{display:block;font-size:18px;font-weight:900;white-space:nowrap}
-.logo-text span{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-nav{display:flex;align-items:center;gap:28px}
-nav a{text-decoration:none;font-weight:600;font-size:15px}
-nav a:hover{color:var(--accent)}
-.header-cta{display:flex;align-items:center;gap:20px}
-.header-phone{font-weight:800;font-size:17px;text-decoration:none;white-space:nowrap}
-.header-phone small{display:block;font-family:"IBM Plex Mono",monospace;font-weight:500;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.header-btn{padding:12px 20px;font-size:15px}
-.hero{padding-top:clamp(48px,7vw,92px);padding-bottom:clamp(40px,6vw,72px);position:relative}
-.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(32px,5vw,68px);align-items:center}
-.hero h1{font-size:clamp(42px,6vw,78px);font-weight:900;margin:18px 0 22px;letter-spacing:-.01em}
-.hero h1 .accent{color:var(--accent)}
-.hero-sub{font-size:clamp(17px,1.6vw,20px);color:var(--muted);max-width:34em;margin-bottom:32px}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:14px}
-.hero-note{margin-top:18px;font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--muted)}
-.scene{border:1px solid var(--line);background:var(--panel);border-radius:calc(var(--radius) + 4px);padding:26px;box-shadow:0 24px 48px rgba(0,0,0,.45),0 4px 12px rgba(0,0,0,.45);perspective:900px}
-.scene-inner{transform-style:preserve-3d;will-change:transform}
-.scene-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:10px}
-.scene-head strong{font-size:15px;font-weight:800}
-.scene-head span{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-align:right}
-.scene svg{width:100%;height:auto;display:block}
-.spec-row{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
-.spec-row:last-child{border-bottom:none}
-.spec-row dt{color:var(--muted)}
-.spec-row dd{font-weight:700;text-align:right}
-.trust-strip{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);margin-top:clamp(40px,6vw,64px)}
-.trust-strip ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr)}
-.trust-strip li{padding:20px 22px;font-weight:800;font-size:15px;border-left:1px solid var(--line);display:flex;align-items:center;gap:10px}
-.trust-strip li:first-child{border-left:none;padding-left:0}
-.trust-strip li::before{content:"";width:8px;height:8px;background:var(--accent);flex:none}
-section{padding:clamp(60px,9vw,108px) 0}
-.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:end;margin-bottom:clamp(34px,5vw,54px)}
-.sec-head h2{font-size:clamp(32px,4.4vw,54px);font-weight:900;margin-top:14px}
-.sec-head>p{color:var(--muted);font-size:17px;max-width:32em;justify-self:end}
-.index{border-top:1px solid var(--ink)}
-.index-row{display:grid;grid-template-columns:64px 1fr 1.15fr auto;gap:24px;align-items:baseline;padding:26px 0;border-bottom:1px solid var(--line)}
-.index-row .no{font-family:"IBM Plex Mono",monospace;font-size:14px;font-weight:600;color:var(--accent)}
-.index-row h3{font-size:clamp(21px,2.5vw,29px);font-weight:800}
-.index-row p{color:var(--muted);font-size:16px}
-.price{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:15px;white-space:nowrap;text-align:right}
-.price small{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:500}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{border:1px solid var(--line);background:var(--panel);border-radius:calc(var(--radius) + 4px);padding:28px;box-shadow:0 14px 30px rgba(0,0,0,.45)}
-.card .no{font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;color:var(--accent)}
-.card h3{font-size:23px;font-weight:800;margin:14px 0 10px}
-.card p{color:var(--muted);font-size:16px}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.panel{border:1px solid var(--line);background:var(--panel);border-radius:calc(var(--radius) + 4px);padding:clamp(26px,4vw,40px);box-shadow:0 14px 30px rgba(0,0,0,.45)}
-.panel h3{font-size:26px;font-weight:800;margin:12px 0 14px}
-.panel p{color:var(--muted);font-size:16px;margin-bottom:16px}
-.chips{list-style:none;display:flex;flex-wrap:wrap;gap:9px;margin-top:6px}
-.chips li{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600;background:var(--bg)}
-.big-num{font-family:"Archivo",serif;font-size:clamp(72px,9vw,120px);font-weight:900;line-height:.95;color:var(--accent)}
-.reviews{border:1px dashed var(--muted);border-radius:calc(var(--radius) + 4px);padding:clamp(28px,4vw,44px);text-align:left;background:var(--panel)}
-.reviews h3{font-size:clamp(24px,3vw,34px);font-weight:800;margin:12px 0 12px}
-.reviews p{color:var(--muted);font-size:17px;max-width:44em}
-.final{background:var(--ink);color:var(--bg);border-radius:calc(var(--radius) + 6px);padding:clamp(36px,6vw,64px);box-shadow:0 28px 56px rgba(0,0,0,.45)}
-.final h2{font-size:clamp(34px,5vw,60px);font-weight:900;margin:14px 0 16px}
-.final .eyebrow{color:var(--accent)}
-.final p{opacity:.82;font-size:18px;max-width:36em;margin-bottom:30px}
-.final .btn-ghost{border-color:var(--bg);color:var(--bg)}
-footer{border-top:1px solid var(--line);padding:34px 0 110px}
-.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
-.foot strong{color:var(--ink)}
-.foot a{text-decoration:none;font-weight:700;color:var(--ink)}
-.sticky-bar{display:none}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity 600ms ease-out,transform 600ms ease-out}
-.reveal.in{opacity:1;transform:none}
-@media(max-width:900px){
- nav{display:none}
- .hero-grid,.sec-head,.split{grid-template-columns:1fr}
- .sec-head>p{justify-self:start}
- .cards{grid-template-columns:1fr}
- .trust-strip ul{grid-template-columns:1fr 1fr}
- .trust-strip li{padding:16px 14px}
- .trust-strip li:nth-child(odd){border-left:none;padding-left:0}
- .index-row{grid-template-columns:44px 1fr auto;gap:14px}
- .index-row p{grid-column:2/4}
- .header-phone{display:none}
-}
-@media(max-width:640px){
- .sticky-bar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line);box-shadow:0 -12px 28px rgba(0,0,0,.45)}
- .sticky-bar a{text-align:center;text-decoration:none;font-weight:800;font-size:16px;padding:15px 10px;border-radius:var(--radius);border:1px solid var(--ink)}
- .sticky-bar .call{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
- .hero-ctas .btn{width:100%;justify-content:center}
- .logo-text strong{font-size:16px;white-space:normal}
- .header-btn{display:none}
- .btn{max-width:100%;overflow-wrap:anywhere}
-}
-@media(prefers-reduced-motion:reduce){
- html{scroll-behavior:auto}
- *,*::before,*::after{transition:none!important;animation:none!important}
- .reveal{opacity:1;transform:none}
-}
-
-.hero h1{text-transform:uppercase}
-.final{background:#171c1f;color:var(--ink);border:1px solid var(--line)}
-.final .btn-ghost{border-color:var(--ink);color:var(--ink)}
-.trust-strip{border-color:var(--line)}
-.index{border-color:var(--line)}
-
-</style>
-<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
-</head>
-<body>
-<div id="top"></div>
-<header><div class="wrap topbar">
-<a class="logo" href="#top"><span class="logo-mark">S</span><span class="logo-text"><strong>Smuv's Auto Detailing</strong><span>Mobile detailing · Des Moines</span></span></a>
-<nav><a href="#services">Services</a><a href="#how">How it works</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
-<div class="header-cta"><a class="header-phone num" href="tel:+15158655874"><small>Call or text</small>515-865-5874</a><a class="btn btn-solid header-btn" href="tel:+15158655874">Book a detail</a></div>
-</div></header>
+:root{--bg:#0c0e0f;--panel:#14181a;--line:#2a3134;--ink:#f4f1e8;--mut:#a7adb0;--acc:#f0b41c}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Helvetica Neue",Arial,sans-serif;line-height:1.55}
+a{color:inherit}.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid var(--line);font-size:13px;letter-spacing:.18em;text-transform:uppercase}
+.top b{font-size:16px;letter-spacing:.08em}.top nav{display:flex;gap:26px;color:var(--mut)}
+.top a{text-decoration:none}.top .call{color:var(--acc);font-weight:700}
+@media(max-width:760px){.top nav{display:none}}
+.stage{padding:64px 0 0;text-align:center}
+.kick{color:var(--acc);letter-spacing:.34em;text-transform:uppercase;font-size:12px;font-weight:700}
+h1{font-family:"Arial Narrow","Helvetica Neue",sans-serif;text-transform:uppercase;font-weight:800;font-size:clamp(46px,8.5vw,104px);line-height:.95;margin:16px 0 10px}
+.stage p{color:var(--mut);max-width:560px;margin:0 auto}
+.cta-row{display:flex;gap:14px;justify-content:center;margin:28px 0 8px;flex-wrap:wrap}
+.btn{display:inline-block;padding:15px 30px;border-radius:999px;text-decoration:none;font-weight:800}
+.btn.solid{background:var(--acc);color:#141005}.btn.ghost{border:1px solid var(--line)}
+.carbox{position:relative;max-width:920px;margin:26px auto 0;overflow:hidden}
+.carbox svg{display:block;width:100%;height:auto}
+.shine{position:absolute;top:-10%;bottom:-10%;width:110px;background:rgba(255,255,255,.16);transform:translateX(-240px) skewX(-18deg);pointer-events:none}
+.floor{height:2px;background:var(--line);max-width:920px;margin:0 auto;position:relative}
+.floor:after{content:"";position:absolute;left:12%;right:12%;top:8px;height:1px;background:#1c2124}
+.placard{display:grid;grid-template-columns:repeat(4,1fr);max-width:920px;margin:26px auto 0;border:1px solid var(--line);background:var(--panel)}
+.placard div{padding:18px 14px;border-right:1px solid var(--line);text-align:left}
+.placard div:last-child{border-right:0}
+.placard span{display:block;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--mut)}
+.placard b{font-size:17px}
+@media(max-width:760px){.placard{grid-template-columns:1fr 1fr}.placard div{border-bottom:1px solid var(--line)}}
+section{padding:84px 0}
+h2{font-family:"Arial Narrow",sans-serif;text-transform:uppercase;font-size:clamp(34px,5vw,56px);line-height:1}
+.sub{color:var(--mut);max-width:620px;margin-top:12px}
+.row{display:flex;gap:18px;overflow-x:auto;padding:34px 4px 20px;scroll-snap-type:x mandatory}
+.card{flex:0 0 300px;scroll-snap-align:start;background:var(--panel);border:1px solid var(--line);border-top:5px solid var(--acc);padding:26px 24px 30px;display:flex;flex-direction:column}
+.card .tag{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--acc);font-weight:700}
+.card h3{font-size:24px;margin:12px 0 8px;line-height:1.15}
+.card p{color:var(--mut);font-size:15px;flex:1}
+.price{margin-top:26px;border-top:1px dashed var(--line);padding-top:16px}
+.price span{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--mut)}
+.price b{display:block;font-size:44px;line-height:1.05}
+.hint{color:var(--mut);font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.wind{background:#101314;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.windgrid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+@media(max-width:820px){.windgrid{grid-template-columns:1fr}}
+.ticket{background:var(--ink);color:#14181a;padding:34px 32px;transform:rotate(-2.2deg);box-shadow:14px 14px 0 #000}
+.ticket .tag{color:#8a6a00;font-size:11px;letter-spacing:.26em;text-transform:uppercase;font-weight:800}
+.ticket h3{font-size:30px;line-height:1.1;margin:10px 0}
+.ticket p{color:#3c4347}.ticket a{font-weight:800}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line)}
+.steps div{padding:30px 26px;border-right:1px solid var(--line)}
+.steps div:last-child{border-right:0}
+.steps b.num{font-family:"Arial Narrow",sans-serif;font-size:64px;color:var(--acc);line-height:1}
+.steps h3{margin:12px 0 6px}.steps p{color:var(--mut)}
+@media(max-width:820px){.steps{grid-template-columns:1fr}.steps div{border-right:0;border-bottom:1px solid var(--line)}}
+.review{border-left:5px solid var(--acc);padding:6px 0 6px 24px;max-width:760px}
+.review p{color:var(--mut)}
+.final{text-align:center;padding:96px 0}.final h2{font-size:clamp(40px,7vw,76px)}
+footer{border-top:1px solid var(--line);padding:34px 0 110px;color:var(--mut);font-size:14px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.sticky{display:none}
+@media(max-width:760px){body{padding-bottom:66px}.sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:9;background:#000;border-top:1px solid var(--line)}
+.sticky a{flex:1;text-align:center;padding:17px 8px;text-decoration:none;font-weight:800}
+.sticky a:first-child{background:var(--acc);color:#141005}}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.shine{display:none}.ticket{transform:none}}
+</style></head><body>
+<header class="wrap top"><b>Smuv's Auto Detailing</b>
+<nav><a href="#packages">Packages</a><a href="#booking">Booking</a><a href="#how">How it works</a></nav>
+<a class="call" href="tel:+15158655874">515-865-5874</a></header>
 <main>
-<div class="wrap hero"><div class="hero-grid">
-<div>
-<span class="eyebrow">Mobile detailing · Des Moines, Iowa</span>
-<h1>Your car, detailed <span class="accent">where it sits.</span></h1>
-<p class="hero-sub">Smuv's Auto Detailing comes to you in Des Moines. Pick a wash or a full interior clean, lock a slot, and get that new car feel back without a trip to the shop.</p>
-<div class="hero-ctas"><a class="btn btn-solid num" href="tel:+15158655874">Call or text 515-865-5874</a><a class="btn btn-ghost" href="#services">See packages</a></div>
-<p class="hero-note">Appointments only · Open 7 days a week</p>
-</div>
-<div class="scene reveal"><div class="scene-inner">
-<div class="scene-head"><strong>The shine pass</strong><span>Scroll to see it</span></div>
-<svg viewBox="0 0 520 220" role="img" aria-label="Car silhouette with a shine pass">
-<defs><clipPath id="carclip"><path d="M28 158 C60 150 92 146 128 142 C156 104 196 78 252 74 C318 70 366 92 404 128 C446 134 480 142 494 154 C500 160 496 170 486 170 L452 170 A42 42 0 0 0 368 170 L168 170 A42 42 0 0 0 84 170 L40 170 C28 170 20 162 28 158 Z"/></clipPath></defs>
-<line x1="10" y1="196" x2="510" y2="196" stroke="#2b3338" stroke-width="2"/>
-<path d="M28 158 C60 150 92 146 128 142 C156 104 196 78 252 74 C318 70 366 92 404 128 C446 134 480 142 494 154 C500 160 496 170 486 170 L452 170 A42 42 0 0 0 368 170 L168 170 A42 42 0 0 0 84 170 L40 170 C28 170 20 162 28 158 Z" fill="#f2f4f0"/>
-<path d="M168 132 C192 102 222 88 254 86 L254 132 Z M268 86 C312 88 348 104 376 132 L268 132 Z" fill="#171c1f"/>
-<g clip-path="url(#carclip)"><rect class="shine" x="60" y="40" width="70" height="160" fill="#ffffff" opacity=".5"/></g>
-<circle cx="126" cy="170" r="30" fill="#f2f4f0"/><circle cx="126" cy="170" r="15" fill="none" stroke="#c8f31d" stroke-width="5"/>
-<circle cx="410" cy="170" r="30" fill="#f2f4f0"/><circle cx="410" cy="170" r="15" fill="none" stroke="#c8f31d" stroke-width="5"/>
-<path d="M40 150 L120 144" stroke="#c8f31d" stroke-width="4" stroke-linecap="round"/>
-</svg>
-<dl>
-<div class="spec-row"><dt>Owner</dt><dd>Jordan Johnson</dd></div>
-<div class="spec-row"><dt>Service</dt><dd>Mobile, we come to you</dd></div>
-<div class="spec-row"><dt>Booking</dt><dd>Appointments only</dd></div>
-<div class="spec-row"><dt>Open</dt><dd>7 days a week</dd></div>
-</dl>
+<div class="stage wrap">
+<p class="kick">Mobile detailing · Des Moines, Iowa</p>
+<h1>Your car, detailed<br>where it sits.</h1>
+<p>Smuv's comes to you in Des Moines. Pick a wash or a full interior clean, lock a slot, and get that new car feel back without a trip to the shop.</p>
+<div class="cta-row"><a class="btn solid" href="tel:+15158655874">Call or text 515-865-5874</a><a class="btn ghost" href="#packages">See packages</a></div>
+<div class="carbox" aria-hidden="true">
+<svg viewBox="0 0 920 300"><path fill="#1d2326" stroke="#3a4348" stroke-width="2" d="M60 218 L92 178 Q100 166 128 162 L250 150 Q320 84 430 78 L560 78 Q650 84 716 148 L812 162 Q858 170 862 198 L860 218 Q858 232 842 232 L790 232 A52 52 0 0 0 686 232 L300 232 A52 52 0 0 0 196 232 L80 232 Q60 232 60 218 Z"/><path fill="#0c0e0f" d="M282 146 Q336 94 428 90 L470 90 L470 146 Z M490 90 L552 90 Q622 96 678 146 L490 146 Z"/><circle cx="248" cy="232" r="44" fill="#0c0e0f" stroke="#3a4348" stroke-width="3"/><circle cx="248" cy="232" r="19" fill="none" stroke="#f0b41c" stroke-width="4"/><circle cx="738" cy="232" r="44" fill="#0c0e0f" stroke="#3a4348" stroke-width="3"/><circle cx="738" cy="232" r="19" fill="none" stroke="#f0b41c" stroke-width="4"/><rect x="118" y="182" width="34" height="9" rx="4" fill="#f0b41c"/><rect x="806" y="182" width="34" height="9" rx="4" fill="#f0b41c"/></svg>
+<div class="shine" id="shine"></div></div>
+<div class="floor"></div>
+<div class="placard">
+<div><span>Owner</span><b>Jordan Johnson</b></div>
+<div><span>Service</span><b>Mobile, we come to you</b></div>
+<div><span>Booking</span><b>Appointments only</b></div>
+<div><span>Open</span><b>7 days a week</b></div>
 </div></div>
-</div>
-<div class="trust-strip reveal"><ul><li>Mobile service</li><li>Appointments only</li><li>Open 7 days a week</li><li>Des Moines based</li></ul></div>
-</div>
-<section id="services"><div class="wrap">
-<div class="sec-head reveal"><div><span class="eyebrow">Packages</span><h2>Exterior and interior, priced up front.</h2></div><p>Starting at prices from Smuv's own flyer. Call or text to confirm your price and lock your slot.</p></div>
-<h3 class="eyebrow" style="margin-bottom:16px">Exterior</h3>
-<div class="index"><div class="index-row reveal"><span class="no">01</span><h3>Exterior Pro Wash</h3><p>A proper outside wash to knock off the road film and bring the paint back.</p><div class="price num"><small>Starting at</small>$25</div></div><div class="index-row reveal"><span class="no">02</span><h3>Supreme Wash</h3><p>A deeper exterior wash for cars that need more than a quick rinse.</p><div class="price num"><small>Starting at</small>$50</div></div><div class="index-row reveal"><span class="no">03</span><h3>Supreme Wash and Wax</h3><p>The full exterior treatment, finished with wax for that deep shine.</p><div class="price num"><small>Starting at</small>$150</div></div></div>
-<h3 class="eyebrow" style="margin:44px 0 16px">Interior</h3>
-<div class="index"><div class="index-row reveal"><span class="no">01</span><h3>New Car Clean</h3><p>Interior clean that brings back that fresh, just picked it up feeling.</p><div class="price num"><small>Starting at</small>$100</div></div><div class="index-row reveal"><span class="no">02</span><h3>Pro Clean</h3><p>A step up inside, for daily drivers that live a real life.</p><div class="price num"><small>Starting at</small>$150</div></div><div class="index-row reveal"><span class="no">03</span><h3>Supreme Clean</h3><p>The top interior package. The full reset, front to back.</p><div class="price num"><small>Starting at</small>$250</div></div></div>
+
+<section id="packages"><div class="wrap">
+<p class="kick">The showroom row</p>
+<h2 style="margin-top:14px">Exterior and interior,<br>priced up front.</h2>
+<p class="sub">Starting at prices from Smuv's own flyer. Call or text to confirm your price and lock your slot.</p>
+<div class="row">
+<article class="card"><span class="tag">Exterior · 01</span><h3>Exterior Pro Wash</h3><p>A proper outside wash to knock off the road film and bring the paint back.</p><div class="price"><span>Starting at</span><b>$25</b></div></article>
+<article class="card"><span class="tag">Exterior · 02</span><h3>Supreme Wash</h3><p>A deeper exterior wash for cars that need more than a quick rinse.</p><div class="price"><span>Starting at</span><b>$50</b></div></article>
+<article class="card"><span class="tag">Exterior · 03</span><h3>Supreme Wash and Wax</h3><p>The full exterior treatment, finished with wax for that deep shine.</p><div class="price"><span>Starting at</span><b>$150</b></div></article>
+<article class="card"><span class="tag">Interior · 01</span><h3>New Car Clean</h3><p>Interior clean that brings back that fresh, just picked it up feeling.</p><div class="price"><span>Starting at</span><b>$100</b></div></article>
+<article class="card"><span class="tag">Interior · 02</span><h3>Pro Clean</h3><p>A step up inside, for daily drivers that live a real life.</p><div class="price"><span>Starting at</span><b>$150</b></div></article>
+<article class="card"><span class="tag">Interior · 03</span><h3>Supreme Clean</h3><p>The top interior package. The full reset, front to back.</p><div class="price"><span>Starting at</span><b>$250</b></div></article>
+</div><p class="hint">Swipe or scroll sideways for all six packages</p>
 </div></section>
+
+<section class="wind" id="booking"><div class="wrap windgrid">
+<div class="rv"><p class="kick">Left on your windshield</p>
+<h2 style="margin-top:14px">Appointments only.<br>Open 7 days.</h2>
+<p class="sub">No shop line, no waiting room. You book a slot, Jordan shows up where the car already is, and the detail happens there.</p></div>
+<div class="ticket rv"><span class="tag">Note from the owner</span>
+<h3>Hey, I'm Jordan Johnson.</h3>
+<p>Smuv's Auto Detailing is mobile across Des Moines and booking is appointments only, 7 days a week. Text me the package you want and where the car sits, and I will lock your slot.</p>
+<p style="margin-top:16px"><a href="tel:+15158655874">Call or text 515-865-5874</a></p></div>
+</div></section>
+
 <section id="how"><div class="wrap">
-<div class="sec-head reveal"><div><span class="eyebrow">How it works</span><h2>Simple from first call to done.</h2></div><p>No forms to wrestle with and no runaround. One call or text gets the ball rolling.</p></div>
-<div class="cards"><article class="card reveal"><span class="no">01</span><h3>Call or text</h3><p>Reach Jordan at 515-865-5874 and say which package you want.</p></article><article class="card reveal"><span class="no">02</span><h3>Lock your slot</h3><p>Appointments only, open 7 days a week. Pick a time that fits your day.</p></article><article class="card reveal"><span class="no">03</span><h3>We come to you</h3><p>Mobile service in Des Moines. Your car gets detailed where it sits.</p></article></div></div></section>
-<section id="reviews"><div class="wrap"><div class="reviews reveal">
-<span class="eyebrow">Reviews</span><h3>Real reviews will live here.</h3><p>Happy customers talk about Smuv's in the comments. This space is reserved for real customer reviews, in their own words, once they are collected. No borrowed stars, no made up quotes.</p>
-</div></div></section>
-<section id="contact"><div class="wrap"><div class="final reveal">
-<span class="eyebrow">Book your detail</span>
-<h2>Slots fill by text. Grab yours.</h2>
-<p>Appointments only and open 7 days a week in Des Moines. Call or text Jordan Johnson to book.</p>
-<div class="hero-ctas"><a class="btn btn-solid num" href="tel:+15158655874">Call or text 515-865-5874</a><a class="btn btn-ghost" href="#services">See packages</a></div>
-</div></div></section>
+<p class="kick">How it works</p><h2 style="margin:14px 0 34px">Simple from first call to done.</h2>
+<div class="steps">
+<div class="rv"><b class="num">01</b><h3>Call or text</h3><p>Reach Jordan at 515-865-5874 and say which package you want.</p></div>
+<div class="rv"><b class="num">02</b><h3>Lock your slot</h3><p>Appointments only, open 7 days a week. Pick a time that fits your day.</p></div>
+<div class="rv"><b class="num">03</b><h3>We come to you</h3><p>Mobile service in Des Moines. Your car gets detailed where it sits.</p></div>
+</div>
+<div class="review rv" style="margin-top:64px"><h3>Real reviews will live here.</h3>
+<p>Happy customers talk about Smuv's in the comments. This space is reserved for real customer reviews, in their own words, once they are collected. No borrowed stars, no made up quotes.</p></div>
+</div></section>
+
+<div class="final wrap"><p class="kick">Book your detail</p>
+<h2 style="margin:16px 0">Slots fill by text.<br>Grab yours.</h2>
+<p class="sub" style="margin:0 auto 28px">Appointments only and open 7 days a week in Des Moines. Call or text Jordan Johnson to book.</p>
+<a class="btn solid" href="tel:+15158655874">Call or text 515-865-5874</a></div>
 </main>
-<footer><div class="wrap foot">
-<div><strong>Smuv's Auto Detailing</strong><br>Mobile detailing · Des Moines, Iowa<br>Appointments only · Open 7 days a week</div>
-<div><a class="num" href="tel:+15158655874">515-865-5874</a></div>
-<div>Demo by VFXSYN Web Design</div>
-</div></footer>
-<div class="sticky-bar"><a class="call num" href="tel:+15158655874">Call 515-865-5874</a><a href="tel:+15158655874">Book a detail</a></div>
-
-
+<footer class="wrap"><span><b style="color:var(--ink)">Smuv's Auto Detailing</b><br>Mobile detailing · Des Moines, Iowa<br>Appointments only · Open 7 days a week</span>
+<span><a href="tel:+15158655874">515-865-5874</a><br>Demo by VFXSYN Web Design</span></footer>
+<div class="sticky"><a href="tel:+15158655874">Call 515-865-5874</a><a href="#packages">Packages</a></div>
 <script>
-(function(){
- var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
- var els=document.querySelectorAll(".reveal");
- if(reduced||!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("in")});}
- else{var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)});}
- if(reduced)return;
- var scene=document.querySelector(".scene-inner"),shine=document.querySelector(".shine"),floats=document.querySelectorAll(".floaty");
- var ticking=false;
- function update(){
-   var y=window.scrollY||0;
-   var p=Math.min(1,Math.max(0,y/700));
-   if(scene){scene.style.transform="rotateX("+(6-6*p)+"deg) rotateY("+(-5+5*p)+"deg) translateY("+(-8*p)+"px)";}
-   if(shine){shine.style.transform="translateX("+(-160+560*p)+"px) skewX(-18deg)";shine.style.opacity=String(.15+.75*Math.sin(p*Math.PI));}
-   floats.forEach(function(f,i){var d=parseFloat(f.getAttribute("data-depth")||"1");f.style.transform="translateY("+(-y*0.06*d)+"px)";});
-   ticking=false;
- }
- window.addEventListener("scroll",function(){if(!ticking){ticking=true;requestAnimationFrame(update);}},{passive:true});
- update();
-})();
-</script>
-
-</body>
-</html>
+var shine=document.getElementById('shine'),box=shine.parentElement;
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function sweep(){if(rm)return;var r=box.getBoundingClientRect(),vh=innerHeight;
+var p=Math.min(1,Math.max(0,(vh-r.top)/(vh+r.height)));
+shine.style.transform='translateX('+(-240+p*(r.width+420))+'px) skewX(-18deg)';}
+addEventListener('scroll',sweep,{passive:true});sweep();
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in')})},{threshold:.2});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+</script></body></html>
