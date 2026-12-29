@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ball Electric Inc | Electrician in Des Moines, Iowa Since 1987</title>
+<meta name="description" content="Ball Electric Inc has served Des Moines since 1987. Residential and commercial electrical work, service upgrades, troubleshooting, and tenant build-out. Call 515-280-7406.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Public+Sans:wght@400;600;800&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f4ecd9;--card:#fbf6e9;--ink:#23201a;--navy:#1e3a4c;--brass:#a86f1c;--red:#9c3324;--line:#c9b995;--plate:#efe6cf}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;line-height:1.6}
+h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
+a{color:var(--navy)}
+.mono{font-family:"IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;font-size:.7rem}
+.phone{white-space:nowrap;font-variant-numeric:tabular-nums}
+.wrap{max-width:1080px;margin:0 auto;padding:14px clamp(12px,3vw,28px) 96px}
+.card{border:3px double var(--ink);background:var(--card);padding:clamp(18px,4vw,44px);position:relative}
+.card:before{content:"";position:absolute;inset:7px;border:1px solid var(--line);pointer-events:none}
+.toprow{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;border-bottom:1px solid var(--ink);padding-bottom:12px;position:relative}
+.toprow nav{display:flex;gap:18px;flex-wrap:wrap}
+.toprow nav a{text-decoration:none;font-weight:600}
+.masthead{text-align:center;padding:clamp(28px,6vw,56px) 0 8px;position:relative}
+.masthead .est{display:inline-block;border:1.5px solid var(--red);color:var(--red);padding:5px 14px;transform:rotate(-1.5deg);font-weight:700}
+h1{font-family:"Fraunces",serif;font-weight:900;font-size:clamp(2.9rem,9vw,6.4rem);line-height:.98;margin:18px 0 6px;color:var(--navy)}
+.rule{display:flex;align-items:center;gap:14px;max-width:640px;margin:16px auto}
+.rule:before,.rule:after{content:"";height:3px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);flex:1}
+.lede{max-width:620px;margin:0 auto;font-size:clamp(1.02rem,2vw,1.2rem)}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:26px 0 6px}
+.btn{display:inline-block;background:var(--navy);color:#fff;padding:15px 24px;font-weight:800;text-decoration:none;border:2px solid var(--navy)}
+.btn.alt{background:transparent;color:var(--navy)}
+.btn:focus-visible,.chip:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
+.plates{margin-top:clamp(36px,6vw,60px);position:relative}
+.plates h2,.ledger h2,.reviews h2,.ticket h2{font-family:"Fraunces",serif;font-size:clamp(1.9rem,4.5vw,3rem);line-height:1.05;margin:.3em 0;color:var(--navy)}
+.plates .intro{max-width:640px}
+.plategrid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:24px}
+.plate{background:var(--plate);border:2px solid var(--ink);border-radius:14px;padding:26px 24px 22px;position:relative;text-align:left;font:inherit;color:inherit;cursor:pointer;width:100%}
+.plate:before,.plate:after{content:"";position:absolute;left:50%;width:13px;height:13px;border-radius:50%;border:1.5px solid #8a7a55;background:#d9cba3;transform:translateX(-50%)}
+.plate:before{top:8px}.plate:after{bottom:8px}
+.plate .slot{display:block;width:34px;height:56px;border:2px solid var(--ink);border-radius:6px;background:#fffdf4;margin:8px auto 14px;position:relative}
+.plate .slot i{position:absolute;left:50%;top:5px;width:16px;height:22px;transform:translateX(-50%);background:var(--ink);border-radius:3px;transition:transform .18s ease-out}
+.plate[aria-pressed="true"]{background:#fff8e2;border-color:var(--brass)}
+.plate[aria-pressed="true"] .slot i{transform:translate(-50%,21px);background:var(--red)}
+.plate b{display:block;text-align:center;font-family:"Fraunces",serif;font-size:1.35rem;color:var(--navy)}
+.plate span{display:block;text-align:center;margin-top:6px}
+.plate .tag{display:block;text-align:center;margin-top:10px;color:var(--brass);font-weight:700}
+.readout{margin-top:18px;border:1.5px dashed var(--brass);padding:16px 20px;background:#fff8e2}
+.ledger{margin-top:clamp(44px,7vw,72px);position:relative}
+.rows{border-top:2px solid var(--ink);margin-top:22px}
+.row{display:grid;grid-template-columns:64px 1fr 1.4fr;gap:18px;padding:18px 4px;border-bottom:1px solid var(--line);align-items:baseline}
+.row .no{font-family:"Fraunces",serif;font-weight:900;font-size:1.7rem;color:var(--red)}
+.row b{font-size:1.08rem}
+.reviews{margin-top:clamp(44px,7vw,72px);position:relative}
+.reviewgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+.reviewcard{border:1.5px dashed var(--line);padding:22px;background:#fffdf4}
+.stars{color:var(--brass);letter-spacing:.3em}
+.ticket{margin-top:clamp(44px,7vw,72px);border:2.5px solid var(--ink);background:#fffdf4;padding:clamp(22px,4vw,40px);position:relative}
+.ticket:before{content:"SERVICE TICKET";position:absolute;top:-15px;left:24px;background:var(--red);color:#fff;font-family:"IBM Plex Mono",monospace;font-weight:700;letter-spacing:.14em;padding:6px 14px;font-size:.72rem}
+.demo-note{border-left:4px solid var(--brass);background:#fff8e2;padding:12px 16px;max-width:700px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px}
+label{font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.13em;text-transform:uppercase;display:block}
+input,select,textarea{width:100%;margin-top:7px;padding:13px;border:1.5px solid var(--ink);background:#fff;font:inherit;color:var(--ink);border-radius:0}
+.full{grid-column:1/-1}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:9px}
+.chip{border:1.5px solid var(--ink);background:#fff;color:var(--ink);padding:11px 13px;font:inherit;font-weight:700;cursor:pointer;text-align:center}
+.chip small{display:block;font-family:"IBM Plex Mono",monospace;font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;opacity:.75}
+.chip[aria-pressed="true"]{background:var(--navy);color:#fff}
+.submit{background:var(--red);color:#fff;border:0;padding:17px 24px;font:inherit;font-weight:800;cursor:pointer;width:100%}
+.fine{font-size:.9rem;opacity:.8}
+.confirm{display:none;border:2px solid var(--brass);padding:22px;margin-top:24px;background:#fff8e2}
+.confirm.show{display:block}
+.confirm table{width:100%;border-collapse:collapse}
+.confirm th,.confirm td{border-bottom:1px solid var(--line);padding:10px 6px;text-align:left;vertical-align:top}
+.confirm th{font-family:"IBM Plex Mono",monospace;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red);width:32%}
+.sendrow{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+footer{margin-top:56px;border-top:3px double var(--ink);padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;position:relative}
+.callbar{display:none}
+@media(max-width:760px){
+ .plategrid,.reviewgrid,form{grid-template-columns:1fr}
+ .row{grid-template-columns:44px 1fr}.row p{grid-column:2;margin:0}
+ .toprow nav{display:none}
+ footer{flex-direction:column}
+ .callbar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--navy);padding-bottom:env(safe-area-inset-bottom)}
+ .callbar a{padding:16px 6px;text-align:center;text-decoration:none;font-weight:800;color:#fff}
+ .callbar a+a{border-left:1px solid rgba(255,255,255,.3)}
+ .callbar .hot{background:var(--red)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}.masthead .est{transform:none}}
+</style></head><body>
+<div class="wrap"><div class="card">
+<header class="toprow">
+ <div class="mono">Des Moines, Iowa</div>
+ <nav aria-label="Page sections"><a href="#services">Services</a><a href="#how">How it works</a><a href="#reviews">Reviews</a><a href="#book">Book</a></nav>
+ <a class="phone" href="tel:+15152807406"><b>515-280-7406</b></a>
+</header>
+
+<section class="masthead">
+ <span class="est mono">Est. 1987</span>
+ <h1>Ball Electric Inc</h1>
+ <div class="rule mono" aria-hidden="true">Residential and Commercial</div>
+ <p class="lede">Electrical work in Des Moines since 1987. Service upgrades, troubleshooting, and tenant build-out, done by a name this city has called for decades.</p>
+ <div class="cta">
+  <a class="btn" href="#book">Book a Service Call</a>
+  <a class="btn alt phone" href="tel:+15152807406">Call 515-280-7406</a>
+ </div>
+ <p class="mono">Flip a switch below to pick your job</p>
+</section>
+
+<section class="plates" id="services">
+ <div class="mono">The switch plate board</div>
+ <h2>What do you need powered?</h2>
+ <p class="intro">Tap a plate. It flips on, tells you what that job covers, and fills it in on your service ticket below.</p>
+ <div class="plategrid" role="group" aria-label="Choose a service">
+  <button type="button" class="plate" aria-pressed="true" data-service="Residential electrical" data-note="Homes across Des Moines: repairs, additions, and everyday electrical work around the house.">
+   <span class="slot" aria-hidden="true"><i></i></span><b>Residential</b>
+   <span>Electrical work for your home.</span><span class="tag mono">Homes</span>
+  </button>
+  <button type="button" class="plate" aria-pressed="false" data-service="Commercial electrical" data-note="Commercial electrical work for Des Moines businesses that cannot afford to sit dark.">
+   <span class="slot" aria-hidden="true"><i></i></span><b>Commercial</b>
+   <span>Electrical work for your business.</span><span class="tag mono">Businesses</span>
+  </button>
+  <button type="button" class="plate" aria-pressed="false" data-service="Service upgrade" data-note="Service upgrades for panels and services that have outgrown the building they feed.">
+   <span class="slot" aria-hidden="true"><i></i></span><b>Service Upgrades</b>
+   <span>More capacity, safely delivered.</span><span class="tag mono">Panels and service</span>
+  </button>
+  <button type="button" class="plate" aria-pressed="false" data-service="Troubleshooting" data-note="Troubleshooting when something trips, flickers, or quits and you need the real cause found.">
+   <span class="slot" aria-hidden="true"><i></i></span><b>Troubleshooting</b>
+   <span>Find the fault. Fix the cause.</span><span class="tag mono">Diagnosis</span>
+  </button>
+  <button type="button" class="plate" aria-pressed="false" data-service="Tenant build-out" data-note="Tenant build-out electrical work to get a leased space ready for the business moving in.">
+   <span class="slot" aria-hidden="true"><i></i></span><b>Tenant Build-Out</b>
+   <span>Get the space ready to open.</span><span class="tag mono">Leased spaces</span>
+  </button>
+  <button type="button" class="plate" aria-pressed="false" data-service="Not sure yet" data-note="Not sure what to call it? Describe what is happening on the ticket and Ball Electric will sort it out with you.">
+   <span class="slot" aria-hidden="true"><i></i></span><b>Not Sure Yet</b>
+   <span>Describe it. We will sort it out.</span><span class="tag mono">Start here</span>
+  </button>
+ </div>
+ <p class="readout" id="readout" aria-live="polite"><b>Residential electrical.</b> Homes across Des Moines: repairs, additions, and everyday electrical work around the house.</p>
+</section>
+
+<section class="ledger" id="how">
+ <div class="mono">From the ledger</div>
+ <h2>How a service call works.</h2>
+ <div class="rows">
+  <div class="row"><div class="no">1</div><b>Book or call</b><p>Pick a day and time on the ticket below, or call <a class="phone" href="tel:+15152807406">515-280-7406</a> and talk it through.</p></div>
+  <div class="row"><div class="no">2</div><b>Ball Electric confirms</b><p>Your request goes straight to Ball Electric by text or email. They reply to confirm the visit. Nothing is booked until they do.</p></div>
+  <div class="row"><div class="no">3</div><b>The work gets done</b><p>Residential, commercial, upgrades, troubleshooting, or build-out, handled by a Des Moines company working since 1987.</p></div>
+ </div>
+ <p style="margin-top:20px"><b>Have these ready:</b> what is happening, where the panel is if you know, and the address where the work is.</p>
+</section>
+
+<section class="reviews" id="reviews">
+ <div class="mono">Customer reviews</div>
+ <h2>Reviews</h2>
+ <p style="max-width:620px">Real reviews from real jobs will be posted here as they come in. Nothing made up, ever.</p>
+ <div class="reviewgrid">
+  <div class="reviewcard"><div class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>Your review could be the first one on this board.</p><p class="mono">Worked with Ball Electric? A Google review helps the next Des Moines customer find them.</p></div>
+  <div class="reviewcard"><div class="mono">Before you book</div><p>Questions about a job? Call <a class="phone" href="tel:+15152807406">515-280-7406</a> or email <a href="mailto:ballelectric@aol.com">ballelectric@aol.com</a> and ask anything you need to know.</p></div>
+ </div>
+</section>
+
+<section class="ticket" id="book">
+ <div class="mono">Book a service call</div>
+ <h2>Fill out the ticket.</h2>
+ <p class="demo-note"><b>Demo calendar:</b> the days and times below are examples so you can see how booking works. On the live site this calendar syncs with Ball Electric's real availability. Your request is not booked until Ball Electric replies and confirms it.</p>
+ <form id="bookform">
+  <div class="full"><label for="bservice">Job</label>
+   <select id="bservice" name="service">
+    <option>Residential electrical</option><option>Commercial electrical</option><option>Service upgrade</option>
+    <option>Troubleshooting</option><option>Tenant build-out</option><option>Not sure yet</option>
+   </select></div>
+  <div class="full"><label id="daylabel">Day, Monday to Saturday</label><div class="chips" id="daychips" role="group" aria-labelledby="daylabel"></div></div>
+  <div class="full"><label id="timelabel">Arrival window</label><div class="chips" id="timechips" role="group" aria-labelledby="timelabel"></div></div>
+  <div><label for="bname">Your name</label><input id="bname" name="name" autocomplete="name" required></div>
+  <div><label for="bphone">Phone</label><input id="bphone" name="phone" type="tel" autocomplete="tel" required></div>
+  <div class="full"><label for="baddr">Address where the work is</label><input id="baddr" name="address" autocomplete="street-address" required></div>
+  <div class="full"><label for="bnotes">What is happening? (optional)</label><textarea id="bnotes" name="notes" rows="3"></textarea></div>
+  <div class="full"><button class="submit" type="submit">Review my service call request</button>
+  <p class="fine">No payment, no obligation. This builds your request, Ball Electric confirms it.</p></div>
+ </form>
+ <div class="confirm" id="bookconfirm" aria-live="polite">
+  <div class="mono">Your ticket</div>
+  <h3 style="font-family:Fraunces,serif;font-size:1.6rem;margin:.3em 0;color:var(--navy)">Almost done. Send it to Ball Electric.</h3>
+  <table id="confirmtable"></table>
+  <p>Pick text or email below. Your app opens with everything filled in. Press send there, and Ball Electric will reply to confirm your service call.</p>
+  <div class="sendrow">
+   <a class="btn" id="sendtext" href="sms:+15152807406">Text it to 515-280-7406</a>
+   <a class="btn alt" id="sendemail" href="mailto:ballelectric@aol.com">Email ballelectric@aol.com</a>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div><b>Ball Electric Inc</b><br>Des Moines, Iowa · Serving since 1987</div>
+ <div><a class="phone" href="tel:+15152807406">515-280-7406</a><br><a href="mailto:ballelectric@aol.com">ballelectric@aol.com</a><br><span class="mono">Demo by VFXSYN Web Design</span></div>
+</footer>
+</div></div>
+<nav class="callbar" aria-label="Quick contact"><a href="tel:+15152807406">Call</a><a href="sms:+15152807406">Text</a><a class="hot" href="#book">Book</a></nav>
+<script>
+(function(){
+ var readout=document.getElementById('readout'),select=document.getElementById('bservice');
+ document.querySelectorAll('.plate').forEach(function(p){
+  p.addEventListener('click',function(){
+   document.querySelectorAll('.plate').forEach(function(x){x.setAttribute('aria-pressed','false')});
+   p.setAttribute('aria-pressed','true');
+   select.value=p.dataset.service;
+   readout.innerHTML='';
+   var b=document.createElement('b');b.textContent=p.dataset.service+'. ';
+   readout.appendChild(b);readout.appendChild(document.createTextNode(p.dataset.note));
+  });
+ });
+ var selDay=null,selTime=null;
+ var dayBox=document.getElementById('daychips'),timeBox=document.getElementById('timechips');
+ var days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+ var months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+ var added=0,d=new Date();d.setDate(d.getDate()+1);
+ while(added<14){
+  if(d.getDay()!==0){
+   (function(dt){
+    var label=days[dt.getDay()]+', '+months[dt.getMonth()]+' '+dt.getDate();
+    var btn=document.createElement('button');btn.type='button';btn.className='chip';btn.setAttribute('aria-pressed','false');
+    btn.setAttribute('aria-label',label);
+    btn.innerHTML='<small>'+days[dt.getDay()].slice(0,3)+'</small>'+months[dt.getMonth()]+' '+dt.getDate();
+    btn.addEventListener('click',function(){selDay=label;dayBox.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed','false')});btn.setAttribute('aria-pressed','true')});
+    dayBox.appendChild(btn);
+   })(new Date(d));
+   added++;
+  }
+  d.setDate(d.getDate()+1);
+ }
+ ['8:00 AM','10:00 AM','12:00 PM','2:00 PM','4:00 PM'].forEach(function(t){
+  var btn=document.createElement('button');btn.type='button';btn.className='chip';btn.textContent=t;btn.setAttribute('aria-pressed','false');
+  btn.addEventListener('click',function(){selTime=t;timeBox.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed','false')});btn.setAttribute('aria-pressed','true')});
+  timeBox.appendChild(btn);
+ });
+ document.getElementById('bookform').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  if(!selDay||!selTime){alert('Pick a day and an arrival window first.');return;}
+  var f=new FormData(ev.target);
+  var rows=[['Job',f.get('service')],['Day',selDay],['Arrival window',selTime],['Name',f.get('name')],['Phone',f.get('phone')],['Address',f.get('address')]];
+  if(f.get('notes'))rows.push(['Notes',f.get('notes')]);
+  var table=document.getElementById('confirmtable');table.innerHTML='';
+  rows.forEach(function(r){
+   var tr=document.createElement('tr'),th=document.createElement('th'),td=document.createElement('td');
+   th.textContent=r[0];td.textContent=r[1];tr.appendChild(th);tr.appendChild(td);table.appendChild(tr);
+  });
+  var body='Hi Ball Electric, service call request. '+rows.map(function(r){return r[0]+': '+r[1]}).join('. ')+'. Please confirm if that time works.';
+  document.getElementById('sendtext').href='sms:+15152807406?&body='+encodeURIComponent(body);
+  document.getElementById('sendemail').href='mailto:ballelectric@aol.com?subject='+encodeURIComponent('Service call request: '+f.get('service'))+'&body='+encodeURIComponent(body);
+  var c=document.getElementById('bookconfirm');c.classList.add('show');
+  c.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+ });
+})();
+</script>
+</body></html>

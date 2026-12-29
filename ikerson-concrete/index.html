@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ikerson Concrete LLC | Driveways, Patios, and Slabs in Ankeny and Des Moines, Iowa</title>
+<meta name="description" content="Ikerson Concrete LLC pours driveways, patios, stamped concrete, slabs, foundations, basement work, pool decks, and pole barn floors in Ankeny and Des Moines, Iowa. Call 515-443-0928 or request a concrete estimate online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Mono:wght@400;600&family=Public+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--conc:#d9d7d1;--conc-d:#b9b6ad;--ink:#191a18;--form:#2b2d2a;--yellow:#f2c230;--paper:#f4f3ef;--err:#a4261b}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Public Sans",system-ui,sans-serif;background:var(--conc);color:var(--ink);line-height:1.55;overflow-x:hidden}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;text-wrap:balance;line-height:1.02}
+p{text-wrap:pretty}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--yellow);padding:12px 18px;z-index:60;font-weight:700}
+.skip:focus{left:12px;top:12px}
+.mono{font-family:"IBM Plex Mono",monospace}
+/* formwork frame around the whole page */
+.frame{border:10px solid var(--form);margin:10px;background:var(--paper)}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:16px clamp(18px,4vw,44px);border-bottom:3px solid var(--ink)}
+.topbar .brand{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:24px;text-decoration:none;letter-spacing:-.01em}
+.topbar .brand span{background:var(--yellow);padding:1px 8px}
+.topbar .meta{font-family:"IBM Plex Mono",monospace;font-size:13px;text-transform:uppercase;letter-spacing:.08em}
+.topbar .call{background:var(--ink);color:#fff;padding:12px 20px;text-decoration:none;font-weight:800}
+.topbar .call:hover{background:var(--form);color:var(--yellow)}
+/* hero: one big poured slab with control joints */
+.slab-hero{margin:clamp(18px,3vw,36px);border:3px solid var(--ink);background:var(--conc);position:relative;padding:clamp(36px,6vw,80px) clamp(22px,5vw,72px)}
+.slab-hero::before{content:"";position:absolute;top:0;bottom:0;left:33.333%;width:3px;background:var(--conc-d)}
+.slab-hero::after{content:"";position:absolute;top:0;bottom:0;left:66.666%;width:3px;background:var(--conc-d)}
+.slab-hero .joint-h{position:absolute;left:0;right:0;top:50%;height:3px;background:var(--conc-d)}
+.slab-inner{position:relative;z-index:1}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.eyebrow b{background:var(--yellow);padding:2px 8px;font-weight:600}
+.slab-hero h1{font-size:clamp(44px,7.4vw,104px);font-weight:700;letter-spacing:-.02em;margin:22px 0;max-width:12ch}
+.slab-hero .lede{font-size:clamp(17px,2vw,21px);max-width:50ch;font-weight:500}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:800;font-size:17px;padding:17px 30px;border:3px solid var(--ink);cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--yellow);color:var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--yellow)}
+.corner{position:absolute;font-family:"IBM Plex Mono",monospace;font-size:12px;z-index:1}
+.corner.tl{top:12px;left:16px}.corner.tr{top:12px;right:16px}
+.corner.bl{bottom:12px;left:16px}.corner.br{bottom:12px;right:16px}
+/* services: jointed slab grid */
+.services{padding:clamp(40px,6vw,72px) clamp(18px,4vw,44px)}
+.services h2,.layers h2,.spec h2{font-size:clamp(32px,4.8vw,58px);font-weight:700;letter-spacing:-.01em}
+.services .sub{margin:14px 0 32px;font-size:17px;max-width:56ch}
+.joint-grid{display:grid;grid-template-columns:repeat(4,1fr);border:3px solid var(--ink);background:var(--ink);gap:3px}
+.cell{background:var(--conc);padding:26px 22px 30px;min-height:168px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.cell .no{font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600}
+.cell h3{font-size:24px}
+.cell p{font-size:15px}
+.cell.dark{background:var(--form);color:#fff}
+.cell.yellow{background:var(--yellow)}
+/* layered pour scroll moment */
+.layers{padding:clamp(40px,6vw,72px) clamp(18px,4vw,44px);background:var(--form);color:#fff}
+.layers .sub{margin:14px 0 40px;font-size:17px;max-width:56ch;color:#d9d7d1}
+.strata{display:flex;flex-direction:column;gap:10px}
+.layer{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:22px clamp(18px,3vw,36px);color:var(--ink);will-change:transform}
+.layer h3{font-size:clamp(22px,3vw,34px)}
+.layer p{font-size:15px;text-align:right;max-width:40ch;font-weight:500}
+.layer .tag{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:4px}
+.layer.l1{background:#8f8c83;transform:translateY(calc(var(--p,0)*26px))}
+.layer.l2{background:#a9a69d;transform:translateY(calc(var(--p,0)*9px))}
+.layer.l3{background:var(--conc);transform:translateY(calc(var(--p,0)*-9px))}
+.layer.l4{background:var(--yellow);transform:translateY(calc(var(--p,0)*-26px))}
+/* owner */
+.owner{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;padding:clamp(48px,7vw,80px) clamp(18px,4vw,44px)}
+.owner .mark{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:clamp(64px,10vw,140px);line-height:.9;border:3px solid var(--ink);background:var(--yellow);padding:18px 26px}
+.owner h2{font-size:clamp(30px,4.4vw,52px);font-weight:700;margin:12px 0 14px}
+.owner p{font-size:17px;max-width:54ch}
+.owner a{font-weight:800}
+/* spec table */
+.spec{padding:0 clamp(18px,4vw,44px) clamp(48px,7vw,80px)}
+.spec table{width:100%;border-collapse:collapse;margin-top:30px;border:3px solid var(--ink);background:#fff}
+.spec th,.spec td{text-align:left;padding:18px 20px;border-bottom:2px solid var(--conc-d);font-size:16px;vertical-align:top}
+.spec tr:last-child th,.spec tr:last-child td{border-bottom:0}
+.spec th{font-family:"IBM Plex Mono",monospace;font-size:13px;text-transform:uppercase;letter-spacing:.08em;width:34%;background:var(--conc)}
+/* booking: pour ticket */
+.book{padding:clamp(48px,7vw,84px) clamp(18px,4vw,44px);border-top:3px solid var(--ink);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px)}
+.book h2{font-size:clamp(36px,5vw,62px);font-weight:700;margin:14px 0 18px}
+.book .lede{font-size:17px;max-width:42ch}
+.book .direct{margin-top:28px;font-size:16px}
+.book .direct a{font-weight:800}
+.book .honest{margin-top:24px;border:3px solid var(--ink);background:var(--yellow);padding:18px;font-size:15px;max-width:48ch}
+.ticket{background:#fff;border:3px solid var(--ink);padding:clamp(24px,4vw,40px);position:relative}
+.ticket::before{content:"POUR TICKET / ESTIMATE REQUEST";display:block;font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;letter-spacing:.14em;border-bottom:2px dashed var(--conc-d);padding-bottom:14px;margin-bottom:24px}
+.ticket fieldset{border:0;margin-bottom:24px}
+.ticket legend,.ticket label{display:block;font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}
+.ticket select,.ticket input,.ticket textarea{width:100%;background:var(--paper);border:2px solid var(--ink);color:var(--ink);font:inherit;font-size:16px;padding:14px;border-radius:0;margin-bottom:6px}
+.ticket select:focus,.ticket input:focus,.ticket textarea:focus{outline:3px solid var(--yellow);outline-offset:0}
+.ticket .field{margin-bottom:18px}
+.ticket .err{display:none;color:var(--err);font-weight:700;font-size:14px;margin-top:4px}
+.ticket .err.show{display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:inherit;font-weight:700;font-size:15px;padding:12px 14px;border:2px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;text-align:center;font-variant-numeric:tabular-nums}
+.chip small{display:block;font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.chip[aria-pressed="true"]{background:var(--yellow)}
+.chip:disabled{background:var(--conc);border-color:var(--conc-d);color:#6f6c63;cursor:not-allowed;text-decoration:line-through}
+.chip:disabled small{text-decoration:none}
+.ticket .submit{width:100%;font-size:18px;padding:18px}
+.ticket .fine{font-size:14px;margin-top:14px}
+.confirm{display:none;margin-top:26px;border:3px solid var(--ink);background:var(--conc);padding:24px}
+.confirm.show{display:block}
+.confirm h3{font-size:26px;margin-bottom:14px}
+.confirm table{width:100%;border-collapse:collapse;font-size:16px}
+.confirm th{text-align:left;padding:8px 14px 8px 0;vertical-align:top;white-space:nowrap;font-family:"IBM Plex Mono",monospace;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.confirm td{padding:8px 0}
+.confirm p{margin:16px 0;font-size:15px}
+.confirm .sendrow{display:flex;gap:12px;flex-wrap:wrap}
+footer{background:var(--ink);color:#fff;padding:44px clamp(18px,4vw,44px) 110px}
+footer .fbrand{font-family:"Space Grotesk",sans-serif;font-size:30px;font-weight:700}
+footer p{margin-top:10px;font-size:15px}
+footer a{font-weight:800;color:var(--yellow)}
+footer .demo{margin-top:28px;padding-top:20px;border-top:1px solid #3c3e3a;font-size:13px;color:#c9c7c0}
+.stickybar{display:none}
+@media(max-width:900px){
+  .joint-grid{grid-template-columns:repeat(2,1fr)}
+  .book,.owner{grid-template-columns:1fr}
+  .owner .mark{justify-self:start}
+  .layer p{display:none}
+  .topbar .meta{display:none}
+  .frame{border-width:6px;margin:6px}
+  .stickybar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:50;padding-bottom:env(safe-area-inset-bottom);border-top:3px solid var(--ink)}
+  .stickybar a{text-align:center;padding:18px 10px;font-weight:800;font-size:17px;text-decoration:none}
+  .stickybar .scall{background:#fff;color:var(--ink)}
+  .stickybar .sbook{background:var(--yellow);color:var(--ink)}
+}
+@media(max-width:520px){.joint-grid{grid-template-columns:1fr}.cell{min-height:0}}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .layer{transform:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#book">Skip to booking</a>
+<div class="frame">
+<header class="topbar">
+  <a class="brand" href="#top">Ikerson <span>Concrete LLC</span></a>
+  <p class="meta">Ankeny / Des Moines, Iowa</p>
+  <a class="call" href="tel:+15154430928">Call 515-443-0928</a>
+</header>
+
+<main id="top">
+  <section class="slab-hero" aria-labelledby="hero-h">
+    <span class="joint-h" aria-hidden="true"></span>
+    <span class="corner tl" aria-hidden="true">+</span><span class="corner tr" aria-hidden="true">+</span>
+    <span class="corner bl" aria-hidden="true">+</span><span class="corner br" aria-hidden="true">+</span>
+    <div class="slab-inner">
+      <p class="eyebrow"><b>Concrete work</b> Ankeny and Des Moines, Iowa</p>
+      <h1 id="hero-h">Poured flat. Finished clean.</h1>
+      <p class="lede">Driveways, patios, stamped concrete, slabs, foundations, and more, poured by Ikerson Concrete LLC. Pick a time below and Enrique comes out to look at the job in person.</p>
+      <div class="hero-ctas">
+        <a class="btn" href="#book">Request a concrete estimate</a>
+        <a class="btn ghost" href="tel:+15154430928">Call 515-443-0928</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="svc-h">
+    <p class="eyebrow">What gets poured</p>
+    <h2 id="svc-h">Eight kinds of concrete work, one crew to call.</h2>
+    <p class="sub">From a new driveway to a pole barn floor, the job starts the same way: Enrique looks at the site, talks through the options, and gives you a straight estimate.</p>
+    <div class="joint-grid">
+      <div class="cell"><span class="no">01</span><div><h3>Driveways</h3><p>New pours and replacements that hold up to Iowa winters.</p></div></div>
+      <div class="cell"><span class="no">02</span><div><h3>Patios</h3><p>A flat, solid place to actually use the backyard.</p></div></div>
+      <div class="cell yellow"><span class="no">03</span><div><h3>Stamped concrete</h3><p>Pattern and color worked into the surface before it sets.</p></div></div>
+      <div class="cell"><span class="no">04</span><div><h3>Slabs</h3><p>Pads and slabs sized and formed for what sits on them.</p></div></div>
+      <div class="cell"><span class="no">05</span><div><h3>Foundations</h3><p>The part everything else stands on, formed and poured right.</p></div></div>
+      <div class="cell dark"><span class="no">06</span><div><h3>Basement work</h3><p>Basement concrete work, looked at on site first.</p></div></div>
+      <div class="cell"><span class="no">07</span><div><h3>Pool decks</h3><p>Decking around the pool that stays solid underfoot.</p></div></div>
+      <div class="cell"><span class="no">08</span><div><h3>Pole barn floors</h3><p>Big flat floors for barns and outbuildings.</p></div></div>
+    </div>
+  </section>
+
+  <section class="layers" aria-labelledby="layers-h">
+    <p class="eyebrow">Under the surface</p>
+    <h2 id="layers-h">A slab is only as good as what is under it.</h2>
+    <p class="sub">Concrete looks simple from the top. The work that decides whether it lasts happens in layers, before the truck ever shows up.</p>
+    <div class="strata">
+      <div class="layer l4"><h3><span class="tag">Top layer</span>Finish</h3><p>The surface you see and walk on, worked while the concrete is still wet.</p></div>
+      <div class="layer l3"><h3><span class="tag">The pour</span>Concrete</h3><p>Placed, leveled, and jointed so it can move without cracking apart.</p></div>
+      <div class="layer l2"><h3><span class="tag">Underneath</span>Base</h3><p>Packed material that gives the slab something solid to sit on.</p></div>
+      <div class="layer l1"><h3><span class="tag">Bottom</span>Ground prep</h3><p>Digging out, grading, and forms set before anything is poured.</p></div>
+    </div>
+  </section>
+
+  <section class="owner" aria-labelledby="owner-h">
+    <div class="mark" aria-hidden="true">EL</div>
+    <div>
+      <p class="eyebrow">Owner</p>
+      <h2 id="owner-h">You deal with Enrique Lopez.</h2>
+      <p>Ikerson Concrete LLC is run by Enrique Lopez, serving Ankeny and Des Moines. When you request an estimate, he is the one who comes out, looks at the site, and talks through what the job needs.</p>
+      <p style="margin-top:14px"><a href="tel:+15154430928">515-443-0928</a> &middot; <a href="mailto:ikersonconcretellc@gmail.com">ikersonconcretellc@gmail.com</a></p>
+    </div>
+  </section>
+
+  <section class="spec" aria-labelledby="spec-h">
+    <p class="eyebrow">Before the estimate</p>
+    <h2 id="spec-h">What Enrique will ask about</h2>
+    <table>
+      <tr><th scope="row">The job</th><td>Driveway, patio, slab, or something else, and roughly how big the area is. A rough guess is fine.</td></tr>
+      <tr><th scope="row">What is there now</th><td>Old concrete to tear out, gravel, grass, or bare dirt. Each one changes the prep work.</td></tr>
+      <tr><th scope="row">Access</th><td>How a truck and equipment get to the pour. Tight gates and soft yards matter.</td></tr>
+      <tr><th scope="row">Water</th><td>Where rain runs now, and where it should go after the pour. Slope gets planned, not guessed.</td></tr>
+      <tr><th scope="row">Finish</th><td>Plain and clean, or stamped with a pattern. Bring a photo of a look you like if you have one.</td></tr>
+    </table>
+  </section>
+
+  <section class="book" id="book" aria-labelledby="book-h">
+    <div>
+      <p class="eyebrow">Concrete estimate</p>
+      <h2 id="book-h">Pick a day. Enrique looks at the site.</h2>
+      <p class="lede">Choose the kind of work, pick an open day and time, and send the request. It goes straight to Enrique as a text or email, ready to confirm.</p>
+      <div class="direct">
+        <p>Prefer to talk first?</p>
+        <p><a href="tel:+15154430928">Call 515-443-0928</a><br>
+        <a href="mailto:ikersonconcretellc@gmail.com">ikersonconcretellc@gmail.com</a></p>
+      </div>
+      <p class="honest"><strong>Honest note:</strong> this is a demo, so the open times shown are sample times, not Enrique's real calendar. On the live site this same picker syncs with his real calendar, so taken and blocked times stay accurate. Sending the form is a request, not a confirmed booking, until Enrique replies.</p>
+    </div>
+
+    <form class="ticket" id="bk-form" novalidate>
+      <div class="field">
+        <label for="bk-service">What are we pouring?</label>
+        <select id="bk-service" name="service" required>
+          <option value="">Choose one</option>
+          <option>Driveway</option>
+          <option>Patio</option>
+          <option>Stamped concrete</option>
+          <option>Slab</option>
+          <option>Foundation</option>
+          <option>Basement work</option>
+          <option>Pool deck</option>
+          <option>Pole barn floor</option>
+          <option>Not sure yet</option>
+        </select>
+        <p class="err" id="err-service" role="alert">Pick the kind of work so Enrique knows what to look at.</p>
+      </div>
+
+      <fieldset>
+        <legend>Pick a day</legend>
+        <div class="chips" id="bk-days" role="group" aria-label="Available days"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Pick a time</legend>
+        <div class="chips" id="bk-times" role="group" aria-label="Available times"></div>
+        <p class="err" id="err-slot" role="alert">Pick an open time. Taken and past times cannot be chosen.</p>
+      </fieldset>
+
+      <div class="field">
+        <label for="bk-name">Your name</label>
+        <input id="bk-name" name="name" type="text" autocomplete="name" required>
+        <p class="err" id="err-name" role="alert">Add your name so Enrique knows who he is meeting.</p>
+      </div>
+      <div class="field">
+        <label for="bk-phone">Phone number</label>
+        <input id="bk-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+        <p class="err" id="err-phone" role="alert">Add a phone number Enrique can reach you at.</p>
+      </div>
+      <div class="field">
+        <label for="bk-address">Property address</label>
+        <input id="bk-address" name="address" type="text" autocomplete="street-address" required>
+        <p class="err" id="err-address" role="alert">Add the address where the concrete work is.</p>
+      </div>
+      <div class="field">
+        <label for="bk-notes">Anything Enrique should know? (optional)</label>
+        <textarea id="bk-notes" name="notes" rows="3" placeholder="Old driveway to tear out, rough size, stamped pattern in mind..."></textarea>
+      </div>
+
+      <button class="btn submit" type="submit">Review my request</button>
+      <p class="fine">This builds your request. You send it yourself by text or email on the next step, and Enrique confirms the time back to you.</p>
+
+      <div class="confirm" id="bk-confirm" aria-live="polite" tabindex="-1">
+        <h3>Here is your request</h3>
+        <table id="bk-table"></table>
+        <p>Send it to Enrique and he will reply to confirm. This is a request only, not a confirmed booking, until he answers.</p>
+        <div class="sendrow">
+          <a class="btn" id="bk-text" href="#">Text it to Enrique</a>
+          <a class="btn ghost" id="bk-email" href="#">Email it instead</a>
+        </div>
+      </div>
+    </form>
+  </section>
+
+  <footer>
+    <p class="fbrand">Ikerson Concrete LLC</p>
+    <p>Driveways, patios, stamped concrete, slabs, foundations, basement work, pool decks, and pole barn floors in Ankeny and Des Moines, Iowa.</p>
+    <p><a href="tel:+15154430928">515-443-0928</a> &middot; <a href="mailto:ikersonconcretellc@gmail.com">ikersonconcretellc@gmail.com</a></p>
+    <p class="demo">Demo by VFXSYN Web Design. Sample times shown; the live version syncs with the owner's calendar.</p>
+  </footer>
+</main>
+</div>
+
+<div class="stickybar" role="navigation" aria-label="Quick actions">
+  <a class="scall" href="tel:+15154430928">Call Enrique</a>
+  <a class="sbook" href="#book">Book estimate</a>
+</div>
+
+<script>
+(function(){
+  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduced){
+    var ticking=false;
+    function update(){
+      var el=document.querySelector('.layers');
+      var r=el.getBoundingClientRect();
+      var p=Math.min(1,Math.max(0,(window.innerHeight-r.top)/(window.innerHeight+r.height)));
+      document.documentElement.style.setProperty('--p',(p*2-1).toFixed(3));
+      ticking=false;
+    }
+    window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(update);}},{passive:true});
+    update();
+  }
+  /* ===== BOOKING AVAILABILITY CONFIG =====
+     Demo schedule only. These are not real open times.
+     Live version: replace AVAILABILITY with a Google Calendar free/busy,
+     Cal.com, or GoHighLevel feed. No UI change needed.
+     hours: day of week (0 Sunday to 6 Saturday) to [openHour, closeHour], null is closed.
+     blackouts: ISO dates with no bookings, e.g. ["2027-01-01"].
+     taken: ISO date to booked slot start minutes, e.g. {"2027-01-05":[480,600]}.
+     demoSeed: when true, some slots and occasional full days are marked taken
+     so the demo shows how taken, full, and past states look. */
+  var AVAILABILITY={hours:{0:null,1:[7,17],2:[7,17],3:[7,17],4:[7,17],5:[7,17],6:[8,13]},slotMinutes:60,bufferMinutes:30,blackouts:["2027-01-01","2027-07-04","2027-12-25"],taken:{},demoSeed:true};
+  var bkDay=null,bkTime=null;
+  var bkDayBox=document.getElementById('bk-days'),bkTimeBox=document.getElementById('bk-times');
+  var bkDayNames=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  var bkMonths=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function bkIso(dt){return dt.getFullYear()+'-'+String(dt.getMonth()+1).padStart(2,'0')+'-'+String(dt.getDate()).padStart(2,'0');}
+  function bkFmt(mins){var h=Math.floor(mins/60),m=mins%60,ap=h>=12?'PM':'AM',hh=h%12;if(hh===0)hh=12;return hh+':'+String(m).padStart(2,'0')+' '+ap;}
+  function bkSeedTaken(dt,index){
+    if(!AVAILABILITY.demoSeed)return false;
+    if(dt.getDate()%13===0)return true;
+    var seed=dt.getFullYear()*372+(dt.getMonth()+1)*31+dt.getDate();
+    return ((seed*13+index*29)%5)===0;
+  }
+  function bkSlotsFor(dt){
+    var hrs=AVAILABILITY.hours[dt.getDay()];
+    if(!hrs)return [];
+    var iso=bkIso(dt),now=new Date(),isToday=bkIso(now)===iso;
+    var nowMins=now.getHours()*60+now.getMinutes();
+    var blackout=AVAILABILITY.blackouts.indexOf(iso)>-1;
+    var booked=AVAILABILITY.taken[iso]||[];
+    var slots=[],start=hrs[0]*60,close=hrs[1]*60,index=0;
+    while(start+AVAILABILITY.slotMinutes<=close){
+      var state='open';
+      if(isToday&&start<=nowMins)state='past';
+      else if(blackout||booked.indexOf(start)>-1||bkSeedTaken(dt,index))state='taken';
+      slots.push({start:start,end:start+AVAILABILITY.slotMinutes,label:bkFmt(start)+' to '+bkFmt(start+AVAILABILITY.slotMinutes),state:state});
+      start+=AVAILABILITY.slotMinutes+AVAILABILITY.bufferMinutes;index++;
+    }
+    return slots;
+  }
+  function bkRenderTimes(dt){
+    bkTime=null;bkTimeBox.innerHTML='';
+    bkSlotsFor(dt).forEach(function(slot){
+      var b=document.createElement('button');b.type='button';b.className='chip';b.setAttribute('aria-pressed','false');
+      if(slot.state==='open'){
+        b.textContent=slot.label;b.setAttribute('aria-label',slot.label);
+        b.addEventListener('click',function(){
+          bkTime=slot.label;
+          bkTimeBox.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed','false');});
+          b.setAttribute('aria-pressed','true');
+          document.getElementById('err-slot').classList.remove('show');
+        });
+      }else{
+        var word=slot.state==='past'?'Past':'Taken';
+        b.innerHTML=slot.label+'<small>'+word+'</small>';
+        b.disabled=true;b.setAttribute('aria-label',slot.label+', '+word.toLowerCase());
+      }
+      bkTimeBox.appendChild(b);
+    });
+  }
+  function bkSelectDay(btn,dt,label){
+    bkDay=label;
+    bkDayBox.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed','false');});
+    btn.setAttribute('aria-pressed','true');
+    bkRenderTimes(dt);
+  }
+  var bkAdded=0,bkDate=new Date(),bkFirstOpen=null;
+  while(bkAdded<14){
+    if(AVAILABILITY.hours[bkDate.getDay()]){
+      (function(dt){
+        var label=bkDayNames[dt.getDay()]+', '+bkMonths[dt.getMonth()]+' '+dt.getDate();
+        var open=bkSlotsFor(dt).some(function(s){return s.state==='open';});
+        var b=document.createElement('button');b.type='button';b.className='chip';b.setAttribute('aria-pressed','false');
+        if(open){
+          b.innerHTML='<small>'+bkDayNames[dt.getDay()].slice(0,3)+'</small>'+bkMonths[dt.getMonth()]+' '+dt.getDate();
+          b.setAttribute('aria-label',label);
+          b.addEventListener('click',function(){bkSelectDay(b,dt,label);});
+          if(!bkFirstOpen)bkFirstOpen={btn:b,dt:dt,label:label};
+        }else{
+          b.innerHTML='<small>'+bkDayNames[dt.getDay()].slice(0,3)+'</small>'+bkMonths[dt.getMonth()]+' '+dt.getDate()+'<small>Fully booked</small>';
+          b.disabled=true;b.setAttribute('aria-label',label+', fully booked');
+        }
+        bkDayBox.appendChild(b);
+      })(new Date(bkDate));
+      bkAdded++;
+    }
+    bkDate.setDate(bkDate.getDate()+1);
+  }
+  if(bkFirstOpen)bkSelectDay(bkFirstOpen.btn,bkFirstOpen.dt,bkFirstOpen.label);
+  function showErr(id,bad){document.getElementById(id).classList.toggle('show',bad);return !bad;}
+  document.getElementById('bk-form').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var f=new FormData(ev.target);
+    var ok=true;
+    ok=showErr('err-service',!f.get('service'))&&ok;
+    ok=showErr('err-slot',!bkDay||!bkTime)&&ok;
+    ok=showErr('err-name',!String(f.get('name')||'').trim())&&ok;
+    ok=showErr('err-phone',String(f.get('phone')||'').replace(/\D/g,'').length<7)&&ok;
+    ok=showErr('err-address',!String(f.get('address')||'').trim())&&ok;
+    if(!ok){
+      var first=document.querySelector('.err.show');
+      if(first)first.scrollIntoView({behavior:reduced?'auto':'smooth',block:'center'});
+      return;
+    }
+    var rows=[['Service',f.get('service')],['Day',bkDay],['Time',bkTime],['Name',f.get('name')],['Phone',f.get('phone')],['Address',f.get('address')]];
+    if(String(f.get('notes')||'').trim())rows.push(['Notes',f.get('notes')]);
+    document.getElementById('bk-table').innerHTML=rows.map(function(r){return '<tr><th scope="row">'+r[0]+'</th><td></td></tr>';}).join('');
+    var tds=document.querySelectorAll('#bk-table td');
+    rows.forEach(function(r,i){tds[i].textContent=r[1];});
+    var body='Hi Enrique, concrete estimate request. '+rows.map(function(r){return r[0]+': '+r[1];}).join('. ')+'. Please reply to confirm if that time works.';
+    document.getElementById('bk-text').href='sms:+15154430928?&body='+encodeURIComponent(body);
+    document.getElementById('bk-email').href='mailto:ikersonconcretellc@gmail.com?subject='+encodeURIComponent('Concrete estimate request')+'&body='+encodeURIComponent(body);
+    var c=document.getElementById('bk-confirm');c.classList.add('show');
+    c.focus({preventScroll:true});
+    c.scrollIntoView({behavior:reduced?'auto':'smooth',block:'start'});
+  });
+})();
+</script>
+</body>
+</html>

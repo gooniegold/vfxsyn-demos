@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RP Auto Detail LLC | Detailing, Ceramic Coating and PPF in Waukee, Iowa</title>
+<meta name="description" content="RP Auto Detail LLC in Waukee, Iowa. Car, boat and motorcycle detailing, clear bra and paint protection film, ceramic coating, paintless dent repair, headlight restoration, and scratch and overspray removal. Open Monday to Saturday. Call (515) 371-5024.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=Archivo+Narrow:wght@500;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#101315;--panel:#171c1f;--panel2:#1e2529;--line:#333d42;--ink:#eef2f3;--mut:#a9b4b8;--acc:#9fd8e8;--accink:#0c2229;--warn:#e8c39f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Archivo",system-ui,sans-serif;line-height:1.55}
+a{color:inherit}:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--acc);color:var(--accink);padding:12px 18px;font-weight:800;z-index:60}.skip:focus{left:12px;top:12px}
+.mono{font-family:"IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;font-size:.72rem}
+.wrap{max-width:1280px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 96px}
+header{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;padding:20px 0;border-bottom:1px solid var(--line)}
+.logo{font-family:"Archivo Narrow",sans-serif;font-weight:700;font-size:1.7rem;letter-spacing:.06em;line-height:1}.logo span{color:var(--acc)}.logo small{display:block;font-family:"IBM Plex Mono",monospace;font-size:.65rem;letter-spacing:.22em;color:var(--mut);margin-top:5px}
+nav{display:flex;gap:24px;flex-wrap:wrap}nav a{text-decoration:none;font-weight:600}nav a:hover{color:var(--acc)}
+.callchip{border:1.5px solid var(--acc);color:var(--acc);padding:11px 16px;text-decoration:none;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
+/* Hero: studio bay */
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,5vw,72px);padding:clamp(36px,6vw,76px) 0 54px;align-items:center}
+.eyebrow{color:var(--acc)}
+h1{font-size:clamp(2.9rem,7.5vw,6.4rem);line-height:.94;margin:.22em 0 .3em;font-weight:900;text-wrap:balance;text-transform:uppercase}
+h1 .outline{display:block;color:transparent;-webkit-text-stroke:2px var(--ink)}
+.lede{font-size:clamp(1.05rem,2vw,1.28rem);color:var(--mut);max-width:600px;text-wrap:pretty}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0 26px}
+.btn{background:var(--acc);color:var(--accink);padding:16px 24px;font-weight:900;text-decoration:none;border:2px solid var(--acc);display:inline-block}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.facts{display:flex;gap:0;flex-wrap:wrap;border:1px solid var(--line)}
+.facts div{padding:14px 18px;border-right:1px solid var(--line);flex:1 1 140px}.facts div:last-child{border-right:0}
+.facts b{display:block;font-size:1.05rem}.facts span{color:var(--mut);font-size:.88rem}
+/* Shine pass panel */
+.bay{border:1px solid var(--line);background:var(--panel)}
+.bayhead{display:flex;justify-content:space-between;gap:12px;padding:14px 18px;border-bottom:1px solid var(--line);color:var(--mut)}
+.stage{position:relative;height:340px;overflow:hidden;background:#232a2e}
+.stage .dull,.stage .corrected{position:absolute;inset:0;display:flex;align-items:flex-end;padding:22px}
+.stage .dull{background:#2a2f31;color:#8b9296}
+.stage .corrected{background:#0d2b34;color:var(--acc);clip-path:inset(0 0 0 var(--split,55%))}
+.stage .word{font-family:"Archivo Narrow",sans-serif;font-weight:700;font-size:clamp(2.2rem,5vw,3.6rem);text-transform:uppercase;line-height:.95}
+.stage .carline{position:absolute;left:8%;right:8%;top:38%;height:90px;border:3px solid currentColor;border-bottom:0;border-radius:120px 160px 0 0;opacity:.85}
+.stage .wheel{position:absolute;top:calc(38% + 62px);width:56px;height:56px;border:3px solid currentColor;border-radius:50%}
+.stage .w1{left:20%}.stage .w2{right:20%}
+.shineband{position:absolute;top:-20%;bottom:-20%;width:70px;background:rgba(255,255,255,.16);transform:skewX(-18deg) translateX(-220px);animation:shine 5.5s ease-out infinite;pointer-events:none}
+@keyframes shine{0%,55%{transform:skewX(-18deg) translateX(-220px)}85%,100%{transform:skewX(-18deg) translateX(720px)}}
+.bayctl{padding:16px 18px 20px;border-top:1px solid var(--line)}
+.bayctl label{display:block;margin-bottom:8px;color:var(--mut)}
+input[type=range]{width:100%;accent-color:var(--acc);height:32px}
+.bayctl p{margin:6px 0 0;color:var(--mut);font-size:.92rem}
+/* Vehicle switch */
+.switch{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 8px}
+.switch button,.chip{border:1.5px solid var(--line);background:transparent;color:var(--ink);padding:12px 18px;font:inherit;font-weight:800;cursor:pointer}
+.switch button[aria-pressed="true"],.chip[aria-pressed="true"]{background:var(--acc);color:var(--accink);border-color:var(--acc)}
+section{padding:54px 0 8px}
+h2{font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.02;margin:.25em 0 .4em;text-transform:uppercase;font-weight:900;text-wrap:balance}
+.sub{color:var(--mut);max-width:680px;font-size:1.08rem;text-wrap:pretty}
+/* Service lanes */
+.lanes{margin-top:34px;border-top:1px solid var(--line)}
+.lane{display:grid;grid-template-columns:90px 1fr 1.2fr auto;gap:clamp(14px,3vw,40px);align-items:center;padding:26px 10px;border-bottom:1px solid var(--line);transition:background .18s ease-out}
+.lane:hover{background:var(--panel)}
+.lane .no{font-family:"IBM Plex Mono",monospace;color:var(--acc);font-size:.85rem}
+.lane h3{margin:0;font-size:clamp(1.3rem,2.6vw,1.9rem);text-transform:uppercase;line-height:1.05}
+.lane p{margin:0;color:var(--mut)}
+.lane a{font-weight:800;color:var(--acc);text-decoration:none;white-space:nowrap}
+.lane a:hover{text-decoration:underline}
+/* Process strip */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:32px}
+.step{background:var(--panel);padding:24px}
+.step .no{font-family:"IBM Plex Mono",monospace;color:var(--acc)}
+.step h3{margin:.5em 0 .35em;font-size:1.15rem}.step p{margin:0;color:var(--mut)}
+/* Reviews placeholder, honest */
+.reviews{border:1px dashed var(--line);padding:clamp(24px,4vw,42px);margin-top:34px;background:var(--panel)}
+.reviews h3{margin:.2em 0;font-size:1.6rem}.reviews p{color:var(--mut);max-width:640px}
+/* Booking */
+.booking{border:2px solid var(--acc);background:var(--panel);padding:clamp(24px,4vw,46px);margin-top:40px}
+.demonote{border-left:4px solid var(--warn);background:var(--panel2);padding:16px 18px;color:var(--ink);max-width:820px}
+.demonote b{color:var(--warn)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+label{font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;display:block;color:var(--mut)}
+input,select,textarea{width:100%;margin-top:7px;padding:14px;border:1.5px solid var(--line);background:var(--bg);font:inherit;color:var(--ink);border-radius:0}
+.full{grid-column:1/-1}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.chip small{display:block;font-family:"IBM Plex Mono",monospace;font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;opacity:.85;font-weight:400}
+.chip:disabled{opacity:.42;cursor:not-allowed;text-decoration:line-through}
+.chip .taken{color:var(--warn)}
+.err{display:none;color:var(--warn);font-weight:700;margin-top:12px}.err.show{display:block}
+button.submit{background:var(--acc);color:var(--accink);border:0;padding:18px 26px;font:inherit;font-weight:900;cursor:pointer;width:100%}
+.fine{font-size:.92rem;color:var(--mut)}
+.confirm{display:none;border:2px solid var(--acc);padding:24px;margin-top:26px;background:var(--bg)}
+.confirm.show{display:block}.confirm h3{font-size:1.6rem;margin:.25em 0}
+.confirm table{width:100%;border-collapse:collapse;margin:14px 0}
+.confirm th,.confirm td{border-bottom:1px solid var(--line);padding:10px 6px;text-align:left;vertical-align:top}
+.confirm th{font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);width:34%}
+.sendrow{display:flex;gap:12px;flex-wrap:wrap}
+footer{margin-top:70px;border-top:1px solid var(--line);padding:28px 0 10px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;color:var(--mut)}
+footer b{color:var(--ink)}footer a{color:var(--ink)}
+.callbar{display:none}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.lane{grid-template-columns:56px 1fr}.lane p{grid-column:2}.lane a{grid-column:2}nav{display:none}}
+@media(max-width:640px){form{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.stage{height:280px}
+.callbar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--panel);border-top:2px solid var(--acc);padding-bottom:env(safe-area-inset-bottom)}
+.callbar a{padding:16px 6px;text-align:center;text-decoration:none;font-weight:900}.callbar a+a{border-left:1px solid var(--line)}.callbar .hot{background:var(--acc);color:var(--accink)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}.shineband{display:none}}
+</style></head><body>
+<a class="skip" href="#book">Skip to booking</a>
+<div class="wrap">
+<header>
+ <div class="logo">RP <span>AUTO DETAIL</span><small>LLC / WAUKEE, IOWA</small></div>
+ <nav aria-label="Main"><a href="#services">Services</a><a href="#process">How it works</a><a href="#reviews">Reviews</a><a href="#book">Book</a></nav>
+ <a class="callchip" href="tel:+15153715024">Call (515) 371-5024</a>
+</header>
+
+<section class="hero" aria-labelledby="h1">
+ <div>
+  <div class="mono eyebrow">Detailing studio / Waukee, Iowa / Mon to Sat</div>
+  <h1 id="h1">Brought back<span class="outline">to a shine.</span></h1>
+  <p class="lede" id="vehiclelede">Cars, boats and motorcycles detailed in Waukee, plus clear bra and paint protection film, ceramic coating, paintless dent repair, headlight restoration, and scratch and overspray removal.</p>
+  <div class="switch" role="group" aria-label="Choose your vehicle type">
+   <button type="button" data-vehicle="Car" aria-pressed="true">Car</button>
+   <button type="button" data-vehicle="Boat" aria-pressed="false">Boat</button>
+   <button type="button" data-vehicle="Motorcycle" aria-pressed="false">Motorcycle</button>
+  </div>
+  <p class="fine" id="vehiclenote" aria-live="polite">Booking a car detail. Pick a service below, then grab a morning or afternoon block.</p>
+  <div class="cta"><a class="btn" href="#book">Book a detail</a><a class="btn ghost" href="sms:+15153715024">Text (515) 371-5024</a></div>
+  <div class="facts">
+   <div><b>Mon to Sat</b><span>Open six days</span></div>
+   <div><b>Waukee, IA</b><span>Local studio</span></div>
+   <div><b>3 vehicle types</b><span>Car, boat, motorcycle</span></div>
+  </div>
+ </div>
+ <div class="bay">
+  <div class="bayhead mono"><span>Bay 01 / finish check</span><span>Drag the light</span></div>
+  <div class="stage" id="stage" style="--split:55%">
+   <div class="dull"><div class="carline" aria-hidden="true"></div><div class="wheel w1" aria-hidden="true"></div><div class="wheel w2" aria-hidden="true"></div><div class="word">Before</div></div>
+   <div class="corrected"><div class="carline" aria-hidden="true"></div><div class="wheel w1" aria-hidden="true"></div><div class="wheel w2" aria-hidden="true"></div><div class="word">After RP</div></div>
+   <div class="shineband" aria-hidden="true"></div>
+  </div>
+  <div class="bayctl">
+   <label for="splitrange">Slide to compare the finish</label>
+   <input type="range" id="splitrange" min="0" max="100" value="55" aria-describedby="splithelp">
+   <p id="splithelp">Illustration only. Real before and after photos from the shop belong here.</p>
+  </div>
+ </div>
+</section>
+
+<section id="services" aria-labelledby="servicesh">
+ <div class="mono eyebrow">Services</div>
+ <h2 id="servicesh">Pick your lane.</h2>
+ <p class="sub">Every service below is one RP Auto Detail already offers. No prices are listed here because the right number depends on the vehicle and its condition. Book a block or call for a quote first.</p>
+ <div class="lanes">
+  <article class="lane"><div class="no">01</div><h3>Car detailing</h3><p>Full detailing for cars, inside and out, booked in longer blocks so the job is not rushed.</p><a href="#book" data-service="Car detailing">Book this</a></article>
+  <article class="lane"><div class="no">02</div><h3>Boat detailing</h3><p>Detailing for boats, scheduled around the size of the job. Tell the shop what you are bringing in.</p><a href="#book" data-service="Boat detailing">Book this</a></article>
+  <article class="lane"><div class="no">03</div><h3>Motorcycle detailing</h3><p>Detailing for motorcycles, with the same care for paint and finish as the bigger jobs.</p><a href="#book" data-service="Motorcycle detailing">Book this</a></article>
+  <article class="lane"><div class="no">04</div><h3>Clear bra / PPF</h3><p>Clear bra and paint protection film to guard the paint you just paid to make right.</p><a href="#book" data-service="Clear bra / paint protection film">Book this</a></article>
+  <article class="lane"><div class="no">05</div><h3>Ceramic coating</h3><p>Ceramic coating for a protected finish that keeps washing easier and looking deeper.</p><a href="#book" data-service="Ceramic coating">Book this</a></article>
+  <article class="lane"><div class="no">06</div><h3>Paintless dent repair</h3><p>Dents worked out without repainting the panel, when the damage allows it.</p><a href="#book" data-service="Paintless dent repair">Book this</a></article>
+  <article class="lane"><div class="no">07</div><h3>Headlight restoration</h3><p>Cloudy headlights restored so the front of the vehicle looks right and lights the road.</p><a href="#book" data-service="Headlight restoration">Book this</a></article>
+  <article class="lane"><div class="no">08</div><h3>Scratch and overspray removal</h3><p>Scratches and overspray addressed as part of getting the finish back.</p><a href="#book" data-service="Scratch and overspray removal">Book this</a></article>
+ </div>
+</section>
+
+<section id="process" aria-labelledby="processh">
+ <div class="mono eyebrow">How it works</div>
+ <h2 id="processh">Drop it off. Pick it up right.</h2>
+ <div class="steps">
+  <div class="step"><div class="no">STEP 1</div><h3>Book a block</h3><p>Pick a day, Monday to Saturday, and a morning or afternoon start. Bigger jobs get the longer block they need.</p></div>
+  <div class="step"><div class="no">STEP 2</div><h3>Shop confirms</h3><p>RP Auto Detail confirms your appointment and how long they need the vehicle before you come in.</p></div>
+  <div class="step"><div class="no">STEP 3</div><h3>The work</h3><p>Detailing, protection, or repair, done in the studio in Waukee.</p></div>
+  <div class="step"><div class="no">STEP 4</div><h3>Pick up</h3><p>Walk the finish with the shop and head out. Questions after? Call (515) 371-5024.</p></div>
+ </div>
+</section>
+
+<section id="reviews" aria-labelledby="reviewsh">
+ <div class="mono eyebrow">Reviews</div>
+ <h2 id="reviewsh">What customers say.</h2>
+ <div class="reviews">
+  <h3>Real reviews belong on this wall.</h3>
+  <p>This space is reserved for RP Auto Detail customer reviews, pulled in live so new ones show up on their own. Nothing is posted here until it is a real review from a real job.</p>
+  <p>Had work done already? Call <a href="tel:+15153715024">(515) 371-5024</a> and tell them how it turned out.</p>
+ </div>
+</section>
+
+<section class="booking" id="book" aria-labelledby="bookh">
+ <div class="mono eyebrow">Book an appointment</div>
+ <h2 id="bookh">Grab a block.</h2>
+ <p class="sub">Choose the service, a day, and a start block. You will see a summary first, then send the request to RP Auto Detail by text or email. The shop confirms before anything is locked in.</p>
+ <p class="demonote"><b>Demo calendar:</b> the open and taken times below are examples. In the live version this calendar syncs with the shop calendar, so booked or closed times close on their own and only real open blocks can be picked.</p>
+ <form id="bookform" novalidate>
+  <div><label for="bservice">Service</label><select id="bservice" name="service">
+   <option>Car detailing</option><option>Boat detailing</option><option>Motorcycle detailing</option>
+   <option>Clear bra / paint protection film</option><option>Ceramic coating</option>
+   <option>Paintless dent repair</option><option>Headlight restoration</option>
+   <option>Scratch and overspray removal</option><option>Not sure, need advice</option></select></div>
+  <div><label for="bvehicle">Vehicle</label><input id="bvehicle" name="vehicle" placeholder="Year, make, model" required></div>
+  <div class="full"><label>Day, Monday to Saturday</label><div class="chips" id="daychips" role="group" aria-label="Choose a day"></div></div>
+  <div class="full"><label>Start block</label><div class="chips" id="timechips" role="group" aria-label="Choose a start block"></div>
+  <p class="fine">Longer jobs like coating and film may need the vehicle past one block. The shop confirms the full time needed when they reply.</p></div>
+  <div><label for="bname">Your name</label><input id="bname" name="name" autocomplete="name" required></div>
+  <div><label for="bphone">Phone</label><input id="bphone" name="phone" type="tel" autocomplete="tel" required></div>
+  <div class="full"><label for="bnotes">Anything the shop should know (optional)</label><textarea id="bnotes" name="notes" rows="3" placeholder="Condition, size, what bothers you most about the finish"></textarea></div>
+  <div class="full"><button class="submit" type="submit">Review my appointment request</button>
+  <p class="err" id="bookerr" role="alert"></p>
+  <p class="fine">No payment here. This builds your request, RP Auto Detail confirms it.</p></div>
+ </form>
+ <div class="confirm" id="bookconfirm" aria-live="polite" tabindex="-1">
+  <div class="mono eyebrow">Your request</div>
+  <h3>Almost done. Send it to the shop.</h3>
+  <table id="confirmtable"></table>
+  <p>Tap one below and your text or email app opens with everything filled in. Press send there and RP Auto Detail will reply to confirm.</p>
+  <div class="sendrow"><a class="btn" id="sendtext" href="sms:+15153715024">Send by text</a><a class="btn ghost" id="sendmail" href="mailto:rpcardetail@gmail.com">Send by email</a></div>
+ </div>
+</section>
+
+<footer>
+ <div><b>RP Auto Detail LLC</b> · Waukee, Iowa<br>Open Monday to Saturday</div>
+ <div><a href="tel:+15153715024">(515) 371-5024</a><br><a href="mailto:rpcardetail@gmail.com">rpcardetail@gmail.com</a><br><span class="mono">Demo by VFXSYN Web Design</span></div>
+</footer>
+</div>
+<div class="callbar"><a href="tel:+15153715024">Call</a><a href="sms:+15153715024">Text</a><a class="hot" href="#book">Book</a></div>
+<script>
+(function(){
+"use strict";
+/* Vehicle switch */
+var notes={Car:"Booking a car detail. Pick a service below, then grab a morning or afternoon block.",
+Boat:"Booking a boat detail. Note the size in the booking form so the shop can block enough time.",
+Motorcycle:"Booking a motorcycle detail. Pick a service below, then grab a start block."};
+var serviceFor={Car:"Car detailing",Boat:"Boat detailing",Motorcycle:"Motorcycle detailing"};
+var vehicleNote=document.getElementById('vehiclenote'),serviceSel=document.getElementById('bservice');
+document.querySelectorAll('.switch button').forEach(function(b){
+ b.addEventListener('click',function(){
+  document.querySelectorAll('.switch button').forEach(function(x){x.setAttribute('aria-pressed','false')});
+  b.setAttribute('aria-pressed','true');
+  vehicleNote.textContent=notes[b.dataset.vehicle];
+  serviceSel.value=serviceFor[b.dataset.vehicle];
+ });
+});
+document.querySelectorAll('[data-service]').forEach(function(a){
+ a.addEventListener('click',function(){serviceSel.value=a.dataset.service;});
+});
+/* Shine slider */
+var range=document.getElementById('splitrange'),stage=document.getElementById('stage');
+range.addEventListener('input',function(){stage.style.setProperty('--split',range.value+'%');});
+
+/* Availability engine (demo data, live version syncs the shop calendar) */
+var CONFIG={
+ closedWeekdays:[0],               /* Sunday closed, open Mon to Sat */
+ leadHours:4,                       /* no same day starts inside 4 hours */
+ daysAhead:14,
+ blocks:[                           /* longer blocks, detailing is not an hour job */
+  {label:"8:00 AM",detail:"Morning block",hour:8},
+  {label:"10:30 AM",detail:"Late morning block",hour:10.5},
+  {label:"1:00 PM",detail:"Afternoon block",hour:13},
+  {label:"3:30 PM",detail:"Late afternoon block",hour:15.5}
+ ],
+ /* Demo taken slots keyed by days-from-today offset. Live: read from synced calendar. */
+ taken:{1:[0],2:[0,1,2,3],4:[2],6:[0,2],8:[1],10:[0,1],12:[3]},
+ fullyBookedOffsets:[2]
+};
+var dayNames=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+var months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+var selDay=null,selOffset=null,selTime=null;
+var dayBox=document.getElementById('daychips'),timeBox=document.getElementById('timechips');
+var err=document.getElementById('bookerr');
+function dateForOffset(off){var d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()+off);return d;}
+function isClosed(d){return CONFIG.closedWeekdays.indexOf(d.getDay())>-1;}
+function slotState(off,idx){
+ var d=dateForOffset(off),start=new Date(d);start.setHours(Math.floor(CONFIG.blocks[idx].hour),(CONFIG.blocks[idx].hour%1)*60,0,0);
+ if(start.getTime()<Date.now()+CONFIG.leadHours*3600000)return "past";
+ if((CONFIG.taken[off]||[]).indexOf(idx)>-1)return "taken";
+ return "open";
+}
+function renderTimes(){
+ timeBox.innerHTML='';selTime=null;
+ if(selOffset===null){timeBox.innerHTML='<span class="fine">Pick a day first and open blocks will show here.</span>';return;}
+ CONFIG.blocks.forEach(function(block,idx){
+  var state=slotState(selOffset,idx);
+  var b=document.createElement('button');b.type='button';b.className='chip';b.setAttribute('aria-pressed','false');
+  var tag=state==="taken"?' <span class="taken">Taken</span>':(state==="past"?' <span class="taken">Closed</span>':'');
+  b.innerHTML=block.label+tag+'<small>'+block.detail+'</small>';
+  if(state!=="open"){b.disabled=true;b.setAttribute('aria-label',block.label+' '+block.detail+', '+(state==="taken"?'taken':'no longer available'));}
+  b.addEventListener('click',function(){
+   selTime=block.label+' ('+block.detail+')';
+   timeBox.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed','false')});
+   b.setAttribute('aria-pressed','true');err.classList.remove('show');
+  });
+  timeBox.appendChild(b);
+ });
+}
+for(var off=0;off<CONFIG.daysAhead;off++){
+ (function(offset){
+  var d=dateForOffset(offset);
+  var label=dayNames[d.getDay()]+', '+months[d.getMonth()]+' '+d.getDate();
+  var b=document.createElement('button');b.type='button';b.className='chip';b.setAttribute('aria-pressed','false');
+  if(isClosed(d)){
+   b.innerHTML='<small>'+dayNames[d.getDay()].slice(0,3)+'</small>'+months[d.getMonth()]+' '+d.getDate()+'<small>Closed</small>';
+   b.disabled=true;b.setAttribute('aria-label',label+', closed');
+  }else if(CONFIG.fullyBookedOffsets.indexOf(offset)>-1){
+   b.innerHTML='<small>'+dayNames[d.getDay()].slice(0,3)+'</small>'+months[d.getMonth()]+' '+d.getDate()+'<small>Fully booked</small>';
+   b.disabled=true;b.setAttribute('aria-label',label+', fully booked in this demo');
+  }else{
+   b.innerHTML='<small>'+dayNames[d.getDay()].slice(0,3)+'</small>'+months[d.getMonth()]+' '+d.getDate();
+   b.setAttribute('aria-label',label);
+   b.addEventListener('click',function(){
+    selDay=label;selOffset=offset;
+    dayBox.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed','false')});
+    b.setAttribute('aria-pressed','true');err.classList.remove('show');renderTimes();
+   });
+  }
+  dayBox.appendChild(b);
+ })(off);
+}
+renderTimes();
+document.getElementById('bookform').addEventListener('submit',function(ev){
+ ev.preventDefault();
+ var f=new FormData(ev.target);
+ var missing=[];
+ if(!selDay)missing.push('a day');
+ if(!selTime)missing.push('a start block');
+ if(!String(f.get('vehicle')||'').trim())missing.push('your vehicle');
+ if(!String(f.get('name')||'').trim())missing.push('your name');
+ if(!String(f.get('phone')||'').trim())missing.push('your phone');
+ if(missing.length){err.textContent='Almost there. Add '+missing.join(', ')+' and try again.';err.classList.add('show');return;}
+ err.classList.remove('show');
+ var rows=[['Service',f.get('service')],['Vehicle',f.get('vehicle')],['Day',selDay],['Start block',selTime],['Name',f.get('name')],['Phone',f.get('phone')]];
+ if(String(f.get('notes')||'').trim())rows.push(['Notes',f.get('notes')]);
+ var table=document.getElementById('confirmtable');
+ table.innerHTML=rows.map(function(r){return '<tr><th scope="row">'+r[0]+'</th><td></td></tr>'}).join('');
+ var tds=table.querySelectorAll('td');rows.forEach(function(r,i){tds[i].textContent=r[1];});
+ var body='Hi RP Auto Detail, appointment request. '+rows.map(function(r){return r[0]+': '+r[1]}).join('. ')+'. Please confirm if that block works and how long you need the vehicle.';
+ document.getElementById('sendtext').href='sms:+15153715024?&body='+encodeURIComponent(body);
+ document.getElementById('sendmail').href='mailto:rpcardetail@gmail.com?subject='+encodeURIComponent('Appointment request: '+f.get('service')+' on '+selDay)+'&body='+encodeURIComponent(body);
+ var c=document.getElementById('bookconfirm');c.classList.add('show');
+ c.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+ c.focus({preventScroll:true});
+});
+})();
+</script>
+</body></html>

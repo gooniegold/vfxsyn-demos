@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marco Fence LLC | Fence Install and Repair in Des Moines, Iowa</title>
+<meta name="description" content="Marco Fence LLC installs and repairs wood, vinyl, chain-link, ornamental, and aluminum fences in Des Moines, Iowa. Gates and snow removal too. Call (515) 423-4802 or request an estimate visit online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Public+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f5f0e2;--ink:#1a241c;--cedar:#9a5b2e;--cedar-d:#74431f;--sage:#5c7263;--paper:#fffdf6;--line:#1a241c;--err:#a4261b}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Public Sans",system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;overflow-x:hidden}
+h1,h2,h3{font-family:"Zilla Slab",Georgia,serif;text-wrap:balance;line-height:1.02}
+p{text-wrap:pretty}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--cedar);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--cream);padding:12px 18px;z-index:60;font-weight:700}
+.skip:focus{left:12px;top:12px}
+/* top rail, like the top rail of a fence run */
+.rail{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:14px clamp(18px,4vw,48px);border-bottom:4px solid var(--line);background:var(--paper)}
+.rail .brand{font-family:"Zilla Slab",serif;font-weight:700;font-size:22px;text-decoration:none}
+.rail .brand span{color:var(--cedar-d)}
+.rail nav{display:flex;gap:22px;flex-wrap:wrap;font-weight:700;font-size:15px}
+.rail nav a{text-decoration:none}
+.rail nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.rail .call{background:var(--ink);color:var(--cream);padding:10px 18px;text-decoration:none;font-weight:800;border-radius:999px}
+.rail .call:hover{background:var(--cedar-d)}
+/* hero: copy on the left, a run of pickets on the right */
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,72px);padding:clamp(36px,6vw,76px) clamp(18px,4vw,48px) clamp(40px,6vw,72px);align-items:stretch}
+.eyebrow{font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--cedar-d)}
+.hero h1{font-size:clamp(46px,7.2vw,96px);font-weight:700;margin:16px 0 20px}
+.hero h1 em{font-style:normal;color:var(--cedar-d)}
+.hero .lede{font-size:clamp(17px,2vw,21px);max-width:44ch}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-block;background:var(--cedar-d);color:#fff;text-decoration:none;font-weight:800;font-size:17px;padding:16px 28px;border:3px solid var(--cedar-d);border-radius:999px;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--ink);border-color:var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--cream)}
+.hero-note{margin-top:18px;font-size:15px;font-weight:600}
+.hero-note strong{color:var(--cedar-d)}
+.pickets{display:flex;gap:8px;align-items:flex-end;min-height:380px}
+.picket{flex:1;display:flex;align-items:flex-end;justify-content:center;padding:18px 4px 22px;clip-path:polygon(50% 0,100% 7%,100% 100%,0 100%,0 7%);color:#fff;font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;writing-mode:vertical-rl;transform:rotate(180deg)}
+.picket:nth-child(1){height:82%;background:#8a5a33}
+.picket:nth-child(2){height:100%;background:#5c7263}
+.picket:nth-child(3){height:90%;background:#3d4a42}
+.picket:nth-child(4){height:100%;background:#74431f}
+.picket:nth-child(5){height:86%;background:#2c3830}
+.picket:nth-child(6){height:96%;background:#a97a4b}
+/* booking 2027 strip */
+.strip2027{background:var(--ink);color:var(--cream);padding:20px clamp(18px,4vw,48px);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+.strip2027 p{font-family:"Zilla Slab",serif;font-size:clamp(20px,2.6vw,30px);font-weight:600}
+.strip2027 a{font-weight:800;color:#e8b07d}
+/* horizontal slats scroll moment */
+.slats{padding:clamp(48px,7vw,88px) 0 clamp(40px,6vw,64px);overflow:hidden}
+.slats h2,.ledger h2,.prep h2{font-size:clamp(32px,4.6vw,56px);font-weight:700;padding:0 clamp(18px,4vw,48px)}
+.slats .sub{padding:14px clamp(18px,4vw,48px) 34px;font-size:17px;max-width:58ch}
+.slat{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:20px clamp(18px,4vw,48px);border-top:3px solid var(--line);font-family:"Zilla Slab",serif;font-weight:600;font-size:clamp(22px,3.4vw,40px);will-change:transform}
+.slat:last-child{border-bottom:3px solid var(--line)}
+.slat small{font-family:"Public Sans",sans-serif;font-size:15px;font-weight:600;text-align:right;max-width:34ch}
+.slat.s1{background:#e9dcc3;transform:translateX(calc(var(--p,0)*-36px))}
+.slat.s2{background:#d8c9a8;transform:translateX(calc(var(--p,0)*28px))}
+.slat.s3{background:#c3d0c4;transform:translateX(calc(var(--p,0)*-20px))}
+.slat.s4{background:#9db3a4;color:#102016;transform:translateX(calc(var(--p,0)*36px))}
+.slat.s5{background:var(--ink);color:var(--cream);transform:translateX(calc(var(--p,0)*-28px))}
+/* services ledger */
+.ledger{padding:clamp(24px,4vw,48px) clamp(18px,4vw,48px) clamp(48px,7vw,80px)}
+.ledger-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:3px solid var(--line);margin-top:34px;background:var(--paper)}
+.ledger-grid section{padding:28px 26px 34px;border-right:3px solid var(--line)}
+.ledger-grid section:last-child{border-right:0}
+.ledger-grid h3{font-size:26px;margin-bottom:14px}
+.ledger-grid h3 span{display:block;font-family:"Public Sans",sans-serif;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--cedar-d);margin-bottom:8px}
+.ledger-grid ul{list-style:none}
+.ledger-grid li{padding:9px 0;border-top:1px solid #d8cfb8;font-size:16px;font-weight:500}
+.ledger-grid li:first-child{border-top:0}
+.ledger-grid p{font-size:15px;margin-top:14px}
+/* prep checklist */
+.prep{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);padding:clamp(48px,7vw,80px) clamp(18px,4vw,48px);background:#e9dcc3;border-top:3px solid var(--line);border-bottom:3px solid var(--line)}
+.prep h2{padding:0}
+.prep .lede{margin-top:16px;font-size:17px;max-width:42ch}
+.checks{list-style:none}
+.checks li{display:flex;gap:16px;padding:18px 0;border-top:2px solid var(--line);font-size:17px}
+.checks li:first-child{border-top:0;padding-top:4px}
+.checks .box{flex:0 0 26px;width:26px;height:26px;border:3px solid var(--ink);border-radius:6px;margin-top:2px;background:var(--paper)}
+.checks strong{display:block;font-family:"Zilla Slab",serif;font-size:20px}
+/* booking */
+.book{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);padding:clamp(56px,8vw,96px) clamp(18px,4vw,48px)}
+.book h2{font-size:clamp(36px,5vw,62px);font-weight:700;margin:14px 0 18px}
+.book .lede{font-size:17px;max-width:44ch}
+.book .direct{margin-top:30px;border-top:3px solid var(--line);padding-top:22px;font-size:16px}
+.book .direct a{font-weight:800}
+.book .honest{margin-top:22px;background:#e9dcc3;border-left:6px solid var(--cedar-d);padding:16px 18px;font-size:15px;max-width:48ch}
+.gate{background:var(--paper);border:3px solid var(--line);border-radius:18px;padding:clamp(24px,4vw,40px);position:relative}
+.gate::before,.gate::after{content:"";position:absolute;left:-3px;width:34px;height:12px;background:var(--ink);border-radius:0 6px 6px 0}
+.gate::before{top:64px}.gate::after{bottom:64px}
+.gate fieldset{border:0;margin-bottom:26px}
+.gate legend,.gate label{display:block;font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:10px}
+.gate select,.gate input,.gate textarea{width:100%;background:#fff;border:2px solid #8d8271;color:var(--ink);font:inherit;font-size:16px;padding:14px;border-radius:10px;margin-bottom:6px}
+.gate select:focus,.gate input:focus,.gate textarea:focus{outline:3px solid var(--cedar);outline-offset:0;border-color:var(--ink)}
+.gate .field{margin-bottom:18px}
+.gate .err{display:none;color:var(--err);font-weight:700;font-size:14px;margin-top:4px}
+.gate .err.show{display:block}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{font:inherit;font-weight:700;font-size:15px;padding:12px 16px;border:2px solid var(--ink);border-radius:999px;background:#fff;color:var(--ink);cursor:pointer;text-align:center}
+.chip small{display:block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.chip[aria-pressed="true"]{background:var(--cedar-d);border-color:var(--cedar-d);color:#fff}
+.chip:disabled{background:#e5ddcb;border-color:#b7ab90;color:#7a6f57;cursor:not-allowed;text-decoration:line-through}
+.chip:disabled small{text-decoration:none}
+.gate .submit{width:100%;font-size:18px;padding:18px}
+.gate .fine{font-size:14px;margin-top:14px;color:#4c4436}
+.confirm{display:none;margin-top:28px;border:3px solid var(--sage);border-radius:14px;padding:24px;background:#eef3ec}
+.confirm.show{display:block}
+.confirm h3{font-size:26px;margin-bottom:14px}
+.confirm table{width:100%;border-collapse:collapse;font-size:16px}
+.confirm th{text-align:left;padding:8px 14px 8px 0;vertical-align:top;white-space:nowrap}
+.confirm td{padding:8px 0}
+.confirm p{margin:16px 0;font-size:15px}
+.confirm .sendrow{display:flex;gap:12px;flex-wrap:wrap}
+footer{background:var(--ink);color:var(--cream);padding:44px clamp(18px,4vw,48px) 110px}
+footer .fbrand{font-family:"Zilla Slab",serif;font-size:30px;font-weight:700}
+footer p{margin-top:10px;font-size:15px}
+footer a{font-weight:800;color:#e8b07d}
+footer .demo{margin-top:28px;padding-top:20px;border-top:1px solid #3d4a42;font-size:13px;color:#c9d2c6}
+.stickybar{display:none}
+@media(max-width:900px){
+  .hero,.prep,.book{grid-template-columns:1fr}
+  .pickets{min-height:240px}
+  .ledger-grid{grid-template-columns:1fr}
+  .ledger-grid section{border-right:0;border-bottom:3px solid var(--line)}
+  .ledger-grid section:last-child{border-bottom:0}
+  .slat small{display:none}
+  .rail nav{display:none}
+  .stickybar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:50;padding-bottom:env(safe-area-inset-bottom);border-top:3px solid var(--line)}
+  .stickybar a{text-align:center;padding:18px 10px;font-weight:800;font-size:17px;text-decoration:none}
+  .stickybar .scall{background:var(--paper);color:var(--ink)}
+  .stickybar .sbook{background:var(--cedar-d);color:#fff}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .slat{transform:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#book">Skip to booking</a>
+<header class="rail">
+  <a class="brand" href="#top">Marco <span>Fence LLC</span></a>
+  <nav aria-label="Page sections">
+    <a href="#materials">Materials</a>
+    <a href="#services">Services</a>
+    <a href="#prep">Before the visit</a>
+    <a href="#book">Book an estimate</a>
+  </nav>
+  <a class="call" href="tel:+15154234802">Call (515) 423-4802</a>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-h">
+    <div>
+      <p class="eyebrow">Fence install and repair, Des Moines, Iowa</p>
+      <h1 id="hero-h">A straight line <em>around your yard.</em></h1>
+      <p class="lede">Marco Fence LLC builds and repairs wood, vinyl, chain-link, ornamental, and aluminum fences, plus gates. Pick a time below and Marco comes out to walk the line with you.</p>
+      <div class="hero-ctas">
+        <a class="btn" href="#book">Request an estimate visit</a>
+        <a class="btn ghost" href="tel:+15154234802">Call (515) 423-4802</a>
+      </div>
+      <p class="hero-note"><strong>Now booking 2027.</strong> Get on the schedule before the spring rush fills it.</p>
+    </div>
+    <div class="pickets" aria-hidden="true">
+      <div class="picket">Wood</div>
+      <div class="picket">Vinyl</div>
+      <div class="picket">Chain-link</div>
+      <div class="picket">Ornamental</div>
+      <div class="picket">Aluminum</div>
+      <div class="picket">Gates</div>
+    </div>
+  </section>
+
+  <div class="strip2027">
+    <p>Booking fence work for 2027 now.</p>
+    <a href="#book">Hold your spot with an estimate visit</a>
+  </div>
+
+  <section class="slats" id="materials" aria-labelledby="mat-h">
+    <h2 id="mat-h">Pick your material. We will talk through the tradeoffs.</h2>
+    <p class="sub">Every yard is different. Sun, slope, pets, and how much upkeep you want all point to a different fence. These are the five Marco installs.</p>
+    <div class="slat s1">Wood <small>Classic look, can be stained or left to weather</small></div>
+    <div class="slat s2">Vinyl <small>Clean panels, low upkeep, no staining</small></div>
+    <div class="slat s3">Chain-link <small>Practical and tough for pets and big yards</small></div>
+    <div class="slat s4">Ornamental <small>Open rails with a finished, formal look</small></div>
+    <div class="slat s5">Aluminum <small>Light, strong, and does not rust</small></div>
+  </section>
+
+  <section class="ledger" id="services" aria-labelledby="svc-h">
+    <h2 id="svc-h">What Marco builds and fixes</h2>
+    <div class="ledger-grid">
+      <section>
+        <h3><span>New fence</span>Install</h3>
+        <ul>
+          <li>Wood fence install</li>
+          <li>Vinyl fence install</li>
+          <li>Chain-link fence install</li>
+          <li>Ornamental fence install</li>
+          <li>Aluminum fence install</li>
+        </ul>
+        <p>Full runs for backyards, side yards, and property lines.</p>
+      </section>
+      <section>
+        <h3><span>Existing fence</span>Repair and gates</h3>
+        <ul>
+          <li>Fence repair</li>
+          <li>Gate install</li>
+          <li>Gate repair</li>
+        </ul>
+        <p>Leaning sections, broken boards, and gates that drag or will not latch.</p>
+      </section>
+      <section>
+        <h3><span>Winter</span>Snow removal</h3>
+        <ul>
+          <li>Snow removal</li>
+        </ul>
+        <p>When the fence season slows down, Marco clears snow too. Ask about getting on the list before the first storm.</p>
+      </section>
+    </div>
+  </section>
+
+  <section class="prep" id="prep" aria-labelledby="prep-h">
+    <div>
+      <p class="eyebrow">Before the visit</p>
+      <h2 id="prep-h">Four things that make the estimate faster</h2>
+      <p class="lede">You do not need measurements or a plan. A quick walk of the yard with Marco covers most of it. These just help.</p>
+    </div>
+    <ul class="checks">
+      <li><span class="box" aria-hidden="true"></span><span><strong>Where the line runs</strong>Roughly where you want the fence, and anything it needs to work around.</span></li>
+      <li><span class="box" aria-hidden="true"></span><span><strong>What is there now</strong>An old fence to take out, or a clear yard to start fresh.</span></li>
+      <li><span class="box" aria-hidden="true"></span><span><strong>Gates and access</strong>Where you walk through, and whether equipment can get into the yard.</span></li>
+      <li><span class="box" aria-hidden="true"></span><span><strong>Pets and kids</strong>Who the fence needs to keep in, and how tall it needs to be.</span></li>
+    </ul>
+  </section>
+
+  <section class="book" id="book" aria-labelledby="book-h">
+    <div>
+      <p class="eyebrow">Fence estimate</p>
+      <h2 id="book-h">Pick a day. Marco walks the line with you.</h2>
+      <p class="lede">Choose what you need, pick an open day and time, and send the request. It goes straight to Marco as a text or email, ready to confirm.</p>
+      <div class="direct">
+        <p>Prefer to talk first?</p>
+        <p><a href="tel:+15154234802">Call (515) 423-4802</a><br>
+        <a href="mailto:MarcoFenceLLC@gmail.com">MarcoFenceLLC@gmail.com</a></p>
+      </div>
+      <p class="honest"><strong>Honest note:</strong> this is a demo, so the open times shown are sample times, not Marco's real calendar. On the live site this same picker syncs with his real calendar, so taken and blocked times stay accurate. Sending the form is a request, not a confirmed booking, until Marco replies.</p>
+    </div>
+
+    <form class="gate" id="bk-form" novalidate>
+      <div class="field">
+        <label for="bk-service">What do you need?</label>
+        <select id="bk-service" name="service" required>
+          <option value="">Choose one</option>
+          <option>New wood fence</option>
+          <option>New vinyl fence</option>
+          <option>New chain-link fence</option>
+          <option>New ornamental fence</option>
+          <option>New aluminum fence</option>
+          <option>Fence repair</option>
+          <option>Gate install or repair</option>
+          <option>Snow removal</option>
+          <option>Not sure yet</option>
+        </select>
+        <p class="err" id="err-service" role="alert">Pick what you need so Marco knows what to look at.</p>
+      </div>
+
+      <fieldset>
+        <legend>Pick a day</legend>
+        <div class="chips" id="bk-days" role="group" aria-label="Available days"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Pick a time</legend>
+        <div class="chips" id="bk-times" role="group" aria-label="Available times"></div>
+        <p class="err" id="err-slot" role="alert">Pick an open time. Taken and past times cannot be chosen.</p>
+      </fieldset>
+
+      <div class="field">
+        <label for="bk-name">Your name</label>
+        <input id="bk-name" name="name" type="text" autocomplete="name" required>
+        <p class="err" id="err-name" role="alert">Add your name so Marco knows who he is meeting.</p>
+      </div>
+      <div class="field">
+        <label for="bk-phone">Phone number</label>
+        <input id="bk-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+        <p class="err" id="err-phone" role="alert">Add a phone number Marco can reach you at.</p>
+      </div>
+      <div class="field">
+        <label for="bk-address">Property address</label>
+        <input id="bk-address" name="address" type="text" autocomplete="street-address" required>
+        <p class="err" id="err-address" role="alert">Add the address where the fence work is.</p>
+      </div>
+      <div class="field">
+        <label for="bk-notes">Anything Marco should know? (optional)</label>
+        <textarea id="bk-notes" name="notes" rows="3" placeholder="Old fence to remove, a dog in the yard, a gate on the side..."></textarea>
+      </div>
+
+      <button class="btn submit" type="submit">Review my request</button>
+      <p class="fine">This builds your request. You send it yourself by text or email on the next step, and Marco confirms the time back to you.</p>
+
+      <div class="confirm" id="bk-confirm" aria-live="polite" tabindex="-1">
+        <h3>Here is your request</h3>
+        <table id="bk-table"></table>
+        <p>Send it to Marco and he will reply to confirm. This is a request only, not a confirmed booking, until he answers.</p>
+        <div class="sendrow">
+          <a class="btn" id="bk-text" href="#">Text it to Marco</a>
+          <a class="btn ghost" id="bk-email" href="#">Email it instead</a>
+        </div>
+      </div>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p class="fbrand">Marco Fence LLC</p>
+  <p>Fence install, repair, and gates in Des Moines, Iowa. Snow removal in winter.</p>
+  <p><a href="tel:+15154234802">(515) 423-4802</a> &middot; <a href="mailto:MarcoFenceLLC@gmail.com">MarcoFenceLLC@gmail.com</a></p>
+  <p class="demo">Demo by VFXSYN Web Design. Sample times shown; the live version syncs with the owner's calendar.</p>
+</footer>
+
+<div class="stickybar" role="navigation" aria-label="Quick actions">
+  <a class="scall" href="tel:+15154234802">Call Marco</a>
+  <a class="sbook" href="#book">Book estimate</a>
+</div>
+
+<script>
+(function(){
+  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduced){
+    var ticking=false;
+    function update(){
+      var el=document.querySelector('.slats');
+      var r=el.getBoundingClientRect();
+      var p=Math.min(1,Math.max(0,(window.innerHeight-r.top)/(window.innerHeight+r.height)));
+      document.documentElement.style.setProperty('--p',(p*2-1).toFixed(3));
+      ticking=false;
+    }
+    window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(update);}},{passive:true});
+    update();
+  }
+  /* ===== BOOKING AVAILABILITY CONFIG =====
+     Demo schedule only. These are not real open times.
+     Live version: replace AVAILABILITY with a Google Calendar free/busy,
+     Cal.com, or GoHighLevel feed. No UI change needed.
+     hours: day of week (0 Sunday to 6 Saturday) to [openHour, closeHour], null is closed.
+     blackouts: ISO dates with no bookings, e.g. ["2027-01-01"].
+     taken: ISO date to booked slot start minutes, e.g. {"2027-01-05":[480,600]}.
+     demoSeed: when true, some slots and occasional full days are marked taken
+     so the demo shows how taken, full, and past states look. */
+  var AVAILABILITY={hours:{0:null,1:[8,17],2:[8,17],3:[8,17],4:[8,17],5:[8,17],6:[9,14]},slotMinutes:60,bufferMinutes:30,blackouts:["2027-01-01","2027-07-04","2027-12-25"],taken:{},demoSeed:true};
+  var bkDay=null,bkTime=null;
+  var bkDayBox=document.getElementById('bk-days'),bkTimeBox=document.getElementById('bk-times');
+  var bkDayNames=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  var bkMonths=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function bkIso(dt){return dt.getFullYear()+'-'+String(dt.getMonth()+1).padStart(2,'0')+'-'+String(dt.getDate()).padStart(2,'0');}
+  function bkFmt(mins){var h=Math.floor(mins/60),m=mins%60,ap=h>=12?'PM':'AM',hh=h%12;if(hh===0)hh=12;return hh+':'+String(m).padStart(2,'0')+' '+ap;}
+  function bkSeedTaken(dt,index){
+    if(!AVAILABILITY.demoSeed)return false;
+    if(dt.getDate()%11===0)return true;
+    var seed=dt.getFullYear()*372+(dt.getMonth()+1)*31+dt.getDate();
+    return ((seed*31+index*17)%5)===0;
+  }
+  function bkSlotsFor(dt){
+    var hrs=AVAILABILITY.hours[dt.getDay()];
+    if(!hrs)return [];
+    var iso=bkIso(dt),now=new Date(),isToday=bkIso(now)===iso;
+    var nowMins=now.getHours()*60+now.getMinutes();
+    var blackout=AVAILABILITY.blackouts.indexOf(iso)>-1;
+    var booked=AVAILABILITY.taken[iso]||[];
+    var slots=[],start=hrs[0]*60,close=hrs[1]*60,index=0;
+    while(start+AVAILABILITY.slotMinutes<=close){
+      var state='open';
+      if(isToday&&start<=nowMins)state='past';
+      else if(blackout||booked.indexOf(start)>-1||bkSeedTaken(dt,index))state='taken';
+      slots.push({start:start,end:start+AVAILABILITY.slotMinutes,label:bkFmt(start)+' to '+bkFmt(start+AVAILABILITY.slotMinutes),state:state});
+      start+=AVAILABILITY.slotMinutes+AVAILABILITY.bufferMinutes;index++;
+    }
+    return slots;
+  }
+  function bkRenderTimes(dt){
+    bkTime=null;bkTimeBox.innerHTML='';
+    bkSlotsFor(dt).forEach(function(slot){
+      var b=document.createElement('button');b.type='button';b.className='chip';b.setAttribute('aria-pressed','false');
+      if(slot.state==='open'){
+        b.textContent=slot.label;b.setAttribute('aria-label',slot.label);
+        b.addEventListener('click',function(){
+          bkTime=slot.label;
+          bkTimeBox.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed','false');});
+          b.setAttribute('aria-pressed','true');
+          document.getElementById('err-slot').classList.remove('show');
+        });
+      }else{
+        var word=slot.state==='past'?'Past':'Taken';
+        b.innerHTML=slot.label+'<small>'+word+'</small>';
+        b.disabled=true;b.setAttribute('aria-label',slot.label+', '+word.toLowerCase());
+      }
+      bkTimeBox.appendChild(b);
+    });
+  }
+  function bkSelectDay(btn,dt,label){
+    bkDay=label;
+    bkDayBox.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed','false');});
+    btn.setAttribute('aria-pressed','true');
+    bkRenderTimes(dt);
+  }
+  var bkAdded=0,bkDate=new Date(),bkFirstOpen=null;
+  while(bkAdded<14){
+    if(AVAILABILITY.hours[bkDate.getDay()]){
+      (function(dt){
+        var label=bkDayNames[dt.getDay()]+', '+bkMonths[dt.getMonth()]+' '+dt.getDate();
+        var open=bkSlotsFor(dt).some(function(s){return s.state==='open';});
+        var b=document.createElement('button');b.type='button';b.className='chip';b.setAttribute('aria-pressed','false');
+        if(open){
+          b.innerHTML='<small>'+bkDayNames[dt.getDay()].slice(0,3)+'</small>'+bkMonths[dt.getMonth()]+' '+dt.getDate();
+          b.setAttribute('aria-label',label);
+          b.addEventListener('click',function(){bkSelectDay(b,dt,label);});
+          if(!bkFirstOpen)bkFirstOpen={btn:b,dt:dt,label:label};
+        }else{
+          b.innerHTML='<small>'+bkDayNames[dt.getDay()].slice(0,3)+'</small>'+bkMonths[dt.getMonth()]+' '+dt.getDate()+'<small>Fully booked</small>';
+          b.disabled=true;b.setAttribute('aria-label',label+', fully booked');
+        }
+        bkDayBox.appendChild(b);
+      })(new Date(bkDate));
+      bkAdded++;
+    }
+    bkDate.setDate(bkDate.getDate()+1);
+  }
+  if(bkFirstOpen)bkSelectDay(bkFirstOpen.btn,bkFirstOpen.dt,bkFirstOpen.label);
+  function showErr(id,bad){document.getElementById(id).classList.toggle('show',bad);return !bad;}
+  document.getElementById('bk-form').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var f=new FormData(ev.target);
+    var ok=true;
+    ok=showErr('err-service',!f.get('service'))&&ok;
+    ok=showErr('err-slot',!bkDay||!bkTime)&&ok;
+    ok=showErr('err-name',!String(f.get('name')||'').trim())&&ok;
+    ok=showErr('err-phone',String(f.get('phone')||'').replace(/\D/g,'').length<7)&&ok;
+    ok=showErr('err-address',!String(f.get('address')||'').trim())&&ok;
+    if(!ok){
+      var first=document.querySelector('.err.show');
+      if(first)first.scrollIntoView({behavior:reduced?'auto':'smooth',block:'center'});
+      return;
+    }
+    var rows=[['Service',f.get('service')],['Day',bkDay],['Time',bkTime],['Name',f.get('name')],['Phone',f.get('phone')],['Address',f.get('address')]];
+    if(String(f.get('notes')||'').trim())rows.push(['Notes',f.get('notes')]);
+    document.getElementById('bk-table').innerHTML=rows.map(function(r){return '<tr><th scope="row">'+r[0]+'</th><td></td></tr>';}).join('');
+    var tds=document.querySelectorAll('#bk-table td');
+    rows.forEach(function(r,i){tds[i].textContent=r[1];});
+    var body='Hi Marco, fence estimate request. '+rows.map(function(r){return r[0]+': '+r[1];}).join('. ')+'. Please reply to confirm if that time works.';
+    document.getElementById('bk-text').href='sms:+15154234802?&body='+encodeURIComponent(body);
+    document.getElementById('bk-email').href='mailto:MarcoFenceLLC@gmail.com?subject='+encodeURIComponent('Fence estimate request')+'&body='+encodeURIComponent(body);
+    var c=document.getElementById('bk-confirm');c.classList.add('show');
+    c.focus({preventScroll:true});
+    c.scrollIntoView({behavior:reduced?'auto':'smooth',block:'start'});
+  });
+})();
+</script>
+</body>
+</html>
