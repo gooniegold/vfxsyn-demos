@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>HVAC Heroes DFW | AC Repair and Cooling in Arlington, TX</title>
+<meta name="description" content="HVAC Heroes DFW in Arlington, TX. 4.8 stars from 529 Thumbtack reviews and 1,328 hires. Call (972) 800-0305.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:auto}body{font-family:Archivo,system-ui,sans-serif;background:#140604;color:#fff7f0;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+:root{--heat:#ff4a1c;--ember:#ffb03a;--ice:#2dd4ee;--ink:#fff7f0;--mut:#d8c9c2;--ease:cubic-bezier(.22,1,.36,1)}
+#gl{position:fixed;inset:0;width:100%;height:100dvh;z-index:0}
+#scrim{position:fixed;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(10,3,2,.82) 0%,rgba(10,3,2,.45) 46%,rgba(10,3,2,0) 72%),linear-gradient(0deg,rgba(5,2,2,.55),transparent 34%)}
+#grain{position:fixed;inset:0;z-index:2;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.7'/%3E%3C/svg%3E")}
+header{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;gap:14px;padding:14px clamp(16px,4vw,44px);background:linear-gradient(180deg,rgba(8,3,2,.78),transparent)}
+.logo{display:flex;align-items:center;gap:11px;color:var(--ink);text-decoration:none}
+.fanmark{width:40px;height:40px;border-radius:50%;border:2px solid var(--heat);display:grid;place-items:center;flex:none;background:rgba(0,0,0,.35)}
+.fanmark svg{width:26px;height:26px;animation:spin 7s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.logo b{font-family:Anton,'Arial Narrow',Archivo,sans-serif;font-weight:400;letter-spacing:.04em;font-size:19px;line-height:1;display:block}
+.logo span{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--ember);font-weight:700}
+#temppill{margin-left:auto;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#ffd9c4;border:1px solid rgba(255,176,58,.45);padding:9px 13px;border-radius:999px;background:rgba(16,6,4,.55)}#temppill b{color:#fff;font-size:15px}nav{margin-left:18px;display:flex;gap:22px}nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;opacity:.88}nav a:hover{opacity:1;color:var(--ice)}
+.calltop{margin-left:8px;background:var(--heat);color:#fff;text-decoration:none;font-weight:800;padding:13px 18px;border-radius:999px;font-size:15px;box-shadow:0 8px 28px rgba(255,74,28,.4);transition:transform .25s var(--ease),background .25s}
+.calltop:hover{transform:translateY(-2px);background:#ff5c30}
+main{position:relative;z-index:3}
+section{padding:clamp(90px,14vh,150px) clamp(18px,5vw,64px);max-width:1440px;margin:0 auto}
+.hero{min-height:100dvh;display:flex;flex-direction:column;justify-content:center;padding-top:110px}
+.kicker{font-weight:800;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:var(--ember)}
+h1{font-family:Anton,'Arial Narrow',Archivo,sans-serif;font-weight:400;font-size:clamp(58px,10.5vw,148px);line-height:.92;letter-spacing:.005em;text-transform:uppercase;margin:16px 0 20px;text-shadow:0 6px 40px rgba(0,0,0,.55)}
+h1 .cool{background:linear-gradient(92deg,var(--heat),var(--ember) 42%,var(--ice));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{font-size:clamp(17px,2vw,21px);line-height:1.55;color:#f3e4da;max-width:560px}
+.proof{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 30px;max-width:640px}
+.chip{background:rgba(16,6,4,.66);border:1px solid rgba(255,176,58,.4);border-radius:14px;padding:12px 16px}
+.chip b{font-family:Anton,'Arial Narrow',Archivo,sans-serif;font-weight:400;font-size:26px;display:block;line-height:1;color:#fff}
+.chip span{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ember)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;border-radius:999px;font-weight:800;font-size:16px;text-decoration:none;border:0;cursor:pointer;transition:transform .25s var(--ease),box-shadow .25s;font-family:inherit}
+.btn:active{transform:scale(.97)}
+.btn-heat{background:linear-gradient(92deg,var(--heat),#ff7a1c);color:#fff;box-shadow:0 12px 34px rgba(255,74,28,.45)}
+.btn-heat:hover{transform:translateY(-2px)}
+.btn-ghost{background:rgba(10,20,26,.55);color:#dff7ff;border:1px solid rgba(45,212,238,.55);}
+.btn-ghost:hover{transform:translateY(-2px);border-color:var(--ice)}
+.scrollhint{margin-top:44px;font-size:12px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,247,240,.75)}
+#rail{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:15;text-align:center;pointer-events:none}
+#rail .tube{width:8px;height:210px;border-radius:99px;margin:10px auto;background:linear-gradient(0deg,var(--ice),var(--ember),var(--heat));opacity:.9;box-shadow:0 0 22px rgba(255,122,28,.45);position:relative}
+#rail .dot{position:absolute;left:50%;width:20px;height:20px;border-radius:50%;background:#fff;border:3px solid #1a0b06;transform:translate(-50%,-50%);top:4%}
+#temp{font-family:Anton,'Arial Narrow',Archivo,sans-serif;font-size:30px;text-shadow:0 3px 18px rgba(0,0,0,.7)}
+#rail small{font-size:10px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:#ffe2d2}
+.peak{min-height:115dvh;display:flex;align-items:flex-end}
+.peakcard{max-width:520px;background:rgba(8,10,14,.62);border:1px solid rgba(45,212,238,.35);border-radius:22px;padding:clamp(22px,3.4vw,38px)}
+h2{font-family:Anton,'Arial Narrow',Archivo,sans-serif;font-weight:400;font-size:clamp(38px,5.6vw,72px);line-height:.98;text-transform:uppercase}
+h2 .ice{color:var(--ice)}
+.peakcard p,.svc p,.step p{color:#e8ddd6;line-height:1.6;margin-top:14px;font-size:16px}
+.labels{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.labels div{border-top:2px solid rgba(45,212,238,.5);padding-top:9px}
+.labels b{display:block;font-size:15px}.labels span{font-size:13px;color:#c9d8dd;line-height:1.45;display:block;margin-top:3px}
+.services,.process{max-width:1240px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px}
+.svc{background:linear-gradient(165deg,rgba(20,26,32,.82),rgba(10,14,18,.78));border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:26px 22px;transition:transform .3s var(--ease),border-color .3s}
+.svc:hover{transform:translateY(-5px);border-color:rgba(45,212,238,.6)}
+.svc .num{font-family:Anton,'Arial Narrow',Archivo,sans-serif;font-size:15px;color:var(--ice);letter-spacing:.1em}
+.svc h3{font-size:21px;margin:12px 0 4px;line-height:1.2}
+.svc a{color:var(--ember);font-weight:800;font-size:14px;text-decoration:none;display:inline-block;margin-top:16px;padding:8px 0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:36px}
+.step{padding:26px 22px;border-radius:20px;background:rgba(8,12,16,.7);border:1px solid rgba(255,255,255,.12);}
+.step b{font-family:Anton,'Arial Narrow',Archivo,sans-serif;font-weight:400;font-size:44px;color:transparent;-webkit-text-stroke:1.5px var(--ice)}
+.step h3{margin:10px 0 2px;font-size:19px}
+.bookwrap{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(26px,5vw,70px);align-items:center;max-width:1240px}
+.bookcopy p{color:#f0e2d8;line-height:1.65;margin-top:16px;font-size:17px;max-width:480px}
+.bigphone{display:inline-block;margin-top:24px;font-family:Anton,'Arial Narrow',Archivo,sans-serif;font-size:clamp(30px,3.6vw,46px);white-space:nowrap;color:#fff;text-decoration:none;border-bottom:4px solid var(--heat);padding-bottom:4px}
+form{background:rgba(250,252,253,.97);color:#10222b;border-radius:26px;padding:clamp(24px,3.6vw,40px);box-shadow:0 34px 90px rgba(0,0,0,.55)}
+form h3{font-family:Anton,'Arial Narrow',Archivo,sans-serif;font-weight:400;font-size:32px;text-transform:uppercase;line-height:1}
+form .sub{color:#47616d;margin:10px 0 22px;line-height:1.55;font-size:15px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{margin-bottom:14px}label{display:block;font-weight:800;font-size:13px;letter-spacing:.04em;margin-bottom:7px;color:#23404d}
+input,select,textarea{width:100%;min-height:52px;font-size:16px;font-family:inherit;padding:13px 15px;border:2px solid #c8d8de;border-radius:13px;background:#fff;color:#10222b}
+textarea{min-height:86px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(45,212,238,.55);outline-offset:1px;border-color:#0e9db8}
+.err{color:#c22e0c;font-size:13px;font-weight:700;margin-top:5px;display:none}
+form .btn{width:100%;margin-top:6px}
+.fine{font-size:13px;color:#5b7681;line-height:1.55;margin-top:14px;text-align:center}
+#confirm{display:none;background:#e8fbff;border:2px solid #2dd4ee;border-radius:16px;padding:20px;margin-top:18px}
+#confirm h4{font-size:18px;margin-bottom:8px}#confirm p{line-height:1.6;color:#23404d;font-size:15px}
+#confirm .btn{margin-top:16px;background:#0b7285;color:#fff}
+footer{position:relative;z-index:3;padding:44px clamp(18px,5vw,64px) 120px;max-width:1440px;margin:0 auto;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;color:#e6d5ca;font-size:14px;line-height:1.7}
+footer a{color:var(--ice);font-weight:700}
+#sticky{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:30;display:none;gap:10px}
+#sticky a{flex:1;min-height:56px;display:flex;align-items:center;justify-content:center;border-radius:16px;font-weight:800;font-size:16px;text-decoration:none}
+#sticky .sc{background:var(--heat);color:#fff;box-shadow:0 14px 36px rgba(0,0,0,.5)}
+#sticky .sb{background:#dff7ff;color:#07303c}
+:focus-visible{outline:3px solid var(--ice);outline-offset:3px}
+@media(max-width:900px){nav,#temppill{display:none}.grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}.bookwrap{grid-template-columns:1fr}#rail{display:none}}
+@media(max-width:640px){
+ header{padding:12px 16px}.calltop{display:none}.logo b{font-size:16px}
+ #sticky{display:flex}
+ #scrim{background:linear-gradient(0deg,rgba(8,3,2,.88) 8%,rgba(8,3,2,.35) 52%,rgba(8,3,2,.25)),linear-gradient(90deg,rgba(8,3,2,.55),transparent)}
+ section{padding:80px 18px}.hero{justify-content:flex-end;padding-bottom:118px;padding-top:96px}
+ h1{font-size:clamp(52px,16.5vw,76px)}.lede{font-size:16px}
+ .proof{gap:8px}.chip{padding:10px 12px}.chip b{font-size:21px}
+ .ctas .btn{flex:1;padding:0 10px;font-size:15px;white-space:nowrap}.scrollhint{display:none}
+ .peak{align-items:flex-end;padding-bottom:110px}.labels{grid-template-columns:1fr 1fr;gap:12px 10px}
+ .grid{grid-template-columns:1fr}.frow{grid-template-columns:1fr}
+ footer{padding-bottom:110px}
+}
+@media(prefers-reduced-motion:reduce){.fanmark svg{animation:none}*{transition:none!important}}
+</style></head><body>
+<canvas id="gl" aria-hidden="true"></canvas><div id="scrim"></div><div id="grain"></div>
+<header>
+ <a class="logo" href="#top" aria-label="HVAC Heroes DFW home"><span class="fanmark"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 12c.8-3.4 3-5.6 6.4-6C18 9.6 15.8 11.8 12 12Zm0 0c3.4.8 5.6 3 6 6.4C14.4 18 12.2 15.8 12 12Zm0 0c-.8 3.4-3 5.6-6.4 6C6 14.4 8.2 12.2 12 12Zm0 0C8.6 11.2 6.4 9 6 5.6 9.6 6 11.8 8.2 12 12Z" fill="#2dd4ee"/><circle cx="12" cy="12" r="1.8" fill="#ff4a1c"/></svg></span><span><b>HVAC HEROES DFW</b><span>Arlington, Texas</span></span></a>
+ <nav aria-label="Main"><a href="#inside">Inside the unit</a><a href="#services">Services</a><a href="#process">How it works</a><a href="#book">Book</a></nav>
+ <span id="temppill" aria-hidden="true">Outside <b id="temp">104&deg;F</b></span><a class="calltop" href="tel:+19728000305">Call (972) 800-0305</a>
+</header>
+<main id="top">
+<section class="hero">
+ <p class="kicker">Dallas Fort Worth cooling and heating</p>
+ <h1>DFW heat<br>meets its<br><span class="cool">match.</span></h1>
+ <p class="lede">When the house will not cool down, you need a crew DFW already trusts. Scroll and watch the heat come off the unit, part by part.</p>
+ <div class="proof" aria-label="Proof">
+  <div class="chip"><b>4.8 / 5</b><span>529 Thumbtack reviews</span></div>
+  <div class="chip"><b>1,328</b><span>Thumbtack hires</span></div>
+  <div class="chip"><b>Arlington</b><span>Serving DFW</span></div>
+ </div>
+ <div class="ctas"><a class="btn btn-heat" href="tel:+19728000305">Call (972) 800-0305</a><a class="btn btn-ghost" href="#book">Book a visit</a></div>
+ <p class="scrollhint">Scroll to cool it down</p>
+</section>
+
+<section class="peak" id="inside">
+ <div class="peakcard">
+  <p class="kicker" style="color:var(--ice)">Inside the condenser</p>
+  <h2 style="margin-top:12px">Every part,<br><span class="ice">doing its job.</span></h2>
+  <p>A condenser pulls heat out of your home and dumps it outside. When one part slips, the whole house feels it. A real diagnosis checks the system, not just the symptom.</p>
+  <div class="labels">
+   <div><b>Fan and grille</b><span>Moves hot air up and out</span></div>
+   <div><b>Copper coil</b><span>Where heat leaves the refrigerant</span></div>
+   <div><b>Compressor</b><span>The pump at the heart of cooling</span></div>
+   <div><b>Control board</b><span>Capacitor and wiring that start it all</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="services" id="services">
+ <p class="kicker" style="color:var(--ice)">Services</p>
+ <h2 style="margin-top:12px">Cooling, heating,<br>and everything between.</h2>
+ <div class="grid">
+  <article class="svc"><span class="num">AC</span><h3>AC repair</h3><p>Warm air, weak airflow, strange noises, a unit that will not start. Get the cause found and fixed.</p><a href="#book" data-service="AC repair">Book AC repair</a></article>
+  <article class="svc"><span class="num">NEW</span><h3>System replacement</h3><p>When repair stops making sense, talk through replacement options sized for your home.</p><a href="#book" data-service="System replacement">Talk replacement</a></article>
+  <article class="svc"><span class="num">HEAT</span><h3>Heating and heat pumps</h3><p>Heat pump and heating service for the cold snaps North Texas still throws at you.</p><a href="#book" data-service="Heating or heat pump">Book heating service</a></article>
+  <article class="svc"><span class="num">TUNE</span><h3>Maintenance</h3><p>Seasonal tune ups that catch small problems before the hottest week of the year.</p><a href="#book" data-service="Maintenance">Book a tune up</a></article>
+ </div>
+</section>
+
+<section class="process" id="process">
+ <p class="kicker" style="color:var(--ice)">How it works</p>
+ <h2 style="margin-top:12px">Three steps to cool.</h2>
+ <div class="steps">
+  <div class="step"><b>1</b><h3>Call or book</h3><p>Call (972) 800-0305 or send the form below with what your system is doing.</p></div>
+  <div class="step"><b>2</b><h3>Get a diagnosis</h3><p>The system gets checked part by part so you hear the real cause, not a guess.</p></div>
+  <div class="step"><b>3</b><h3>Approve the fix</h3><p>You decide on the repair or replacement before work starts. Then the house cools down.</p></div>
+ </div>
+</section>
+
+<section class="bookwrap" id="book">
+ <div class="bookcopy">
+  <p class="kicker" style="color:var(--ice)">Book a visit</p>
+  <h2 style="margin-top:12px">Get on<br>the schedule.</h2>
+  <p>Tell them what is happening and pick a day that works. Prefer to talk it through first? Call and describe the symptoms.</p>
+  <a class="bigphone" href="tel:+19728000305">(972) 800-0305</a>
+  <p style="margin-top:18px;font-size:15px">108 S Collins St, Arlington, TX 76010<br>Serving Dallas Fort Worth</p>
+ </div>
+ <form id="bookform" novalidate>
+  <h3>Request service</h3>
+  <p class="sub">Fill this in and send it by text. Nothing is booked until HVAC Heroes replies and confirms your time.</p>
+  <div class="frow">
+   <div class="field"><label for="fname">Your name</label><input id="fname" name="name" autocomplete="name" placeholder="Full name" required><p class="err" id="e-name">Add your name so they know who to ask for.</p></div>
+   <div class="field"><label for="fphone">Phone</label><input id="fphone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(817) 555-0100" required><p class="err" id="e-phone">Add a phone number they can reply to.</p></div>
+  </div>
+  <div class="frow">
+   <div class="field"><label for="fservice">Service needed</label>
+    <select id="fservice" name="service"><option>AC repair</option><option>System replacement</option><option>Heating or heat pump</option><option>Maintenance</option><option>Not sure yet</option></select></div>
+   <div class="field"><label for="fdate">Preferred date</label><input id="fdate" name="date" type="date"></div>
+  </div>
+  <div class="field"><label for="fnotes">What is the system doing?</label><textarea id="fnotes" name="notes" placeholder="Example: AC runs but the house stays at 82. Started yesterday."></textarea></div>
+  <button class="btn btn-heat" type="submit">Prepare my request</button>
+  <p class="fine">This opens a text to (972) 800-0305 with your details filled in. You press send.</p>
+  <div id="confirm" role="status" aria-live="polite">
+   <h4>Your request is ready to text.</h4>
+   <p id="confirmtext"></p>
+   <a class="btn" id="smslink" href="sms:+19728000305">Text it to HVAC Heroes</a>
+   <p class="fine">Not booked yet. Your visit is confirmed when they reply.</p>
+  </div>
+ </form>
+</section>
+</main>
+<footer>
+ <div><b style="font-family:Anton,'Arial Narrow',Archivo,sans-serif;font-weight:400;letter-spacing:.04em">HVAC HEROES DFW</b><br>108 S Collins St, Arlington, TX 76010</div>
+ <div>4.8 / 5 from 529 Thumbtack reviews<br>1,328 hires on Thumbtack</div>
+ <div><a href="tel:+19728000305">(972) 800-0305</a><br><a href="#book">Book a visit</a></div>
+</footer>
+<div id="sticky"><a class="sc" href="tel:+19728000305">Call now</a><a class="sb" href="#book">Book a visit</a></div>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script>
+(function(){
+"use strict";
+var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var mobile=innerWidth<700;
+/* form first so it works even if WebGL fails */
+document.querySelectorAll('[data-service]').forEach(function(a){a.addEventListener('click',function(){var s=document.getElementById('fservice');for(var i=0;i<s.options.length;i++)if(s.options[i].text===a.dataset.service)s.selectedIndex=i;});});
+var d=document.getElementById('fdate');var t=new Date(Date.now()+864e5);d.min=t.toISOString().slice(0,10);
+document.getElementById('bookform').addEventListener('submit',function(e){
+ e.preventDefault();
+ var name=document.getElementById('fname').value.trim(),phone=document.getElementById('fphone').value.trim(),
+ svc=document.getElementById('fservice').value,date=d.value,notes=document.getElementById('fnotes').value.trim(),ok=true;
+ document.getElementById('e-name').style.display=name?'none':'block';if(!name)ok=false;
+ var pok=phone.replace(/\D/g,'').length>=7;document.getElementById('e-phone').style.display=pok?'none':'block';if(!pok)ok=false;
+ if(!ok)return;
+ var when=date?new Date(date+'T12:00:00').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'}):'the first opening you have';
+ var msg='Hi HVAC Heroes DFW, this is '+name+'. I need '+svc.toLowerCase()+' and would like '+when+'. My number is '+phone+'.'+(notes?' Details: '+notes:'');
+ document.getElementById('confirmtext').textContent=name+', your '+svc.toLowerCase()+' request for '+when+' is ready. Tap below to text it to (972) 800-0305.';
+ document.getElementById('smslink').href='sms:+19728000305?&body='+encodeURIComponent(msg);
+ var c=document.getElementById('confirm');c.style.display='block';c.scrollIntoView({behavior:reduced?'auto':'smooth',block:'nearest'});
+});
+if(!window.THREE)return;
+/* ---------- procedural PBR textures ---------- */
+function cnv(w,h){var c=document.createElement('canvas');c.width=w;c.height=h;return[c,c.getContext('2d')];}
+function tex(c,rx,ry){var t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(rx||1,ry||1);t.anisotropy=8;t.encoding=THREE.sRGBEncoding;return t;}
+function paintedMetal(base){
+ var a=cnv(512,512),c=a[0],x=a[1];x.fillStyle=base;x.fillRect(0,0,512,512);
+ for(var i=0;i<9000;i++){var g=200+Math.random()*55|0;x.fillStyle='rgba('+g+','+g+','+g+','+(Math.random()*.07)+')';x.fillRect(Math.random()*512,Math.random()*512,1.6,1.6);}
+ for(var j=0;j<70;j++){x.strokeStyle='rgba(30,32,34,'+(.04+Math.random()*.1)+')';x.lineWidth=Math.random()*1.4+.3;x.beginPath();var px=Math.random()*512,py=Math.random()*512;x.moveTo(px,py);x.lineTo(px+(Math.random()-.5)*130,py+(Math.random()-.5)*26);x.stroke();}
+ for(var k=0;k<26;k++){var gr=x.createRadialGradient(Math.random()*512,Math.random()*512,2,Math.random()*512,Math.random()*512,40+Math.random()*90);gr.addColorStop(0,'rgba(60,48,38,.10)');gr.addColorStop(1,'rgba(60,48,38,0)');x.fillStyle=gr;x.fillRect(0,0,512,512);}
+ var r=cnv(256,256),rx=r[1];rx.fillStyle='#8a8a8a';rx.fillRect(0,0,256,256);
+ for(var m=0;m<3500;m++){var v=95+Math.random()*110|0;rx.fillStyle='rgb('+v+','+v+','+v+')';rx.fillRect(Math.random()*256,Math.random()*256,2,2);}
+ return{map:tex(c,2,2),rough:tex(r[0],2,2)};
+}
+function finTex(){
+ var a=cnv(256,256),x=a[1];x.fillStyle='#9fb4ba';x.fillRect(0,0,256,256);
+ for(var i=0;i<256;i+=4){var g=x.createLinearGradient(i,0,i+4,0);g.addColorStop(0,'#5d7076');g.addColorStop(.45,'#d7e6ea');g.addColorStop(1,'#46565c');x.fillStyle=g;x.fillRect(i,0,4,256);}
+ for(var j=0;j<1600;j++){x.fillStyle='rgba(70,60,44,'+Math.random()*.16+')';x.fillRect(Math.random()*256,Math.random()*256,2,1);}
+ return tex(a[0],6,2);
+}
+function concreteTex(){
+ var a=cnv(512,512),x=a[1];x.fillStyle='#5d5952';x.fillRect(0,0,512,512);
+ for(var i=0;i<12000;i++){var v=95+Math.random()*105|0;x.fillStyle='rgba('+v+','+(v-4)+','+(v-12)+','+(.25+Math.random()*.5)+')';x.fillRect(Math.random()*512,Math.random()*512,Math.random()*2.4+.6,Math.random()*2.4+.6);}
+ for(var j=0;j<40;j++){x.strokeStyle='rgba(60,58,52,'+(.08+Math.random()*.14)+')';x.lineWidth=Math.random()*1.2+.3;x.beginPath();var px=Math.random()*512,py=Math.random()*512;x.moveTo(px,py);x.lineTo(px+(Math.random()-.5)*180,py+(Math.random()-.5)*180);x.stroke();}
+ return tex(a[0],2,2);
+}
+function floorTex(){
+ var a=cnv(512,512),x=a[1];var g=x.createRadialGradient(256,256,30,256,256,256);
+ g.addColorStop(0,'#4a403c');g.addColorStop(.55,'#241b18');g.addColorStop(1,'#0d0705');x.fillStyle=g;x.fillRect(0,0,512,512);
+ for(var i=0;i<6000;i++){var v=40+Math.random()*80|0;x.fillStyle='rgba('+v+','+v+','+v+','+Math.random()*.18+')';x.fillRect(Math.random()*512,Math.random()*512,1.6,1.6);}
+ var t=tex(a[0],1,1);t.wrapS=t.wrapT=THREE.ClampToEdgeWrapping;return t;
+}
+/* ---------- renderer / scene ---------- */
+var canvas=document.getElementById('gl');
+var renderer=new THREE.WebGLRenderer({canvas:canvas,antialias:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,mobile?1.3:1.35));
+renderer.setSize(innerWidth,innerHeight);
+renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+renderer.outputEncoding=THREE.sRGBEncoding;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.12;
+var scene=new THREE.Scene();
+var heatBg=new THREE.Color(0x2a0d05),coolBg=new THREE.Color(0x04161f),bg=new THREE.Color();
+scene.background=bg;scene.fog=new THREE.Fog(0x1a0803,16,34);
+var camera=new THREE.PerspectiveCamera(40,innerWidth/innerHeight,.1,80);
+/* lighting rig: key, hemisphere fill, heat and ice rims (env map dropped, it stalled software GL and low end GPUs) */
+var key=new THREE.DirectionalLight(0xffe3c2,3.7);key.position.set(6,9,5);key.castShadow=true;
+key.shadow.mapSize.set(1024,1024);key.shadow.camera.left=-6;key.shadow.camera.right=6;key.shadow.camera.top=7;key.shadow.camera.bottom=-4;key.shadow.bias=-0.0004;key.shadow.radius=4;
+scene.add(key);
+var rimHeat=new THREE.PointLight(0xff4a1c,2.4,26);rimHeat.position.set(-7,3.4,-4);scene.add(rimHeat);
+var rimIce=new THREE.PointLight(0x2dd4ee,0,26);rimIce.position.set(7,3.8,-4);scene.add(rimIce);
+scene.add(new THREE.HemisphereLight(0xffe0c4,0x2a1a14,1.2));
+var fill=new THREE.DirectionalLight(0xbfe6f2,.85);fill.position.set(-6,4,7);scene.add(fill);
+/* ---------- materials ---------- */
+var cab=paintedMetal('#aeb9bc'),cab2=paintedMetal('#97a3a7');
+var matCab=new THREE.MeshStandardMaterial({map:cab.map,roughnessMap:cab.rough,roughness:.5,metalness:.38,envMapIntensity:.85});
+var matCab2=new THREE.MeshStandardMaterial({map:cab2.map,roughnessMap:cab2.rough,roughness:.56,metalness:.35,envMapIntensity:.8});
+var matDark=new THREE.MeshStandardMaterial({color:0x23282b,roughness:.55,metalness:.72,envMapIntensity:.7});
+var matSteel=new THREE.MeshStandardMaterial({color:0xb9c4c9,roughness:.34,metalness:.55,envMapIntensity:1.1});
+var matCopper=new THREE.MeshStandardMaterial({color:0xc47a3d,roughness:.38,metalness:.6,envMapIntensity:1.25,emissive:0xff3d00,emissiveIntensity:.22});
+var matFin=new THREE.MeshStandardMaterial({map:finTex(),roughness:.5,metalness:.45,envMapIntensity:.9,bumpMap:finTex(),bumpScale:.6});
+var matBlack=new THREE.MeshStandardMaterial({color:0x14171a,roughness:.6,metalness:.4});
+var matBoard=new THREE.MeshStandardMaterial({color:0x14532d,roughness:.5,metalness:.25});
+/* ---------- ground ---------- */
+var floor=new THREE.Mesh(new THREE.CircleGeometry(17,48),new THREE.MeshStandardMaterial({map:floorTex(),roughness:.92,metalness:.05}));
+floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;scene.add(floor);
+var pad=new THREE.Mesh(new THREE.BoxGeometry(4.25,.24,4.25),new THREE.MeshStandardMaterial({map:concreteTex(),roughness:.95,metalness:0,bumpMap:concreteTex(),bumpScale:.35}));
+pad.position.y=.12;pad.receiveShadow=true;pad.castShadow=true;scene.add(pad);
+/* ---------- condenser unit ---------- */
+var unit=new THREE.Group();unit.position.y=.24;scene.add(unit);
+function box(w,h,d,mat,x,y,z,parent){var m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),mat);m.position.set(x,y,z);m.castShadow=true;m.receiveShadow=true;(parent||unit).add(m);return m;}
+function cyl(rt,rb,h,mat,x,y,z,parent,seg){var m=new THREE.Mesh(new THREE.CylinderGeometry(rt,rb,h,seg||36),mat);m.position.set(x,y,z);m.castShadow=true;m.receiveShadow=true;(parent||unit).add(m);return m;}
+var W=3.1,H=3.15,D=3.1;
+/* base pan and corner posts */
+box(W+.12,.16,D+.12,matDark,0,.08,0);
+[[-1,-1],[1,-1],[-1,1],[1,1]].forEach(function(s){box(.17,H,.17,matCab2,s[0]*(W/2-.06),H/2+.14,s[1]*(D/2-.06));});
+/* louver panels (4 sides, explode outward) */
+var panels=[];
+function panel(side){
+ var g=new THREE.Group();
+ var frame=box(W-.24,H-.5,.07,matFin,0,0,0,g);
+ for(var i=0;i<10;i++){var l=box(W-.3,.04,.035,matCab,0,-(H/2-.55)+i*((H-1.05)/9),.05,g);l.rotation.x=.5;}
+ box(W-.1,.14,.1,matCab,0,H/2-.32,.02,g);box(W-.1,.14,.1,matCab,0,-(H/2-.32),.02,g);
+ var a=side*Math.PI/2;g.position.set(Math.sin(a)*(D/2),H/2+.14,Math.cos(a)*(D/2));g.rotation.y=a;
+ g.userData={dir:new THREE.Vector3(Math.sin(a),0,Math.cos(a)),base:g.position.clone()};
+ unit.add(g);panels.push(g);return g;
+}
+panel(0);panel(1);panel(2);panel(3);
+/* brand plate front */
+var plate=box(1.15,.42,.04,matDark,0,H-.55,D/2+.1);plate.userData.isPlate=true;
+(function(){var a=cnv(512,192),x=a[1];x.fillStyle='#181d20';x.fillRect(0,0,512,192);x.strokeStyle='#ff4a1c';x.lineWidth=8;x.strokeRect(10,10,492,172);
+ x.fillStyle='#fff7f0';x.font='700 62px Archivo,sans-serif';x.textAlign='center';x.fillText('HVAC HEROES',256,88);
+ x.fillStyle='#2dd4ee';x.font='800 40px Archivo,sans-serif';x.fillText('D F W',256,148);
+ var m=new THREE.Mesh(new THREE.PlaneGeometry(1.1,.41),new THREE.MeshStandardMaterial({map:tex(a[0],1,1),roughness:.45,metalness:.3}));
+ m.position.set(0,H-.55,D/2+.125);m.name='plateFace';unit.add(m);plate.userData.face=m;})();
+/* coil serpentine inside, wraps 3 sides */
+var coilGroup=new THREE.Group();unit.add(coilGroup);
+(function(){
+ var pts=[],rows=9,rw=W/2-.34;
+ for(var r=0;r<rows;r++){var y=.55+r*((H-1.15)/(rows-1));
+  if(r%2===0){pts.push(new THREE.Vector3(-rw,y,rw));pts.push(new THREE.Vector3(rw,y,rw));pts.push(new THREE.Vector3(rw,y,-rw));}
+  else{pts.push(new THREE.Vector3(rw,y,-rw));pts.push(new THREE.Vector3(rw,y,rw));pts.push(new THREE.Vector3(-rw,y,rw));}}
+ var curve=new THREE.CatmullRomCurve3(pts,false,'catmullrom',.08);
+ var tube=new THREE.Mesh(new THREE.TubeGeometry(curve,260,.045,10),matCopper);
+ tube.castShadow=true;coilGroup.add(tube);
+ var finWall=box(W-.55,H-1.0,.06,matFin,0,H/2+.1,D/2-.42,coilGroup);finWall.material=matFin;
+ var finWall2=box(.06,H-1.0,D-.55,matFin,W/2-.42,H/2+.1,0,coilGroup);
+})();
+/* compressor */
+var comp=new THREE.Group();comp.position.set(-.55,.16,-.35);unit.add(comp);
+cyl(.52,.56,1.5,matBlack,0,.78,0,comp);
+var dome=new THREE.Mesh(new THREE.SphereGeometry(.52,32,18,0,Math.PI*2,0,Math.PI/2),matBlack);dome.position.y=1.53;dome.castShadow=true;comp.add(dome);
+cyl(.09,.09,.34,matCopper,.2,1.86,0,comp);cyl(.07,.07,.3,matCopper,-.22,1.84,.12,comp);
+var compLabel=box(.62,.5,.02,new THREE.MeshStandardMaterial({color:0xd8dee2,roughness:.6,metalness:.1}),0,.85,.545,comp);
+/* control box, capacitor, board */
+var ctrl=new THREE.Group();ctrl.position.set(1.02,1.55,-1.02);unit.add(ctrl);
+box(.72,1.5,.5,matCab2,0,0,0,ctrl);
+var board=box(.6,.95,.05,matBoard,0,.08,.29,ctrl);
+for(var bi=0;bi<14;bi++){box(.07,.07,.06,bi%3?matDark:matSteel,-.22+(bi%4)*.15,-.32+Math.floor(bi/4)*.22,.34,ctrl);}
+var cap=cyl(.14,.14,.52,matSteel,-.18,.95,.1,ctrl);cyl(.05,.05,.1,matDark,-.18,1.25,.1,ctrl);
+/* refrigerant lines out the side */
+(function(){
+ var pts=[new THREE.Vector3(-.35,1.9,-.3),new THREE.Vector3(.7,2.15,-1.2),new THREE.Vector3(1.75,1.5,-1.55),new THREE.Vector3(2.35,.5,-1.7),new THREE.Vector3(2.9,.18,-1.75)];
+ var t1=new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),64,.075,12),matCopper);t1.castShadow=true;unit.add(t1);
+ var pts2=pts.map(function(p){return new THREE.Vector3(p.x+.22,p.y-.24,p.z-.05);});
+ var insul=new THREE.MeshStandardMaterial({color:0x1d2124,roughness:.85,metalness:.05});
+ var t2=new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts2),64,.11,12),insul);t2.castShadow=true;unit.add(t2);
+})();
+/* top: grille, fan, motor (lifts in explode) */
+var topGroup=new THREE.Group();topGroup.position.y=H+.16;unit.add(topGroup);
+[[0,D/2],[0,-D/2]].forEach(function(q){box(W+.06,.13,.34,matCab,q[0],.02,q[1],topGroup);});[[W/2,0],[-W/2,0]].forEach(function(q){box(.34,.13,D+.06,matCab,q[0],.02,q[1],topGroup);});
+var topRing=new THREE.Mesh(new THREE.TorusGeometry(1.34,.07,10,64),matCab2);topRing.rotation.x=Math.PI/2;topRing.position.y=.05;topRing.castShadow=true;topGroup.add(topRing);
+var grille=new THREE.Group();grille.position.y=.12;topGroup.add(grille);
+for(var gi=1;gi<=6;gi++){var ring=new THREE.Mesh(new THREE.TorusGeometry(gi*.21,.018,8,64),matDark);ring.rotation.x=Math.PI/2;ring.castShadow=true;grille.add(ring);}
+for(var gs=0;gs<12;gs++){var sp=box(2.62,.03,.045,matDark,0,0,0,grille);sp.rotation.y=gs*Math.PI/12;}
+var fan=new THREE.Group();fan.position.y=-.22;topGroup.add(fan);
+cyl(.3,.34,.34,matDark,0,0,0,fan);
+for(var fb=0;fb<5;fb++){
+ var bgrp=new THREE.Group();bgrp.rotation.y=fb*(Math.PI*2/5);
+ var blade=box(1.02,.035,.52,matSteel,.82,0,0,bgrp);blade.rotation.x=.62;blade.rotation.y=-.18;
+ fan.add(bgrp);
+}
+cyl(.2,.24,.5,matBlack,0,-.48,0,topGroup);
+/* screws on panels */
+panels.forEach(function(p){[[-1.28,1.28],[1.28,1.28],[-1.28,-1.28],[1.28,-1.28]].forEach(function(s){
+ var sc=cyl(.035,.035,.04,matSteel,s[0],s[1],.1,p,14);sc.rotation.x=Math.PI/2;});});
+/* ---------- particles: heat embers + cool airflow ---------- */
+function makePoints(n,color,size,op){
+ var geo=new THREE.BufferGeometry();var pos=new Float32Array(n*3);
+ geo.setAttribute('position',new THREE.BufferAttribute(pos,3));
+ var mat=new THREE.PointsMaterial({color:color,size:size,transparent:true,opacity:op,depthWrite:false,blending:THREE.AdditiveBlending});
+ var p=new THREE.Points(geo,mat);scene.add(p);return{p:p,pos:pos,n:n};
+}
+var embers=makePoints(mobile?110:220,0xff8a3a,.03,.45);
+var emberSeed=[];for(var ei=0;ei<embers.n;ei++)emberSeed.push({a:Math.random()*6.28,r:.6+Math.random()*3.4,h:Math.random(),s:.5+Math.random()});
+var airN=mobile?150:260,airPos=new Float32Array(airN*6);
+var airGeo=new THREE.BufferGeometry();airGeo.setAttribute('position',new THREE.BufferAttribute(airPos,3));
+var air={p:new THREE.LineSegments(airGeo,new THREE.LineBasicMaterial({color:0x53dcf5,transparent:true,opacity:0,blending:THREE.AdditiveBlending,depthWrite:false})),pos:airPos,n:airN};
+scene.add(air.p);
+var airSeed=[];for(var ai=0;ai<air.n;ai++)airSeed.push({a:Math.random()*6.28,r:.25+Math.random()*1.15,h:Math.random(),s:.7+Math.random()});
+/* ---------- scroll choreography ---------- */
+var target={p:0},cur={p:0},drag={a:0,v:0,down:false,x:0};
+var tempEl=document.getElementById('temp'),dotEl=document.getElementById('dot');
+function setProgress(p){
+ target.p=Math.max(0,Math.min(1,p));
+ var temp=Math.round(104-36*target.p);
+ if(tempEl)tempEl.innerHTML=temp+'&deg;F';
+ if(dotEl)dotEl.style.top=(4+target.p*92)+'%';
+}
+if(window.gsap&&window.ScrollTrigger&&!reduced){
+ gsap.registerPlugin(ScrollTrigger);
+ if(window.Lenis&&!/shot/.test(location.search)) {
+  var lenis=new Lenis({lerp:.085,smoothWheel:true});
+  lenis.on('scroll',ScrollTrigger.update);
+  gsap.ticker.add(function(time){lenis.raf(time*1000);});
+  gsap.ticker.lagSmoothing(0);
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){
+   var el=document.querySelector(a.getAttribute('href'));if(el){e.preventDefault();lenis.scrollTo(el,{offset:-70,duration:1.5});}});});
+ }
+ ScrollTrigger.create({start:0,end:function(){return document.documentElement.scrollHeight-innerHeight;},
+  onUpdate:function(self){setProgress(self.progress);}});
+ gsap.utils.toArray('.svc,.step,.peakcard,.bookcopy,form').forEach(function(el){
+  gsap.from(el,{y:44,opacity:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%'}});});
+}else{
+ addEventListener('scroll',function(){var h=document.documentElement.scrollHeight-innerHeight;setProgress(h>0?scrollY/h:0);},{passive:true});
+}
+canvas.style.touchAction='pan-y';
+addEventListener('pointerdown',function(e){if(e.target.closest('a,button,input,select,textarea,form,header'))return;drag.down=true;drag.x=e.clientX;drag.v=0;});
+addEventListener('pointermove',function(e){if(!drag.down)return;var dx=e.clientX-drag.x;drag.x=e.clientX;drag.a+=dx*.005;drag.v=dx*.005;});
+addEventListener('pointerup',function(){drag.down=false;});
+function smooth(a,b,x){var t=Math.max(0,Math.min(1,(x-a)/(b-a)));return t*t*(3-2*t);}
+var clock=new THREE.Clock(),frames=0;
+var SHOT=/shot/.test(location.search);
+function frame(){
+ if(!SHOT)requestAnimationFrame(frame);
+ var dt=Math.min(clock.getDelta(),.05),time=clock.elapsedTime;
+ cur.p+=(target.p-cur.p)*(reduced?1:1-Math.pow(.0018,dt));
+ if(!drag.down){drag.a+=drag.v;drag.v*=Math.pow(.02,dt);}
+ var p=cur.p;
+ var explode=smooth(.12,.34,p)*(1-smooth(.62,.86,p));
+ panels.forEach(function(pn,i){pn.position.copy(pn.userData.base).addScaledVector(pn.userData.dir,explode*1.6);pn.position.y+=explode*(i%2?.22:-.1);});
+ plate.position.z=D/2+.1+explode*1.6;if(plate.userData.face)plate.userData.face.position.z=D/2+.125+explode*1.6;
+ topGroup.position.y=H+.16+explode*1.7;
+ coilGroup.scale.setScalar(1+explode*.16);coilGroup.position.y=explode*.35;
+ comp.position.x=-.55-explode*1.35;comp.position.z=-.35+explode*.5;
+ ctrl.position.x=1.02+explode*1.45;ctrl.position.y=1.55+explode*.3;
+ fan.rotation.y-=dt*(2.2+p*17);
+ var cool=smooth(.05,.55,p);
+ bg.copy(heatBg).lerp(coolBg,cool);scene.fog.color.copy(bg);
+ rimHeat.intensity=3.2*(1-cool);rimIce.intensity=3.4*cool;
+ key.color.setHex(0xffe3c2).lerp(new THREE.Color(0xd8f4ff),cool);
+ matCopper.emissiveIntensity=.22*(1-cool)+.02;
+ embers.p.material.opacity=.45*(1-cool);
+ air.p.material.opacity=.55*smooth(.3,.8,p);
+ for(var i=0;i<embers.n;i++){var s=emberSeed[i];var h=(s.h+time*.07*s.s)%1;
+  embers.pos[i*3]=Math.cos(s.a+time*.25)*s.r+Math.sin(time*2.2+s.a*7)*.14*h;
+  embers.pos[i*3+1]=.3+h*5.4;embers.pos[i*3+2]=Math.sin(s.a+time*.25)*s.r;}
+ embers.p.geometry.attributes.position.needsUpdate=true;
+ for(var j=0;j<air.n;j++){var q=airSeed[j%airSeed.length];var hh=(q.h+time*.16*q.s)%1;var ang=q.a+time*1.7+hh*4.2;
+  var rr=q.r*(0.55+hh*1.15),y0=3.7+hh*3.6;
+  air.pos[j*6]=Math.cos(ang)*rr;air.pos[j*6+1]=y0;air.pos[j*6+2]=Math.sin(ang)*rr;
+  var ang2=ang+.34;air.pos[j*6+3]=Math.cos(ang2)*rr*1.03;air.pos[j*6+4]=y0+.34;air.pos[j*6+5]=Math.sin(ang2)*rr*1.03;}
+ air.p.geometry.attributes.position.needsUpdate=true;
+ var az=(-.62+p*2.35)+drag.a;
+ var radius=(mobile?14.2:8.9)+explode*1.7+Math.sin(p*Math.PI)*-.5;
+ var height=3.7+Math.sin(p*Math.PI)*2.6+p*.7;
+ var cx=Math.sin(az)*radius,cz=Math.cos(az)*radius;
+ camera.position.set(cx,height,cz);
+ var lookX=mobile?0:-1.35+explode*.4;
+ camera.lookAt(lookX,(mobile?1.3:1.75)+explode*.55,0);
+ unit.rotation.y=Math.sin(time*.12)*.015;
+ renderer.render(scene,camera);
+ frames++;window.__frames=frames;
+}
+window.__frame=frame;window.__setP=function(p){setProgress(p);cur.p=target.p;};
+try{frame();}catch(e){window.__err=String(e&&e.stack||e);console.error(e);}
+addEventListener('resize',function(){
+ mobile=innerWidth<700;camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();
+ renderer.setSize(innerWidth,innerHeight);renderer.setPixelRatio(Math.min(devicePixelRatio,mobile?1.3:1.35));
+});
+
+})();
+</script></body></html>

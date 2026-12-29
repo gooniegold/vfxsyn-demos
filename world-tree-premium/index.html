@@ -1,0 +1,872 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>World Tree Services | Tree Removal and Trimming in Memphis, TN</title>
+<meta name="description" content="World Tree Services in Memphis, TN. Hired 166 times on Thumbtack, BBB A+ accredited. Tree removal, trimming, stump grinding and emergency storm work. Call (901) 453-2207.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Archivo:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@1,6..72,500&display=swap" rel="stylesheet">
+<style>
+:root{
+ --brick:#8a3320;--brick2:#b4502c;--amber:#f2a541;--amber2:#ffc46b;--bark:#20130c;--paper:#f7ead9;--paper2:#fff6e8;
+ --ink:#2a1a10;--ease-out:cubic-bezier(.23,1,.32,1);--shadow:0 24px 60px rgba(24,10,4,.38);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:auto}
+body{font-family:Archivo,system-ui,sans-serif;color:var(--paper);background:linear-gradient(180deg,#6f8aa3 0%,#e8954f 55%,#7a3a22 100%);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::selection{background:var(--amber);color:var(--bark)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber2);outline-offset:3px;border-radius:6px}
+.skip{position:fixed;left:16px;top:-80px;z-index:60;background:var(--paper2);color:var(--ink);padding:14px 18px;border-radius:10px;font-weight:700;transition:top .2s var(--ease-out)}
+.skip:focus{top:14px}
+#scene{position:fixed;inset:0;z-index:0}
+#scene canvas{display:block;width:100%;height:100%}
+.scrim{position:fixed;inset:0;z-index:1;pointer-events:none;background:
+ linear-gradient(90deg,rgba(26,12,5,.72) 0%,rgba(26,12,5,.42) 42%,rgba(26,12,5,0) 68%),
+ linear-gradient(0deg,rgba(26,12,5,.55),transparent 34%),
+ linear-gradient(180deg,rgba(26,12,5,.38),transparent 22%)}
+.grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.05;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E")}
+header{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px clamp(16px,4vw,44px)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;text-shadow:0 2px 14px rgba(0,0,0,.45)}
+.brand .mark{width:44px;height:44px;flex:0 0 44px;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--amber2),var(--brick2) 62%,var(--brick));display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.35);border:2px solid rgba(255,230,190,.75)}
+.brand b{font-family:"Bricolage Grotesque",Archivo,sans-serif;font-size:19px;letter-spacing:.01em;line-height:1.05;display:block}
+.brand span{font-size:12.5px;opacity:.92;letter-spacing:.06em;text-transform:uppercase}
+.head-actions{display:flex;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:14px 24px;border-radius:999px;border:0;cursor:pointer;
+ font:700 16px Archivo,sans-serif;text-decoration:none;transition:transform .16s var(--ease-out),background .2s ease,box-shadow .2s ease}
+.btn:active{transform:scale(.97)}
+.btn-amber{background:linear-gradient(180deg,var(--amber2),var(--amber));color:#3a1c07;box-shadow:0 14px 34px rgba(242,165,65,.35)}
+.btn-amber:hover{background:linear-gradient(180deg,#ffd08a,var(--amber2))}
+.btn-ghost{background:rgba(32,19,12,.55);color:var(--paper2);border:1.5px solid rgba(255,230,190,.65);backdrop-filter:blur(8px)}
+.btn-ghost:hover{background:rgba(32,19,12,.78)}
+main{position:relative;z-index:2}
+section{padding:0 clamp(16px,4vw,44px)}
+.hero{min-height:100dvh;display:flex;flex-direction:column;justify-content:center;padding-top:104px;padding-bottom:110px;max-width:1320px;margin:0 auto;width:100%}
+.kicker{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--amber2);text-shadow:0 2px 12px rgba(0,0,0,.5)}
+h1{font-family:"Bricolage Grotesque",Archivo,sans-serif;font-weight:800;font-size:clamp(46px,7.4vw,96px);line-height:.98;letter-spacing:-.02em;max-width:11ch;margin:16px 0 20px;text-shadow:0 4px 30px rgba(20,8,2,.55)}
+h1 em{font-family:Newsreader,serif;font-style:italic;font-weight:500;color:var(--amber2)}
+.lede{font-size:clamp(17px,2vw,20px);line-height:1.55;max-width:52ch;text-shadow:0 2px 16px rgba(0,0,0,.6)}
+.proof{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 30px;max-width:760px}
+.chip{display:flex;align-items:baseline;gap:8px;background:rgba(247,234,217,.14);border:1px solid rgba(255,230,190,.38);backdrop-filter:blur(10px);
+ border-radius:14px;padding:10px 14px;box-shadow:none}
+.chip b{font-family:"Bricolage Grotesque",Archivo,sans-serif;font-size:22px;color:var(--amber2);line-height:1;text-shadow:0 1px 8px rgba(0,0,0,.45)}
+.chip span{font-size:13px;line-height:1.3;opacity:.97;text-shadow:0 1px 8px rgba(0,0,0,.55)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.hero-note{margin-top:16px;font-size:14.5px;opacity:.94;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.drag-hint{margin-top:26px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+.story-panel{min-height:92dvh;display:flex;align-items:center;max-width:1320px;margin:0 auto;width:100%}
+.story-panel.right{justify-content:flex-end}
+.card{background:linear-gradient(160deg,rgba(43,23,13,.88),rgba(32,19,12,.82));border:1px solid rgba(255,220,170,.32);backdrop-filter:blur(14px);
+ border-radius:26px;padding:clamp(26px,4vw,44px);max-width:520px;box-shadow:var(--shadow)}
+.card .step{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--amber2)}
+.card h2,.panel h2{font-family:"Bricolage Grotesque",Archivo,sans-serif;font-weight:800;font-size:clamp(32px,4.4vw,52px);line-height:1.04;letter-spacing:-.015em;margin:12px 0 14px}
+.card p{font-size:17px;line-height:1.6;opacity:.96}
+.card ul{list-style:none;margin-top:18px;display:grid;gap:10px}
+.card li{display:flex;gap:11px;font-size:15.5px;line-height:1.45}
+.card li::before{content:"";flex:0 0 9px;width:9px;height:9px;border-radius:50%;background:var(--amber);margin-top:7px}
+.panel-wrap{padding-top:8dvh;padding-bottom:8dvh}
+.panel{max-width:1180px;margin:0 auto;background:linear-gradient(165deg,rgba(247,234,217,.97),rgba(240,220,192,.95));color:var(--ink);
+ border-radius:32px;padding:clamp(28px,5vw,56px);box-shadow:var(--shadow)}
+.panel .step{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--brick)}
+.panel .intro{font-size:17.5px;line-height:1.6;max-width:62ch}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+.service{background:var(--paper2);border:1px solid #e3cba6;border-radius:20px;padding:24px;transition:transform .22s var(--ease-out),box-shadow .22s ease}
+@media(hover:hover) and (pointer:fine){.service:hover{transform:translateY(-4px);box-shadow:0 18px 38px rgba(90,45,15,.18)}}
+.service h3{font-family:"Bricolage Grotesque",Archivo,sans-serif;font-size:21px;margin-bottom:8px;color:#4a2410}
+.service p{font-size:15px;line-height:1.55;color:#5b4230}
+.service .tag{display:inline-block;margin-top:14px;font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--brick)}
+.proof-band{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px;border-top:2px solid #e0c69c;padding-top:30px}
+.stat b{font-family:"Bricolage Grotesque",Archivo,sans-serif;font-size:clamp(34px,4vw,50px);color:var(--brick);line-height:1;display:block}
+.stat span{font-size:14.5px;color:#5b4230;line-height:1.4;display:block;margin-top:7px}
+.booking{padding-bottom:12dvh}
+.booking-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(26px,4vw,52px);align-items:start}
+.booking-copy p{font-size:17px;line-height:1.6;margin-bottom:16px}
+.call-big{display:flex;flex-direction:column;gap:4px;background:var(--bark);color:var(--paper2);border-radius:20px;padding:22px 24px;text-decoration:none;margin-top:22px;transition:transform .16s var(--ease-out)}
+.call-big:active{transform:scale(.98)}
+.call-big small{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber2);font-weight:700}
+.call-big b{font-family:"Bricolage Grotesque",Archivo,sans-serif;font-size:clamp(28px,3.6vw,40px);line-height:1.1}
+form{display:grid;gap:16px}
+.field{display:grid;gap:7px}
+label{font-weight:700;font-size:15px;color:#4a2410}
+input,select,textarea{width:100%;min-height:52px;padding:14px 16px;border-radius:14px;border:2px solid #d9bd93;background:#fffdf7;
+ font:500 16px Archivo,sans-serif;color:var(--ink);transition:border-color .18s ease,box-shadow .18s ease}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--brick2);box-shadow:0 0 0 4px rgba(242,165,65,.35)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.submit{width:100%;min-height:58px;font-size:17px}
+.form-note{font-size:14px;color:#6a4c34;line-height:1.5}
+.error{display:none;background:#fbe3d9;border:1.5px solid #c96a4a;color:#7a2c14;border-radius:14px;padding:14px 16px;font-size:15px;font-weight:600}
+.error.show{display:block}
+.confirm{display:none;background:#eef3df;border:2px solid #8aa653;border-radius:20px;padding:26px}
+.confirm.show{display:block;animation:rise .35s var(--ease-out)}
+@keyframes rise{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+.confirm h3{font-family:"Bricolage Grotesque",Archivo,sans-serif;font-size:26px;color:#33451a;margin-bottom:10px}
+.confirm p{font-size:16px;line-height:1.6;color:#42512c;margin-bottom:14px}
+.confirm .btn{width:100%}
+footer{position:relative;z-index:2;background:rgba(24,12,5,.92);backdrop-filter:blur(10px);padding:38px clamp(16px,4vw,44px) 120px;color:#e8d3b4}
+.foot{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center}
+.foot b{font-family:"Bricolage Grotesque",Archivo,sans-serif;color:var(--paper2);font-size:19px}
+.foot p{font-size:14.5px;line-height:1.55;max-width:58ch}
+.sticky-bar{display:none}
+.reveal{opacity:0;transform:translateY(26px)}
+.no-webgl #scene{display:none}
+body.shot .grain{display:none}
+body.shot .chip,body.shot .card,body.shot header .btn-ghost{backdrop-filter:none}
+@media(max-width:900px){
+ .services{grid-template-columns:1fr 1fr}
+ .proof-band{grid-template-columns:1fr 1fr}
+ .booking-grid{grid-template-columns:1fr}
+ .head-actions .btn-ghost{display:none}
+}
+@media(max-width:640px){
+ body{padding-bottom:78px}
+ header{padding:12px 16px}
+ .brand b{font-size:15px}.brand span{font-size:11px}
+ .brand .mark{width:38px;height:38px;flex-basis:38px}
+ .head-actions .btn{min-height:48px;padding:11px 14px;font-size:13.5px;white-space:nowrap}
+ .hero{padding-top:96px;padding-bottom:96px;justify-content:flex-start}
+ h1{font-size:clamp(42px,12.5vw,56px)}
+ .lede{font-size:16.5px}
+ .proof{gap:8px;margin:22px 0 24px}
+ .chip{padding:10px 13px;border-radius:12px}
+ .chip b{font-size:20px}.chip span{font-size:12.5px}
+ .hero-cta .btn{flex:1 1 100%;min-height:56px}
+ .drag-hint{display:none}
+ .scrim{background:linear-gradient(180deg,rgba(26,12,5,.66) 0%,rgba(26,12,5,.28) 46%,rgba(26,12,5,.5) 100%)}
+ .story-panel{min-height:88dvh;align-items:flex-end;padding-bottom:96px}
+ .card{max-width:100%}
+ .services{grid-template-columns:1fr}
+ .two{grid-template-columns:1fr}
+ .panel{border-radius:24px}
+ footer{padding-bottom:110px}
+ .sticky-bar{display:grid;grid-template-columns:1fr 1.25fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:30;
+  padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(24,12,5,.9);backdrop-filter:blur(14px);border-top:1px solid rgba(255,220,170,.3)}
+ .sticky-bar .btn{min-height:56px;padding:12px 10px;font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){
+ .reveal{opacity:1;transform:none}
+ .confirm.show{animation:none}
+ .btn,.service,.call-big{transition:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#book">Skip to the estimate form</a>
+<div id="scene" aria-hidden="true"></div>
+<div class="scrim" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header>
+ <a class="brand" href="#top" aria-label="World Tree Services, Memphis Tennessee">
+  <span class="mark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 21v-7M12 14c0-3-2.4-4.6-5.5-5C7 12.4 9 14 12 14Zm0 0c0-3.4 2.2-5.4 5.5-6C17 11.8 15 14 12 14Zm0-4c-.4-3 .8-5.4 3-7 .4 3.4-.8 6-3 7Z" stroke="#fff3dd" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+  <span><b>World Tree Services</b><span>Memphis, Tennessee</span></span>
+ </a>
+ <nav class="head-actions" aria-label="Contact">
+  <a class="btn btn-ghost" href="#services">Services</a>
+  <a class="btn btn-amber" href="tel:+19014532207">Call (901) 453-2207</a>
+ </nav>
+</header>
+
+<main id="top">
+ <section class="hero" id="hero">
+  <p class="kicker reveal">Storm split oak over your roof?</p>
+  <h1 class="reveal">Big Memphis trees, <em>lowered in pieces.</em></h1>
+  <p class="lede reveal">When a giant oak splits over a brick house, you do not drop it and hope. World Tree Services rigs each cut section on ropes and eases it to the ground, clear of the roof, the fence and the yard.</p>
+  <div class="proof reveal" aria-label="Proof">
+   <div class="chip"><b>166</b><span>times hired<br>on Thumbtack</span></div>
+   <div class="chip"><b>A+</b><span>BBB rating,<br>accredited 2026</span></div>
+   <div class="chip"><b>147</b><span>Thumbtack reviews,<br>4.78 of 5</span></div>
+   <div class="chip"><b>2018</b><span>in business<br>in Memphis</span></div>
+  </div>
+  <div class="hero-cta reveal">
+   <a class="btn btn-amber" href="#book" data-scroll-form>Get a free estimate</a>
+   <a class="btn btn-ghost" href="tel:+19014532207">Call (901) 453-2207</a>
+  </div>
+  <p class="hero-note reveal">Free estimates. Removal, trimming, stump grinding and emergency storm work.</p>
+  <p class="drag-hint reveal">Scroll to climb the tree. Drag to look around.</p>
+ </section>
+
+ <section class="story-panel" aria-label="How rigging removal works">
+  <div class="card reveal">
+   <p class="step">Step one, the split</p>
+   <h2>First we read the crack, not just the crown.</h2>
+   <p>A storm split trunk is under load. The crew checks where the wood tore, which leader is still holding, and what sits underneath before a saw ever starts.</p>
+   <ul>
+    <li>Lean, split and deadwood checked from the ground up</li>
+    <li>Roof, fence and lines mapped before rigging points are set</li>
+    <li>Free estimate before any work is agreed</li>
+   </ul>
+  </div>
+ </section>
+
+ <section class="story-panel right" aria-label="Rigging sections down">
+  <div class="card reveal">
+   <p class="step">Step two, the rigging</p>
+   <h2>Cut it. Tie it. Lower it slow.</h2>
+   <p>Each section is tied off before it is cut free, then lowered on ropes a piece at a time. Nothing free falls onto your roof or your lawn.</p>
+   <ul>
+    <li>Sections lowered on ropes, guided by a tag line</li>
+    <li>Work planned around tight Memphis yards and brick homes</li>
+    <li>Debris hauled off as part of the job</li>
+   </ul>
+  </div>
+ </section>
+
+ <section class="panel-wrap" id="services">
+  <div class="panel reveal">
+   <p class="step">What the crew does</p>
+   <h2>Tree work for Memphis homes</h2>
+   <p class="intro">One crew for the whole job, from the first look at a split oak to the last stump ground out of the yard.</p>
+   <div class="services">
+    <article class="service"><h3>Tree removal</h3><p>Hazardous, dead or storm damaged trees taken down in rigged sections, even over roofs and tight side yards.</p><span class="tag">Rigged in pieces</span></article>
+    <article class="service"><h3>Tree trimming</h3><p>Crown shaping and clearance pruning that keeps big shade trees healthy and off your shingles.</p><span class="tag">Shape and clearance</span></article>
+    <article class="service"><h3>Emergency tree work</h3><p>A limb through the roof or a trunk leaning after a storm. Call and describe what you see, photos help.</p><span class="tag">Storm damage</span></article>
+    <article class="service"><h3>Stump grinding</h3><p>The stump ground below grade so you can sod, plant or build over the spot without a trip hazard.</p><span class="tag">Below grade</span></article>
+    <article class="service"><h3>Tree cutting</h3><p>Problem trees and overgrown sections cut back safely, with the wood and brush handled.</p><span class="tag">Cut and clear</span></article>
+    <article class="service"><h3>Storm debris removal</h3><p>Fallen limbs and storm wreckage cleared from the yard, driveway and roof line.</p><span class="tag">Cleanup included</span></article>
+   </div>
+   <div class="proof-band" aria-label="Track record">
+    <div class="stat"><b>166</b><span>times hired through Thumbtack</span></div>
+    <div class="stat"><b>4.78</b><span>average across 147 Thumbtack reviews</span></div>
+    <div class="stat"><b>A+</b><span>BBB rating, accredited February 2026</span></div>
+    <div class="stat"><b>2018</b><span>serving Memphis since this year</span></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="panel-wrap booking" id="book">
+  <div class="panel reveal">
+   <div class="booking-grid">
+    <div class="booking-copy">
+     <p class="step">Free estimate</p>
+     <h2>Tell us about the tree.</h2>
+     <p>Send your name, number and what the tree is doing. Leaning, split, dead, or just too close to the house, say it plain and the crew will call you back to set a time to look.</p>
+     <p>Storm damage that cannot wait? Skip the form and call.</p>
+     <a class="call-big" href="tel:+19014532207"><small>Call or text</small><b>(901) 453-2207</b></a>
+    </div>
+    <div>
+     <form id="estimate-form" novalidate>
+      <div class="error" id="form-error" role="alert"></div>
+      <div class="two">
+       <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" placeholder="First and last name" required></div>
+       <div class="field"><label for="f-phone">Phone number</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(901) 555-0123" required></div>
+      </div>
+      <div class="two">
+       <div class="field"><label for="f-service">Service needed</label>
+        <select id="f-service" name="service" required>
+         <option value="">Choose one</option>
+         <option>Tree removal</option><option>Tree trimming</option><option>Emergency tree work</option>
+         <option>Stump grinding</option><option>Tree cutting</option><option>Storm debris removal</option><option>Not sure, need a look</option>
+        </select></div>
+       <div class="field"><label for="f-date">Preferred date</label><input id="f-date" name="date" type="date"></div>
+      </div>
+      <div class="field"><label for="f-notes">Notes about the tree</label>
+       <textarea id="f-notes" name="notes" placeholder="Where it stands, how big it looks, what it hangs over, any storm damage."></textarea></div>
+      <button class="btn btn-amber submit" type="submit">Request my free estimate</button>
+      <p class="form-note">This opens a text message to (901) 453-2207 with your details filled in. Your estimate is confirmed when the crew replies.</p>
+     </form>
+     <div class="confirm" id="confirm" tabindex="-1" role="status">
+      <h3>Got it. One tap left.</h3>
+      <p id="confirm-text"></p>
+      <a class="btn btn-amber" id="confirm-send" href="#">Text this to (901) 453-2207</a>
+      <p style="margin:14px 0 0">Prefer to talk? <a href="tel:+19014532207" style="font-weight:700">Call (901) 453-2207</a> and mention your name.</p>
+     </div>
+    </div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="foot">
+  <div><b>World Tree Services</b><p>Memphis, Tennessee. In business since 2018. BBB A+ accredited.</p></div>
+  <p>Removal, trimming, stump grinding, emergency storm work.<br><a href="tel:+19014532207" style="font-weight:700;color:var(--amber2)">(901) 453-2207</a></p>
+ </div>
+</footer>
+
+<div class="sticky-bar" aria-label="Quick contact">
+ <a class="btn btn-ghost" href="tel:+19014532207">Call now</a>
+ <a class="btn btn-amber" href="#book" data-scroll-form>Free estimate</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+<script>
+(function(){
+  var reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (new URLSearchParams(location.search).has('shot')) document.body.classList.add('shot');
+  window.__targetP = 0;
+  function onScroll(){
+    var max = (document.body.scrollHeight - innerHeight) * .82;
+    window.__targetP = max > 0 ? Math.min(1, Math.max(0, scrollY / max)) : 0;
+  }
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  var lenis = null;
+  if (!reduced && window.Lenis && window.gsap) {
+    gsap.registerPlugin(ScrollTrigger);
+    lenis = new Lenis({ lerp: 0.085, smoothWheel: true });
+    lenis.on('scroll', function(){ ScrollTrigger.update(); onScroll(); });
+    gsap.ticker.add(function(t){ lenis.raf(t * 1000); });
+    gsap.ticker.lagSmoothing(0);
+  }
+  document.querySelectorAll('[data-scroll-form]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      e.preventDefault();
+      var target = document.getElementById('book');
+      if (lenis) lenis.scrollTo(target, { offset: -10, duration: 1.4 });
+      else target.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth' });
+      setTimeout(function(){ document.getElementById('f-name').focus({ preventScroll: true }); }, reduced ? 60 : 1450);
+    });
+  });
+  var reveals = document.querySelectorAll('.reveal');
+  if (reduced || !window.gsap || !window.ScrollTrigger) {
+    reveals.forEach(function(el){ el.classList.remove('reveal'); });
+  } else {
+    reveals.forEach(function(el, i){
+      gsap.to(el, { opacity: 1, y: 0, duration: 0.9, ease: 'power3.out',
+        scrollTrigger: { trigger: el, start: 'top 88%' }, delay: el.closest('.hero') ? i * 0.09 : 0 });
+    });
+  }
+  var form = document.getElementById('estimate-form');
+  var errBox = document.getElementById('form-error');
+  var dateInput = document.getElementById('f-date');
+  dateInput.min = new Date().toISOString().slice(0, 10);
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('f-name').value.trim();
+    var phone = document.getElementById('f-phone').value.trim();
+    var service = document.getElementById('f-service').value;
+    var date = dateInput.value;
+    var notes = document.getElementById('f-notes').value.trim();
+    var digits = phone.replace(/\D/g, '');
+    var msg = '';
+    if (name.length < 2) msg = 'Add your name so the crew knows who to ask for.';
+    else if (digits.length < 10) msg = 'Add a full phone number, area code included, so the crew can call you back.';
+    else if (!service) msg = 'Choose the service you need, or pick "Not sure, need a look".';
+    if (msg) { errBox.textContent = msg; errBox.classList.add('show');
+      errBox.scrollIntoView({ block: 'center', behavior: reduced ? 'auto' : 'smooth' }); return; }
+    errBox.classList.remove('show');
+    var niceDate = date ? new Date(date + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }) : 'first available';
+    var body = 'Hi World Tree Services, this is ' + name + '. I need a free estimate for: ' + service +
+      '. Preferred date: ' + niceDate + '. My number is ' + phone + '.' + (notes ? ' Notes: ' + notes : '');
+    document.getElementById('confirm-text').textContent =
+      'Thanks, ' + name.split(' ')[0] + '. Your ' + service.toLowerCase() + ' request for ' + niceDate +
+      ' is ready to send. Tap below and it opens as a text to the crew. Your estimate is confirmed when they reply to ' + phone + '.';
+    document.getElementById('confirm-send').href = 'sms:+19014532207?&body=' + encodeURIComponent(body);
+    form.style.display = 'none';
+    var confirm = document.getElementById('confirm');
+    confirm.classList.add('show'); confirm.focus({ preventScroll: false });
+  });
+})();
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const isMobile = Math.min(innerWidth, innerHeight) < 700 || innerWidth < 760;
+
+/* ---------- procedural PBR textures ---------- */
+function canvasTex(w, h, draw, repeat) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h;
+  draw(c.getContext('2d'), w, h);
+  const t = new THREE.CanvasTexture(c);
+  t.wrapS = t.wrapT = THREE.RepeatWrapping;
+  if (repeat) t.repeat.set(repeat[0], repeat[1]);
+  t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8;
+  return t;
+}
+let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+
+const barkTex = canvasTex(512, 512, (g, w, h) => {
+  g.fillStyle = '#6b4c30'; g.fillRect(0, 0, w, h);
+  for (let i = 0; i < 260; i++) {
+    const x = rnd() * w, wd = 3 + rnd() * 16, tone = rnd();
+    g.fillStyle = tone < .45 ? 'rgba(42,27,15,.5)' : tone < .8 ? 'rgba(133,99,64,.5)' : 'rgba(175,140,98,.45)';
+    g.beginPath(); let px = x; g.moveTo(px, -10);
+    for (let y = 0; y <= h + 20; y += 42) { px += (rnd() - .5) * 14; g.lineTo(px, y); }
+    g.lineTo(px + wd, h + 10); g.lineTo(x + wd, -10); g.closePath(); g.fill();
+  }
+  for (let i = 0; i < 90; i++) { // deep fissures
+    g.strokeStyle = 'rgba(12,7,3,.8)'; g.lineWidth = 1 + rnd() * 3;
+    let x = rnd() * w; g.beginPath(); g.moveTo(x, rnd() * h * .4);
+    for (let y = 0; y < 160 + rnd() * 260; y += 34) { x += (rnd() - .5) * 10; g.lineTo(x, y + rnd() * 8); } g.stroke();
+  }
+  for (let i = 0; i < 2600; i++) { g.fillStyle = `rgba(${20+rnd()*160|0},${14+rnd()*110|0},${8+rnd()*60|0},.25)`; g.fillRect(rnd()*w, rnd()*h, 2, 2 + rnd()*5); }
+  for (let i = 0; i < 26; i++) { // knots with growth swirl
+    const x = rnd()*w, y = rnd()*h;
+    for (let r = 12 + rnd()*14; r > 2; r -= 3.2) {
+      g.strokeStyle = `rgba(46,29,15,${.28 + rnd()*.3})`; g.lineWidth = 1.6;
+      g.beginPath(); g.ellipse(x, y, r*.72, r*1.25, .12, 0, 7); g.stroke();
+    }
+    g.fillStyle = 'rgba(24,14,7,.85)'; g.beginPath(); g.ellipse(x, y, 3.4, 5.4, .12, 0, 7); g.fill();
+  }
+  for (let i = 0; i < 70; i++) { // moss and lichen in the fissures
+    g.fillStyle = rnd() < .6 ? 'rgba(86,104,52,.34)' : 'rgba(158,166,128,.3)';
+    g.beginPath(); g.ellipse(rnd()*w, rnd()*h, 4 + rnd()*16, 8 + rnd()*30, (rnd()-.5)*.4, 0, 7); g.fill();
+  }
+  for (let i = 0; i < 130; i++) { // sunlit ridge edges
+    g.strokeStyle = 'rgba(216,178,128,.34)'; g.lineWidth = 1 + rnd()*1.6;
+    let x = rnd()*w; const y0 = rnd()*h; g.beginPath(); g.moveTo(x, y0);
+    for (let y = 0; y < 90 + rnd()*170; y += 30) { x += (rnd()-.5)*9; g.lineTo(x, y0 + y); } g.stroke();
+  }
+}, [3, 2]);
+const barkBump = barkTex.clone();
+
+const brickTex = canvasTex(512, 512, (g, w, h) => {
+  g.fillStyle = '#c9ae8d'; g.fillRect(0, 0, w, h);
+  const bw = 84, bh = 26, m = 5;
+  for (let row = 0, y = 0; y < h; row++, y += bh + m) {
+    const off = row % 2 ? -bw / 2 : 0;
+    for (let x = off; x < w; x += bw + m) {
+      const r = 128 + rnd() * 62, gg = 48 + rnd() * 30, b = 30 + rnd() * 22;
+      g.fillStyle = `rgb(${r|0},${gg|0},${b|0})`; g.fillRect(x, y, bw, bh);
+      g.fillStyle = 'rgba(255,205,160,.16)'; g.fillRect(x, y, bw, 4);
+      g.fillStyle = 'rgba(40,14,6,.28)'; g.fillRect(x, y + bh - 5, bw, 5);
+      for (let i = 0; i < 42; i++) { g.fillStyle = `rgba(${30+rnd()*120|0},${16+rnd()*60|0},10,.22)`; g.fillRect(x + rnd()*bw, y + rnd()*bh, 2.4, 2.4); }
+    }
+  }
+}, [4, 1.6]);
+
+const groundTex = canvasTex(512, 512, (g, w, h) => {
+  g.fillStyle = '#46582e'; g.fillRect(0, 0, w, h);
+  for (let i = 0; i < 15000; i++) {
+    const t = rnd();
+    g.fillStyle = t < .5 ? 'rgba(62,82,40,.6)' : t < .82 ? 'rgba(96,116,58,.55)' : 'rgba(126,108,64,.4)';
+    g.fillRect(rnd() * w, rnd() * h, 1.6, 3 + rnd() * 5);
+  }
+  for (let i = 0; i < 60; i++) { g.fillStyle = 'rgba(88,66,38,.16)'; g.beginPath(); g.arc(rnd()*w, rnd()*h, 8 + rnd()*30, 0, 7); g.fill(); }
+}, [14, 14]);
+
+const mulchTex = canvasTex(512, 512, (g, w, h) => {
+  g.fillStyle = '#4a3018'; g.fillRect(0, 0, w, h);
+  for (let i = 0; i < 5200; i++) {
+    g.save(); g.translate(rnd()*w, rnd()*h); g.rotate(rnd()*Math.PI);
+    g.fillStyle = ['rgba(112,74,40,.85)','rgba(74,46,24,.9)','rgba(140,98,56,.7)','rgba(52,32,16,.9)'][rnd()*4|0];
+    g.fillRect(0, 0, 8 + rnd()*20, 2.6 + rnd()*3.4); g.restore();
+  }
+}, [3, 3]);
+
+const ringsTex = canvasTex(256, 256, (g, w, h) => {
+  g.fillStyle = '#d9b47e'; g.fillRect(0, 0, w, h);
+  for (let r = 118; r > 4; r -= 5 + rnd() * 7) {
+    g.strokeStyle = `rgba(146,102,52,${.35 + rnd() * .4})`; g.lineWidth = 1.6 + rnd() * 2.4;
+    g.beginPath(); g.arc(w/2 + (rnd()-.5)*6, h/2 + (rnd()-.5)*6, r, 0, 7); g.stroke();
+  }
+  g.strokeStyle = 'rgba(90,58,26,.55)';
+  for (let i = 0; i < 7; i++) { const a = rnd()*Math.PI*2; g.beginPath(); g.moveTo(w/2, h/2); g.lineTo(w/2 + Math.cos(a)*120, h/2 + Math.sin(a)*120); g.stroke(); }
+});
+
+const leafTex = canvasTex(256, 256, (g, w, h) => {
+  g.clearRect(0, 0, w, h);
+  for (let i = 0; i < 280; i++) {
+    const a = rnd() * Math.PI * 2, d = Math.pow(rnd(), .55) * 104;
+    const x = w/2 + Math.cos(a) * d, y = h/2 + Math.sin(a) * d * .92;
+    const len = 12 + rnd() * 17, wid = len * (.34 + rnd() * .14), rot = rnd() * Math.PI * 2;
+    const tone = rnd();
+    g.save(); g.translate(x, y); g.rotate(rot);
+    const grad = g.createLinearGradient(0, -len/2, 0, len/2);
+    if (tone < .4) { grad.addColorStop(0, '#3d5c26'); grad.addColorStop(1, '#2c471c'); }
+    else if (tone < .78) { grad.addColorStop(0, '#5c7f34'); grad.addColorStop(1, '#40602a'); }
+    else { grad.addColorStop(0, '#87a047'); grad.addColorStop(1, '#5f7f36'); }
+    g.fillStyle = grad;
+    g.beginPath(); g.moveTo(0, -len/2);
+    g.bezierCurveTo(wid, -len*.18, wid*.8, len*.28, 0, len/2);
+    g.bezierCurveTo(-wid*.8, len*.28, -wid, -len*.18, 0, -len/2); g.fill();
+    g.strokeStyle = 'rgba(226,238,180,.4)'; g.lineWidth = 1.1;
+    g.beginPath(); g.moveTo(0, -len/2 + 2); g.lineTo(0, len/2 - 2); g.stroke();
+    g.restore();
+  }
+});
+leafTex.wrapS = leafTex.wrapT = THREE.ClampToEdgeWrapping;
+
+const ropeTex = canvasTex(64, 64, (g, w, h) => {
+  g.fillStyle = '#c8a468'; g.fillRect(0, 0, w, h);
+  g.strokeStyle = 'rgba(110,78,38,.85)'; g.lineWidth = 7;
+  for (let i = -2; i < 6; i++) { g.beginPath(); g.moveTo(i*18 - 10, h + 6); g.lineTo(i*18 + 22, -6); g.stroke(); }
+  g.strokeStyle = 'rgba(240,214,160,.6)'; g.lineWidth = 2.4;
+  for (let i = -2; i < 6; i++) { g.beginPath(); g.moveTo(i*18 - 5, h + 6); g.lineTo(i*18 + 27, -6); g.stroke(); }
+}, [2, 14]);
+
+/* ---------- scene ---------- */
+let renderer;
+try {
+  renderer = new THREE.WebGLRenderer({ antialias: !new URLSearchParams(location.search).has('shot'), powerPreference: 'high-performance' });
+} catch (e) { document.body.classList.add('no-webgl'); }
+if (renderer) {
+const holder = document.getElementById('scene');
+const shotMode = new URLSearchParams(location.search).has('shot');
+renderer.setPixelRatio(shotMode ? 1 : Math.min(devicePixelRatio, isMobile ? 1.7 : 1.85));
+renderer.setSize(innerWidth, innerHeight);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.12;
+holder.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.fog = new THREE.Fog(0xe0a06a, 30, 70);
+const camera = new THREE.PerspectiveCamera(isMobile ? 60 : 45, innerWidth / innerHeight, .1, 140);
+
+if (!shotMode) {
+  const pmrem = new THREE.PMREMGenerator(renderer);
+  scene.environment = pmrem.fromScene(new RoomEnvironment(), .04).texture;
+}
+
+/* dawn sky dome */
+const sky = new THREE.Mesh(new THREE.SphereGeometry(80, 32, 18), new THREE.ShaderMaterial({
+  side: THREE.BackSide, depthWrite: false, fog: false,
+  uniforms: { top: { value: new THREE.Color(0x5f7f9c) }, mid: { value: new THREE.Color(0xeda96e) }, low: { value: new THREE.Color(0xc47a4a) } },
+  vertexShader: 'varying vec3 vP; void main(){ vP = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
+  fragmentShader: `varying vec3 vP; uniform vec3 top; uniform vec3 mid; uniform vec3 low;
+    void main(){ float h = normalize(vP).y;
+      vec3 c = h > 0.12 ? mix(mid, top, smoothstep(0.12, 0.62, h)) : mix(low, mid, smoothstep(-0.18, 0.12, h));
+      gl_FragColor = vec4(c, 1.0); }`
+}));
+scene.add(sky);
+
+/* sun glow */
+const glowTex = canvasTex(256, 256, (g, w, h) => {
+  const gr = g.createRadialGradient(128,128,4,128,128,128);
+  gr.addColorStop(0,'rgba(255,226,170,1)'); gr.addColorStop(.25,'rgba(255,180,92,.75)'); gr.addColorStop(1,'rgba(255,150,60,0)');
+  g.fillStyle = gr; g.fillRect(0,0,w,h);
+});
+const sunSprite = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex, transparent: true, depthWrite: false, fog: false }));
+sunSprite.position.set(-26, 9, -38); sunSprite.scale.setScalar(34); scene.add(sunSprite);
+
+const sun = new THREE.DirectionalLight(0xffb066, 3.1);
+sun.position.set(-14, 10, 8); sun.castShadow = true;
+sun.shadow.mapSize.set(shotMode ? 512 : isMobile ? 1024 : 2048, shotMode ? 512 : isMobile ? 1024 : 2048);
+sun.shadow.camera.left = -16; sun.shadow.camera.right = 16; sun.shadow.camera.top = 18; sun.shadow.camera.bottom = -6;
+sun.shadow.camera.far = 60; sun.shadow.bias = -0.0006; sun.shadow.normalBias = .03;
+scene.add(sun);
+scene.add(new THREE.HemisphereLight(0xbdd2e2, 0x7a5230, 1.05));
+const rim = new THREE.DirectionalLight(0xffcf96, 1.15); rim.position.set(10, 8, -14); scene.add(rim);
+const fill = new THREE.DirectionalLight(0xffe0b8, .85); fill.position.set(8, 5, 16); scene.add(fill);
+
+const barkMat = new THREE.MeshStandardMaterial({ map: barkTex, bumpMap: barkBump, bumpScale: 1.6, roughness: .98, metalness: 0 });
+const paleWood = new THREE.MeshStandardMaterial({ color: 0xe3c491, roughness: .88, bumpMap: barkBump, bumpScale: .25 });
+const brickMat = new THREE.MeshStandardMaterial({ map: brickTex, bumpMap: brickTex, bumpScale: .35, roughness: .94 });
+const ropeMat = new THREE.MeshStandardMaterial({ map: ropeTex, roughness: .9 });
+
+/* ground + mulch */
+const ground = new THREE.Mesh(new THREE.CircleGeometry(46, 48), new THREE.MeshStandardMaterial({ map: groundTex, color: 0xb9c09a, roughness: 1 }));
+ground.rotation.x = -Math.PI/2; ground.receiveShadow = true; scene.add(ground);
+const mulch = new THREE.Mesh(new THREE.CircleGeometry(3.4, 40), new THREE.MeshStandardMaterial({ map: mulchTex, roughness: 1 }));
+mulch.rotation.x = -Math.PI/2; mulch.position.y = .02; mulch.receiveShadow = true; scene.add(mulch);
+const contact = new THREE.Mesh(new THREE.CircleGeometry(2.5, 32),
+  new THREE.MeshBasicMaterial({ color: 0x1c0f06, transparent: true, opacity: .34, depthWrite: false }));
+contact.rotation.x = -Math.PI/2; contact.position.y = .035; scene.add(contact);
+
+/* brick ranch behind */
+const house = new THREE.Group();
+const wall = new THREE.Mesh(new THREE.BoxGeometry(12.4, 3.6, .5), brickMat);
+wall.position.set(0, 1.8, 0); wall.castShadow = wall.receiveShadow = true; house.add(wall);
+const roofMat = new THREE.MeshStandardMaterial({ color: 0x6e4a34, roughness: .95, bumpMap: barkBump, bumpScale: .3 });
+[-1, 1].forEach(s => {
+  const slab = new THREE.Mesh(new THREE.BoxGeometry(13.1, .14, 2.9), roofMat);
+  slab.position.set(0, 4.22, s * 1.22); slab.rotation.x = s * -.46; slab.castShadow = true; house.add(slab);
+});
+const glassMat = new THREE.MeshStandardMaterial({ color: 0x1d2833, roughness: .12, metalness: .55, envMapIntensity: 1.4 });
+const trimMat = new THREE.MeshStandardMaterial({ color: 0xf0e2c8, roughness: .7 });
+[[-4.3, false], [-1.5, true], [1.7, false], [4.4, false]].forEach(([x, lit]) => {
+  const frame = new THREE.Mesh(new THREE.BoxGeometry(1.5, 1.9, .1), trimMat);
+  frame.position.set(x, 1.95, .28); house.add(frame);
+  const glass = new THREE.Mesh(new THREE.PlaneGeometry(1.28, 1.68),
+    lit ? new THREE.MeshStandardMaterial({ color: 0xffb45e, emissive: 0xff9a38, emissiveIntensity: .8, roughness: .4 }) : glassMat);
+  glass.position.set(x, 1.95, .34); house.add(glass);
+  const mull = new THREE.Mesh(new THREE.BoxGeometry(.06, 1.68, .04), trimMat);
+  mull.position.set(x, 1.95, .36); house.add(mull);
+});
+house.position.set(0.85, 0, -6.6); house.rotation.y = -.06; scene.add(house);
+
+/* distant canopy silhouettes */
+const farMat = new THREE.MeshStandardMaterial({ map: leafTex, alphaTest: .4, side: THREE.DoubleSide, color: 0x44543a, roughness: 1 });
+for (let i = 0; i < 9; i++) {
+  const p = new THREE.Mesh(new THREE.PlaneGeometry(7 + rnd()*5, 5 + rnd()*3.5), farMat);
+  const a = Math.PI * (0.72 + i * .085);
+  p.position.set(Math.cos(a) * 32, 3.2 + rnd()*1.4, Math.sin(a) * 32 - 6);
+  p.lookAt(0, 4, 8); scene.add(p);
+}
+
+/* ---------- the storm split oak ---------- */
+const tree = new THREE.Group(); scene.add(tree);
+const V3 = (x,y,z) => new THREE.Vector3(x,y,z);
+
+const trunkGeo = new THREE.CylinderGeometry(.52, 1.12, 7.4, 22, 14);
+{
+  const pos = trunkGeo.attributes.position;
+  for (let i = 0; i < pos.count; i++) {
+    const y = pos.getY(i), t = (y + 3.7) / 7.4;
+    const ang = Math.atan2(pos.getZ(i), pos.getX(i));
+    const bump = 1 + Math.sin(ang * 7 + t * 5) * .09 + Math.sin(ang * 13 - t * 9) * .055 + Math.sin(ang * 23 + t * 17) * .028 + (1-t)*(1-t)*.16;
+    pos.setX(i, pos.getX(i) * bump + t * t * .55);
+    pos.setZ(i, pos.getZ(i) * bump + Math.sin(t * 3.1) * .12);
+  }
+  trunkGeo.computeVertexNormals();
+}
+const barkGeos = [];
+trunkGeo.translate(0, 3.7, 0); barkGeos.push(trunkGeo);
+
+/* root flare */
+for (let i = 0; i < 8; i++) {
+  const a = i / 8 * Math.PI * 2 + rnd() * .4;
+  const rootGeo = new THREE.ConeGeometry(.4, 1.5, 8);
+  const rm = new THREE.Matrix4().makeRotationFromEuler(new THREE.Euler(Math.sin(a) * 1.25, 0, -Math.cos(a) * 1.25));
+  rm.setPosition(Math.cos(a) * .92, .1, Math.sin(a) * .92);
+  rootGeo.applyMatrix4(rm); barkGeos.push(rootGeo);
+}
+
+const anchors = [];
+function branch(from, to, r1, r2, mat) {
+  const dir = to.clone().sub(from), len = dir.length();
+  const geo = new THREE.CylinderGeometry(r2, r1, len, 10, 3);
+  const pos = geo.attributes.position;
+  for (let i = 0; i < pos.count; i++) {
+    const ang = Math.atan2(pos.getZ(i), pos.getX(i));
+    const b = 1 + Math.sin(ang * 6 + pos.getY(i) * 2.2) * .07;
+    pos.setX(i, pos.getX(i) * b); pos.setZ(i, pos.getZ(i) * b);
+  }
+  geo.computeVertexNormals();
+  const q = new THREE.Quaternion().setFromUnitVectors(V3(0,1,0), dir.clone().normalize());
+  const m4 = new THREE.Matrix4().makeRotationFromQuaternion(q);
+  m4.setPosition(from.clone().addScaledVector(dir, .5));
+  geo.applyMatrix4(m4); barkGeos.push(geo);
+}
+function grow(from, dir, len, r, depth) {
+  const to = from.clone().addScaledVector(dir, len);
+  to.y += len * .16;
+  branch(from, to, r, r * .66);
+  if (depth <= 0 || r < .045) { anchors.push(to); return; }
+  const n = depth > 2 ? 3 : 2;
+  for (let i = 0; i < n; i++) {
+    const d = dir.clone();
+    d.x += (rnd() - .5) * 1.15; d.z += (rnd() - .5) * 1.15; d.y += rnd() * .5 - .08;
+    d.normalize();
+    grow(to, d, len * (.68 + rnd() * .14), r * .62, depth - 1);
+  }
+  if (depth <= 2) anchors.push(to);
+}
+/* main leaders from the fork */
+const fork = V3(.5, 6.9, 0);
+grow(fork, V3(.28, 1, .1).normalize(), 2.7, .4, 4);
+grow(fork, V3(-.75, .82, -.25).normalize(), 2.5, .34, 4);
+grow(fork, V3(.85, .66, .42).normalize(), 2.4, .32, 4);
+grow(V3(.28, 5.4, .05), V3(-1, .42, .5).normalize(), 2.3, .27, 3);
+grow(V3(.4, 6.1, -.05), V3(.55, .5, -.85).normalize(), 2.2, .25, 3);
+
+/* storm split: torn leader leaning away, pale splintered wood */
+const splitBase = V3(.15, 6.35, .18), splitTip = V3(-3.4, 8.1, 1.15);
+branch(splitBase, splitTip, .3, .13);
+const splinter = new THREE.Mesh(new THREE.ConeGeometry(.3, 1.7, 9), paleWood);
+splinter.position.copy(splitBase).lerp(splitTip, .16).add(V3(-.1, .42, .05));
+splinter.rotation.z = 1.05; splinter.scale.z = .45; splinter.castShadow = true; tree.add(splinter);
+for (let i = 0; i < 6; i++) {
+  const shard = new THREE.Mesh(new THREE.ConeGeometry(.05 + rnd()*.05, .8 + rnd()*.9, 6), paleWood);
+  shard.position.copy(splitBase).add(V3(-.15 - rnd()*.5, .25 + rnd()*.55, (rnd()-.5)*.4));
+  shard.rotation.z = .8 + rnd()*.8; shard.rotation.x = (rnd()-.5)*.7; shard.castShadow = true; tree.add(shard);
+}
+const crack = new THREE.Mesh(new THREE.BoxGeometry(.07, 2.6, .3), paleWood);
+crack.position.set(-.18, 5.15, .52); crack.rotation.z = .14; tree.add(crack);
+/* hanging broken limb, still attached by a strip */
+branch(V3(-2.5, 7.6, .95), V3(-3.9, 5.6, 1.5), .12, .05);
+anchors.push(splitTip, V3(-3.9, 5.6, 1.5));
+
+{
+  let vCount = 0, iCount = 0;
+  barkGeos.forEach(g => { vCount += g.attributes.position.count; iCount += g.index.count; });
+  const pos = new Float32Array(vCount * 3), nor = new Float32Array(vCount * 3), uv = new Float32Array(vCount * 2);
+  const idx = new Uint32Array(iCount); let vo = 0, io = 0;
+  barkGeos.forEach(g => {
+    pos.set(g.attributes.position.array, vo * 3);
+    nor.set(g.attributes.normal.array, vo * 3);
+    uv.set(g.attributes.uv.array, vo * 2);
+    for (let i = 0; i < g.index.count; i++) idx[io + i] = g.index.array[i] + vo;
+    vo += g.attributes.position.count; io += g.index.count;
+  });
+  const merged = new THREE.BufferGeometry();
+  merged.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  merged.setAttribute('normal', new THREE.BufferAttribute(nor, 3));
+  merged.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
+  merged.setIndex(new THREE.BufferAttribute(idx, 1));
+  const treeMesh = new THREE.Mesh(merged, barkMat);
+  treeMesh.castShadow = treeMesh.receiveShadow = true; tree.add(treeMesh);
+}
+/* layered instanced foliage */
+function foliageLayer(count, sizeMin, sizeMax, spread, bright) {
+  const geo = new THREE.PlaneGeometry(1, 1);
+  const mat = new THREE.MeshStandardMaterial({ map: leafTex, alphaTest: .5, side: THREE.DoubleSide, roughness: .95, emissive: 0x24351a, emissiveIntensity: .38 });
+  const mesh = new THREE.InstancedMesh(geo, mat, count);
+  const m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler(), s = new THREE.Vector3(), col = new THREE.Color();
+  for (let i = 0; i < count; i++) {
+    const a = anchors[(rnd() * anchors.length) | 0];
+    const p = a.clone();
+    p.x += (rnd() - .5) * spread * 2.1; p.y += (rnd() - .5) * spread * 1.25 + .25; p.z += (rnd() - .5) * spread * 1.8;
+    e.set(rnd() * Math.PI, rnd() * Math.PI, rnd() * Math.PI); q.setFromEuler(e);
+    const sc = sizeMin + rnd() * (sizeMax - sizeMin); s.set(sc, sc * .92, sc);
+    m4.compose(p, q, s); mesh.setMatrixAt(i, m4);
+    const t = rnd();
+    const lift = THREE.MathUtils.clamp((p.y - 6.5) / 6, 0, 1) * .1;
+    if (bright) col.setHSL(.2 + t * .07, .48 + t * .14, .4 + t * .2 + lift);
+    else col.setHSL(.23 + t * .06, .42 + t * .16, .26 + t * .17 + lift);
+    mesh.setColorAt(i, col);
+  }
+  mesh.castShadow = false; mesh.receiveShadow = true; mesh.instanceMatrix.needsUpdate = true;
+  if (mesh.instanceColor) mesh.instanceColor.needsUpdate = true;
+  tree.add(mesh); return mesh;
+}
+foliageLayer(shotMode ? 460 : isMobile ? 620 : 1250, .95, 1.95, 1.3, false);
+foliageLayer(shotMode ? 280 : isMobile ? 380 : 760, .65, 1.35, 1.65, true);
+
+/* ---------- rigging: sections lowering on ropes ---------- */
+const capMat = new THREE.MeshStandardMaterial({ map: ringsTex, roughness: .85 });
+function makeLog(r, len) {
+  const g = new THREE.Group();
+  const body = new THREE.Mesh(new THREE.CylinderGeometry(r, r * .92, len, 20, 4), [barkMat, capMat, capMat]);
+  body.rotation.z = Math.PI / 2; body.castShadow = body.receiveShadow = true; g.add(body);
+  [-.36, .36].forEach(fx => { // rope wraps biting into the bark
+    const wrap = new THREE.Mesh(new THREE.TorusGeometry(r * 1.01, .045, 8, 22), ropeMat);
+    wrap.position.x = len * fx; wrap.rotation.y = Math.PI / 2; wrap.castShadow = true; g.add(wrap);
+    const wrap2 = wrap.clone(); wrap2.position.x = len * fx + .09; g.add(wrap2);
+  });
+  const hook = new THREE.Mesh(new THREE.TorusGeometry(.11, .032, 8, 18, Math.PI * 1.45),
+    new THREE.MeshStandardMaterial({ color: 0x9aa0a6, roughness: .32, metalness: .88 }));
+  hook.position.y = r + .4; hook.rotation.z = 2.4; hook.castShadow = true; g.add(hook);
+  const stub = new THREE.Mesh(new THREE.CylinderGeometry(.07, .1, .55, 8), barkMat);
+  stub.position.set(len * .22, r + .16, 0); stub.rotation.z = -.5; stub.castShadow = true; g.add(stub);
+  scene.add(g); return g;
+}
+function makeRope(r) {
+  const m = new THREE.Mesh(new THREE.CylinderGeometry(r, r, 1, 7), ropeMat);
+  m.castShadow = true; scene.add(m); return m;
+}
+const _d = new THREE.Vector3(), _mid = new THREE.Vector3();
+function setRope(mesh, a, b) {
+  _d.subVectors(b, a); const len = _d.length();
+  mesh.position.copy(_mid.addVectors(a, b).multiplyScalar(.5));
+  mesh.scale.set(1, len, 1);
+  mesh.quaternion.setFromUnitVectors(V3(0,1,0), _d.normalize());
+}
+const rigs = [
+  { anchor: V3(2.9, 8.7, .9),  x: 3.1,  z: 1.15, start: .08, end: .62, r: .36, len: 1.7, tag: V3(6.4, .15, 3.4), phase: 0 },
+  { anchor: V3(-2.3, 8.35, -.3), x: -2.7, z: .35, start: .3, end: .85, r: .31, len: 1.45, tag: V3(-6.2, .15, 2.6), phase: 2.1 },
+  { anchor: V3(.9, 9.5, 1.5),  x: 1.15, z: 2.15, start: .52, end: 1.0, r: .27, len: 1.25, tag: V3(4.6, .15, 5.2), phase: 4.2 }
+].map(cfg => ({ ...cfg, log: makeLog(cfg.r, cfg.len), main: makeRope(.04), slingA: makeRope(.032), slingB: makeRope(.032), tagRope: makeRope(.024),
+  pulley: (() => { const p = new THREE.Mesh(new THREE.TorusGeometry(.14, .045, 8, 18),
+    new THREE.MeshStandardMaterial({ color: 0x8a8f94, roughness: .35, metalness: .85 }));
+    p.position.copy(cfg.anchor); p.castShadow = true; scene.add(p); return p; })() }));
+/* rope tails running down the trunk to a ground anchor */
+rigs.forEach(rig => { const tail = makeRope(.028); setRope(tail, rig.anchor, V3(1.15, .35, 1.5)); });
+
+/* falling leaves */
+const leafCount = isMobile ? 45 : 80;
+const leafGeo = new THREE.BufferGeometry();
+const leafPos = new Float32Array(leafCount * 3), leafSeed = [];
+for (let i = 0; i < leafCount; i++) {
+  leafPos[i*3] = (rnd()-.5) * 15; leafPos[i*3+1] = rnd() * 11; leafPos[i*3+2] = (rnd()-.5) * 11 + 1;
+  leafSeed.push(rnd() * 10);
+}
+leafGeo.setAttribute('position', new THREE.BufferAttribute(leafPos, 3));
+const leaves = new THREE.Points(leafGeo, new THREE.PointsMaterial({ map: leafTex, size: .2, transparent: true, opacity: .75,
+  alphaTest: .35, color: 0xc7a24e, depthWrite: false }));
+scene.add(leaves);
+
+/* ---------- camera path, ground to canopy ---------- */
+const keys = [
+  { p: V3(7.6, 1.25, 11.4), l: V3(-1.7, 4.7, 0) },
+  { p: V3(-8.2, 3.6, 8.6),  l: V3(0, 5.9, 0) },
+  { p: V3(-5.6, 9.6, 9.8),  l: V3(.6, 7.9, 0) },
+  { p: V3(9.4, 6.4, 14.2),  l: V3(0, 5.1, 0) }
+];
+let smoothP = new URLSearchParams(location.search).get('p') !== null ? parseFloat(new URLSearchParams(location.search).get('p')) || 0 : reduced ? .22 : 0;
+const forcedP = new URLSearchParams(location.search).get('p');
+const getTargetP = () => forcedP !== null ? Math.min(1, Math.max(0, parseFloat(forcedP) || 0)) : reduced ? .22 : Math.min(1, Math.max(0, (window.__targetP ?? 0)));
+/* drag to look, with inertia */
+let dragYaw = 0, dragPitch = 0, velYaw = 0, velPitch = 0, dragging = false, lastX = 0, lastY = 0;
+addEventListener('pointerdown', e => {
+  if (e.target.closest('a,button,input,select,textarea,header,.panel,.card,.sticky-bar')) return;
+  dragging = true; lastX = e.clientX; lastY = e.clientY;
+});
+addEventListener('pointermove', e => {
+  if (!dragging) return;
+  velYaw = (e.clientX - lastX) * .00016; velPitch = (e.clientY - lastY) * .00012;
+  dragYaw += velYaw * 14; dragPitch += velPitch * 14;
+  dragYaw = THREE.MathUtils.clamp(dragYaw, -.5, .5);
+  dragPitch = THREE.MathUtils.clamp(dragPitch, -.3, .3);
+  lastX = e.clientX; lastY = e.clientY;
+});
+addEventListener('pointerup', () => dragging = false);
+
+const camPos = new THREE.Vector3(), camLook = new THREE.Vector3();
+function samplePath(p) {
+  const seg = Math.min(keys.length - 2, Math.floor(p * (keys.length - 1)));
+  let t = p * (keys.length - 1) - seg; t = t * t * (3 - 2 * t);
+  camPos.lerpVectors(keys[seg].p, keys[seg + 1].p, t);
+  camLook.lerpVectors(keys[seg].l, keys[seg + 1].l, t);
+}
+const smoothstep = (a, b, x) => { const t = THREE.MathUtils.clamp((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
+
+let visible = true;
+new IntersectionObserver(en => visible = en[0].isIntersecting).observe(holder);
+const clock = new THREE.Clock();
+let frameCount = 0;
+function frame() {
+  if (shotMode && ++frameCount > 4) { renderer.render(scene, camera); return; }
+  requestAnimationFrame(frame);
+  if (!visible) return;
+  const t = clock.getElapsedTime();
+  smoothP += (getTargetP() - smoothP) * (reduced ? 1 : .055);
+  if (!dragging && !reduced) {
+    dragYaw += velYaw; dragPitch += velPitch;
+    velYaw *= .94; velPitch *= .94;
+    dragYaw *= .995; dragPitch *= .995;
+  }
+  samplePath(smoothP);
+  const dist = isMobile ? 1.32 : 1;
+  camera.position.copy(camPos).multiplyScalar(dist);
+  camera.position.y = camPos.y + (reduced ? 0 : Math.sin(t * .45) * .07);
+  const look = camLook.clone();
+  look.x += Math.sin(dragYaw) * 9; look.y -= dragPitch * 9;
+  camera.lookAt(look);
+
+  rigs.forEach(rig => {
+    const k = smoothstep(rig.start, rig.end, smoothP);
+    const topY = rig.anchor.y - 1.35, botY = rig.r + .12;
+    const y = THREE.MathUtils.lerp(topY, botY, k);
+    const sway = reduced ? 0 : Math.sin(t * .8 + rig.phase) * .14 * (1 - k * .75);
+    const swayZ = reduced ? 0 : Math.cos(t * .62 + rig.phase) * .1 * (1 - k * .75);
+    rig.log.position.set(rig.x + sway, y, rig.z + swayZ);
+    rig.log.rotation.set(swayZ * .5, rig.phase, .1 + sway * .35);
+    const hook = V3(rig.log.position.x, y + rig.r + .42, rig.log.position.z);
+    setRope(rig.main, rig.anchor, hook);
+    const endA = V3(rig.log.position.x - rig.len * .36, y + rig.r * .55, rig.log.position.z);
+    const endB = V3(rig.log.position.x + rig.len * .36, y + rig.r * .55, rig.log.position.z);
+    setRope(rig.slingA, hook, endA); setRope(rig.slingB, hook, endB);
+    setRope(rig.tagRope, endB, rig.tag);
+  });
+
+  if (!reduced) {
+    const arr = leafGeo.attributes.position.array;
+    for (let i = 0; i < leafCount; i++) {
+      arr[i*3+1] -= .008 + Math.sin(leafSeed[i]) * .003;
+      arr[i*3] += Math.sin(t * 1.3 + leafSeed[i]) * .006;
+      if (arr[i*3+1] < .1) arr[i*3+1] = 10.5;
+    }
+    leafGeo.attributes.position.needsUpdate = true;
+    tree.rotation.z = Math.sin(t * .5) * .0022;
+  }
+  renderer.render(scene, camera);
+}
+frame();
+window.__renderShot = () => { renderer.render(scene, camera); return renderer.domElement.toDataURL('image/png'); };
+
+addEventListener('resize', () => {
+  camera.aspect = innerWidth / innerHeight; camera.fov = innerWidth < 760 ? 60 : 45;
+  camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight);
+});
+}
+
+</script>
+</body>
+</html>
