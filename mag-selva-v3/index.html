@@ -2,6 +2,11 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#F6F0E4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23241B10'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' fill='%23F6F0E4' text-anchor='middle'%3EM%3Ctspan fill='%23E8A87C'%3E.%3C/tspan%3E%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mag Selva Inc | Roofing, Gutters, Siding and Decks in Johns Creek, GA">
+<meta property="og:description" content="Family owned roofing, gutter, siding and deck company in Johns Creek, GA. Free estimates, written warranty, emergency service. Rated 4.9 from 103 reviews on HomeAdvisor and Angi.">
+<script>document.documentElement.classList.add('js')</script>
 <title>Mag Selva Inc | Roofing, Gutters, Siding and Decks in Johns Creek, GA</title>
 <meta name="description" content="Mag Selva Inc is a family owned roofing, gutter, siding and deck company in Johns Creek, GA. Free estimates, written warranty, emergency service. Rated 4.9 from 103 reviews on HomeAdvisor and Angi.">
 <!-- Representative stock photos, Pexels License. Swap with Mag Selva job photos on the live site.
@@ -103,7 +108,6 @@ nav.main a:hover{color:var(--clay)}
 .sec-head h2{font-size:clamp(36px,4.8vw,60px);line-height:1.04}
 .sec-head .side{color:var(--muted);max-width:46ch}
 .sec-head .side .btn{margin-top:20px}
-.kicker{font-family:Fraunces,serif;font-style:italic;color:var(--clay);font-size:20px;margin-bottom:12px}
 /* services */
 .svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
 .svc{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .25s var(--ease-out),box-shadow .25s var(--ease-out)}
@@ -120,13 +124,6 @@ nav.main a:hover{color:var(--clay)}
 .svc .book-link{font-weight:700;color:var(--clay);border-bottom:2px solid var(--clay);padding-bottom:2px}
 .svc-note{margin-top:30px;color:var(--muted);font-size:15.5px}
 /* full bleed band */
-.band{position:relative;padding:0;height:clamp(420px,62vh,620px);overflow:hidden}
-.band img{width:100%;height:118%;object-fit:cover;object-position:50% 38%}
-.band .shade{position:absolute;inset:0;background:rgba(23,18,8,.42)}
-.band .band-copy{position:absolute;left:0;right:0;bottom:0;padding-bottom:clamp(34px,5vw,60px);color:#FFF6E8}
-.band h2{font-size:clamp(34px,4.6vw,58px);line-height:1.05;max-width:16ch}
-.band p{margin-top:14px;max-width:52ch;color:#F1E2C8}
-.band .btn{margin-top:24px}
 /* why */
 .why{background:var(--paper2)}
 .split{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(36px,6vw,84px);align-items:center}
@@ -345,36 +342,112 @@ footer ul a{display:inline-flex;align-items:center;min-height:40px}
  .bar a+a{background:var(--clay);color:#FFF8EE}
  footer{padding-bottom:130px}
 }
+
+/* v3.3 final polish */
+::selection{background:var(--clay);color:#FFF8EE}
+a,button,summary{touch-action:manipulation}
+.btn,.btn-ghost,.chip,.day,.slot,.bar a{-webkit-tap-highlight-color:transparent}
+.logo .dot{color:var(--clay)}
+.logo span{color:inherit}
+.hphone{display:inline-flex;align-items:center;min-height:44px;transition:color .15s ease}
+nav.main a{transition:color .15s ease}
+@media(hover:hover) and (pointer:fine){
+ nav.main a:hover,.hphone:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+ .btn:hover{box-shadow:0 12px 26px rgba(140,62,31,.28)}
+ .btn2:hover{color:var(--clay);border-color:var(--clay)}
+ .area .btn:hover{background:var(--ink);color:var(--paper);box-shadow:0 12px 26px rgba(23,18,8,.3)}
+ .btn-ghost:hover{background:var(--ink);color:var(--paper)}
+ footer a:hover{text-decoration:underline;text-underline-offset:4px}
+ .faq summary:hover{color:var(--clay)}
+ .call-card a.phone:hover{text-decoration:underline;text-underline-offset:5px}
+}
+.btn{transition:background .18s var(--ease-out),transform .18s var(--ease-out),box-shadow .18s var(--ease-out)}
+.btn2{transition:color .15s ease,border-color .15s ease}
+.tag{font-size:13.5px;letter-spacing:.01em;text-transform:none;padding:9px 15px}
+.hero-points{max-width:none;flex-wrap:nowrap;gap:8px}
+.hero-points span{padding:8px 12px;font-size:13px;white-space:nowrap}
+.trust div span{display:block;margin-top:4px}
+.rev-src a,.quote figcaption a{border-bottom:none;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px}
+.svc .ph .pill{font-size:13px;letter-spacing:.01em;text-transform:none}
+.svc-grid .svc:nth-child(1) .ph img{object-position:50% 36%}
+.svc-grid .svc:nth-child(2) .ph img{object-position:50% 28%}
+.svc-grid .svc:nth-child(3) .ph img{object-position:50% 38%}
+.svc-grid .svc:nth-child(4) .ph img{object-position:50% 42%}
+.svc .ph img,.gal img{transition:transform .45s var(--ease-out)}
+.svc,.step,.quote,.badge{transition:transform .2s var(--ease-out),box-shadow .2s var(--ease-out),background .2s ease}
+.split .ph img{object-position:50% 20%}
+.gal figure:first-child img{object-position:62% 28%}
+.quote{display:flex;flex-direction:column}
+.quote figcaption{margin-top:auto;padding-top:18px}
+.dist-fill{transition:transform .65s var(--ease-out)}
+.map .pin{left:50%;top:44%}
+.chips{margin-top:6px}
+.faq summary{transition:color .15s ease}
+.faq summary::after{content:"+";transition:transform .2s var(--ease-out)}
+.faq details[open] summary::after{content:"+";transform:rotate(45deg)}
+.faq-side a,.faq details a,.rev-src a,.quote figcaption a{display:inline-flex;align-items:center;min-height:44px;padding:2px 2px}
+.call-card a:not(.phone){display:inline-flex;align-items:center;min-height:44px;padding:2px 0}
+footer ul a{min-height:44px}
+.day-range{color:var(--muted);font-size:14px;margin:-6px 0 12px;font-variant-numeric:tabular-nums}
+.chip[aria-pressed="true"],.day[aria-pressed="true"]{box-shadow:inset 0 0 0 2px var(--clay-l)}
+.slot[aria-pressed="true"]{box-shadow:inset 0 0 0 2px #FFF3E6}
+.fields textarea{resize:vertical}
+.summary{border-color:var(--line);transition:background .2s ease,border-color .2s ease}
+.summary.ready{background:#EDF0E2;border:1.5px solid #5B7350}
+.send-row .btn[aria-disabled="true"],.send-row .btn-ghost[aria-disabled="true"]{box-shadow:none}
+.bar a:active{background:var(--clay-d)}
+.m-shade{background:linear-gradient(180deg,rgba(23,18,8,.34),transparent 32%,transparent 42%,rgba(23,18,8,.66)),linear-gradient(78deg,rgba(23,18,8,.5),transparent 58%)}
+.m-copy h2{text-shadow:0 2px 28px rgba(23,18,8,.6)}
+.m-copy p{text-shadow:0 1px 16px rgba(23,18,8,.7)}
+.m-label{font-size:13px;letter-spacing:.01em;text-transform:none}
+.m-rail{width:3px;background:rgba(246,240,228,.45)}
+.m-after img{object-position:50% 18%}
+.rv{animation-duration:.55s}
+.js .reveal{opacity:0;transform:translateY(14px)}
+.js .reveal.in{opacity:1;transform:none}
+.reveal{opacity:1;transform:none}
+.js .dist-fill{transform:scaleX(0)}
+.dist-fill{transform:scaleX(var(--w,0))}
+@media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none}.faq summary::after{transition:none}}
+@media(max-width:860px){
+ .hphone{display:none}
+ .hero h1{font-size:clamp(38px,10.8vw,50px)}
+ .photo{aspect-ratio:4/2.75}
+ .badge{max-width:198px;padding:10px 14px}
+ .badge .bnum{font-size:27px}
+ .hero-points{flex-wrap:wrap}
+ .m-copy{bottom:96px}
+}
 </style></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap hin">
-<a class="logo" href="#main">Mag Selva<span>.</span><small>Roofing · Johns Creek, GA</small></a>
+<a class="logo" href="#main"><span>Mag Selva<span class="dot">.</span></span><small>Roofing · Johns Creek, GA</small></a>
 <nav class="main" aria-label="Main">
 <a href="#services">Services</a><a href="#work">Work</a><a href="#reviews">Reviews</a><a href="#area">Service area</a><a href="#faq">FAQ</a>
 </nav>
-<div class="hcta"><a class="hphone" href="tel:+16787558426">(678) 755-8426</a><a class="btn" href="#book">Book Free Estimate</a></div>
+<div class="hcta"><a class="hphone" href="tel:+16787558426">(678) 755-8426</a><a class="btn" href="#book">Book free estimate</a></div>
 </div></header>
 
 <main id="main">
 <div class="wrap">
 <section class="hero" style="padding-bottom:0">
 <div class="hero-copy">
-<p class="tag rv" style="--d:.05s"><i></i>Family owned · Johns Creek, GA</p>
-<h1><span class="rv" style="--d:.12s;display:block"><em>Roofing</em> and exterior</span><span class="rv" style="--d:.22s;display:block">work for Johns</span><span class="rv" style="--d:.32s;display:block">Creek homes.</span></h1>
-<p class="sub rv" style="--d:.45s">Mag Selva repairs and replaces roofs, then handles the gutters, siding and decks around them. Manuel Gomez and his family crew work across Fulton County. Estimates are free.</p>
-<div class="cta rv" style="--d:.58s"><a class="btn" href="#book">Book a free estimate</a><a class="btn2 num" href="tel:+16787558426">Call (678) 755-8426</a></div>
-<div class="hero-points rv" style="--d:.68s"><span>Free estimates</span><span>Written warranty</span><span>Emergency service</span><span lang="es">Se habla español</span></div>
+<p class="tag rv" style="--d:0s"><i></i>Family owned · Johns Creek, GA</p>
+<h1><span class="rv" style="--d:.06s;display:block"><em>Roofing</em> and exterior</span><span class="rv" style="--d:.12s;display:block">work for Johns</span><span class="rv" style="--d:.18s;display:block">Creek homes.</span></h1>
+<p class="sub rv" style="--d:.3s">Mag Selva repairs and replaces roofs, then handles the gutters, siding and decks around them. Manuel Gomez and his family crew work across Fulton County. Estimates are free.</p>
+<div class="cta rv" style="--d:.38s"><a class="btn" href="#book">Book a free estimate</a><a class="btn2 num" href="tel:+16787558426">Call (678) 755-8426</a></div>
+<div class="hero-points rv" style="--d:.46s"><span>Free estimates</span><span>Written warranty</span><span>Emergency service</span><span lang="es">Se habla español</span></div>
 </div>
-<div class="photo-wrap rv" style="--d:.3s">
-<div class="photo"><img id="heroImg" width="1200" height="1245" fetchpriority="high" decoding="async" src="data:,dup0" alt="Finished home with a dark shingle roof, stone front and white gutters"></div>
+<div class="photo-wrap rv" style="--d:.15s">
+<div class="photo"><img id="heroImg" width="950" height="633" fetchpriority="high" decoding="async" src="data:,dup0" alt="Finished home with a dark shingle roof, stone front and white gutters"></div>
 <div class="badge"><div class="bnum">4.9</div><div class="stars" aria-hidden="true">★★★★★</div><span class="sr-only">Rated 4.9 out of 5 stars.</span>
 <p>103 reviews on HomeAdvisor and Angi. 94% gave the job five stars.</p></div>
 </div>
 </section>
 
 <div class="trust reveal">
-<p class="lead">What 103 reviewers left behind.</p>
+<p class="lead">What 103 reviews add up to.</p>
 <div><b>4.9 / 5</b><span>HomeAdvisor and Angi rating</span></div>
 <div><b>103</b><span>Customer reviews</span></div>
 <div><b>94%</b><span>Five-star reviews</span></div>
@@ -386,32 +459,32 @@ footer ul a{display:inline-flex;align-items:center;min-height:40px}
 <div class="sec-head reveal">
 <div><h2>One crew for the whole outside of the house.</h2></div>
 <div class="side"><p>A roof job runs into gutter work. Siding damage hides behind a deck ledger. Mag Selva handles the connected pieces, so you deal with one crew and one estimate.</p>
-<a class="btn" href="#book">Start with a free estimate</a></div>
+<a class="btn" href="#book">Book a free estimate</a></div>
 </div>
 <div class="svc-grid">
 <article class="svc reveal">
-<div class="ph"><img src="data:,dup1" alt="Two-story home with a finished shingle roof" loading="lazy"><span class="pill">Repairs to replacements</span></div>
+<div class="ph"><img width="950" height="633" src="data:,dup1" alt="Two-story home with a finished shingle roof" loading="lazy"><span class="pill">Repairs to replacements</span></div>
 <div class="svc-body"><h3>Roofing</h3>
 <p>Leak repairs, storm damage and full replacements. The crew evaluates the damage first and explains what the roof needs.</p>
 <ul><li>Asphalt shingle repair and replacement</li><li>Tile roof repair</li><li>Wood shake and composite repair</li><li>Damage evaluation</li></ul>
 <a class="book-link" href="#book" data-service="Roofing">Book a roofing estimate</a>
 </div></article>
 <article class="svc reveal">
-<div class="ph"><img src="data:,dup2" alt="Worker on a ladder at the gutter line of a home" loading="lazy"><span class="pill">Seamless metal and copper</span></div>
+<div class="ph"><img width="950" height="1425" src="data:,dup2" alt="Worker on a ladder at the gutter line of a home" loading="lazy"><span class="pill">Seamless metal and copper</span></div>
 <div class="svc-body"><h3>Gutters</h3>
 <p>Gutters sized and pitched to move Georgia rain away from the roof edge, siding and foundation.</p>
 <ul><li>Seamless metal install and repair</li><li>Copper gutters</li><li>Gutter covers</li><li>Gutter cleaning</li></ul>
 <a class="book-link" href="#book" data-service="Gutters">Book a gutter estimate</a>
 </div></article>
 <article class="svc reveal">
-<div class="ph"><img src="data:,dup3" alt="Two-story home with light blue siding and white trim" loading="lazy"><span class="pill">Repair and partial replacement</span></div>
+<div class="ph"><img width="950" height="633" src="data:,dup3" alt="Two-story home with light blue siding and white trim" loading="lazy"><span class="pill">Repair and partial replacement</span></div>
 <div class="svc-body"><h3>Siding</h3>
 <p>Wood and fiber-cement siding repair matched to the house you have, with damage checked before a full wall redo.</p>
 <ul><li>Wood siding repair</li><li>Fiber-cement siding repair</li><li>Partial replacement</li><li>Damage evaluation</li></ul>
 <a class="book-link" href="#book" data-service="Siding">Book a siding estimate</a>
 </div></article>
 <article class="svc reveal">
-<div class="ph"><img src="data:,dup4" alt="Wooden deck with table and chairs" loading="lazy"><span class="pill">Repair or rebuild</span></div>
+<div class="ph"><img width="950" height="633" src="data:,dup4" alt="Wooden deck with table and chairs" loading="lazy"><span class="pill">Repair or rebuild</span></div>
 <div class="svc-body"><h3>Decks &amp; porches</h3>
 <p>Worn boards, soft rails and tired framing. Repair when repair holds, rebuild when it does not.</p>
 <ul><li>Deck and porch repair</li><li>New deck and porch builds</li><li>Gazebo and porch repair</li></ul>
@@ -423,21 +496,21 @@ footer ul a{display:inline-flex;align-items:center;min-height:40px}
 
 <section class="moment" id="moment" aria-label="From inspection to finished roof">
 <div class="moment-sticky">
-<div class="m-layer m-before"><img id="mBefore" src="data:,dup2" alt="Worker on a ladder at the gutter line of a home" loading="lazy" decoding="async"></div>
-<div class="m-layer m-after" id="mAfter"><img id="mAfterImg" src="data:,dup5" alt="Large home with a finished shingle roof and gutters" loading="lazy" decoding="async"></div>
+<div class="m-layer m-before"><img id="mBefore" width="950" height="1425" src="data:,dup2" alt="Worker on a ladder at the gutter line of a home" loading="lazy" decoding="async"></div>
+<div class="m-layer m-after" id="mAfter"><img id="mAfterImg" width="950" height="633" src="data:,dup5" alt="Large home with a finished shingle roof and gutters" loading="lazy" decoding="async"></div>
 <div class="m-shade"></div>
 <p class="m-label" aria-hidden="true"><span class="m-lab-a" id="mLabA">On the ladder: inspection</span><span class="m-lab-b" id="mLabB">Finished: roof and gutters</span></p>
 <div class="m-rail" aria-hidden="true"><i id="mRail"></i></div>
 <div class="m-copy">
 <h2>Small repair or full replacement, the estimate is free.</h2>
 <p>Mag Selva evaluates roof, gutter, siding and deck damage for homes and businesses in Fulton County and surrounding areas.</p>
-<a class="btn" href="#book">Book my free estimate</a>
+<a class="btn" href="#book">Book a free estimate</a>
 </div>
 </div>
 </section>
 
 <section class="why" id="why"><div class="wrap split">
-<figure class="ph reveal"><img src="data:,dup5" alt="Large home with a finished shingle roof and gutters" loading="lazy"><figcaption>Roofing · gutters · siding · decks</figcaption></figure>
+<figure class="ph reveal"><img width="950" height="633" src="data:,dup5" alt="Large home with a finished shingle roof and gutters" loading="lazy"><figcaption>Roofing · gutters · siding · decks</figcaption></figure>
 <div class="reveal">
 <h2>Family owned in Johns Creek.</h2>
 <p class="intro">Mag Selva Inc is family owned and locally operated. Homeowners find the crew on HomeAdvisor and Angi, then review the finished work. The rating on this page comes from those 103 reviews.</p>
@@ -447,7 +520,7 @@ footer ul a{display:inline-flex;align-items:center;min-height:40px}
 <li><strong>Emergency service</strong><span>Active leak or storm damage? Call instead of booking online.</span></li>
 <li><strong>Se habla español</strong><span>Estimates and job details in English or Spanish.</span></li>
 </ul>
-<p style="margin-top:30px"><a class="btn" href="#book">Get my free estimate</a></p>
+<p style="margin-top:30px"><a class="btn" href="#book">Book a free estimate</a></p>
 </div>
 </div></section>
 
@@ -457,11 +530,11 @@ footer ul a{display:inline-flex;align-items:center;min-height:40px}
 <p>Representative photos for this concept demo. On the live site, these swap with Mag Selva job photos.</p>
 </div>
 <div class="gal">
-<figure class="reveal"><img src="data:,dup6" alt="Finished home with dark shingle roof" loading="lazy"><figcaption>Roof and gutters</figcaption></figure>
-<figure class="reveal"><img src="data:,dup7" alt="Home with light siding" loading="lazy"><figcaption>Siding</figcaption></figure>
-<figure class="reveal"><img src="data:,dup8" alt="Wooden deck with furniture" loading="lazy"><figcaption>Decks</figcaption></figure>
-<figure class="reveal"><img src="data:,dup9" alt="Home exterior with finished roof" loading="lazy"><figcaption>Exteriors</figcaption></figure>
-<figure class="reveal"><img src="data:,dup2" alt="Worker on a ladder at the roof edge" loading="lazy"><figcaption>On the ladder</figcaption></figure>
+<figure class="reveal"><img width="950" height="633" src="data:,dup6" alt="Finished home with dark shingle roof" loading="lazy"><figcaption>Roof and gutters</figcaption></figure>
+<figure class="reveal"><img width="950" height="633" src="data:,dup7" alt="Home with light siding" loading="lazy"><figcaption>Siding</figcaption></figure>
+<figure class="reveal"><img width="950" height="633" src="data:,dup8" alt="Wooden deck with furniture" loading="lazy"><figcaption>Decks</figcaption></figure>
+<figure class="reveal"><img width="950" height="633" src="data:,dup9" alt="Home exterior with finished roof" loading="lazy"><figcaption>Exteriors</figcaption></figure>
+<figure class="reveal"><img width="950" height="1425" src="data:,dup2" alt="Worker on a ladder at the roof edge" loading="lazy"><figcaption>On the ladder</figcaption></figure>
 </div>
 </div></section>
 
@@ -476,7 +549,7 @@ footer ul a{display:inline-flex;align-items:center;min-height:40px}
 </div>
 </div></section>
 
-<section class="reviews" id="reviews"><div class="wrap">
+<section class="reviews" id="reviews"><div class="wrap"><h2 class="sr-only">Reviews</h2>
 <div class="rev-top">
 <div class="reveal">
 <div class="rating-big">4.9<em>.</em></div>
@@ -487,11 +560,11 @@ footer ul a{display:inline-flex;align-items:center;min-height:40px}
 </div>
 <div class="reveal">
 <div class="dist" role="img" aria-label="Rating distribution: 94 percent five star, 4 percent four star, 1 percent three star, 0 percent two star, 1 percent one star">
-<div class="dist-row"><span>5 star</span><div class="dist-bar"><div class="dist-fill" data-w="94"></div></div><span>94%</span></div>
-<div class="dist-row"><span>4 star</span><div class="dist-bar"><div class="dist-fill" data-w="4"></div></div><span>4%</span></div>
-<div class="dist-row"><span>3 star</span><div class="dist-bar"><div class="dist-fill" data-w="1"></div></div><span>1%</span></div>
-<div class="dist-row"><span>2 star</span><div class="dist-bar"><div class="dist-fill" data-w="0"></div></div><span>0%</span></div>
-<div class="dist-row"><span>1 star</span><div class="dist-bar"><div class="dist-fill" data-w="1"></div></div><span>1%</span></div>
+<div class="dist-row"><span>5 star</span><div class="dist-bar"><div class="dist-fill" data-w="94" style="--w:0.94"></div></div><span>94%</span></div>
+<div class="dist-row"><span>4 star</span><div class="dist-bar"><div class="dist-fill" data-w="4" style="--w:0.04"></div></div><span>4%</span></div>
+<div class="dist-row"><span>3 star</span><div class="dist-bar"><div class="dist-fill" data-w="1" style="--w:0.01"></div></div><span>1%</span></div>
+<div class="dist-row"><span>2 star</span><div class="dist-bar"><div class="dist-fill" data-w="0" style="--w:0.0"></div></div><span>0%</span></div>
+<div class="dist-row"><span>1 star</span><div class="dist-bar"><div class="dist-fill" data-w="1" style="--w:0.01"></div></div><span>1%</span></div>
 </div>
 </div>
 </div>
@@ -517,7 +590,7 @@ footer ul a{display:inline-flex;align-items:center;min-height:40px}
 </div>
 <div class="map" role="img" aria-label="Service area centered on Johns Creek, Georgia">
 <div class="ring"></div><div class="pin">Johns Creek, GA</div>
-<div class="chips"><span>Johns Creek</span><span>Alpharetta</span><span>Fulton County</span><span>Surrounding areas</span><span>Homes</span><span>Businesses</span></div>
+<div class="chips"><span>Johns Creek</span><span>Alpharetta</span><span>Fulton County</span><span>Surrounding areas</span></div>
 </div>
 </div>
 </div></section>
@@ -552,12 +625,13 @@ footer ul a{display:inline-flex;align-items:center;min-height:40px}
 </div>
 <div class="book-card reveal">
 <h3><span class="stepn">1.</span>What do you need?</h3>
-<div class="chip-row" id="serviceChips"></div>
+<div class="chip-row" id="serviceChips"></div><noscript><p style="margin-top:14px">Online booking needs JavaScript. Call <a class="num" style="font-weight:700;color:var(--clay)" href="tel:+16787558426">(678) 755-8426</a> to book your free estimate.</p></noscript>
 <h3><span class="stepn">2.</span>Pick a day</h3>
+<p class="day-range" id="dayRange"></p>
 <div class="days" id="dayGrid"></div>
 <h3><span class="stepn">3.</span>Pick a time</h3>
 <div class="slots" id="slotGrid"></div>
-<h3><span class="stepn">4.</span>Your details</h3>
+<h3><span class="stepn">4.</span>Your details <span style="font-family:'Schibsted Grotesk',sans-serif;font-size:14px;font-weight:600;color:var(--muted)">(optional, helps the crew reply)</span></h3>
 <div class="fields">
 <label>Name<input id="fName" name="name" type="text" autocomplete="name" placeholder="Your name…"></label>
 <label>Phone<input id="fPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(678) 555-0100"></label>
@@ -577,7 +651,7 @@ footer ul a{display:inline-flex;align-items:center;min-height:40px}
 <footer><div class="wrap">
 <div class="foot-grid">
 <div>
-<a class="logo" href="#main">Mag Selva<span>.</span><small>Roofing · Johns Creek, GA</small></a>
+<a class="logo" href="#main"><span>Mag Selva<span class="dot">.</span></span><small>Roofing · Johns Creek, GA</small></a>
 <p class="foot-about">Family owned and locally operated in Johns Creek, GA. Roofing, gutters, siding and decks for homes and businesses in Fulton County and surrounding areas.</p>
 <p class="foot-rating"><span class="stars" aria-hidden="true">★★★★★</span> 4.9 from 103 reviews on HomeAdvisor and Angi</p>
 </div>
@@ -594,18 +668,19 @@ footer ul a{display:inline-flex;align-items:center;min-height:40px}
 <li lang="es">Se habla español</li><li>Emergency service available</li>
 </ul></div>
 <div><h4>Hours</h4><ul class="hours">
-<li><span>Monday</span><span>7 AM – 7 PM</span></li>
-<li><span>Tuesday</span><span>7 AM – 6 PM</span></li>
-<li><span>Wednesday</span><span>7 AM – 6 PM</span></li>
-<li><span>Thursday</span><span>7 AM – 6 PM</span></li>
-<li><span>Friday</span><span>7 AM – 7 PM</span></li>
-<li><span>Saturday</span><span>8 AM – 5 PM</span></li>
-<li><span>Sunday</span><span>8 AM – 5 PM</span></li>
+<li><span>Monday</span><span>7 AM to 7 PM</span></li>
+<li><span>Tuesday</span><span>7 AM to 6 PM</span></li>
+<li><span>Wednesday</span><span>7 AM to 6 PM</span></li>
+<li><span>Thursday</span><span>7 AM to 6 PM</span></li>
+<li><span>Friday</span><span>7 AM to 7 PM</span></li>
+<li><span>Saturday</span><span>8 AM to 5 PM</span></li>
+<li><span>Sunday</span><span>8 AM to 5 PM</span></li>
 </ul></div>
 </div>
 <div class="foot-base">
 <span>© Mag Selva Inc · Johns Creek, GA · Demo by VFXSYN Web Design</span>
 <span>Concept demo. Photos are representative stock photography and will be swapped with Mag Selva's own job photos on the live site.</span>
+<a href="#main" style="display:inline-flex;align-items:center;min-height:44px;font-weight:700">Back to top</a>
 </div>
 </div></footer>
 
@@ -709,12 +784,12 @@ footer ul a{display:inline-flex;align-items:center;min-height:40px}
   function updateSummary(){
     var ready = state.service && state.dayOffset!==null && state.slotHour!==null;
     if (!ready){
-      summary.innerHTML="Choose a service, day and time to send your request.";
+      summary.classList.remove("ready"); summary.innerHTML="Choose a service, day and time, then send the request by text or email.";
       sendText.removeAttribute("href"); sendEmail.removeAttribute("href");
       sendText.setAttribute("aria-disabled","true"); sendEmail.setAttribute("aria-disabled","true");
       return;
     }
-    summary.innerHTML="Requesting: <strong>"+state.service+" estimate</strong> on <strong>"+fmtDay(state.dayOffset)+" at "+fmtHour(state.slotHour)+"</strong>. Mag Selva will reply to confirm this time.";
+    summary.classList.add("ready"); summary.innerHTML="Ready to send: <strong>"+state.service+" estimate</strong> on <strong>"+fmtDay(state.dayOffset)+" at "+fmtHour(state.slotHour)+"</strong>. Text or email opens your app with the request filled in. Mag Selva replies to confirm.";
     var body=encodeURIComponent(requestText());
     sendText.href="sms:"+BOOKING.smsPhone+"?&body="+body;
     sendEmail.href="mailto:"+BOOKING.email+"?subject="+encodeURIComponent("Free estimate request: "+state.service)+"&body="+body;
@@ -727,6 +802,10 @@ footer ul a{display:inline-flex;align-items:center;min-height:40px}
       renderServices(); updateSummary();
     });
   });
+  document.getElementById("dayRange").textContent =
+    dayDate(0).toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"})+" to "+
+    dayDate(BOOKING.daysShown-1).toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"})+
+    " · Open 7 days a week";
   renderServices(); renderDays(); renderSlots(); updateSummary();
 
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -752,7 +831,7 @@ footer ul a{display:inline-flex;align-items:center;min-height:40px}
  function showBars(){fills.forEach(function(f){f.style.transform='scaleX('+(parseFloat(f.dataset.w)/100)+')'});}
  if(reduced||!('IntersectionObserver' in window)){showBars();}
  else{
-   var ioB=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){showBars();ioB.disconnect();}})},{threshold:.35});
+   var ioB=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){showBars();ioB.disconnect();}})},{threshold:.2});
    var dist=document.querySelector('.dist'); if(dist)ioB.observe(dist);
  }
  /* signature moment: roofline clip scrub, ladder to finished roof.
@@ -760,7 +839,7 @@ footer ul a{display:inline-flex;align-items:center;min-height:40px}
  var moment=document.getElementById('moment');
  if(!moment||reduced)return;
  var after=document.getElementById('mAfter'),afterImg=document.getElementById('mAfterImg'),
-     beforeImg=document.getElementById('mBefore'),labA=document.getElementById('mLabA'),
+     labA=document.getElementById('mLabA'),
      labB=document.getElementById('mLabB'),rail=document.getElementById('mRail');
  moment.classList.add('scrub');
  var target=0,current=-1,raf=null,active=false;
@@ -771,7 +850,7 @@ footer ul a{display:inline-flex;align-items:center;min-height:40px}
    var left=104-e*104, right=104-e*122;
    after.style.clipPath='polygon(0 '+left.toFixed(2)+'%,100% '+right.toFixed(2)+'%,100% 100%,0 100%)';
    afterImg.style.transform='scale('+(1.06-e*0.06).toFixed(4)+')';
-   var lab=smooth(clamp01((e-0.42)/0.22));
+   var lab=smooth(clamp01((e-0.55)/0.2));
    labA.style.opacity=(1-lab).toFixed(3);
    labB.style.opacity=lab.toFixed(3);
    rail.style.transform='scaleY('+clamp01(p).toFixed(4)+')';
