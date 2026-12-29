@@ -35,13 +35,12 @@ h1 .thin{display:block;font-weight:400;-webkit-text-stroke:2px #fff;color:transp
 .plansticky{position:sticky;top:26px}
 .plansticky h2{font-size:clamp(2rem,4.5vw,3.4rem);line-height:1;margin:.35em 0;text-transform:uppercase}
 .floorplan{border:3px solid #fff;display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:190px 150px 130px;background:rgba(11,42,73,.55)}
-.room{border:1.5px solid var(--line);padding:14px;position:relative;transition:background .35s,color .35s}
+.room{border:1.5px solid var(--line);padding:14px;position:relative;overflow:hidden;min-width:0;transition:background .35s,color .35s}
 .room b{font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.16em}
-.room span{display:block;font-size:1.35rem;font-weight:900;text-transform:uppercase;margin-top:6px}
-.room:after{content:"";position:absolute;right:-2px;bottom:26px;width:44px;height:14px;background:var(--blue);border-top:2px solid #fff}
+.room span{display:block;font-size:clamp(1rem,4.5vw,1.35rem);font-weight:900;text-transform:uppercase;margin-top:6px;overflow-wrap:break-word}
 .room.on{background:var(--accent);color:var(--ink)}
 .r-kitchen{grid-row:span 2}.r-deck{grid-column:span 2;border-top:3px dashed #fff}
-.rooms article{min-height:62vh;display:flex;flex-direction:column;justify-content:center;border-top:1px solid var(--line);padding:40px 0}
+.rooms article{min-height:52vh;display:flex;flex-direction:column;justify-content:center;border-top:1px solid var(--line);padding:40px 0}
 .rooms .no{font-family:"IBM Plex Mono",monospace;color:var(--accent);letter-spacing:.2em}
 .rooms h3{font-size:clamp(2.4rem,6vw,4.6rem);margin:.15em 0;text-transform:uppercase;line-height:.95}
 .rooms p{max-width:520px;font-size:1.12rem}
@@ -50,7 +49,7 @@ h1 .thin{display:block;font-weight:400;-webkit-text-stroke:2px #fff;color:transp
 .section h2{font-size:clamp(1.9rem,4vw,3rem);margin:.3em 0;text-transform:uppercase;line-height:1}
 .layers{margin-top:30px}
 .layer{display:flex;justify-content:space-between;gap:18px;border:1.5px solid #fff;padding:16px 20px;margin-top:-1.5px;background:var(--blue2);transition:transform .2s linear}
-.layer:nth-child(2){margin-left:4%}.layer:nth-child(3){margin-left:8%}.layer:nth-child(4){margin-left:12%}
+.layer{align-items:center}.layer b{flex:0 0 38%}.layer span{flex:1}
 .layer b{text-transform:uppercase}.layer span{opacity:.8;text-align:right}
 table.sched{width:100%;border-collapse:collapse;margin-top:26px}
 table.sched th,table.sched td{border:1px solid var(--line);padding:16px;text-align:left;vertical-align:top}
@@ -63,14 +62,36 @@ form{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
 label{font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;display:block}
 input,select,textarea{width:100%;margin-top:7px;padding:14px;border:1.5px solid var(--ink);background:#fff;font:inherit;color:var(--ink);border-radius:0}
 .full{grid-column:1/-1}fieldset{border:1.5px dashed #8a8271;margin:0;padding:16px}legend{font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;padding:0 8px}
-fieldset label{display:inline-block;margin:6px 16px 6px 0;font-family:inherit;letter-spacing:0;text-transform:none;font-size:1rem}
-fieldset input{width:auto;margin:0 7px 0 0}
+fieldset label{display:inline-flex;align-items:center;gap:7px;margin:6px 16px 6px 0;font-family:inherit;letter-spacing:0;text-transform:none;font-size:1rem;vertical-align:middle}
+fieldset input{width:18px;height:18px;margin:0;flex:none;accent-color:var(--ink)}
 button{background:var(--ink);color:#fff;border:0;padding:18px 26px;font:inherit;font-weight:900;cursor:pointer;width:100%}
 .fine{font-size:.9rem;opacity:.78}
-footer{margin-top:70px;border-top:1px solid var(--line);padding-top:24px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+footer{margin-top:70px;border-top:1px solid var(--line);padding-top:24px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;color:#fff;font-size:.98rem}footer .mono{color:#d7e4f2}.phone{white-space:nowrap;font-variant-numeric:tabular-nums}
 .callbar{display:none}
-@media(max-width:820px){.planwrap{grid-template-columns:1fr}.plansticky{top:0;background:var(--blue);padding:14px 0;z-index:5}.floorplan{grid-template-rows:120px 100px 90px}.rooms article{min-height:44vh}
-form{grid-template-columns:1fr}.topbar nav{display:none}
+.reviews{border:2px solid #fff;margin-top:80px;padding:clamp(22px,4vw,44px);background:var(--blue2)}
+.reviews h2{font-size:clamp(1.9rem,4vw,3rem);margin:.3em 0;text-transform:uppercase;line-height:1}
+.reviewgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+.reviewcard{border:1.5px dashed var(--line);padding:22px;min-height:150px}
+.reviewcard .stars{color:var(--accent);letter-spacing:.3em;font-size:1.1rem}
+.booking{border:2px solid var(--accent);margin-top:80px;padding:clamp(22px,4vw,44px);background:var(--blue2)}
+.booking h2{font-size:clamp(1.9rem,4vw,3rem);margin:.3em 0;text-transform:uppercase;line-height:1}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 22px}
+.chip{border:1.5px solid #fff;background:transparent;color:#fff;padding:12px 14px;font:inherit;font-weight:700;cursor:pointer;width:auto;text-align:center}
+.chip small{display:block;font-family:"IBM Plex Mono",monospace;font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;opacity:.8}
+.chip[aria-pressed="true"]{background:var(--accent);color:var(--ink);border-color:var(--accent)}
+.booking label{color:#fff}.booking input,.booking select,.booking textarea{border-color:#fff}
+.confirm{display:none;border:2px solid var(--accent);padding:22px;margin-top:24px;background:var(--blue)}
+.confirm.show{display:block}.confirm table{width:100%;border-collapse:collapse}
+.confirm th,.confirm td{border-bottom:1px solid var(--line);padding:10px 6px;text-align:left;vertical-align:top}
+.confirm th{font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);width:34%}
+
+@media(max-width:820px){.planwrap{grid-template-columns:1fr;gap:10px;margin-top:60px}.plansticky{position:static}.floorplan{grid-template-rows:110px 96px 84px}.rooms article{min-height:0;padding:30px 0}
+form{grid-template-columns:1fr}.topbar nav{display:none}.reviewgrid{grid-template-columns:1fr}
+.layer{flex-direction:column;align-items:flex-start;gap:4px}.layer b{flex:none}.layer span{text-align:left}
+table.sched,table.sched tbody,table.sched tr,table.sched td{display:block;width:100%}
+table.sched tr:first-child{display:none}table.sched tr{border:1px solid var(--line);margin-top:14px;padding:6px 0}
+table.sched td{border:0;padding:8px 16px}table.sched td:first-child{color:var(--accent);font-family:"IBM Plex Mono",monospace}
+footer{flex-direction:column}
 .callbar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--blue2);border-top:2px solid var(--accent)}
 .callbar a{padding:16px 6px;text-align:center;text-decoration:none;font-weight:900}.callbar a+a{border-left:1px solid var(--line)}.callbar .hot{background:var(--accent);color:var(--ink)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}.note,.stamp{transform:none}}
@@ -87,7 +108,7 @@ form{grid-template-columns:1fr}.topbar nav{display:none}
  <div class="dim mono">Altoona / Ankeny / Des Moines</div>
  <h1>Your house,<span class="thin">redrawn right.</span></h1>
  <p class="lede">Kitchen and bathroom remodeling, decks, and handyman work from a company owned and operated by Anthony Staley. You talk to Anthony, and Anthony does the work.</p>
- <div class="cta"><a class="btn" href="#permit">Get an Estimate</a><a class="btn ghost" href="sms:+15153716195">Text 515-371-6195</a></div>
+ <div class="cta"><a class="btn" href="#book">Book a Walkthrough</a><a class="btn ghost" href="#permit">Get an Estimate</a><a class="btn ghost" href="sms:+15153716195">Text 515-371-6195</a></div>
  <div class="titleblock"><table>
   <tr><th>Project</th><td>Kitchen, bath, decks, handyman work</td></tr>
   <tr><th>Owner / operator</th><td>Anthony Staley</td></tr>
@@ -111,16 +132,16 @@ form{grid-template-columns:1fr}.topbar nav{display:none}
   <div class="floorplan" role="img" aria-label="Floor plan with four labeled rooms: kitchen, bathroom, handyman, and deck">
    <div class="room r-kitchen" data-room="kitchen"><b>ROOM 01</b><span>Kitchen</span></div>
    <div class="room" data-room="bath"><b>ROOM 02</b><span>Bath</span></div>
-   <div class="room" data-room="handyman"><b>ROOM 04</b><span>Handyman</span></div>
-   <div class="room r-deck" data-room="deck"><b>ROOM 03 / OUTSIDE THE WALLS</b><span>Deck</span></div>
+   <div class="room" data-room="handyman"><b>ROOM 03</b><span>Handyman</span></div>
+   <div class="room r-deck" data-room="deck"><b>ROOM 04 / OUTSIDE THE WALLS</b><span>Deck</span></div>
   </div>
   <p class="mono" id="planreadout">Now viewing: Kitchen</p>
  </div>
  <div class="rooms">
   <article data-room="kitchen"><div class="no">ROOM 01</div><h3>Kitchen remodeling</h3><p>A kitchen that works the way you cook and live. Talk through what you want changed and get a straight answer on the job.</p><a href="#permit">Start with the kitchen</a></article>
   <article data-room="bath"><div class="no">ROOM 02</div><h3>Bathroom remodeling</h3><p>Bathrooms rebuilt with care for the details you see and use every day.</p><a href="#permit">Start with the bathroom</a></article>
-  <article data-room="deck"><div class="no">ROOM 03</div><h3>Decks</h3><p>Outdoor space built solid, so it holds up season after season in Iowa weather.</p><a href="#permit">Start with the deck</a></article>
-  <article data-room="handyman"><div class="no">ROOM 04</div><h3>Handyman work</h3><p>The smaller jobs around the house that still deserve to be done right the first time.</p><a href="#permit">Start with the list</a></article>
+  <article data-room="handyman"><div class="no">ROOM 03</div><h3>Handyman work</h3><p>The smaller jobs around the house that still deserve to be done right the first time.</p><a href="#permit">Start with the list</a></article>
+  <article data-room="deck"><div class="no">ROOM 04</div><h3>Decks</h3><p>Outdoor space built solid, so it holds up season after season in Iowa weather.</p><a href="#permit">Start with the deck</a></article>
  </div>
 </section>
 
@@ -141,18 +162,50 @@ form{grid-template-columns:1fr}.topbar nav{display:none}
  <h2>Simple from first call to done.</h2>
  <table class="sched">
   <tr><th>Rev.</th><th>Step</th><th>What happens</th></tr>
-  <tr><td>01</td><td><b>Call or text Anthony</b></td><td>Reach Anthony directly at 515-371-6195 and describe the project.</td></tr>
+  <tr><td>01</td><td><b>Call or text Anthony</b></td><td>Reach Anthony directly at <span class="phone">515-371-6195</span> and describe the project.</td></tr>
   <tr><td>02</td><td><b>Talk it through</b></td><td>Go over the scope together so expectations are clear before work starts.</td></tr>
   <tr><td>03</td><td><b>Get it built</b></td><td>Anthony handles the job he quoted, in the order it should be built.</td></tr>
  </table>
  <p style="margin-top:22px"><b>Have these ready when you call:</b> which room or project you have in mind, what you want changed in plain words, and your city: Altoona, Ankeny, or Des Moines.</p>
 </section>
 
+<section class="reviews" id="reviews">
+ <div class="mono">Client reviews</div>
+ <h2>Reviews</h2>
+ <p style="max-width:620px">Real reviews from real jobs will be posted here as they come in. Nothing made up, ever.</p>
+ <div class="reviewgrid">
+  <div class="reviewcard"><div class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>Your review could be the first one on this wall.</p><p class="mono">Worked with Anthony? Leave a Google review and help the next homeowner.</p></div>
+  <div class="reviewcard"><div class="mono">Before you book</div><p>Questions about a kitchen, bath, deck, or handyman list? Call or text Anthony at <a class="phone" href="tel:+15153716195">515-371-6195</a> and ask anything you need to know.</p></div>
+ </div>
+</section>
+
+<section class="booking" id="book">
+ <div class="mono">Book a walkthrough</div>
+ <h2>Pick a day. Anthony comes to you.</h2>
+ <p style="max-width:640px">Choose the project, a day, and a time. You will get a summary, then send the request to Anthony by text. He confirms the walkthrough himself, so nothing is booked until he replies.</p>
+ <form id="bookform">
+  <div class="full"><label for="bservice">Project</label><select id="bservice" name="service"><option>Kitchen remodeling</option><option>Bathroom remodeling</option><option>Deck</option><option>Handyman work</option></select></div>
+  <div class="full"><label>Day, Monday to Saturday</label><div class="chips" id="daychips" role="group" aria-label="Choose a day"></div></div>
+  <div class="full"><label>Time</label><div class="chips" id="timechips" role="group" aria-label="Choose a time"></div></div>
+  <div><label for="bname">Your name</label><input id="bname" name="name" autocomplete="name" required></div>
+  <div><label for="bphone">Phone</label><input id="bphone" name="phone" type="tel" autocomplete="tel" required></div>
+  <div class="full"><label for="baddr">Project address</label><input id="baddr" name="address" autocomplete="street-address" required></div>
+  <div class="full"><label for="bnotes">Anything Anthony should know (optional)</label><textarea id="bnotes" name="notes" rows="3"></textarea></div>
+  <div class="full"><button type="submit">Review my walkthrough request</button>
+  <p class="fine" style="color:#d7e4f2">No payment, no obligation. This builds your request, Anthony confirms by text.</p></div>
+ </form>
+ <div class="confirm" id="bookconfirm" aria-live="polite">
+  <div class="mono">Your request</div>
+  <h3 style="font-size:1.6rem;margin:.3em 0">Almost done. Send it to Anthony.</h3>
+  <table id="confirmtable"></table>
+  <p>Tap below and your text app opens with everything filled in. Press send there and Anthony will reply to confirm your walkthrough.</p>
+  <a class="btn" id="sendtext" href="sms:+15153716195">Send request by text to Anthony</a>
+ </div>
+</section>
+
 <section class="permit" id="permit">
  <h2>Tell Anthony about the project.</h2>
  <p>Kitchen, bath, deck, or the handyman list that keeps growing. Fill in the application and it opens a text to Anthony, ready to send.</p>
- <span class="stamp">Reviews coming soon</span>
- <p class="fine">Customer reviews will live here once they are collected for this site. In the meantime, call or text <a href="tel:+15153716195">515-371-6195</a> and ask anything you need to know before booking.</p>
  <form id="permitform">
   <div><label for="pname">Applicant name</label><input id="pname" name="name" autocomplete="name" required></div>
   <div><label for="pphone">Phone</label><input id="pphone" name="phone" type="tel" autocomplete="tel" required></div>
@@ -174,7 +227,7 @@ form{grid-template-columns:1fr}.topbar nav{display:none}
  <div><a href="tel:+15153716195">515-371-6195</a><br><span class="mono">Demo by VFXSYN Web Design</span></div>
 </footer>
 </div></div>
-<div class="callbar"><a href="tel:+15153716195">Call Anthony</a><a href="sms:+15153716195">Text</a><a class="hot" href="#permit">Estimate</a></div>
+<div class="callbar"><a href="tel:+15153716195">Call Anthony</a><a href="sms:+15153716195">Text</a><a class="hot" href="#book">Book</a></div>
 <script>
 (function(){
  var readout=document.getElementById('planreadout');
@@ -188,6 +241,42 @@ form{grid-template-columns:1fr}.topbar nav{display:none}
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)light(e.target.dataset.room)})},{rootMargin:'-45% 0px -45% 0px'});
   document.querySelectorAll('.rooms article').forEach(function(a){io.observe(a)});
  }
+ var selDay=null,selTime=null;
+ var dayBox=document.getElementById('daychips'),timeBox=document.getElementById('timechips');
+ var days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+ var months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+ var added=0,d=new Date();d.setDate(d.getDate()+1);
+ while(added<14){
+  if(d.getDay()!==0){
+   (function(dt){
+    var label=days[dt.getDay()]+', '+months[dt.getMonth()]+' '+dt.getDate();
+    var b=document.createElement('button');b.type='button';b.className='chip';b.setAttribute('aria-pressed','false');
+    b.innerHTML='<small>'+days[dt.getDay()].slice(0,3)+'</small>'+months[dt.getMonth()]+' '+dt.getDate();
+    b.addEventListener('click',function(){selDay=label;dayBox.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true')});
+    dayBox.appendChild(b);
+   })(new Date(d));
+   added++;
+  }
+  d.setDate(d.getDate()+1);
+ }
+ ['8:00 AM','10:00 AM','12:00 PM','2:00 PM','4:00 PM'].forEach(function(t){
+  var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=t;b.setAttribute('aria-pressed','false');
+  b.addEventListener('click',function(){selTime=t;timeBox.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true')});
+  timeBox.appendChild(b);
+ });
+ document.getElementById('bookform').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  if(!selDay||!selTime){alert('Pick a day and a time first.');return;}
+  var f=new FormData(ev.target);
+  var rows=[['Project',f.get('service')],['Day',selDay],['Time',selTime],['Name',f.get('name')],['Phone',f.get('phone')],['Address',f.get('address')]];
+  if(f.get('notes'))rows.push(['Notes',f.get('notes')]);
+  document.getElementById('confirmtable').innerHTML=rows.map(function(r){return '<tr><th>'+r[0]+'</th><td></td></tr>'}).join('');
+  var tds=document.querySelectorAll('#confirmtable td');
+  rows.forEach(function(r,i){tds[i].textContent=r[1]});
+  var body='Hi Anthony, walkthrough request. '+rows.map(function(r){return r[0]+': '+r[1]}).join('. ')+'. Please confirm if that time works.';
+  document.getElementById('sendtext').href='sms:+15153716195?&body='+encodeURIComponent(body);
+  var c=document.getElementById('bookconfirm');c.classList.add('show');c.scrollIntoView({behavior:'smooth',block:'start'});
+ });
  document.getElementById('permitform').addEventListener('submit',function(ev){
   ev.preventDefault();var f=new FormData(ev.target);
   var body='Hi Anthony, estimate request from '+f.get('name')+' ('+f.get('phone')+'), '+f.get('city')+'. Project: '+f.get('room')+'. '+f.get('desc');
