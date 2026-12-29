@@ -1,0 +1,1313 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Texas Roofing &amp; Gutters | Houston Roofing, Gutters and Emergency Repair</title>
+<meta name="description" content="Family-owned Houston roofing and gutter company. 184 reviews on Angi. Book a free roof inspection or call (832) 931-6239. Emergency roofing services available 24/7.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#131a17; --pine:#0d1512; --bone:#f4f1ea; --bone2:#eae4d8;
+  --accent:#ff5a1f; --accent-d:#d9430d; --copper:#b87333;
+  --muted-d:rgba(19,26,23,.66); --muted-l:rgba(244,241,234,.72);
+  --ease-out:cubic-bezier(.23,1,.32,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:auto}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{font-family:"Archivo",system-ui,sans-serif;background:var(--pine);color:var(--ink);
+  font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:var(--accent);color:#fff}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.skip{position:fixed;left:16px;top:-80px;z-index:200;background:var(--ink);color:var(--bone);
+  padding:12px 18px;border-radius:8px;transition:top .2s var(--ease-out)}
+.skip:focus{top:16px}
+
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:100;display:flex;align-items:center;gap:20px;
+  padding:14px clamp(16px,4vw,44px);color:var(--bone);
+  background:linear-gradient(180deg,rgba(10,16,13,.55),rgba(10,16,13,0));
+  transition:background .3s ease,padding .3s ease}
+header.solid{background:rgba(13,21,18,.92);backdrop-filter:blur(12px);padding-top:10px;padding-bottom:10px}
+.wordmark{font-stretch:122%;font-weight:850;letter-spacing:-.01em;font-size:19px;line-height:1.05;text-decoration:none;text-transform:uppercase}
+.wordmark span{color:var(--accent)}
+.wordmark small{display:block;font-size:10.5px;font-weight:650;letter-spacing:.22em;color:var(--muted-l);margin-top:3px}
+nav.main{margin-left:auto;display:flex;gap:26px;font-weight:600;font-size:15px}
+nav.main a{text-decoration:none;opacity:.92}
+nav.main a:hover{opacity:1;color:#ffb59a}
+.head-actions{margin-left:auto;display:flex;align-items:center;gap:14px}
+nav.main + .head-actions{margin-left:0}
+.head-phone{font-weight:800;font-size:17px;text-decoration:none;font-variant-numeric:tabular-nums;white-space:nowrap}
+.head-phone:hover{color:#ffb59a}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;
+  padding:14px 26px;border-radius:999px;border:0;cursor:pointer;text-decoration:none;
+  font:inherit;font-weight:800;font-size:16px;letter-spacing:.01em;
+  transition:transform .16s var(--ease-out),background .2s ease,color .2s ease}
+.btn:active{transform:scale(.97)}
+.btn-accent{background:var(--accent);color:#fff;box-shadow:0 12px 32px rgba(255,90,31,.35)}
+.btn-accent:hover{background:var(--accent-d)}
+.btn-ghost{background:rgba(244,241,234,.12);color:var(--bone);border:1px solid rgba(244,241,234,.45);backdrop-filter:blur(8px)}
+.btn-ghost:hover{background:rgba(244,241,234,.22)}
+.btn-ink{background:var(--ink);color:var(--bone)}
+.btn-ink:hover{background:#24302a}
+header .btn{min-height:46px;padding:11px 20px;font-size:15px}
+
+/* 3d stage */
+.stage{position:relative;height:430vh;background:linear-gradient(180deg,#b8d2e4,#e9e2d2 55%,#d9d2bd)}
+.stage-sticky{position:sticky;top:0;height:100dvh;overflow:hidden}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}
+#gl:active{cursor:grabbing}
+.vignette{position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(120% 90% at 50% 42%,transparent 55%,rgba(9,14,11,.34) 100%),
+             linear-gradient(90deg,rgba(9,14,11,.42),transparent 52%),linear-gradient(180deg,rgba(9,14,11,.30),transparent 22%,transparent 46%,rgba(9,14,11,.58))}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.05;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E")}
+.scene{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;
+  padding:0 clamp(18px,5vw,64px) clamp(86px,13vh,128px);color:var(--bone);
+  pointer-events:none;opacity:0;visibility:hidden}
+.scene .btn,.scene a{pointer-events:auto}
+.scene .kicker{font-weight:750;letter-spacing:.2em;text-transform:uppercase;font-size:12.5px;color:#ffd9c7;margin-bottom:14px}
+.scene h1,.scene h2{font-stretch:124%;font-weight:880;text-transform:uppercase;
+  font-size:clamp(2.7rem,8vw,7.6rem);line-height:.94;letter-spacing:-.015em;text-wrap:balance;
+  text-shadow:0 2px 34px rgba(9,14,11,.55),0 1px 6px rgba(9,14,11,.45)}
+.scene h2{font-size:clamp(2.4rem,6.8vw,6rem);max-width:9.5ch}
+.scene[data-scene="1"] p.lede{max-width:44ch}
+.scene p.lede{margin-top:18px;max-width:52ch;font-size:clamp(16.5px,1.6vw,19.5px);color:rgba(244,241,234,.94);
+  text-shadow:0 1px 18px rgba(9,14,11,.5)}
+.scene .cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.proof-strip{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;font-weight:700;font-size:15px}
+.proof-strip b{font-size:21px;font-variant-numeric:tabular-nums}
+.proof-strip span{display:inline-flex;align-items:baseline;gap:8px;color:rgba(244,241,234,.92)}
+.drag-hint{position:absolute;right:clamp(16px,4vw,44px);bottom:clamp(86px,13vh,128px);z-index:5;
+  color:rgba(244,241,234,.85);font-size:13px;font-weight:650;letter-spacing:.14em;text-transform:uppercase;
+  display:flex;align-items:center;gap:10px;pointer-events:none}
+.drag-hint::before{content:"";width:34px;height:1px;background:rgba(244,241,234,.6)}
+.layer-label{position:absolute;z-index:4;pointer-events:none;opacity:0;transform:translate(-50%,-50%);
+  color:var(--bone);font-weight:750;font-size:13.5px;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;
+  background:rgba(10,16,13,.62);backdrop-filter:blur(6px);padding:7px 13px 7px 11px;border-radius:999px;
+  border:1px solid rgba(244,241,234,.22)}
+.layer-label::before{content:"";display:inline-block;width:26px;height:1px;background:var(--accent);
+  vertical-align:middle;margin-right:9px}
+.progress-rail{position:absolute;left:clamp(16px,4vw,44px);top:50%;transform:translateY(-50%);z-index:5;
+  width:2px;height:34vh;background:rgba(244,241,234,.28);border-radius:2px;overflow:hidden}
+.progress-rail i{display:block;width:100%;height:100%;background:var(--accent);transform-origin:top;transform:scaleY(0)}
+.model-note{position:absolute;left:clamp(16px,4vw,44px);bottom:22px;z-index:5;color:rgba(244,241,234,.62);
+  font-size:12.5px;font-weight:600;letter-spacing:.04em}
+
+/* sections */
+section.block{padding:clamp(76px,11vw,140px) clamp(18px,5vw,64px)}
+.wrap{max-width:1280px;margin:0 auto}
+.block h2.big{font-stretch:124%;font-weight:880;text-transform:uppercase;letter-spacing:-.015em;
+  font-size:clamp(2.3rem,5.6vw,4.9rem);line-height:.98;text-wrap:balance}
+.block .sub{margin-top:18px;max-width:58ch;font-size:18px}
+.proof{background:var(--bone)}
+.proof-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:56px;
+  border-top:2px solid var(--ink)}
+.proof-cell{padding:30px 26px 34px 0;border-bottom:1px solid rgba(19,26,23,.18)}
+.proof-cell + .proof-cell{padding-left:26px;border-left:1px solid rgba(19,26,23,.18)}
+.proof-cell .num{font-stretch:120%;font-weight:880;font-size:clamp(2.6rem,4.6vw,4.2rem);line-height:1;font-variant-numeric:tabular-nums}
+.proof-cell .num em{font-style:normal;color:var(--accent-d)}
+.proof-cell p{margin-top:10px;color:var(--muted-d);font-weight:600;font-size:15.5px;max-width:26ch}
+.services{background:var(--pine);color:var(--bone)}
+.services .sub{color:var(--muted-l)}
+.svc-list{margin-top:54px;border-top:1px solid rgba(244,241,234,.22)}
+.svc{display:grid;grid-template-columns:1.15fr 1.6fr auto;gap:28px;align-items:center;
+  padding:34px 6px;border-bottom:1px solid rgba(244,241,234,.22);text-decoration:none;
+  transition:background .25s ease,padding-left .25s var(--ease-out)}
+.svc:hover{background:rgba(244,241,234,.05);padding-left:18px}
+.svc h3{font-stretch:120%;font-weight:840;text-transform:uppercase;font-size:clamp(1.5rem,3vw,2.4rem);line-height:1.02}
+.svc p{color:var(--muted-l);max-width:52ch}
+.svc .go{width:54px;height:54px;border-radius:50%;border:1px solid rgba(244,241,234,.4);
+  display:grid;place-items:center;font-size:21px;transition:background .2s ease,color .2s ease,transform .2s var(--ease-out)}
+.svc:hover .go{background:var(--accent);border-color:var(--accent);color:#fff;transform:rotate(-38deg)}
+.process{background:var(--bone2)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:56px}
+.step{border-top:3px solid var(--ink);padding-top:24px}
+.step .n{font-stretch:120%;font-weight:880;font-size:15px;letter-spacing:.18em;color:var(--accent-d)}
+.step h3{font-stretch:118%;font-weight:840;text-transform:uppercase;font-size:1.55rem;margin:12px 0 10px;line-height:1.05}
+.step p{color:var(--muted-d);max-width:38ch}
+.booking{background:var(--pine);color:var(--bone)}
+.book-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(36px,6vw,90px);align-items:start}
+.booking .sub{color:var(--muted-l)}
+.book-phone{display:inline-block;margin-top:30px;font-stretch:120%;font-weight:880;
+  font-size:clamp(1.9rem,4.4vw,3.4rem);text-decoration:none;font-variant-numeric:tabular-nums;line-height:1}
+.book-phone:hover{color:#ffb59a}
+.book-note{margin-top:14px;color:var(--muted-l);max-width:44ch}
+form.book{background:var(--bone);color:var(--ink);border-radius:22px;padding:clamp(24px,3.4vw,40px);
+  box-shadow:0 34px 80px rgba(0,0,0,.42)}
+form.book h3{font-stretch:120%;font-weight:860;text-transform:uppercase;font-size:1.6rem;line-height:1.05}
+form.book .fine{color:var(--muted-d);font-size:14.5px;margin:10px 0 22px}
+.field{margin-bottom:16px}
+.field label{display:block;font-weight:750;font-size:14px;margin-bottom:7px}
+.field input,.field select,.field textarea{width:100%;min-height:52px;padding:13px 15px;font:inherit;font-size:16px;
+  border:1.5px solid rgba(19,26,23,.28);border-radius:12px;background:#fff;color:var(--ink)}
+.field textarea{min-height:86px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:3px solid rgba(255,90,31,.4);border-color:var(--accent-d)}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form.book .btn{width:100%;margin-top:6px}
+.form-status{margin-top:14px;font-weight:650;font-size:15px;min-height:1.4em}
+footer{background:#0a100d;color:var(--muted-l);padding:44px clamp(18px,5vw,64px) 120px;font-size:14.5px}
+.foot-wrap{max-width:1280px;margin:0 auto;display:flex;flex-wrap:wrap;gap:18px 44px;align-items:baseline}
+footer .wordmark{color:var(--bone)}
+footer a{color:var(--bone);font-weight:700;text-decoration:none}
+.sticky-bar{display:none}
+.reveal{opacity:0;transform:translateY(26px)}
+.no-js .reveal,.reduced .reveal{opacity:1;transform:none}
+
+@media (max-width:900px){
+  nav.main{display:none}
+  .head-phone{display:none}
+  .proof-grid{grid-template-columns:1fr 1fr}
+  .proof-cell:nth-child(3){padding-left:0;border-left:0}
+  .steps{grid-template-columns:1fr}
+  .book-grid{grid-template-columns:1fr}
+  .svc{grid-template-columns:1fr auto}
+  .svc p{grid-column:1/-1;order:3}
+  .drag-hint{display:none}
+  .progress-rail{display:none}
+  .scene{padding-bottom:118px}
+  .sticky-bar{display:grid;grid-template-columns:1fr 1.35fr;gap:10px;position:fixed;left:12px;right:12px;
+    bottom:calc(12px + env(safe-area-inset-bottom));z-index:110}
+  .sticky-bar .btn{min-height:56px;box-shadow:0 16px 40px rgba(0,0,0,.4)}
+  .sticky-bar .btn-ghost{background:rgba(13,21,18,.88);border-color:rgba(244,241,234,.35)}
+  footer{padding-bottom:150px}
+}
+@media (max-width:520px){
+  .frow{grid-template-columns:1fr}
+  .proof-strip{gap:8px 18px;font-size:14px}
+  header .btn{padding:10px 14px;font-size:13.5px;white-space:nowrap}
+  .wordmark{font-size:14px}
+  .wordmark small{font-size:9px}
+  .sticky-bar .btn{font-size:15px;padding:12px 10px;white-space:nowrap}
+  .scene h1{font-size:2.65rem}
+  .scene h2{font-size:2.3rem}
+}
+@media (prefers-reduced-motion:reduce){
+  .btn,.svc,.svc .go{transition:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#book">Skip to booking</a>
+<header id="siteHeader">
+  <a class="wordmark" href="#top" aria-label="Texas Roofing and Gutters home">Texas Roofing <span>&amp;</span> Gutters<small>Houston, Texas</small></a>
+  <nav class="main" aria-label="Main">
+    <a href="#proof">Proof</a><a href="#services">Services</a><a href="#process">How it works</a>
+  </nav>
+  <div class="head-actions">
+    <a class="head-phone" href="tel:+18329316239">(832) 931-6239</a>
+    <a class="btn btn-accent" href="#book">Book free inspection</a>
+  </div>
+</header>
+
+<main id="top">
+<div class="stage" id="stage">
+  <div class="stage-sticky">
+    <canvas id="gl" aria-label="Interactive 3D model of a Houston home. Drag sideways to rotate. Scroll to see the roof layers and gutters." role="img"></canvas>
+    <div class="vignette"></div><div class="grain"></div>
+    <div class="progress-rail" aria-hidden="true"><i id="progressFill"></i></div>
+    <div class="layer-label" data-layer="0">Shingles</div>
+    <div class="layer-label" data-layer="1">Underlayment</div>
+    <div class="layer-label" data-layer="2">Decking</div>
+    <div class="layer-label" data-layer="3">Trusses</div>
+
+    <div class="scene" data-scene="0">
+      <p class="kicker">Family-owned roofing and gutters, Houston</p>
+      <h1>Houston roofs,<br>done right.</h1>
+      <p class="lede">Roofing, gutters and emergency repair from a family-owned Houston crew. Start with a free roof inspection and a straight answer on what your roof actually needs.</p>
+      <div class="cta-row">
+        <a class="btn btn-accent" href="#book">Book my free inspection</a>
+        <a class="btn btn-ghost" href="tel:+18329316239">Call (832) 931-6239</a>
+      </div>
+      <div class="proof-strip">
+        <span><b>184</b> reviews on Angi</span>
+        <span><b>24/7</b> emergency roofing</span>
+        <span><b>Houston</b> and surrounding areas</span>
+      </div>
+    </div>
+
+    <div class="scene" data-scene="1">
+      <p class="kicker">What is over your head</p>
+      <h2>Every layer,<br>accounted for.</h2>
+      <p class="lede">Shingles shed the rain. Underlayment backs them up. Decking and trusses carry the load. A real inspection checks all four, not just the surface.</p>
+    </div>
+
+    <div class="scene" data-scene="2">
+      <p class="kicker">Gutters and guards</p>
+      <h2>Water goes<br>where it should.</h2>
+      <p class="lede">In a Houston downpour, gutters are the difference between a dry foundation and a soaked one. We install and repair gutters and guards that move water clear of the house.</p>
+    </div>
+
+    <div class="scene" data-scene="3">
+      <p class="kicker">Free roof inspection</p>
+      <h2>Know before<br>it leaks.</h2>
+      <p class="lede">Book the free inspection, get the honest picture, then decide. No pressure and no guesswork.</p>
+      <div class="cta-row">
+        <a class="btn btn-accent" href="#book">Book my free inspection</a>
+        <a class="btn btn-ghost" href="tel:+18329316239">Call (832) 931-6239</a>
+      </div>
+    </div>
+
+    <div class="drag-hint" aria-hidden="true">Drag to rotate</div>
+    <p class="model-note">Representative 3D model, not a customer home.</p>
+  </div>
+</div>
+
+<section class="block proof" id="proof">
+  <div class="wrap">
+    <h2 class="big reveal">The proof is<br>already public.</h2>
+    <p class="sub reveal">Homeowners across Houston have been reviewing this crew on Angi for years. The numbers below are the whole pitch.</p>
+    <div class="proof-grid">
+      <div class="proof-cell reveal"><div class="num">184</div><p>Reviews from Houston homeowners on Angi.</p></div>
+      <div class="proof-cell reveal"><div class="num">24<em>/7</em></div><p>Emergency roofing services, day or night.</p></div>
+      <div class="proof-cell reveal"><div class="num">Free</div><p>Roof inspection before you spend a dollar.</p></div>
+      <div class="proof-cell reveal"><div class="num">Local</div><p>Family-owned, based in Houston, Texas.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block services" id="services">
+  <div class="wrap">
+    <h2 class="big reveal">Roofing and gutters,<br>one crew.</h2>
+    <p class="sub reveal">Pick what you need. Every job starts with the free inspection, so the quote matches the roof you actually have.</p>
+    <div class="svc-list">
+      <a class="svc reveal" href="#book" data-service="Roof repair or replacement">
+        <h3>Roofing</h3><p>Repair and replacement work for Houston homes, from storm damage to a roof that has simply lived its life.</p><span class="go" aria-hidden="true">&#8594;</span>
+      </a>
+      <a class="svc reveal" href="#book" data-service="Gutters and gutter guards">
+        <h3>Gutters and guards</h3><p>New gutters, gutter guards and repairs that carry Gulf rain away from your walls and foundation.</p><span class="go" aria-hidden="true">&#8594;</span>
+      </a>
+      <a class="svc reveal" href="#book" data-service="Emergency roof repair">
+        <h3>Emergency repair</h3><p>Leak right now? Emergency roofing services are available 24/7. Call first, paperwork later.</p><span class="go" aria-hidden="true">&#8594;</span>
+      </a>
+      <a class="svc reveal" href="#book" data-service="Free roof inspection">
+        <h3>Free inspection</h3><p>A full look at shingles, underlayment, decking and drainage, with a straight answer on what it needs.</p><span class="go" aria-hidden="true">&#8594;</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="block process" id="process">
+  <div class="wrap">
+    <h2 class="big reveal">Three steps.<br>No runaround.</h2>
+    <div class="steps">
+      <div class="step reveal"><p class="n">Step 1</p><h3>Book the inspection</h3><p>Pick a time below or call. Tell us what you are seeing, from a stain on the ceiling to shingles in the yard.</p></div>
+      <div class="step reveal"><p class="n">Step 2</p><h3>Get the honest picture</h3><p>We check the roof and the gutters and tell you what is urgent, what can wait, and what it costs. In writing.</p></div>
+      <div class="step reveal"><p class="n">Step 3</p><h3>Decide, then we build</h3><p>You approve the work before anything starts. Then the crew handles the rest, start to cleanup.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block booking" id="book">
+  <div class="wrap book-grid">
+    <div>
+      <h2 class="big reveal">Book your free<br>roof inspection.</h2>
+      <p class="sub reveal">Prefer to talk it through? Call the crew directly. For a leak that cannot wait, emergency roofing is available 24/7.</p>
+      <a class="book-phone reveal" href="tel:+18329316239">(832) 931-6239</a>
+      <p class="book-note reveal">Texas Roofing &amp; Gutters, Houston, Texas. Family-owned roofing and gutter company serving Houston and surrounding areas.</p>
+    </div>
+    <form class="book reveal" id="bookForm" novalidate>
+      <h3>Request a time</h3>
+      <p class="fine">This sends a text to (832) 931-6239 with your details. Your time is confirmed when they reply.</p>
+      <div class="frow">
+        <div class="field"><label for="fName">Your name</label><input id="fName" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="fPhone">Your phone</label><input id="fPhone" name="phone" type="tel" autocomplete="tel" required></div>
+      </div>
+      <div class="frow">
+        <div class="field"><label for="fService">What do you need?</label>
+          <select id="fService" name="service">
+            <option>Free roof inspection</option>
+            <option>Roof repair or replacement</option>
+            <option>Gutters and gutter guards</option>
+            <option>Emergency roof repair</option>
+            <option>Not sure, need advice</option>
+          </select></div>
+        <div class="field"><label for="fTime">Preferred time</label>
+          <select id="fTime" name="time">
+            <option>As soon as possible</option>
+            <option>Weekday morning</option>
+            <option>Weekday afternoon</option>
+            <option>Weekday evening</option>
+            <option>Saturday</option>
+          </select></div>
+      </div>
+      <div class="field"><label for="fNote">Anything we should know? (optional)</label>
+        <textarea id="fNote" name="note" placeholder="Leak over the kitchen, shingles in the yard after the storm..."></textarea></div>
+      <button class="btn btn-accent" type="submit">Text my request</button>
+      <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="foot-wrap">
+    <span class="wordmark">Texas Roofing <span>&amp;</span> Gutters</span>
+    <span>Houston, Texas</span>
+    <a href="tel:+18329316239">(832) 931-6239</a>
+    <span>184 reviews on Angi</span>
+    <span>Demo by VFXSYN Web Design</span>
+  </div>
+</footer>
+
+<div class="sticky-bar">
+  <a class="btn btn-ghost" href="tel:+18329316239">Call now</a>
+  <a class="btn btn-accent" href="#book">Book free inspection</a>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script>
+(function(){
+"use strict";
+var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+if(reduced) document.body.classList.add("reduced");
+var isMobile = Math.min(window.innerWidth, window.innerHeight) < 760 || /Mobi|Android/i.test(navigator.userAgent);
+
+/* header solid after stage */
+var header = document.getElementById("siteHeader");
+function onScrollHeader(){
+  var stage = document.getElementById("stage");
+  var past = window.scrollY > stage.offsetHeight - window.innerHeight * 0.9;
+  header.classList.toggle("solid", past);
+}
+window.addEventListener("scroll", onScrollHeader, {passive:true}); onScrollHeader();
+
+/* service preselect */
+document.querySelectorAll("[data-service]").forEach(function(a){
+  a.addEventListener("click", function(){
+    var sel = document.getElementById("fService");
+    for(var i=0;i<sel.options.length;i++) if(sel.options[i].text === a.dataset.service) sel.selectedIndex = i;
+  });
+});
+
+/* booking form: honest SMS compose */
+var form = document.getElementById("bookForm");
+form.addEventListener("submit", function(e){
+  e.preventDefault();
+  var name = document.getElementById("fName").value.trim();
+  var phone = document.getElementById("fPhone").value.trim();
+  var status = document.getElementById("formStatus");
+  if(!name || !phone){ status.textContent = "Add your name and phone so they can reach you."; return; }
+  var service = document.getElementById("fService").value;
+  var time = document.getElementById("fTime").value;
+  var note = document.getElementById("fNote").value.trim();
+  var msg = "Hi Texas Roofing & Gutters, this is " + name + ". I would like: " + service +
+            ". Preferred time: " + time + ". My number is " + phone + "." + (note ? " Note: " + note : "");
+  status.textContent = "Opening your messages app. Your time is confirmed when they reply.";
+  window.location.href = "sms:+18329316239?&body=" + encodeURIComponent(msg);
+});
+
+/* reveals */
+if(window.gsap && window.ScrollTrigger && !reduced){
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.utils.toArray(".reveal").forEach(function(el){
+    gsap.to(el, {opacity:1, y:0, duration:.9, ease:"power3.out",
+      scrollTrigger:{trigger:el, start:"top 88%"}});
+  });
+} else {
+  document.querySelectorAll(".reveal").forEach(function(el){ el.style.opacity=1; el.style.transform="none"; });
+}
+
+/* ---------- 3D ---------- */
+var canvas = document.getElementById("gl");
+var scenes = Array.prototype.slice.call(document.querySelectorAll(".scene"));
+var labels = Array.prototype.slice.call(document.querySelectorAll(".layer-label"));
+var progressFill = document.getElementById("progressFill");
+function showScene(i, alpha){
+  scenes.forEach(function(s, j){
+    var on = j === i;
+    s.style.opacity = on ? alpha : 0;
+    s.style.visibility = (on && alpha > 0.02) ? "visible" : "hidden";
+    s.style.transform = "translateY(" + ((1-alpha)*26) + "px)";
+  });
+}
+if(!window.THREE){ showScene(0,1); return; }
+
+var renderer;
+try{
+  renderer = new THREE.WebGLRenderer({canvas:canvas, antialias:true, powerPreference:"high-performance"});
+}catch(e){ showScene(0,1); return; }
+renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, isMobile ? 1.6 : 2));
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.06;
+
+var scene = new THREE.Scene();
+scene.fog = new THREE.Fog(0xe8dfca, 40, 118);
+var camera = new THREE.PerspectiveCamera(42, 1, 0.1, 300);
+
+/* sky dome */
+var sky = new THREE.Mesh(new THREE.SphereGeometry(160, 32, 18), new THREE.ShaderMaterial({
+  side: THREE.BackSide, depthWrite:false, fog:false,
+  uniforms:{ warm:{value:0} },
+  vertexShader:"varying vec3 vP; void main(){ vP=position; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0); }",
+  fragmentShader:[
+    "varying vec3 vP; uniform float warm;",
+    "void main(){ vec3 d = normalize(vP); float h = d.y;",
+    " vec3 zen = mix(vec3(.16,.36,.62), vec3(.20,.38,.64), warm);",
+    " vec3 mid = mix(vec3(.55,.70,.82), vec3(.78,.72,.64), warm);",
+    " vec3 hor = mix(vec3(.97,.90,.78), vec3(.99,.83,.62), warm);",
+    " vec3 c = h > .16 ? mix(mid, zen, smoothstep(.16,.72,h)) : mix(hor, mid, smoothstep(-.06,.16,h));",
+    " vec3 sunDir = normalize(vec3(.66,.59,.42));",
+    " float sd = max(dot(d, sunDir), 0.0);",
+    " c += vec3(1.0,.82,.55) * (pow(sd, 220.0) * 1.15 + pow(sd, 10.0) * .22);",
+    " float cl = sin(d.x*9.0 + d.y*22.0) * sin(d.z*7.0 - d.y*16.0);",
+    " c = mix(c, vec3(.99,.98,.96), smoothstep(.55,.95,cl) * smoothstep(.08,.34,h) * .10);",
+    " gl_FragColor = vec4(c,1.0); }"
+  ].join("\n")
+}));
+scene.add(sky);
+
+/* lights */
+var sun = new THREE.DirectionalLight(0xffdfae, 3.4);
+sun.position.set(19, 17, 12);
+sun.castShadow = true;
+sun.shadow.mapSize.set(isMobile ? 1024 : 2048, isMobile ? 1024 : 2048);
+sun.shadow.camera.left=-23; sun.shadow.camera.right=23; sun.shadow.camera.top=23; sun.shadow.camera.bottom=-23;
+sun.shadow.radius=5;
+sun.shadow.camera.far=70; sun.shadow.bias=-0.0004; sun.shadow.normalBias=0.02;
+scene.add(sun);
+scene.add(new THREE.HemisphereLight(0xc4d9ea, 0x5d6b52, 0.55));
+var fill = new THREE.DirectionalLight(0xdceaf5, 0.35);
+fill.position.set(-14, 10, -8); scene.add(fill);
+var bounce = new THREE.DirectionalLight(0xffe0bb, 0.0);
+bounce.position.set(-6, -4, 14); scene.add(bounce);
+
+/* canvas PBR textures: color + derived normal maps */
+var maxAniso = renderer.capabilities.getMaxAnisotropy();
+function canvasOf(w,h){ var c=document.createElement("canvas"); c.width=w; c.height=h; return c; }
+function toTex(c,rx,ry,srgb){
+  var t=new THREE.CanvasTexture(c);
+  t.wrapS=t.wrapT=THREE.RepeatWrapping; t.repeat.set(rx||1,ry||1);
+  if(srgb!==false) t.colorSpace=THREE.SRGBColorSpace;
+  t.anisotropy=Math.min(16,maxAniso);
+  return t;
+}
+function normalFromHeight(src,strength){
+  var w=src.width,h=src.height;
+  var sctx=src.getContext("2d"), data=sctx.getImageData(0,0,w,h).data;
+  var out=canvasOf(w,h), octx=out.getContext("2d"), img=octx.createImageData(w,h);
+  function lum(x,y){ x=(x+w)%w; y=(y+h)%h; var i=(y*w+x)*4; return (data[i]+data[i+1]+data[i+2])/765; }
+  for(var y=0;y<h;y++) for(var x=0;x<w;x++){
+    var dx=(lum(x-1,y)-lum(x+1,y))*strength, dy=(lum(x,y-1)-lum(x,y+1))*strength;
+    var inv=1/Math.hypot(dx,dy,1), i=(y*w+x)*4;
+    img.data[i]=(dx*inv*.5+.5)*255; img.data[i+1]=(dy*inv*.5+.5)*255;
+    img.data[i+2]=(inv*.5+.5)*255; img.data[i+3]=255;
+  }
+  octx.putImageData(img,0,0); return out;
+}
+function speckle(ctx,w,h,n,colors,aMin,aMax,sMax){
+  for(var i=0;i<n;i++){
+    ctx.globalAlpha=aMin+Math.random()*(aMax-aMin);
+    ctx.fillStyle=colors[(Math.random()*colors.length)|0];
+    var s=.6+Math.random()*(sMax||2);
+    ctx.fillRect(Math.random()*w,Math.random()*h,s,s);
+  }
+  ctx.globalAlpha=1;
+}
+function blotch(ctx,w,h,n,colors,aMax,rMin,rMax){
+  for(var i=0;i<n;i++){
+    ctx.globalAlpha=Math.random()*aMax;
+    ctx.fillStyle=colors[(Math.random()*colors.length)|0];
+    ctx.beginPath();
+    ctx.ellipse(Math.random()*w,Math.random()*h,rMin+Math.random()*(rMax-rMin),(rMin+Math.random()*(rMax-rMin))*.6,Math.random()*3,0,7);
+    ctx.fill();
+  }
+  ctx.globalAlpha=1;
+}
+
+/* architectural shingles */
+var shingleC=canvasOf(1024,1024), shingleH=canvasOf(1024,1024);
+(function(){
+  var ctx=shingleC.getContext("2d"), hx=shingleH.getContext("2d");
+  ctx.fillStyle="#2e3338"; ctx.fillRect(0,0,1024,1024);
+  hx.fillStyle="#808080"; hx.fillRect(0,0,1024,1024);
+  var rowH=86, sw=172;
+  for(var y=-rowH,row=0;y<1024+rowH;y+=rowH,row++){
+    var off=(row%2)*sw/2;
+    for(var x=-sw;x<1024+sw;x+=sw){
+      var v=44+Math.random()*30, warm=Math.random()*.16;
+      ctx.fillStyle="rgb("+((v*(.86+warm))|0)+","+((v*.98)|0)+","+((v*1.14)|0)+")";
+      ctx.fillRect(x+off+2,y+2,sw-4,rowH-2);
+      /* dimensional laminate patches */
+      for(var p=0;p<3;p++){
+        var pv=v+(Math.random()*22-8);
+        ctx.fillStyle="rgba("+((pv*.9)|0)+","+((pv)|0)+","+((pv*1.16)|0)+",.55)";
+        ctx.fillRect(x+off+4+Math.random()*(sw-70),y+6+Math.random()*(rowH-34),34+Math.random()*44,16+Math.random()*20);
+      }
+      var g=ctx.createLinearGradient(0,y,0,y+rowH);
+      g.addColorStop(0,"rgba(255,255,255,.14)"); g.addColorStop(.25,"rgba(255,255,255,0)");
+      g.addColorStop(.82,"rgba(0,0,0,.08)"); g.addColorStop(1,"rgba(0,0,0,.52)");
+      ctx.fillStyle=g; ctx.fillRect(x+off+2,y+2,sw-4,rowH-2);
+      ctx.fillStyle="rgba(0,0,0,.55)"; ctx.fillRect(x+off+sw-4,y+2,3,rowH-4);
+      hx.fillStyle="#b8b8b8"; hx.fillRect(x+off+2,y+2,sw-4,rowH-16);
+      hx.fillStyle="#1a1a1a"; hx.fillRect(x+off+2,y+rowH-13,sw-4,11);
+      hx.fillRect(x+off+sw-4,y+2,3,rowH-4);
+    }
+  }
+  speckle(ctx,1024,1024,90000,["#8b97a1","#5a646e","#39414a","#a7b0b8","#6d6257","#20262c"],.12,.5,2.2);
+  speckle(hx,1024,1024,50000,["#a0a0a0","#606060","#c8c8c8"],.15,.5,2);
+  blotch(ctx,1024,1024,46,["#1e2429","#4c4238","#5d6a66"],.13,40,170);
+})();
+var shingleTex=toTex(shingleC,7,3.2), shingleNorm=toTex(normalFromHeight(shingleH,2.4),7,3.2,false);
+
+/* brick */
+var brickC=canvasOf(1024,1024), brickH=canvasOf(1024,1024);
+(function(){
+  var ctx=brickC.getContext("2d"), hx=brickH.getContext("2d");
+  ctx.fillStyle="#b8a893"; ctx.fillRect(0,0,1024,1024);
+  hx.fillStyle="#303030"; hx.fillRect(0,0,1024,1024);
+  var bh=42,bw=168;
+  for(var y=0,row=0;y<1024;y+=bh,row++){
+    var off=(row%2)*bw/2;
+    for(var x=-bw;x<1024+bw;x+=bw){
+      var r=118+Math.random()*52, dark=Math.random()<.14;
+      if(dark) r*=.62;
+      ctx.fillStyle="rgb("+(r|0)+","+((r*(.52+Math.random()*.1))|0)+","+((r*(.4+Math.random()*.08))|0)+")";
+      ctx.fillRect(x+off+3,y+3,bw-6,bh-6);
+      var g=ctx.createLinearGradient(0,y,0,y+bh);
+      g.addColorStop(0,"rgba(255,235,210,.16)"); g.addColorStop(1,"rgba(30,10,5,.24)");
+      ctx.fillStyle=g; ctx.fillRect(x+off+3,y+3,bw-6,bh-6);
+      hx.fillStyle="#c9c9c9"; hx.fillRect(x+off+3,y+3,bw-6,bh-6);
+    }
+  }
+  speckle(ctx,1024,1024,42000,["#7c4a34","#c98a63","#5e3828","#e0b48f","#8f8a7c"],.1,.42,2.4);
+  speckle(hx,1024,1024,26000,["#909090","#e2e2e2"],.12,.4,2.2);
+  blotch(ctx,1024,1024,60,["#6e4630","#d8c3a4","#4e3a30"],.1,30,130);
+})();
+var brickTex=toTex(brickC,4.6,1.9), brickNorm=toTex(normalFromHeight(brickH,2),4.6,1.9,false);
+var brickTexS=toTex(brickC,1.1,2.4), brickNormS=toTex(normalFromHeight(brickH,2),1.1,2.4,false);
+
+/* stucco */
+var stuccoC=canvasOf(512,512), stuccoH=canvasOf(512,512);
+(function(){
+  var ctx=stuccoC.getContext("2d"), hx=stuccoH.getContext("2d");
+  ctx.fillStyle="#e6dcc6"; ctx.fillRect(0,0,512,512);
+  hx.fillStyle="#808080"; hx.fillRect(0,0,512,512);
+  blotch(ctx,512,512,240,["#d9cbae","#f2ead6","#cbbd9c","#e9dfc9"],.16,14,70);
+  speckle(ctx,512,512,20000,["#c9bb9c","#f6efdd","#b3a37f"],.1,.4,2);
+  speckle(hx,512,512,20000,["#666","#aaa"],.15,.45,2.4);
+  for(var ly=0;ly<512;ly+=36){
+    ctx.fillStyle="rgba(120,104,76,.34)"; ctx.fillRect(0,ly+31,512,5);
+    ctx.fillStyle="rgba(255,252,240,.4)"; ctx.fillRect(0,ly,512,3);
+    hx.fillStyle="#2a2a2a"; hx.fillRect(0,ly+30,512,6);
+  }
+})();
+var stuccoTex=toTex(stuccoC,3,1.6), stuccoNorm=toTex(normalFromHeight(stuccoH,1.1),3,1.6,false);
+
+/* grass */
+var grassC=canvasOf(1024,1024), grassH=canvasOf(512,512);
+(function(){
+  var ctx=grassC.getContext("2d"), hx=grassH.getContext("2d");
+  ctx.fillStyle="#46622f"; ctx.fillRect(0,0,1024,1024);
+  blotch(ctx,1024,1024,320,["#55763a","#3a5628","#688548","#7a8a4a","#2f4a24"],.2,26,150);
+  for(var i=0;i<110000;i++){
+    var g=78+Math.random()*96;
+    ctx.strokeStyle="rgba("+((g*.52)|0)+","+(g|0)+","+((g*.4)|0)+","+(.35+Math.random()*.5)+")";
+    ctx.lineWidth=1.3;
+    var x=Math.random()*1024,y=Math.random()*1024,l=3+Math.random()*6,lean=Math.random()*3-1.5;
+    ctx.beginPath(); ctx.moveTo(x,y); ctx.lineTo(x+lean,y-l); ctx.stroke();
+  }
+  hx.fillStyle="#707070"; hx.fillRect(0,0,512,512);
+  speckle(hx,512,512,30000,["#555","#999"],.2,.6,2.4);
+})();
+var grassTex=toTex(grassC,26,26), grassNorm=toTex(normalFromHeight(grassH,.8),26,26,false);
+
+/* concrete with joints */
+var concC=canvasOf(512,512), concH=canvasOf(512,512);
+(function(){
+  var ctx=concC.getContext("2d"), hx=concH.getContext("2d");
+  ctx.fillStyle="#a49e90"; ctx.fillRect(0,0,512,512);
+  blotch(ctx,512,512,130,["#a29c8e","#c2bcb0","#98917f","#bdb6a6"],.18,20,110);
+  speckle(ctx,512,512,34000,["#8d877a","#d2ccbf","#767165","#e4ded0"],.12,.45,2);
+  hx.fillStyle="#8a8a8a"; hx.fillRect(0,0,512,512);
+  speckle(hx,512,512,20000,["#666","#aaa"],.15,.5,2);
+  ctx.fillStyle="rgba(40,38,32,.75)"; ctx.fillRect(0,0,512,5); ctx.fillRect(0,0,5,512);
+  hx.fillStyle="#101010"; hx.fillRect(0,0,512,6); hx.fillRect(0,0,6,512);
+})();
+var concreteTex=toTex(concC,1.6,6.4), concreteNorm=toTex(normalFromHeight(concH,1.2),1.6,6.4,false);
+var walkTex=toTex(concC,.8,2.6), walkNorm=toTex(normalFromHeight(concH,1.2),.8,2.6,false);
+
+/* asphalt */
+var asphC=canvasOf(512,512);
+(function(){
+  var ctx=asphC.getContext("2d");
+  ctx.fillStyle="#3c3f42"; ctx.fillRect(0,0,512,512);
+  blotch(ctx,512,512,90,["#2f3235","#4a4d4c","#55524a"],.2,24,120);
+  speckle(ctx,512,512,42000,["#6a6d6a","#26282a","#8a877c","#4c4f52"],.12,.5,2);
+})();
+var asphaltTex=toTex(asphC,14,1.6);
+
+/* decking plywood + OSB underside */
+var plyC=canvasOf(512,512), plyH=canvasOf(512,512);
+(function(){
+  var ctx=plyC.getContext("2d"), hx=plyH.getContext("2d");
+  ctx.fillStyle="#c49a62"; ctx.fillRect(0,0,512,512);
+  hx.fillStyle="#8a8a8a"; hx.fillRect(0,0,512,512);
+  for(var i=0;i<170;i++){
+    ctx.strokeStyle="rgba(138,92,44,"+(.1+Math.random()*.22)+")"; ctx.lineWidth=1+Math.random()*2.2;
+    ctx.beginPath(); var y=Math.random()*512;
+    ctx.moveTo(0,y); ctx.bezierCurveTo(170,y+10-Math.random()*20,340,y+10-Math.random()*20,512,y); ctx.stroke();
+  }
+  for(var k=0;k<9;k++){
+    var x=Math.random()*512,y2=Math.random()*512;
+    ctx.strokeStyle="rgba(110,70,32,.55)";
+    for(var r=3;r<15;r+=4){ ctx.beginPath(); ctx.ellipse(x,y2,r*1.7,r,0,0,7); ctx.stroke(); }
+  }
+  ctx.fillStyle="rgba(70,45,20,.8)"; ctx.fillRect(0,254,512,4); ctx.fillRect(254,0,4,512);
+  hx.fillStyle="#222"; hx.fillRect(0,254,512,5); hx.fillRect(254,0,5,512);
+  speckle(ctx,512,512,9000,["#a67c48","#dcb57e"],.1,.35,2);
+})();
+var plywoodTex=toTex(plyC,5,2.2), plywoodNorm=toTex(normalFromHeight(plyH,1),5,2.2,false);
+
+/* underlayment felt with lap lines */
+var feltC=canvasOf(512,512), feltH=canvasOf(512,512);
+(function(){
+  var ctx=feltC.getContext("2d"), hx=feltH.getContext("2d");
+  ctx.fillStyle="#5b5f63"; ctx.fillRect(0,0,512,512);
+  blotch(ctx,512,512,90,["#2e3134","#484b4c","#55504a"],.18,24,110);
+  speckle(ctx,512,512,30000,["#5c6062","#232628","#77726a"],.12,.45,2);
+  for(var y=0;y<512;y+=128){
+    ctx.fillStyle="rgba(0,0,0,.5)"; ctx.fillRect(0,y,512,4);
+    ctx.fillStyle="rgba(255,255,255,.14)"; ctx.fillRect(0,y+4,512,2);
+    ctx.fillStyle="rgba(220,225,228,.34)";
+    for(var x=18;x<512;x+=86) ctx.fillRect(x,y+52,44,5);
+  }
+  hx.fillStyle="#7a7a7a"; hx.fillRect(0,0,512,512);
+  speckle(hx,512,512,18000,["#5c5c5c","#9a9a9a"],.15,.5,2);
+})();
+var feltTex=toTex(feltC,6,2.6), feltNorm=toTex(normalFromHeight(feltH,.9),6,2.6,false);
+
+/* bark */
+var barkC=canvasOf(256,512), barkH=canvasOf(256,512);
+(function(){
+  var ctx=barkC.getContext("2d"), hx=barkH.getContext("2d");
+  ctx.fillStyle="#5a4632"; ctx.fillRect(0,0,256,512);
+  hx.fillStyle="#606060"; hx.fillRect(0,0,256,512);
+  for(var i=0;i<130;i++){
+    var x=Math.random()*256;
+    ctx.strokeStyle="rgba("+(Math.random()<.5?"34,24,15":"122,96,66")+","+(.35+Math.random()*.45)+")";
+    ctx.lineWidth=2+Math.random()*5;
+    ctx.beginPath(); ctx.moveTo(x,0);
+    ctx.bezierCurveTo(x+12-Math.random()*24,170,x+12-Math.random()*24,340,x+8-Math.random()*16,512); ctx.stroke();
+    hx.strokeStyle=Math.random()<.5?"#222":"#bbb"; hx.lineWidth=3;
+    hx.beginPath(); hx.moveTo(x,0); hx.lineTo(x+6-Math.random()*12,512); hx.stroke();
+  }
+})();
+var barkTex=toTex(barkC,2,2), barkNorm=toTex(normalFromHeight(barkH,2.2),2,2,false);
+
+/* foliage cluster alpha card */
+var leafC=canvasOf(512,512);
+(function(){
+  var ctx=leafC.getContext("2d");
+  ctx.clearRect(0,0,512,512);
+  var greens=["#22391a","#2c4a20","#38592a","#456b33","#527a3c","#1a2e14","#5f8647"];
+  for(var i=0;i<2600;i++){
+    var a=Math.random()*Math.PI*2, rr=Math.pow(Math.random(),.55)*238;
+    var x=256+Math.cos(a)*rr, y=256+Math.sin(a)*rr*.92;
+    var s=7+Math.random()*15, rot=Math.random()*Math.PI;
+    ctx.save(); ctx.translate(x,y); ctx.rotate(rot);
+    ctx.globalAlpha=.75+Math.random()*.25;
+    ctx.fillStyle=greens[(Math.random()*greens.length)|0];
+    ctx.beginPath(); ctx.ellipse(0,0,s,s*.42,0,0,7); ctx.fill();
+    ctx.globalAlpha=.35; ctx.strokeStyle="#1c3016"; ctx.lineWidth=1;
+    ctx.beginPath(); ctx.moveTo(-s,0); ctx.lineTo(s,0); ctx.stroke();
+    ctx.restore();
+  }
+  ctx.globalAlpha=1;
+})();
+var leafTex=toTex(leafC,1,1); leafTex.wrapS=leafTex.wrapT=THREE.ClampToEdgeWrapping;
+
+/* grass blade tuft alpha */
+var tuftC=canvasOf(128,128);
+(function(){
+  var ctx=tuftC.getContext("2d");
+  ctx.clearRect(0,0,128,128);
+  for(var i=0;i<90;i++){
+    var x=14+Math.random()*100, g=84+Math.random()*80;
+    ctx.strokeStyle="rgba("+((g*.5)|0)+","+(g|0)+","+((g*.38)|0)+",.95)";
+    ctx.lineWidth=2.2;
+    ctx.beginPath(); ctx.moveTo(x,128);
+    ctx.quadraticCurveTo(x+(Math.random()*16-8),80,x+(Math.random()*34-17),26+Math.random()*44);
+    ctx.stroke();
+  }
+})();
+var tuftTex=toTex(tuftC,1,1); tuftTex.wrapS=tuftTex.wrapT=THREE.ClampToEdgeWrapping;
+
+/* mulch */
+var mulchC=canvasOf(256,256);
+(function(){
+  var ctx=mulchC.getContext("2d");
+  ctx.fillStyle="#3d2b1d"; ctx.fillRect(0,0,256,256);
+  for(var i=0;i<2600;i++){
+    ctx.save(); ctx.translate(Math.random()*256,Math.random()*256); ctx.rotate(Math.random()*3);
+    ctx.fillStyle=["#54391f","#2e2013","#6b4a2a","#453019"][(Math.random()*4)|0];
+    ctx.globalAlpha=.6+Math.random()*.4;
+    ctx.fillRect(0,0,7+Math.random()*13,2.4);
+    ctx.restore();
+  }
+  ctx.globalAlpha=1;
+})();
+var mulchTex=toTex(mulchC,7,1);
+
+/* louvered shutter */
+var shutC=canvasOf(128,256);
+(function(){
+  var ctx=shutC.getContext("2d");
+  ctx.fillStyle="#3d5546"; ctx.fillRect(0,0,128,256);
+  for(var y=14;y<244;y+=15){
+    ctx.fillStyle="rgba(0,0,0,.55)"; ctx.fillRect(12,y,104,6);
+    ctx.fillStyle="rgba(255,255,255,.13)"; ctx.fillRect(12,y+6,104,3);
+  }
+  ctx.strokeStyle="rgba(0,0,0,.5)"; ctx.lineWidth=7; ctx.strokeRect(3,3,122,250);
+})();
+var shutterTex=toTex(shutC,1,1);
+
+/* environment lighting from a painted equirect sky (HDRI stand-in) */
+(function(){
+  var c=canvasOf(1024,512), ctx=c.getContext("2d");
+  var g=ctx.createLinearGradient(0,0,0,512);
+  g.addColorStop(0,"#7fa8c8"); g.addColorStop(.42,"#c3d5df");
+  g.addColorStop(.52,"#f2dfc0"); g.addColorStop(.56,"#8a8a68"); g.addColorStop(1,"#44513a");
+  ctx.fillStyle=g; ctx.fillRect(0,0,1024,512);
+  var sunG=ctx.createRadialGradient(740,205,4,740,205,190);
+  sunG.addColorStop(0,"rgba(255,244,214,1)"); sunG.addColorStop(.12,"rgba(255,226,170,.9)");
+  sunG.addColorStop(1,"rgba(255,226,170,0)");
+  ctx.fillStyle=sunG; ctx.fillRect(0,0,1024,512);
+  blotch(ctx,1024,300,60,["#ffffff","#e8eef0"],.16,30,120);
+  var envTex=new THREE.CanvasTexture(c);
+  envTex.mapping=THREE.EquirectangularReflectionMapping;
+  envTex.colorSpace=THREE.SRGBColorSpace;
+  var pmrem=new THREE.PMREMGenerator(renderer);
+  scene.environment=pmrem.fromEquirectangular(envTex).texture;
+  envTex.dispose(); pmrem.dispose();
+})();
+
+/* materials */
+function std(o){ o.envMapIntensity=(o.envMapIntensity===undefined?.5:o.envMapIntensity); return new THREE.MeshStandardMaterial(o); }
+var M = {
+  brick: std({map:brickTex, normalMap:brickNorm, normalScale:new THREE.Vector2(.85,.85), roughness:.93}),
+  brickS: std({map:brickTexS, normalMap:brickNormS, normalScale:new THREE.Vector2(.85,.85), roughness:.93}),
+  stucco: std({map:stuccoTex, normalMap:stuccoNorm, normalScale:new THREE.Vector2(.5,.5), roughness:.95}),
+  shingle: std({map:shingleTex, normalMap:shingleNorm, normalScale:new THREE.Vector2(1.15,1.15), roughness:.94}),
+  shingleUnder: std({color:0x6e6050, roughness:.98}),
+  shingleEdge: std({color:0x33383e, roughness:.95}),
+  felt: std({map:feltTex, normalMap:feltNorm, normalScale:new THREE.Vector2(.6,.6), roughness:.97}),
+  feltUnder: std({color:0x7d7a6e, roughness:.98}),
+  feltEdge: std({color:0x2c2f31, roughness:.97}),
+  deck: std({map:plywoodTex, normalMap:plywoodNorm, normalScale:new THREE.Vector2(.55,.55), roughness:.9}),
+  deckUnder: std({color:0xb28c5c, roughness:.94}),
+  deckEdge: std({color:0xb08a56, roughness:.92}),
+  truss: std({color:0xa37c4e, roughness:.88}),
+  trim: std({color:0xf7f3e9, roughness:.62, envMapIntensity:.65}),
+  stone: std({color:0xcfc6b2, roughness:.9}),
+  copper: std({color:0x9a6132, metalness:.88, roughness:.34, envMapIntensity:1.15}),
+  darkMetal: std({color:0x3a3f42, metalness:.7, roughness:.45, envMapIntensity:.9}),
+  glass: new THREE.MeshPhysicalMaterial({color:0x3e545f, metalness:.1, roughness:.06,
+    envMapIntensity:1.25, clearcoat:.7, clearcoatRoughness:.12,
+    emissive:0xffb45e, emissiveIntensity:.02}),
+  glassWarm: new THREE.MeshPhysicalMaterial({color:0x8a6f4d, metalness:.05, roughness:.1,
+    envMapIntensity:1.1, emissive:0xffa64d, emissiveIntensity:.34}),
+  door: std({color:0x24382c, roughness:.42, envMapIntensity:.8}),
+  shutter: std({map:shutterTex, roughness:.8}),
+  grass: std({color:0xb4bfa6,map:grassTex, normalMap:grassNorm, normalScale:new THREE.Vector2(.45,.45), roughness:1, envMapIntensity:.32}),
+  concrete: std({map:concreteTex, normalMap:concreteNorm, normalScale:new THREE.Vector2(.6,.6), roughness:.96}),
+  walk: std({map:walkTex, normalMap:walkNorm, normalScale:new THREE.Vector2(.6,.6), roughness:.96}),
+  asphalt: std({map:asphaltTex, roughness:.98, envMapIntensity:.3}),
+  mulch: std({map:mulchTex, roughness:1, envMapIntensity:.25}),
+  bark: std({map:barkTex, normalMap:barkNorm, normalScale:new THREE.Vector2(1,1), roughness:1, envMapIntensity:.3}),
+  leaf: std({map:leafTex, alphaTest:.42, side:THREE.DoubleSide, roughness:1, envMapIntensity:.38}),
+  tuft: std({map:tuftTex, alphaTest:.4, side:THREE.DoubleSide, roughness:1, envMapIntensity:.3}),
+  lantern: std({color:0x2a2a26, metalness:.6, roughness:.5, emissive:0xffb45e, emissiveIntensity:1.4})
+};
+function box(w,h,d,mat,x,y,z,parent){
+  var m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),mat);
+  m.position.set(x,y,z); m.castShadow=true; m.receiveShadow=true;
+  (parent||scene).add(m); return m;
+}
+function cyl(rt,rb,h,mat,x,y,z,parent,seg){
+  var m=new THREE.Mesh(new THREE.CylinderGeometry(rt,rb,h,seg||14),mat);
+  m.position.set(x,y,z); m.castShadow=true; m.receiveShadow=true;
+  (parent||scene).add(m); return m;
+}
+
+/* ground, street, driveway, walkway */
+var ground=new THREE.Mesh(new THREE.CircleGeometry(150,56),M.grass);
+ground.rotation.x=-Math.PI/2; ground.receiveShadow=true; scene.add(ground);
+/* mowing stripes, subtle */
+var stripeC=canvasOf(64,256), stripeCtx=stripeC.getContext("2d");
+stripeCtx.fillStyle="rgba(255,255,240,.055)"; stripeCtx.fillRect(0,0,32,256);
+stripeCtx.fillStyle="rgba(10,30,8,.055)"; stripeCtx.fillRect(32,0,32,256);
+var stripeTex=toTex(stripeC,26,1);
+var stripes=new THREE.Mesh(new THREE.PlaneGeometry(46,30),
+  new THREE.MeshBasicMaterial({map:stripeTex,transparent:true,depthWrite:false}));
+stripes.rotation.x=-Math.PI/2; stripes.position.set(0,.015,9); scene.add(stripes);
+
+var street=new THREE.Mesh(new THREE.BoxGeometry(90,.1,7.5),M.asphalt);
+street.position.set(0,-.02,19.6); street.receiveShadow=true; scene.add(street);
+var curb=box(90,.22,.5,M.concrete,0,.05,15.9,scene); curb.castShadow=false;
+var sidewalk=new THREE.Mesh(new THREE.BoxGeometry(90,.1,1.7),M.walk);
+sidewalk.position.set(0,.03,14.9); sidewalk.receiveShadow=true; scene.add(sidewalk);
+var drive=new THREE.Mesh(new THREE.BoxGeometry(4.7,.13,11.6),M.concrete);
+drive.position.set(4.15,.065,10); drive.receiveShadow=true; scene.add(drive);
+var walk=new THREE.Mesh(new THREE.BoxGeometry(1.8,.13,8.6),M.walk);
+walk.position.set(-1.6,.065,9.6); walk.receiveShadow=true; scene.add(walk);
+
+/* contact shadow under house */
+var aoC=canvasOf(256,256), aoCtx=aoC.getContext("2d");
+var aoG=aoCtx.createRadialGradient(128,128,30,128,128,128);
+aoG.addColorStop(0,"rgba(8,14,8,.52)"); aoG.addColorStop(.72,"rgba(8,14,8,.3)"); aoG.addColorStop(1,"rgba(8,14,8,0)");
+aoCtx.fillStyle=aoG; aoCtx.fillRect(0,0,256,256);
+var aoTex=new THREE.CanvasTexture(aoC);
+var contact=new THREE.Mesh(new THREE.PlaneGeometry(17.5,13.5),
+  new THREE.MeshBasicMaterial({map:aoTex,transparent:true,depthWrite:false}));
+contact.rotation.x=-Math.PI/2; contact.position.set(0,.025,.4); scene.add(contact);
+
+/* house body: Houston brick facade, stucco gables */
+var house=new THREE.Group(); scene.add(house);
+box(11,3.6,8,M.brick,0,1.8,0,house);
+box(11.34,.42,8.34,M.stone,0,.21,0,house);                 /* stone water table */
+box(11.16,.2,8.16,M.trim,0,3.52,0,house);                  /* frieze band */
+[-5.5,5.5].forEach(function(x){
+  var shape=new THREE.Shape();
+  shape.moveTo(-4,3.6); shape.lineTo(4,3.6); shape.lineTo(0,6.12); shape.closePath();
+  var g=new THREE.Mesh(new THREE.ExtrudeGeometry(shape,{depth:.26,bevelEnabled:false}),M.stucco);
+  g.rotation.y=Math.PI/2; g.position.x=x+(x<0?-.13:.13);
+  g.castShadow=true; g.receiveShadow=true; house.add(g);
+  /* rake trim along gable slope */
+  [1,-1].forEach(function(side){
+    var rake=box(.09,.2,5.5,M.trim,x+(x<0?-.3:.3),4.92,side*2.02,house);
+    rake.rotation.x=side*Math.atan2(2.52,4);
+  });
+});
+/* corner boards */
+[[-5.52,-4.02],[5.52,-4.02],[-5.52,4.02],[5.52,4.02]].forEach(function(p){
+  box(.24,3.6,.24,M.trim,p[0],1.8,p[1],house);
+});
+
+/* windows: deep frame, header, sill, shutters, reflective glass */
+function windowUnit(x,y,z,ry,warm,shutters){
+  var grp=new THREE.Group(); grp.position.set(x,y,z); grp.rotation.y=ry||0; house.add(grp);
+  box(1.34,1.78,.16,M.trim,0,0,0,grp);
+  box(1.5,.17,.24,M.trim,0,.97,.03,grp);                   /* header */
+  box(1.52,.11,.3,M.stone,0,-.95,.05,grp);                 /* sill */
+  var glass=box(1.12,1.56,.05,warm?M.glassWarm:M.glass,0,0,.07,grp); glass.castShadow=false;
+  box(.055,1.56,.04,M.trim,0,0,.1,grp);
+  box(1.12,.055,.04,M.trim,0,.26,.1,grp);
+  box(1.12,.055,.04,M.trim,0,-.26,.1,grp);
+  if(shutters!==false){
+    box(.46,1.74,.06,M.shutter,-.95,0,.02,grp);
+    box(.46,1.74,.06,M.shutter,.95,0,.02,grp);
+  }
+  return grp;
+}
+windowUnit(-3.95,2.08,4.02,0,false);
+windowUnit(1.7,2.08,4.02,0,true);
+windowUnit(4.15,2.08,4.02,0,false);
+windowUnit(-5.52,2.08,1.3,-Math.PI/2,false,false);
+windowUnit(5.52,2.08,-1.3,Math.PI/2,true,false);
+windowUnit(-2.6,2.08,-4.02,Math.PI,false,false);
+windowUnit(2.6,2.08,-4.02,Math.PI,false,false);
+/* gable vent, louvered */
+var vent=cyl(.36,.36,.14,M.trim,5.62,5.02,0,house,26); vent.rotation.z=Math.PI/2;
+var ventIn=cyl(.28,.28,.16,M.darkMetal,5.63,5.02,0,house,26); ventIn.rotation.z=Math.PI/2;
+
+/* front door with panels + sidelight + lanterns */
+box(1.42,2.62,.18,M.trim,-1.6,1.5,4.02,house);
+var doorSlab=box(1.1,2.42,.1,M.door,-1.74,1.4,4.1,house);
+[[-1.74,2.05],[-1.74,1.42],[-1.74,.72]].forEach(function(p){
+  box(.78,.5,.035,M.door,p[0],p[1],4.16,house);
+  var inset=box(.64,.38,.02,M.door,p[0],p[1],4.18,house);
+  inset.material=std({color:0x1c2c22,roughness:.5});
+});
+var sideGlass=box(.26,2.42,.06,M.glassWarm,-1.02,1.4,4.1,house); sideGlass.castShadow=false;
+var knob=new THREE.Mesh(new THREE.SphereGeometry(.06,14,12),M.copper);
+knob.position.set(-1.32,1.32,4.2); house.add(knob);
+[-2.62,-.58].forEach(function(x){
+  box(.16,.34,.16,M.darkMetal,x,2.32,4.16,house);
+  var lamp=box(.11,.22,.11,M.lantern,x,2.3,4.17,house); lamp.castShadow=false;
+});
+/* porch */
+var porchRoof=box(3.7,.15,2.1,M.shingle,-1.6,3.12,4.95,house); porchRoof.rotation.x=.15;
+box(3.7,.16,.1,M.trim,-1.6,2.94,5.92,house);
+[-3.22,.02].forEach(function(x){
+  cyl(.1,.12,2.9,M.trim,x,1.52,5.72,house,16);
+  box(.34,.16,.34,M.trim,x,2.94,5.72,house);
+  box(.36,.3,.36,M.stone,x,.15,5.72,house);
+});
+box(3.8,.2,2.2,M.concrete,-1.6,.1,5.0,house);
+box(2.2,.14,.55,M.concrete,-1.6,.07,6.32,house);
+
+/* chimney with cap + flue */
+box(.98,2.9,.98,M.brickS,3.4,6.15,-1.1,house);
+box(1.26,.2,1.26,M.stone,3.4,7.66,-1.1,house);
+box(.52,.34,.52,M.darkMetal,3.4,7.9,-1.1,house);
+
+/* roof layers with real material stacks, explode groups */
+var roofAngle=Math.atan2(2.55,4.6);
+var slopeLen=Math.hypot(4.6,2.55)+.4;
+var layers=[];
+function roofSlab(mats,thick,normalOff,dist){
+  var grp=new THREE.Group(); house.add(grp);
+  [1,-1].forEach(function(side){
+    var slab=new THREE.Mesh(new THREE.BoxGeometry(11.95,thick,slopeLen),mats);
+    slab.castShadow=true; slab.receiveShadow=true;
+    slab.rotation.x=side*roofAngle;
+    var ny=Math.cos(roofAngle), nz=side*Math.sin(roofAngle);
+    slab.position.set(0,4.88+ny*normalOff,side*2.3+nz*normalOff);
+    slab.userData.base=slab.position.clone();
+    slab.userData.normal=new THREE.Vector3(0,ny,nz);
+    grp.add(slab);
+  });
+  layers.push({group:grp,dist:dist});
+  return grp;
+}
+/* BoxGeometry material order: +x,-x,+y(top),-y(bottom),+z,-z */
+var deckGrp=roofSlab([M.deckEdge,M.deckEdge,M.deck,M.deckUnder,M.deckEdge,M.deckEdge],.12,0,1.75);
+var underGrp=roofSlab([M.feltEdge,M.feltEdge,M.felt,M.feltUnder,M.feltEdge,M.feltEdge],.07,.1,3.2);
+var shingleGrp=roofSlab([M.shingleEdge,M.shingleEdge,M.shingle,M.shingleUnder,M.shingleEdge,M.shingleEdge],.17,.22,4.85);
+/* ridge cap segments ride with shingles */
+for(var ri=0;ri<16;ri++){
+  var cap=box(.72,.15,.62,M.shingle,-5.62+ri*.75,6.38,0,shingleGrp);
+  cap.userData.base=cap.position.clone();
+  cap.userData.normal=new THREE.Vector3(0,1,0); cap.userData.distMul=.86;
+}
+/* roof vents + pipe boot ride with shingles */
+[[1.2,5.62,1.62],[-2.8,5.62,1.62]].forEach(function(p){
+  var v=box(.46,.22,.46,std({color:0x6a7073,metalness:.65,roughness:.5}),p[0],p[1],p[2],shingleGrp);
+  v.rotation.x=roofAngle;
+  var lid=box(.56,.07,.56,std({color:0x565c5f,metalness:.65,roughness:.5}),p[0],p[1]+.14,p[2]-.07,shingleGrp);
+  lid.rotation.x=roofAngle;
+  [v,lid].forEach(function(m){
+    m.userData.base=m.position.clone();
+    m.userData.normal=new THREE.Vector3(0,Math.cos(roofAngle),Math.sin(roofAngle));
+  });
+});
+var pipe=cyl(.11,.14,.62,M.darkMetal,-4.2,5.95,-.85,shingleGrp,14);
+pipe.userData.base=pipe.position.clone();
+pipe.userData.normal=new THREE.Vector3(0,Math.cos(roofAngle),-Math.sin(roofAngle));
+
+/* eaves: soffit, fascia, copper gutters, downspouts with elbows */
+[1,-1].forEach(function(side){
+  var soffit=box(11.95,.07,.78,M.trim,0,3.66,side*4.42,house); soffit.castShadow=false;
+  box(11.95,.34,.09,M.trim,0,3.6,side*4.8,house);
+  var gut=new THREE.Mesh(new THREE.CylinderGeometry(.15,.15,11.95,18,1,true,0,Math.PI),
+    std({color:0x9a6132,metalness:.88,roughness:.34,envMapIntensity:1.15,side:THREE.DoubleSide}));
+  gut.rotation.z=Math.PI/2; gut.rotation.x=side>0?0:Math.PI;
+  gut.position.set(0,3.5,side*4.92); gut.castShadow=true; house.add(gut);
+  [-5.78,5.78].forEach(function(x){
+    cyl(.082,.082,3.42,M.copper,x,1.74,side*4.92,house,14);
+    var elbow=cyl(.082,.082,.5,M.copper,x,.28,side*5.1,house,14);
+    elbow.rotation.x=side*.85;
+    [.9,2.2,3.3].forEach(function(y){
+      var strap=new THREE.Mesh(new THREE.TorusGeometry(.09,.018,8,18),M.darkMetal);
+      strap.rotation.x=Math.PI/2; strap.position.set(x,y,side*4.92); house.add(strap);
+    });
+  });
+});
+/* trusses */
+var trussGrp=new THREE.Group(); house.add(trussGrp);
+layers.push({group:trussGrp,dist:.35});
+for(var ti=-5;ti<=5;ti++){
+  var tx=ti*1.05;
+  [1,-1].forEach(function(side){
+    var beam=new THREE.Mesh(new THREE.BoxGeometry(.12,.18,slopeLen-.35),M.truss);
+    beam.rotation.x=side*roofAngle;
+    beam.position.set(tx,4.76,side*2.22);
+    beam.castShadow=true; trussGrp.add(beam);
+    var diag=new THREE.Mesh(new THREE.BoxGeometry(.09,.13,2.6),M.truss);
+    diag.position.set(tx,4.42,side*1.55); diag.rotation.x=side*.62;
+    trussGrp.add(diag);
+  });
+  var tie=new THREE.Mesh(new THREE.BoxGeometry(.12,.18,8),M.truss);
+  tie.position.set(tx,3.66,0); trussGrp.add(tie);
+  var post=new THREE.Mesh(new THREE.BoxGeometry(.12,2.32,.15),M.truss);
+  post.position.set(tx,4.85,0); trussGrp.add(post);
+}
+trussGrp.children.forEach(function(m){
+  m.userData.base=m.position.clone(); m.userData.normal=new THREE.Vector3(0,1,0);
+});
+
+/* landscaping: mulch beds, edging, foliage-card shrubs and trees */
+var bed=box(11.6,.09,1.25,M.mulch,0,.045,4.72,scene); bed.castShadow=false;
+var bedL=box(1.25,.09,8.4,M.mulch,-6.15,.045,0,scene); bedL.castShadow=false;
+var bedR=box(1.25,.09,8.4,M.mulch,6.15,.045,0,scene); bedR.castShadow=false;
+var stoneGeo=new THREE.DodecahedronGeometry(.13,0);
+var stones=new THREE.InstancedMesh(stoneGeo,M.stone,64);
+var dummy=new THREE.Object3D();
+for(var si=0;si<64;si++){
+  dummy.position.set(-5.75+si*.182,.09,5.38+(Math.random()*.08-.04));
+  dummy.rotation.set(Math.random()*3,Math.random()*3,Math.random()*3);
+  var ss=.8+Math.random()*.55; dummy.scale.set(ss,ss*.7,ss);
+  dummy.updateMatrix(); stones.setMatrixAt(si,dummy.matrix);
+}
+stones.castShadow=true; stones.receiveShadow=true; scene.add(stones);
+
+var leafGeo=new THREE.PlaneGeometry(1,1);
+function foliage(cx,cy,cz,radius,count,parent,squash){
+  var inst=new THREE.InstancedMesh(leafGeo,M.leaf,count);
+  var col=new THREE.Color();
+  for(var i=0;i<count;i++){
+    var a=Math.random()*Math.PI*2, b=Math.acos(2*Math.random()-1), rr=radius*(.45+Math.random()*.6);
+    dummy.position.set(
+      cx+Math.sin(b)*Math.cos(a)*rr,
+      cy+Math.cos(b)*rr*(squash||.82),
+      cz+Math.sin(b)*Math.sin(a)*rr);
+    dummy.rotation.set(Math.random()*3,Math.random()*3,Math.random()*3);
+    var s=radius*(.5+Math.random()*.42);
+    dummy.scale.set(s,s,s);
+    dummy.updateMatrix(); inst.setMatrixAt(i,dummy.matrix);
+    col.setHSL(.27+Math.random()*.04,.34+Math.random()*.2,.34+Math.random()*.26);
+    inst.setColorAt(i,col);
+  }
+  inst.castShadow=true; inst.receiveShadow=true;
+  (parent||scene).add(inst); return inst;
+}
+function tree(x,z,s,lean){
+  var grp=new THREE.Group(); grp.position.set(x,0,z); grp.scale.setScalar(s);
+  grp.rotation.z=lean||0; scene.add(grp);
+  var trunk=cyl(.13,.3,3.1,M.bark,0,1.55,0,grp,12);
+  trunk.rotation.z=.04;
+  [[.7,3.4,.2,-.7],[-.75,3.55,-.15,.75],[.15,3.9,-.6,.25],[-.2,3.8,.65,-.3]].forEach(function(b){
+    var br=cyl(.045,.1,1.9,M.bark,b[0]*.55,b[1]-.55,b[2]*.55,grp,8);
+    br.rotation.z=b[3]; br.rotation.x=b[2]*.5;
+  });
+  var n=isMobile?56:115;
+  foliage(0,4.55,0,1.95,n,grp,.85);
+  foliage(-1.25,3.8,.35,1.25,(n*.55)|0,grp,.85);
+  foliage(1.3,3.95,-.3,1.3,(n*.55)|0,grp,.85);
+  foliage(.25,5.5,-.45,1.3,(n*.5)|0,grp,.85);
+  return grp;
+}
+tree(-11.8,-2.5,1.12,.02); tree(12.8,-5,1.28,-.015); tree(-11.4,7,.82,.03);
+tree(19,1.5,.78,-.02); tree(-17,-8,1.55,.01); tree(18,-10,1.65,-.01);
+tree(-20,3.5,1.35,.02); tree(21.5,2,1.4,-.02); tree(-8.5,-13,1.5,0); tree(9,-14,1.6,0);
+/* shrubs along facade */
+[[-4.9,4.75,.62],[-3.1,4.8,.5],[.35,4.78,.58],[2.9,4.8,.52],[5.05,4.72,.64],
+ [-6.15,2.6,.58],[6.15,-3.2,.58],[-6.15,-2.8,.5],[6.15,2.4,.5]].forEach(function(p){
+  foliage(p[0],p[2]*.78,p[1],p[2],isMobile?16:30,scene,.72);
+});
+/* flower accents in beds */
+var flowerGeo=new THREE.SphereGeometry(.045,8,6);
+var flowers=new THREE.InstancedMesh(flowerGeo,std({roughness:.8}),isMobile?26:56);
+var fcol=new THREE.Color();
+for(var fi=0;fi<flowers.count;fi++){
+  dummy.position.set(-5.4+Math.random()*10.8,.16+Math.random()*.14,4.35+Math.random()*.75);
+  dummy.rotation.set(0,0,0); dummy.scale.setScalar(.55+Math.random()*.55);
+  dummy.updateMatrix(); flowers.setMatrixAt(fi,dummy.matrix);
+  fcol.set(["#c94f42","#e8e2d2","#d98a4a","#b85a72"][(Math.random()*4)|0]);
+  flowers.setColorAt(fi,fcol);
+}
+scene.add(flowers);
+/* grass tufts near house and driveway edges */
+var tuftCount=isMobile?0:0;
+var tufts=new THREE.InstancedMesh(new THREE.PlaneGeometry(.3,.22),M.tuft,tuftCount);
+for(var gi=0;gi<tuftCount;gi++){
+  var gx,gz,tries=0;
+  do{
+    gx=-15+Math.random()*30; gz=-7+Math.random()*21; tries++;
+  }while(tries<8 && ((Math.abs(gx)<6.6&&Math.abs(gz)<5.6)||(gx>1.6&&gx<6.7&&gz>4)||(Math.abs(gx+1.6)<1.2&&gz>4)));
+  dummy.position.set(gx,.1,gz);
+  dummy.rotation.set(0,Math.random()*Math.PI,0);
+  dummy.scale.setScalar(.6+Math.random()*.7);
+  dummy.updateMatrix(); tufts.setMatrixAt(gi,dummy.matrix);
+}
+tufts.receiveShadow=true; scene.add(tufts);
+
+/* distant neighbor silhouettes + treeline for depth */
+function neighbor(x,z,ry,wallColor){
+  var grp=new THREE.Group(); grp.position.set(x,0,z); grp.rotation.y=ry; scene.add(grp);
+  var wall=std({map:brickTex,color:wallColor,roughness:.95,envMapIntensity:.3});
+  box(10,3.4,7.5,wall,0,1.7,0,grp);
+  [1,-1].forEach(function(side){
+    var slab=box(10.8,.16,4.9,M.shingle,0,4.55,side*2.05,grp);
+    slab.rotation.x=side*Math.atan2(2.3,4.2);
+  });
+  foliage(-6.5,3.4,2,1.9,26,grp,.85);
+  foliage(6.8,3.1,-1,1.6,22,grp,.85);
+}
+neighbor(-28,-9,.5,0xb9a894); neighbor(29,-11,-.45,0xa89a8c); neighbor(-31,10,.9,0xc2b096);
+box(.62,.34,.36,M.darkMetal,8.6,1.18,14.4,scene);
+box(.05,.3,.05,std({color:0xc23b2a,roughness:.6}),8.92,1.32,14.4,scene);
+
+/* gutter water particles */
+var waterCount=isMobile?260:520;
+var wGeo=new THREE.BufferGeometry();
+var wPos=new Float32Array(waterCount*3);
+var wSeed=new Float32Array(waterCount*2);
+for(var wi=0;wi<waterCount;wi++){ wSeed[wi*2]=Math.random(); wSeed[wi*2+1]=.5+Math.random(); }
+wGeo.setAttribute("position",new THREE.BufferAttribute(wPos,3));
+var waterMat=new THREE.PointsMaterial({color:0xd6f0fc,size:.14,transparent:true,opacity:0,depthWrite:false,blending:THREE.AdditiveBlending});
+var water=new THREE.Points(wGeo,waterMat); scene.add(water);
+function updateWater(t,alpha){
+  waterMat.opacity=alpha*.9;
+  if(alpha<=0.01){ water.visible=false; return; }
+  water.visible=true;
+  for(var i=0;i<waterCount;i++){
+    var u=(wSeed[i*2]+t*.14*wSeed[i*2+1])%1;
+    var x,y,z=4.94;
+    if(u<.78){ x=-5.7+ (u/.78)*11.4; y=3.60+Math.sin(u*40+t*6)*.015; }
+    else { var v=(u-.78)/.22; x=5.7; y=3.5-v*3.3; }
+    wPos[i*3]=x; wPos[i*3+1]=y; wPos[i*3+2]=z;
+  }
+  wGeo.attributes.position.needsUpdate=true;
+}
+
+/* camera poses + scene windows */
+var poses=[
+  {p:new THREE.Vector3(14.6,3.85,19.6), l:new THREE.Vector3(-1.1,2.95,0)},
+  {p:new THREE.Vector3(-19.5,10.2,16.5), l:new THREE.Vector3(.6,5.7,0)},
+  {p:new THREE.Vector3(8.8,4.3,11.2), l:new THREE.Vector3(3.0,3.45,4.75)},
+  {p:new THREE.Vector3(-3.2,6.8,26.5), l:new THREE.Vector3(0,3.3,0)}
+];
+var windows4=[[0,.16],[.30,.46],[.58,.74],[.86,1.01]];
+function smooth(a,b,x){ var t=Math.min(1,Math.max(0,(x-a)/(b-a))); return t*t*(3-2*t); }
+function poseAt(p,outP,outL){
+  var seg=Math.min(2,Math.floor(p*3));
+  var local=smooth(0,1,p*3-seg);
+  outP.lerpVectors(poses[seg].p,poses[seg+1].p,local);
+  outL.lerpVectors(poses[seg].l,poses[seg+1].l,local);
+}
+var labelAnchors=[
+  new THREE.Vector3(5.1,5.75,2.35), new THREE.Vector3(5.1,5.05,2.95),
+  new THREE.Vector3(5.1,4.4,3.55), new THREE.Vector3(5.1,3.95,1.9)
+];
+
+/* scroll progress with inertia */
+var targetP=0, currentP=0;
+var stageEl=document.getElementById("stage");
+function readProgress(){
+  var r=stageEl.getBoundingClientRect();
+  var total=stageEl.offsetHeight-window.innerHeight;
+  targetP=Math.min(1,Math.max(0,-r.top/total));
+}
+if(window.Lenis && !reduced){
+  var lenis=new Lenis({duration:1.25, smoothWheel:true});
+  if(window.gsap){
+    lenis.on("scroll", function(){ if(window.ScrollTrigger) ScrollTrigger.update(); readProgress(); onScrollHeader(); });
+    gsap.ticker.add(function(time){ lenis.raf(time*1000); });
+    gsap.ticker.lagSmoothing(0);
+  } else {
+    function raf(t){ lenis.raf(t); readProgress(); requestAnimationFrame(raf); }
+    requestAnimationFrame(raf);
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener("click",function(e){
+      var t=document.querySelector(a.getAttribute("href"));
+      if(t){ e.preventDefault(); lenis.scrollTo(t,{offset:0,duration:1.4}); }
+    });
+  });
+} else {
+  window.addEventListener("scroll",readProgress,{passive:true});
+}
+readProgress();
+var qaP=new URLSearchParams(location.search).get("p");
+if(qaP!==null){ targetP=Math.min(1,Math.max(0,parseFloat(qaP)||0)); }
+currentP=targetP;
+
+/* drag rotate with inertia */
+var dragAz=0, dragVel=0, dragging=false, lastX=0;
+canvas.addEventListener("pointerdown",function(e){ dragging=true; lastX=e.clientX; dragVel=0; canvas.setPointerCapture(e.pointerId); });
+canvas.addEventListener("pointermove",function(e){
+  if(!dragging) return;
+  var dx=e.clientX-lastX; lastX=e.clientX;
+  dragVel=dx*.00022; dragAz+=dx*.0035;
+  dragAz=Math.max(-.85,Math.min(.85,dragAz));
+});
+function endDrag(){ dragging=false; }
+canvas.addEventListener("pointerup",endDrag);
+canvas.addEventListener("pointercancel",endDrag);
+
+/* resize */
+function resize(){
+  var w=canvas.clientWidth||window.innerWidth, h=canvas.clientHeight||window.innerHeight;
+  renderer.setSize(w,h,false);
+  camera.aspect=w/h;
+  camera.fov = camera.aspect<.8 ? 54 : 42;
+  camera.updateProjectionMatrix();
+}
+window.addEventListener("resize",resize); resize();
+
+/* render loop, pauses offscreen */
+var stageVisible=true;
+new IntersectionObserver(function(en){ stageVisible=en[0].isIntersecting; },{threshold:0})
+  .observe(stageEl);
+var camP=new THREE.Vector3(), camL=new THREE.Vector3(), tmpV=new THREE.Vector3();
+var clock=new THREE.Clock();
+var interacted=false;
+window.addEventListener("scroll",function(){ interacted=true; },{passive:true,once:true});
+
+function frame(){
+  requestAnimationFrame(frame);
+  if(!stageVisible) return;
+  var dt=Math.min(clock.getDelta(),.12);
+  var t=clock.elapsedTime;
+  /* inertia: rendered progress chases scroll target, time based */
+  currentP += (targetP-currentP)*(reduced?1:(1-Math.exp(-dt*5.5)));
+  if(Math.abs(targetP-currentP)<.0004) currentP=targetP;
+  var p=reduced?0:currentP;
+
+  if(!dragging){ dragAz+=dragVel*dt*60; dragVel*=Math.exp(-dt*3.2); dragAz*=Math.exp(-dt*.12); }
+  poseAt(p,camP,camL);
+  if(!interacted && !reduced){ camP.x+=Math.sin(t*.16)*.35; camP.y+=Math.sin(t*.11)*.12; }
+  /* azimuth offset around look target */
+  tmpV.copy(camP).sub(camL);
+  var ang=Math.atan2(tmpV.x,tmpV.z)+dragAz;
+  var exWin=smooth(.20,.40,p)*(1-smooth(.50,.66,p));
+  var rad=Math.hypot(tmpV.x,tmpV.z)*(camera.aspect<.8?(1.16+.42*exWin):1);
+  camera.position.set(camL.x+Math.sin(ang)*rad, camP.y, camL.z+Math.cos(ang)*rad);
+  camera.lookAt(camL);
+
+  /* explode */
+  var ex=reduced?0:(smooth(.20,.40,p)*(1-smooth(.50,.66,p)));
+  layers.forEach(function(L){
+    L.group.children.forEach(function(m){
+      if(!m.userData.base) return;
+      m.position.copy(m.userData.base).addScaledVector(m.userData.normal, ex*L.dist*(m.userData.distMul||1));
+    });
+  });
+  /* water + warmth */
+  updateWater(t, reduced?0:smooth(.58,.68,p)*(1-smooth(.78,.88,p)));
+  sky.material.uniforms.warm.value=smooth(.7,1,p);
+  sun.intensity=3.4+smooth(.7,1,p)*.6;
+  bounce.intensity=.55*(reduced?0:(smooth(.20,.40,p)*(1-smooth(.50,.66,p))));
+
+  /* copy scenes */
+  var best=0,bestA=-1;
+  windows4.forEach(function(w,i){
+    var a=smooth(w[0]-.045,w[0]+.015,p)*(1-smooth(w[1]-.015,w[1]+.04,p));
+    if(i===0) a=1-smooth(.13,.20,p);
+    if(i===3) a=smooth(.84,.92,p);
+    if(a>bestA){bestA=a;best=i;}
+  });
+  showScene(reduced?0:best, reduced?1:Math.max(0,Math.min(1,bestA)));
+  progressFill.style.transform="scaleY("+p+")";
+
+  /* layer labels projected */
+  var labelA=smooth(.31,.39,p)*(1-smooth(.47,.55,p));
+  labels.forEach(function(el,i){
+    if(labelA<=0.02){ el.style.opacity=0; return; }
+    tmpV.copy(labelAnchors[i]); if(camera.aspect<.8) tmpV.x=1.7;
+    tmpV.y+=ex*[4.85,3.2,1.75,.35][i]*.87; tmpV.z+=ex*[4.85,3.2,1.75,.35][i]*.48;
+    tmpV.project(camera);
+    el.style.left=((tmpV.x*.5+.5)*canvas.clientWidth)+"px";
+    el.style.top=((-tmpV.y*.5+.5)*canvas.clientHeight)+"px";
+    el.style.opacity=labelA;
+  });
+
+  renderer.render(scene,camera);
+}
+frame();
+})();
+</script>
+</body>
+</html>
