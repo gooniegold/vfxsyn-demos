@@ -61,6 +61,25 @@ button{background:var(--accent);color:#fff;border:0;font:inherit;font-weight:700
 .footnote{border-top:2px solid var(--ink);padding-top:18px;font-size:.94rem;color:var(--mut)}
 footer{margin-top:34px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:"IBM Plex Mono",monospace;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
 .callbar{display:none}
+
+#book{scroll-margin-top:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-family:"IBM Plex Mono",monospace;font-size:.82rem;border:1.5px solid var(--ink);background:#fff;color:var(--ink);padding:10px 12px;cursor:pointer;width:auto;margin:0;text-align:center}
+.chip small{display:block;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.chip[aria-pressed="true"] small{color:#fff}
+form fieldset{border:0;margin:0;padding:0}
+form legend{font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;padding:0 0 8px}
+.confirm{display:none;border:1.5px solid var(--ink);background:#fff;padding:22px;margin-top:24px}
+.confirm.show{display:block}
+.confirm h3{margin:.2em 0 .4em;font-size:1.4rem}
+.confirm table{margin-top:10px}
+.confirm .btn{display:inline-block;margin-top:18px}
+
+.chip:disabled{opacity:.45;cursor:not-allowed;text-decoration:line-through}
+.chip em{display:block;font-style:normal;font-size:.65rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.demonote{font-size:.85rem;opacity:.75}
+
 @media(max-width:840px){.layout{grid-template-columns:1fr}.rail{position:static}.rail nav{display:flex;flex-wrap:wrap;gap:0 18px}.rail a{border:0;padding:5px 0}
 .dochead .row{grid-template-columns:1fr}.dochead .cell+.cell{border-left:0;border-top:1px solid var(--ink);text-align:left}
 tbody th{width:38%}.clause{grid-template-columns:52px 1fr}.sigline{grid-template-columns:1fr}
@@ -89,7 +108,7 @@ tbody th{width:38%}.clause{grid-template-columns:52px 1fr}.sigline{grid-template
    <a href="#drawing"><b>3.0</b> Slab drawing</a>
    <a href="#process"><b>4.0</b> Process</a>
    <a href="#memo"><b>5.0</b> Memo</a>
-   <a href="#bid"><b>6.0</b> Bid request</a>
+   <a href="#book"><b>6.0</b> Consultation</a>
   </nav>
   <div class="railcall">FREE ESTIMATES<br><a href="tel:+15152490490"><b>515-249-0490</b></a><br><a href="sms:+15152490490">Text instead</a></div>
  </aside>
@@ -106,7 +125,7 @@ tbody th{width:38%}.clause{grid-template-columns:52px 1fr}.sigline{grid-template
    <tr><th>Based in</th><td>Altoona, Iowa</td></tr>
    <tr><th>Contact</th><td>Call or text <a href="tel:+15152490490"><b>515-249-0490</b></a></td></tr>
   </table>
-  <div class="ctarow"><a class="btn" href="#bid">Request a Free Estimate</a><a class="btn alt" href="sms:+15152490490">Text 515-249-0490</a></div>
+  <div class="ctarow"><a class="btn" href="#book">Book a consultation</a><a class="btn alt" href="sms:+15152490490">Text 515-249-0490</a></div>
  </section>
 
  <section class="spec" id="services">
@@ -196,22 +215,32 @@ tbody th{width:38%}.clause{grid-template-columns:52px 1fr}.sigline{grid-template
   </div>
  </section>
 
- <section class="spec" id="bid">
-  <div class="secno">6.0 / BID REQUEST FORM</div>
-  <h2>Get your free estimate.</h2>
-  <p>Concrete or construction, fill in the form and it opens a text to Dawson Solutions, ready to send. Or call or text <a href="tel:+15152490490"><b>515-249-0490</b></a>.</p>
+ <section class="spec" id="book">
+  <div class="secno">6.0 / CONSULTATION BOOKING</div>
+  <h2>Book a consultation.</h2>
+  <p>Pick a day and time to talk through the project and get your free estimate started. This sends a request by text. Nothing is booked until Dawson Solutions replies and confirms. Or call or text <a href="tel:+15152490490"><b>515-249-0490</b></a>.</p>
+  <p class="demonote">Demo note: live version syncs with your calendar so taken times close automatically.</p>
   <form id="bidform">
-   <table><caption>Form 6.1 / Estimate request</caption>
+   <table><caption>Form 6.1 / Consultation request</caption>
     <tr><th><label for="bname">Name</label></th><td><input id="bname" name="name" autocomplete="name" required placeholder="Your name"></td></tr>
     <tr><th><label for="bphone">Phone</label></th><td><input id="bphone" name="phone" type="tel" autocomplete="tel" required placeholder="Best number"></td></tr>
-    <tr><th><label for="btype">Work type</label></th><td><select id="btype" name="type"><option>Concrete work</option><option>Construction work</option><option>Not sure yet</option></select></td></tr>
-    <tr><th><label for="bwhere">Project location</label></th><td><input id="bwhere" name="where" placeholder="City or neighborhood"></td></tr>
+    <tr><th><label for="btype">Work type</label></th><td><select id="btype" name="service"><option>Concrete work</option><option>Construction work</option></select></td></tr>
+    <tr><th><label for="baddr">Project address</label></th><td><input id="baddr" name="address" autocomplete="street-address" required placeholder="Where the project is"></td></tr>
     <tr><th><label for="bsize">Rough size</label></th><td><input id="bsize" name="size" placeholder="If you know it"></td></tr>
-    <tr><th><label for="bdesc">Scope</label></th><td><textarea id="bdesc" name="desc" rows="4" required placeholder="What you want built or poured"></textarea></td></tr>
+    <tr><th>Day</th><td><fieldset><legend>Day, Monday to Saturday</legend><div class="chips" id="daychips" role="group" aria-label="Choose a consultation day"></div></fieldset></td></tr>
+    <tr><th>Time</th><td><fieldset><legend>Consultation time</legend><div class="chips" id="timechips" role="group" aria-label="Choose a consultation time"></div></fieldset></td></tr>
+    <tr><th><label for="bdesc">Scope / notes</label></th><td><textarea id="bdesc" name="notes" rows="4" placeholder="What you want built or poured"></textarea></td></tr>
    </table>
-   <button type="submit">Submit bid request by text to 515-249-0490</button>
-   <p class="fine">Submitting opens your text app with the form filled in. Nothing is sent until you press send there.</p>
+   <button type="submit">Review my consultation request</button>
+   <p class="fine">No payment, no obligation. You will review a summary, then send the request by text to 515-249-0490.</p>
   </form>
+  <div class="confirm" id="bookconfirm" aria-live="polite">
+   <div class="label">Table 6.2 / Your request</div>
+   <h3>Almost done. Send it to Dawson Solutions.</h3>
+   <table id="confirmtable"></table>
+   <p class="fine">Tap below and your text app opens with everything filled in. Press send there, and Dawson Solutions will reply to confirm your consultation.</p>
+   <a class="btn" id="sendtext" href="sms:+15152490490">Send request by text to 515-249-0490</a>
+  </div>
  </section>
 
  <p class="footnote"><b>Note on reviews:</b> customer reviews will live here once they are collected for this site. In the meantime, call or text and ask anything you need to know before booking.</p>
@@ -223,7 +252,7 @@ tbody th{width:38%}.clause{grid-template-columns:52px 1fr}.sigline{grid-template
  <div>Demo by VFXSYN Web Design</div>
 </footer>
 </div>
-<div class="callbar"><a href="tel:+15152490490">Call</a><a href="sms:+15152490490">Text</a><a class="hot" href="#bid">Free Estimate</a></div>
+<div class="callbar"><a href="tel:+15152490490">Call</a><a href="sms:+15152490490">Text</a><a class="hot" href="#book">Book</a></div>
 <script>
 (function(){
  var wrap=document.getElementById('drawingwrap');
@@ -249,11 +278,72 @@ tbody th{width:38%}.clause{grid-template-columns:52px 1fr}.sigline{grid-template
   window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(update);}},{passive:true});
   window.addEventListener('resize',update);update();
  }
- document.getElementById('bidform').addEventListener('submit',function(ev){
-  ev.preventDefault();var f=new FormData(ev.target);
-  var body='Free estimate request: '+f.get('name')+' ('+f.get('phone')+'). '+f.get('type')+' in '+ (f.get('where')||'Altoona area') +'. Size: '+(f.get('size')||'not sure')+'. Scope: '+f.get('desc');
-  location.href='sms:+15152490490?&body='+encodeURIComponent(body);
- });
+ (function(){
+  /* AVAILABILITY CONFIG (demo data): the live version replaces this one object
+     with a Google Calendar free/busy, Cal.com, or GoHighLevel feed. No UI change.
+     hours: [open, close] in 24h by weekday (0 = Sunday, missing = closed).
+     taken / fullDays: demo seed keyed by days-from-today offset, slot indexes. */
+  var AVAILABILITY={hours:{1:[9,17],2:[9,17],3:[9,17],4:[9,17],5:[9,17],6:[9,13]},slotMinutes:45,bufferMinutes:15,blackouts:[],taken:{1:[0],2:[1],5:[0,2]},fullDays:[4]};
+  var selDay=null,selTime=null;
+  var dayBox=document.getElementById('daychips'),timeBox=document.getElementById('timechips');
+  var days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  var months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  
+  function fmt(mins){var h=Math.floor(mins/60),m=mins%60,ap=h>=12?'PM':'AM';h=h%12;if(h===0)h=12;return h+':'+(m<10?'0':'')+m+' '+ap;}
+  function slotsFor(dt,offset){
+   var hrs=AVAILABILITY.hours[dt.getDay()];if(!hrs)return[];
+   var now=new Date(),out=[],i=0;
+   for(var start=hrs[0]*60;start+AVAILABILITY.slotMinutes<=hrs[1]*60;start+=AVAILABILITY.slotMinutes+AVAILABILITY.bufferMinutes){
+    var taken=(AVAILABILITY.taken[offset]||[]).indexOf(i)>=0||AVAILABILITY.fullDays.indexOf(offset)>=0||AVAILABILITY.blackouts.indexOf(offset)>=0;
+    var past=offset===0&&start<=now.getHours()*60+now.getMinutes();
+    out.push({label:fmt(start),taken:taken,past:past,open:!taken&&!past});i++;
+   }
+   return out;
+  }
+  function renderTimes(dt,offset){
+   selTime=null;timeBox.innerHTML='';
+   slotsFor(dt,offset).forEach(function(slot){
+    var b=document.createElement('button');b.type='button';b.className='chip';b.setAttribute('aria-pressed','false');
+    b.innerHTML=slot.label+(slot.open?'':'<em>'+(slot.past?'Past':'Taken')+'</em>');
+    b.setAttribute('aria-label',slot.label+(slot.open?'':', '+(slot.past?'Past':'Taken')));
+    if(!slot.open){b.disabled=true;}
+    else{b.addEventListener('click',function(){selTime=slot.label;timeBox.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true')});}
+    timeBox.appendChild(b);
+   });
+  }
+  var added=0,offset=0,firstOpen=null;
+  while(added<14&&offset<30){
+   (function(off){
+    var dt=new Date();dt.setDate(dt.getDate()+off);
+    if(!AVAILABILITY.hours[dt.getDay()])return;
+    var openCount=slotsFor(dt,off).filter(function(x){return x.open}).length;
+    var label=days[dt.getDay()]+', '+months[dt.getMonth()]+' '+dt.getDate();
+    var b=document.createElement('button');b.type='button';b.className='chip';b.setAttribute('aria-pressed','false');
+    b.setAttribute('aria-label',label+(openCount?'':', fully booked'));
+    b.innerHTML='<small>'+days[dt.getDay()].slice(0,3)+'</small>'+months[dt.getMonth()]+' '+dt.getDate()+(openCount?'':'<em>'+'Full'+'</em>');
+    if(!openCount){b.disabled=true;}
+    else{
+     b.addEventListener('click',function(){selDay=label;dayBox.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');renderTimes(dt,off);});
+     if(!firstOpen)firstOpen=b;
+    }
+    dayBox.appendChild(b);added++;
+   })(offset);
+   offset++;
+  }
+  if(firstOpen)firstOpen.click();
+  document.getElementById('bidform').addEventListener('submit',function(ev){
+   ev.preventDefault();
+   if(!selDay||!selTime){alert('Pick a day and a time first.');return;}
+   var f=new FormData(ev.target);
+   var rows=(function(){var r=[['Work type',f.get('service')],['Day',selDay],['Time',selTime],['Name',f.get('name')],['Phone',f.get('phone')],['Project address',f.get('address')]];if(f.get('size'))r.push(['Rough size',f.get('size')]);if(f.get('notes'))r.push(['Scope',f.get('notes')]);return r;})();
+   document.getElementById('confirmtable').innerHTML=rows.map(function(r){return '<tr><th>'+r[0]+'</th><td></td></tr>'}).join('');
+   var tds=document.querySelectorAll('#confirmtable td');
+   rows.forEach(function(r,i){tds[i].textContent=r[1]});
+   document.getElementById('sendtext').href='sms:+15152490490?&body='+encodeURIComponent('Hi Dawson Solutions, consultation request for a free estimate. '+rows.map(function(r){return r[0]+': '+r[1]}).join('. ')+'. Please confirm if that time works.');
+   var c=document.getElementById('bookconfirm');c.classList.add('show');
+   c.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+  });
+ })();
 })();
 </script>
 </body></html>

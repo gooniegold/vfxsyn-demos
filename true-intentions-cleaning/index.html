@@ -74,6 +74,32 @@ footer{border-top:3px double var(--ink);padding:30px 24px 110px;text-align:cente
 @media(max-width:700px){body{padding-bottom:64px}.sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:9;background:var(--paper);border-top:1px solid var(--line);font-family:Helvetica,Arial,sans-serif}
 .sticky a{flex:1;text-align:center;padding:16px 8px;text-decoration:none;font-weight:700}
 .sticky a:first-child{background:var(--acc);color:#fff}}
+
+/* BOOKING, EDITORIAL CHECKLIST */
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;font-family:Helvetica,Arial,sans-serif}
+.hero-cta .btn{margin:0}
+.bk-label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);display:block;font-family:Helvetica,Arial,sans-serif}
+.bk-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.bk-chip{background:var(--bg);border:1.5px solid var(--ink);border-radius:3px;color:var(--ink);padding:10px 14px 10px 36px;position:relative;font-family:Helvetica,Arial,sans-serif;font-size:15px;font-weight:700;cursor:pointer;width:auto;grid-column:auto;text-align:left}
+.bk-chip:before{content:"";position:absolute;left:11px;top:50%;transform:translateY(-50%);width:14px;height:14px;border:2px solid var(--ink);border-radius:2px;background:var(--paper)}
+.bk-chip small{display:block;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut);font-weight:700}
+.bk-chip[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#fff}
+.bk-chip[aria-pressed="true"]:before{background:#fff;border-color:#fff;box-shadow:inset 0 0 0 3px var(--acc)}
+.bk-chip[aria-pressed="true"] small{color:#d7ece5}
+.bk-chip:focus-visible,.book button:focus-visible,.book a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.bk-confirm{display:none;border:1.5px dashed var(--acc);padding:26px;margin-top:26px;background:var(--bg)}
+.bk-confirm.show{display:block}
+.bk-confirm h3{font-size:26px;font-weight:400;font-style:italic;margin:6px 0 14px}
+.bk-confirm table{width:100%;border-collapse:collapse;font-family:Helvetica,Arial,sans-serif;font-size:15px}
+.bk-confirm th,.bk-confirm td{border-bottom:1px solid var(--line);padding:9px 6px;text-align:left;vertical-align:top}
+.bk-confirm th{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);width:32%}
+.bk-confirm .btn{margin:18px 0 0}
+.bk-fine{font-size:14px;color:var(--mut);margin-top:12px;text-align:center;font-family:Helvetica,Arial,sans-serif}
+@media(max-width:640px){.bk-chip{flex:1 1 30%;padding-left:32px}.bk-confirm{padding:20px 16px}}
+
+.bk-chip:disabled{opacity:.45;cursor:not-allowed;text-decoration:line-through}
+.bk-chip:disabled small{text-decoration:none}
+.bk-empty{color:var(--mut);font-size:15px;padding:10px 2px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.box path{transition:none}}
 </style></head><body>
 <header class="masthead">
@@ -91,21 +117,35 @@ footer{border-top:3px double var(--ink);padding:30px 24px 110px;text-align:cente
 <h1>A clean home,<br><em>on your schedule.</em></h1>
 <p class="lede">True Intentions LLC keeps homes and offices clean across the metro, from weekly upkeep to deep cleans and move in, move out resets. Weekend appointments are available for households that cannot do weekdays.</p>
 <p class="byline">Licensed and insured. Owned and run by <b>Mackenzie Haltom</b>. Recurring weekly, biweekly, or monthly, plus deep, move in/out, office, and organization.</p>
+<div class="hero-cta"><a class="btn" href="#book">Book a cleaning</a><a class="btn ghost" href="tel:+15156617294">Call 515-661-7294</a></div>
 </div>
 
 <div class="col"><div class="book" id="book">
-<p class="kick">Start here</p>
-<h2>Ask for your quote</h2>
-<p>Every home is different, so quotes are personal. Tell us about your space and this opens an email to us, ready to send. No guessing games.</p>
-<form id="quoteForm">
-<div><label for="nm">Your name</label><input id="nm" name="name" autocomplete="name" required></div>
-<div><label for="sv">Kind of clean</label><select id="sv" name="service">
+<p class="kick">Book a cleaning</p>
+<h2>Pick a day, we will confirm it.</h2>
+<p>Choose your clean, a day, and a start time, weekends included. This sends a request by email, and Mackenzie confirms your spot by reply. Nothing is booked until you hear back, and every quote is personal to your home.</p>
+<form id="bookForm">
+<div class="full"><label for="sv">Kind of clean</label><select id="sv" name="service">
 <option>Weekly, biweekly, or monthly</option><option>Deep cleaning</option><option>Move in or move out</option><option>Office cleaning</option><option>Organization</option></select></div>
+<div class="full"><span class="bk-label" id="bk-day-label">Day, Monday to Saturday</span><div class="bk-chips" id="bk-days" role="group" aria-labelledby="bk-day-label"></div></div>
+<div class="full"><span class="bk-label" id="bk-time-label">Start time</span><div class="bk-chips" id="bk-times" role="group" aria-labelledby="bk-time-label"></div></div>
+<div><label for="nm">Your name</label><input id="nm" name="name" autocomplete="name" required></div>
+<div><label for="ph">Phone</label><input id="ph" name="phone" type="tel" autocomplete="tel" required></div>
+<div class="full"><label for="ad">Address</label><input id="ad" name="address" autocomplete="street-address" required></div>
 <div><label for="ar">Town</label><input id="ar" name="area" placeholder="Grimes, Ankeny, Ames..."></div>
 <div><label for="sz">Home size</label><input id="sz" name="size" placeholder="Beds, baths, rough size"></div>
-<div class="full"><label for="ms">Anything we should know</label><textarea id="ms" name="message" rows="3" placeholder="Weekend appointment, pets, priorities..."></textarea></div>
-<button type="submit">Email my quote request</button>
+<div class="full"><label for="ms">Anything we should know (optional)</label><textarea id="ms" name="notes" rows="3" placeholder="Pets, priorities, gate codes..."></textarea></div>
+<button type="submit">Review my cleaning request</button>
 </form>
+<p class="bk-fine">Request only. Mackenzie replies to confirm the day, time, and quote.</p>
+<p class="bk-fine" style="margin-top:14px">Demo note: live version syncs with your calendar so taken times close automatically.</p>
+<div class="bk-confirm" id="bk-confirm" aria-live="polite">
+<p class="kick">Your request</p>
+<h3>Almost done. Send it to Mackenzie.</h3>
+<table id="bk-table"></table>
+<p style="margin-top:14px">Tap below and your email app opens with everything filled in. Press send there, and Mackenzie will reply to confirm your cleaning.</p>
+<a class="btn" id="bk-send" href="mailto:Service@trueintentionsllc.info">Send request by email</a>
+</div>
 <p class="alt">Prefer to talk? Call <a href="tel:+15156617294">515-661-7294</a> or email <a href="mailto:Service@trueintentionsllc.info">Service@trueintentionsllc.info</a></p>
 </div></div>
 
@@ -161,20 +201,107 @@ footer{border-top:3px double var(--ink);padding:30px 24px 110px;text-align:cente
 <p class="kick">Get a quote</p>
 <h2>Come home to clean.</h2>
 <p class="sub" style="margin:0 auto 24px">Email True Intentions LLC or call Mackenzie Haltom to talk through your home and schedule.</p>
-<a class="btn" href="mailto:Service@trueintentionsllc.info">Email for a quote</a>
+<a class="btn" href="#book">Book a cleaning</a>
 <a class="btn ghost" href="tel:+15156617294">Call 515-661-7294</a>
 </div>
 </main>
 <footer><b style="color:var(--ink)">True Intentions LLC</b> · Cleaning · Des Moines metro<br>
 <a href="mailto:Service@trueintentionsllc.info">Service@trueintentionsllc.info</a> · <a href="tel:+15156617294">515-661-7294</a><br>
 Demo by VFXSYN Web Design</footer>
-<div class="sticky"><a href="#book">Get a quote</a><a href="tel:+15156617294">Call 515-661-7294</a></div>
+<div class="sticky"><a href="#book">Book a cleaning</a><a href="tel:+15156617294">Call 515-661-7294</a></div>
 <script>
 var io=new IntersectionObserver(function(es){es.forEach(function(e){
 if(e.isIntersecting){e.target.classList.add('done');io.unobserve(e.target)}})},{threshold:.55});
 document.querySelectorAll('#checks li').forEach(function(li){io.observe(li)});
-document.getElementById('quoteForm').addEventListener('submit',function(ev){
-ev.preventDefault();var f=ev.target;
-var body='Name: '+f.name.value+'\nKind of clean: '+f.service.value+'\nTown: '+f.area.value+'\nHome size: '+f.size.value+'\n\n'+f.message.value;
-location.href='mailto:Service@trueintentionsllc.info?subject='+encodeURIComponent('Quote request: '+f.service.value)+'&body='+encodeURIComponent(body);});
+(function(){
+ /* AVAILABILITY CONFIG: edit this one object to set real availability.
+    hours: open hours by weekday (0=Sunday, 6=Saturday), [open, close] in 24h.
+    slotMinutes: length of one booking. bufferMinutes: gap kept between bookings.
+    blackouts: closed dates as "YYYY-MM-DD". taken: booked starts by date,
+    e.g. {"2027-01-05":["8:00 AM"]}.
+    Live version: replace this object with a Google Calendar free/busy,
+    Cal.com, or GoHighLevel feed. The booking UI below does not change. */
+ var AVAILABILITY={hours:{1:[8,18],2:[8,18],3:[8,18],4:[8,18],5:[8,18],6:[8,18]},slotMinutes:180,bufferMinutes:30,blackouts:[],taken:{}};
+ var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ var selDay=null,selTime=null;
+ var dayBox=document.getElementById('bk-days'),timeBox=document.getElementById('bk-times');
+ var days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+ var months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+ function fmt(mins){var h=Math.floor(mins/60),m=mins%60,ap=h>=12?'PM':'AM';h=h%12;if(h===0)h=12;
+  return h+':'+(m<10?'0':'')+m+' '+ap;}
+ function iso(dt){return dt.getFullYear()+'-'+('0'+(dt.getMonth()+1)).slice(-2)+'-'+('0'+dt.getDate()).slice(-2);}
+ /* Demo seed only, so taken and full states show before a calendar is connected.
+    Deterministic per date. The live feed fills AVAILABILITY.taken instead. */
+ function demoTaken(dt,idx,dayIdx){if(dayIdx===4)return true;
+  return (dt.getFullYear()*372+(dt.getMonth()+1)*31+dt.getDate()+idx*13)%4===0;}
+ function slotsFor(dt,dayIdx){
+  var h=AVAILABILITY.hours[dt.getDay()];if(!h)return[];
+  if(AVAILABILITY.blackouts.indexOf(iso(dt))>-1)return[];
+  var out=[],start=h[0]*60,close=h[1]*60,now=new Date();
+  while(start+AVAILABILITY.slotMinutes<=close){
+   var end=start+AVAILABILITY.slotMinutes;
+   var when=new Date(dt.getFullYear(),dt.getMonth(),dt.getDate(),Math.floor(start/60),start%60);
+   var taken=(AVAILABILITY.taken[iso(dt)]||[]).indexOf(fmt(start))>-1||demoTaken(dt,out.length,dayIdx);
+   out.push({label:fmt(start)+' to '+fmt(end),start:fmt(start),past:when<=now,taken:taken});
+   start=end+AVAILABILITY.bufferMinutes;
+  }
+  if(out.length&&out.every(function(x){return x.taken&&!x.past})&&dayIdx!==4)out[out.length-1].taken=false;
+  return out;
+ }
+ function renderTimes(dt,dayIdx){
+  selTime=null;timeBox.innerHTML='';
+  slotsFor(dt,dayIdx).forEach(function(sl){
+   var b=document.createElement('button');b.type='button';b.className='bk-chip';
+   b.setAttribute('aria-pressed','false');
+   if(sl.past||sl.taken){b.disabled=true;
+    b.innerHTML=sl.label+'<small>'+(sl.past?'Passed':'Taken')+'</small>';
+    b.setAttribute('aria-label',sl.label+(sl.past?', already passed':', taken'));}
+   else{b.textContent=sl.label;
+    b.addEventListener('click',function(){selTime=sl.label;
+     timeBox.querySelectorAll('.bk-chip').forEach(function(c){c.setAttribute('aria-pressed','false')});
+     b.setAttribute('aria-pressed','true')});}
+   timeBox.appendChild(b);
+  });
+ }
+ var added=0,d=new Date(),firstOpen=null;
+ while(added<14){
+  if(AVAILABILITY.hours[d.getDay()]){
+   (function(dt,dayIdx){
+    var label=days[dt.getDay()]+', '+months[dt.getMonth()]+' '+dt.getDate();
+    var open=slotsFor(dt,dayIdx).some(function(x){return !x.past&&!x.taken});
+    var b=document.createElement('button');b.type='button';b.className='bk-chip';
+    b.setAttribute('aria-pressed','false');
+    b.innerHTML='<small>'+days[dt.getDay()].slice(0,3)+'</small>'+months[dt.getMonth()]+' '+dt.getDate()+(open?'':'<small>Full</small>');
+    if(!open){b.disabled=true;b.setAttribute('aria-label',label+', fully booked');}
+    else{b.setAttribute('aria-label',label);
+     b.addEventListener('click',function(){selDay=label;
+      dayBox.querySelectorAll('.bk-chip').forEach(function(c){c.setAttribute('aria-pressed','false')});
+      b.setAttribute('aria-pressed','true');renderTimes(dt,dayIdx)});
+     if(!firstOpen)firstOpen=b;}
+    dayBox.appendChild(b);
+   })(new Date(d),added);
+   added++;
+  }
+  d.setDate(d.getDate()+1);
+ }
+ if(firstOpen)firstOpen.click();
+ else timeBox.innerHTML='<span class="bk-empty">No open times in the next two weeks. Please call.</span>';
+ document.getElementById('bookForm').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  if(!selDay||!selTime){alert('Pick an open day and time first.');return;}
+  var f=new FormData(ev.target);
+  var rows=[['Service',f.get('service')],['Day',selDay],['Time',selTime],['Name',f.get('name')],['Phone',f.get('phone')],['Address',f.get('address')]];
+  if(f.get('area'))rows.push(['Town',f.get('area')]);if(f.get('size'))rows.push(['Home size',f.get('size')]);
+  if(f.get('notes'))rows.push(['Notes',f.get('notes')]);
+  var tbl=document.getElementById('bk-table');
+  tbl.innerHTML=rows.map(function(r){return '<tr><th scope="row">'+r[0]+'</th><td></td></tr>'}).join('');
+  var tds=tbl.querySelectorAll('td');
+  rows.forEach(function(r,i){tds[i].textContent=r[1]});
+  var body='Hi Mackenzie, cleaning request. '+rows.map(function(r){return r[0]+': '+r[1]}).join('. ')+'. Please confirm if that time works.';
+  document.getElementById('bk-send').href='mailto:Service@trueintentionsllc.info?subject='+encodeURIComponent('Cleaning request: '+f.get('service')+', '+selDay)+'&body='+encodeURIComponent(body);
+  var c=document.getElementById('bk-confirm');c.classList.add('show');
+  c.scrollIntoView({behavior:rm?'auto':'smooth',block:'start'});
+ });
+})();
+
 </script></body></html>

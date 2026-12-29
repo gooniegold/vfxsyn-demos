@@ -88,6 +88,37 @@ h1,h2,h3{font-family:"Oswald",sans-serif;text-transform:uppercase;line-height:1.
 .roots .fine{font-size:13px;color:#a99e83;margin-top:12px}
 footer{background:#171008;color:#a99e83;padding:26px 24px 40px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
 footer a{color:#f0ecdd;font-weight:700}
+
+/* BOOKING: wide card on the trunk */
+.book{position:relative;z-index:1;background:#fff;border:1px solid var(--line);border-top:10px solid var(--trunk);padding:clamp(26px,4vw,44px);margin-bottom:64px}
+.book .bk-kicker{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.book h2{font-size:clamp(30px,4.6vw,52px);font-weight:600;margin-top:8px}
+.book .bk-lede{margin-top:14px;color:#3d4638;max-width:60ch}
+.book .bk-emergency{background:var(--ink);color:#f0ecdd;padding:20px 22px;margin:24px 0 28px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.book .bk-emergency p{max-width:52ch}
+.book .bk-emergency a{background:var(--accent);color:#fff;font-weight:700;text-decoration:none;padding:14px 24px;white-space:nowrap}
+.book form{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.book .bk-full{grid-column:1/-1}
+.book label,.book .bk-label{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.book input,.book select,.book textarea{width:100%;background:var(--paper);border:1px solid var(--line);color:var(--ink);font:inherit;font-size:16px;padding:14px;margin-bottom:20px;border-radius:0}
+.book input:focus,.book select:focus,.book textarea:focus{outline:2px solid var(--accent);outline-offset:0}
+.bk-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.book .bk-chip{background:#fff;border:2px solid var(--trunk);color:var(--ink);font:inherit;font-weight:700;font-size:14px;padding:10px 14px;cursor:pointer;text-align:center}
+.book .bk-chip small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.book .bk-chip[aria-pressed="true"]{background:var(--canopy);border-color:var(--canopy);color:#f0ecdd}
+.book .bk-chip[aria-pressed="true"] small{color:#f0ecdd}
+.book .bk-submit{grid-column:1/-1;width:100%;background:var(--accent);border:2px solid var(--accent);color:#fff;font:inherit;font-weight:700;font-size:17px;padding:17px;cursor:pointer;text-transform:uppercase;letter-spacing:.04em}
+.book .bk-fine{grid-column:1/-1;font-size:13px;color:var(--muted);margin-top:12px}
+.book .bk-confirm{display:none;border:2px solid var(--canopy);padding:24px;margin-top:26px;background:var(--paper)}
+.book .bk-confirm.show{display:block}
+.book .bk-confirm h3{font-size:26px;font-weight:600;margin-bottom:12px}
+.book .bk-confirm table{width:100%;border-collapse:collapse;margin-bottom:12px}
+.book .bk-confirm th,.book .bk-confirm td{border-bottom:1px solid var(--line);padding:9px 6px;text-align:left;vertical-align:top}
+.book .bk-confirm th{text-transform:uppercase;letter-spacing:.12em;font-size:11px;color:var(--muted);width:30%}
+.book .bk-send{display:inline-block;background:var(--canopy);color:#f0ecdd;font-weight:700;text-decoration:none;padding:15px 26px;margin-top:14px;text-transform:uppercase;letter-spacing:.04em}
+@media(max-width:780px){.book form{grid-template-columns:1fr}.book .bk-emergency a{white-space:normal;text-align:center}}
+.book .bk-chip:disabled{opacity:.45;text-decoration:line-through;cursor:not-allowed}
+.book .bk-demo{grid-column:1/-1;font-size:13px;opacity:.75;margin-top:10px}
 .callbar{display:none}
 @media(max-width:780px){
   .trunk{left:24px;margin-left:0}
@@ -118,7 +149,7 @@ footer a{color:#f0ecdd;font-weight:700}
     <h1>Storm hit?<br><span>Call David.</span></h1>
     <p>Torres Tree Services handles storm cleanup, dangerous branch removal and stump grinding in Des Moines, available 24/7. Free estimates, and one number that goes straight to David.</p>
     <div class="ctas">
-      <a class="btn solid" href="#estimate">Get a free estimate</a>
+      <a class="btn solid" href="#book">Book tree work</a>
       <a class="btn ghost" href="sms:+15153333931">Text David</a>
     </div>
     <p class="note">Call or text <a href="tel:+15153333931">515-333-3931</a>. Free estimates.</p>
@@ -182,6 +213,34 @@ footer a{color:#f0ecdd;font-weight:700}
     <a href="tel:+15153333931">Call 515-333-3931, any hour</a>
   </section>
 
+  <section class="book" id="book">
+    <span class="bk-kicker">Book tree work</span>
+    <h2>Pick a day. David takes it from there.</h2>
+    <p class="bk-lede">Storm cleanup, dangerous branch removal and stump grinding in Des Moines, with free estimates. Choose a day and a time window, then send the request by text. This is a request only. Nothing is booked until David replies to confirm.</p>
+    <div class="bk-emergency">
+      <p><b>Emergency?</b> A tree on the house or a limb hanging over the roof should not wait on a form. Torres Tree Services is available 24/7, so call David first.</p>
+      <a href="tel:+15153333931">Call 515-333-3931, any hour</a>
+    </div>
+    <form id="bk-form">
+      <div class="bk-full"><label for="bk-service">What does the tree need?</label><select id="bk-service" name="service" required><option>Storm cleanup</option><option>Dangerous branch removal</option><option>Stump grinding</option><option>Free estimate</option></select></div>
+      <div class="bk-full"><span class="bk-label" id="bk-day-label">Day, Monday to Saturday, starting today</span><div class="bk-chips" id="bk-days" role="group" aria-labelledby="bk-day-label"></div></div>
+      <div class="bk-full"><span class="bk-label" id="bk-time-label">Time window</span><div class="bk-chips bk-times" id="bk-times" role="group" aria-labelledby="bk-time-label"></div></div>
+      <div><label for="bk-name">Your name</label><input id="bk-name" name="name" autocomplete="name" required></div>
+      <div><label for="bk-phone">Phone</label><input id="bk-phone" name="phone" type="tel" autocomplete="tel" required></div>
+      <div class="bk-full"><label for="bk-addr">Property address</label><input id="bk-addr" name="address" autocomplete="street-address" required></div>
+      <div class="bk-full"><label for="bk-notes">Anything David should know? (optional)</label><textarea id="bk-notes" name="notes" rows="3" placeholder="Storm damage, a hanging branch, a stump?"></textarea></div>
+      <button class="bk-submit" type="submit">Review my tree work request</button>
+      <p class="bk-fine">You review the details first, then send them by text. A photo of the tree helps too, once David replies.</p>
+      <p class="bk-demo">Demo note: live version syncs with your calendar so taken times close automatically.</p>
+    </form>
+    <div class="bk-confirm" id="bk-confirm" aria-live="polite">
+      <h3>Ready when you are.</h3>
+      <table id="bk-table"></table>
+      <p>Tap below and a text to David opens with everything filled in. Press send there and he will reply to confirm your booking.</p>
+      <a class="bk-send" id="bk-send" href="#book">Send request by text to David</a>
+    </div>
+  </section>
+
   <div class="branch left" id="about">
     <div class="card">
       <span class="tag">The trunk</span>
@@ -210,35 +269,6 @@ footer a{color:#f0ecdd;font-weight:700}
   </div>
 </main>
 
-<section class="roots" id="estimate">
-  <svg viewBox="0 0 1000 90" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M500 0 C480 40 380 55 240 88"></path>
-    <path d="M500 0 C495 45 460 70 420 90"></path>
-    <path d="M500 0 C505 45 545 70 590 90"></path>
-    <path d="M500 0 C525 40 630 55 770 88"></path>
-  </svg>
-  <div class="wrap">
-    <div>
-      <span class="kicker">The roots</span>
-      <h2>Call or text David today.</h2>
-      <p class="lede">Storm cleanup, dangerous branches, stump grinding. Available 24/7 in Des Moines, with free estimates.</p>
-      <div class="direct">
-        Call or text: <a href="tel:+15153333931">515-333-3931</a><br>
-        Fastest: text a photo of the tree<br>
-        Availability: 24/7
-      </div>
-    </div>
-    <form id="estimate-form">
-      <label for="f-name">Your name</label>
-      <input id="f-name" name="name" autocomplete="name">
-      <label for="f-msg">What does the tree need?</label>
-      <textarea id="f-msg" name="msg" rows="4" placeholder="Storm damage, a hanging branch, a stump?"></textarea>
-      <button class="submit" type="submit">Text David for a free estimate</button>
-      <p class="fine">This opens a text message to David, ready to send from your phone. Urgent? Call 515-333-3931, any hour.</p>
-    </form>
-  </div>
-</section>
-
 <footer>
   <span>Torres Tree Services. Tree work in Des Moines, Iowa, available 24/7. Call or text David at <a href="tel:+15153333931">515-333-3931</a>.</span>
   <span>Demo by VFXSYN Web Design</span>
@@ -246,7 +276,7 @@ footer a{color:#f0ecdd;font-weight:700}
 
 <nav class="callbar" aria-label="Call or text">
   <a href="tel:+15153333931">Call 515-333-3931</a>
-  <a href="sms:+15153333931">Text David</a>
+  <a href="#book">Book tree work</a>
 </nav>
 
 <script>
@@ -265,12 +295,98 @@ footer a{color:#f0ecdd;font-weight:700}
     window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(update);}},{passive:true});
     update();
   }
-  document.getElementById('estimate-form').addEventListener('submit',function(ev){
+  /* ===== BOOKING AVAILABILITY CONFIG =====
+     Demo schedule only. These are not real open times.
+     Live version: replace AVAILABILITY with a Google Calendar free/busy,
+     Cal.com, or GoHighLevel feed. No UI change needed.
+     hours: day of week (0 Sunday to 6 Saturday) to [openHour, closeHour], null is closed.
+     blackouts: ISO dates with no bookings, e.g. ["2027-01-01"].
+     taken: ISO date to booked slot start minutes, e.g. {"2027-01-05":[480,600]}. */
+  var AVAILABILITY={hours:{0:null,1:[7,17],2:[7,17],3:[7,17],4:[7,17],5:[7,17],6:[8,14]},slotMinutes:120,bufferMinutes:30,blackouts:[],taken:{}};
+  var bkDay=null,bkTime=null;
+  var bkDayBox=document.getElementById('bk-days'),bkTimeBox=document.getElementById('bk-times');
+  var bkDayNames=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  var bkMonths=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function bkIso(dt){return dt.getFullYear()+'-'+String(dt.getMonth()+1).padStart(2,'0')+'-'+String(dt.getDate()).padStart(2,'0');}
+  function bkFmt(mins){var h=Math.floor(mins/60),m=mins%60,ap=h>=12?'PM':'AM',hh=h%12;if(hh===0)hh=12;return hh+':'+String(m).padStart(2,'0')+' '+ap;}
+  function bkSeedTaken(dt,index){
+    var seed=dt.getFullYear()*372+(dt.getMonth()+1)*31+dt.getDate();
+    return ((seed*31+index*17)%5)===0;
+  }
+  function bkSlotsFor(dt){
+    var hrs=AVAILABILITY.hours[dt.getDay()];
+    if(!hrs)return [];
+    var iso=bkIso(dt),now=new Date(),isToday=bkIso(now)===iso;
+    var nowMins=now.getHours()*60+now.getMinutes();
+    var blackout=AVAILABILITY.blackouts.indexOf(iso)>-1;
+    var booked=AVAILABILITY.taken[iso]||[];
+    var slots=[],start=hrs[0]*60,close=hrs[1]*60,index=0;
+    while(start+AVAILABILITY.slotMinutes<=close){
+      var state='open';
+      if(blackout||booked.indexOf(start)>-1||bkSeedTaken(dt,index))state='taken';
+      else if(isToday&&start<=nowMins)state='past';
+      slots.push({start:start,end:start+AVAILABILITY.slotMinutes,label:bkFmt(start)+' to '+bkFmt(start+AVAILABILITY.slotMinutes),state:state});
+      start+=AVAILABILITY.slotMinutes+AVAILABILITY.bufferMinutes;index++;
+    }
+    return slots;
+  }
+  function bkRenderTimes(dt){
+    bkTime=null;bkTimeBox.innerHTML='';
+    bkSlotsFor(dt).forEach(function(slot){
+      var b=document.createElement('button');b.type='button';b.className='bk-chip';b.setAttribute('aria-pressed','false');
+      if(slot.state==='open'){
+        b.textContent=slot.label;b.setAttribute('aria-label',slot.label);
+        b.addEventListener('click',function(){bkTime=slot.label;bkTimeBox.querySelectorAll('.bk-chip').forEach(function(c){c.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');});
+      }else{
+        var word=slot.state==='past'?'Past':'Taken';
+        b.innerHTML=slot.label+'<small>'+word+'</small>';
+        b.disabled=true;b.setAttribute('aria-label',slot.label+', '+word.toLowerCase());
+      }
+      bkTimeBox.appendChild(b);
+    });
+  }
+  function bkSelectDay(btn,dt,label){
+    bkDay=label;
+    bkDayBox.querySelectorAll('.bk-chip').forEach(function(c){c.setAttribute('aria-pressed','false');});
+    btn.setAttribute('aria-pressed','true');
+    bkRenderTimes(dt);
+  }
+  var bkAdded=0,bkDate=new Date(),bkFirstOpen=null;
+  while(bkAdded<14){
+    if(AVAILABILITY.hours[bkDate.getDay()]){
+      (function(dt){
+        var label=bkDayNames[dt.getDay()]+', '+bkMonths[dt.getMonth()]+' '+dt.getDate();
+        var open=bkSlotsFor(dt).some(function(s){return s.state==='open';});
+        var b=document.createElement('button');b.type='button';b.className='bk-chip';b.setAttribute('aria-pressed','false');
+        if(open){
+          b.innerHTML='<small>'+bkDayNames[dt.getDay()].slice(0,3)+'</small>'+bkMonths[dt.getMonth()]+' '+dt.getDate();
+          b.setAttribute('aria-label',label);
+          b.addEventListener('click',function(){bkSelectDay(b,dt,label);});
+          if(!bkFirstOpen)bkFirstOpen={btn:b,dt:dt,label:label};
+        }else{
+          b.innerHTML='<small>'+bkDayNames[dt.getDay()].slice(0,3)+'</small>'+bkMonths[dt.getMonth()]+' '+dt.getDate()+'<small>Fully booked</small>';
+          b.disabled=true;b.setAttribute('aria-label',label+', fully booked');
+        }
+        bkDayBox.appendChild(b);
+      })(new Date(bkDate));
+      bkAdded++;
+    }
+    bkDate.setDate(bkDate.getDate()+1);
+  }
+  if(bkFirstOpen)bkSelectDay(bkFirstOpen.btn,bkFirstOpen.dt,bkFirstOpen.label);
+  document.getElementById('bk-form').addEventListener('submit',function(ev){
     ev.preventDefault();
-    var name=document.getElementById('f-name').value.trim();
-    var msg=document.getElementById('f-msg').value.trim();
-    var body='Hi David, I would like a free estimate.\n\n'+msg+(name?'\n\nName: '+name:'');
-    window.location.href='sms:+15153333931?&body='+encodeURIComponent(body);
+    if(!bkDay||!bkTime){alert('Pick a day and an open time first.');return;}
+    var f=new FormData(ev.target);
+    var rows=[['Service',f.get('service')],['Day',bkDay],['Time',bkTime],['Name',f.get('name')],['Phone',f.get('phone')],['Address',f.get('address')]];
+    if(f.get('notes'))rows.push(['Notes',f.get('notes')]);
+    document.getElementById('bk-table').innerHTML=rows.map(function(r){return '<tr><th>'+r[0]+'</th><td></td></tr>';}).join('');
+    var tds=document.querySelectorAll('#bk-table td');
+    rows.forEach(function(r,i){tds[i].textContent=r[1];});
+    var body='Hi David, tree work request. '+rows.map(function(r){return r[0]+': '+r[1];}).join('. ')+'. Please reply to confirm if that time works.';
+    document.getElementById('bk-send').href='sms:+15153333931?&body='+encodeURIComponent(body);
+    var c=document.getElementById('bk-confirm');c.classList.add('show');
+    c.scrollIntoView({behavior:reduced?'auto':'smooth',block:'start'});
   });
 })();
 </script>

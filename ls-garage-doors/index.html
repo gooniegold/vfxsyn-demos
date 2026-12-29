@@ -77,6 +77,38 @@ a{color:inherit}
 footer{border-top:1px solid var(--line);padding:30px 24px 44px;text-align:center;color:var(--muted);font-size:15px}
 footer a{color:var(--ink);font-weight:500}
 footer .demo{display:block;margin-top:8px;font-style:italic}
+
+/* BOOKING: door panels */
+.book{max-width:1120px;margin:0 auto;padding:clamp(44px,7vw,80px) 24px 10px}
+.book .bk-card{border:2px solid var(--ink);border-radius:12px;overflow:hidden;background:var(--paper)}
+.book .bk-head{background:var(--door);color:#f2ecdc;padding:clamp(26px,4vw,44px);border-bottom:4px solid var(--doorline)}
+.book .bk-kicker{font-style:italic;color:#cfd8cf;font-size:17px}
+.book h2{font-family:"Fraunces",serif;font-weight:650;font-size:clamp(30px,4.6vw,52px);line-height:1.08;margin-top:8px}
+.book .bk-head p{margin-top:14px;max-width:58ch;font-size:17px}
+.book .bk-head a{font-weight:500}
+.book form{display:grid;grid-template-columns:1fr 1fr;gap:0 32px;padding:clamp(26px,4vw,44px)}
+.book .bk-full{grid-column:1/-1}
+.book label,.book .bk-label{display:block;font-style:italic;color:var(--muted);font-size:15px;margin-bottom:6px}
+.book input,.book select,.book textarea{width:100%;background:transparent;border:0;border-bottom:2px solid var(--line);font:inherit;font-size:18px;padding:10px 2px;margin-bottom:24px;border-radius:0;color:var(--ink)}
+.book input:focus,.book select:focus,.book textarea:focus{outline:none;border-bottom-color:var(--accent)}
+.bk-chips{display:flex;flex-wrap:wrap;gap:9px;margin:4px 0 26px}
+.book .bk-chip{background:transparent;border:2px solid var(--ink);border-radius:999px;color:var(--ink);font-family:"Fraunces",serif;font-weight:650;font-size:15px;padding:9px 18px;cursor:pointer;text-align:center}
+.book .bk-chip small{display:block;font-family:"Newsreader",serif;font-style:italic;font-weight:400;font-size:12px;color:var(--muted)}
+.book .bk-chip[aria-pressed="true"]{background:var(--door);border-color:var(--door);color:#f2ecdc}
+.book .bk-chip[aria-pressed="true"] small{color:#cfd8cf}
+.book .bk-times .bk-chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.book .bk-submit{grid-column:1/-1;width:100%;background:var(--accent);color:#fff;border:2px solid var(--accent);font-family:"Fraunces",serif;font-weight:650;font-size:18px;padding:17px;border-radius:999px;cursor:pointer}
+.book .bk-fine{grid-column:1/-1;font-size:14px;color:var(--muted);font-style:italic;margin-top:12px;text-align:center}
+.book .bk-confirm{display:none;margin:0 clamp(26px,4vw,44px) clamp(26px,4vw,44px);background:#f1e9d8;border-radius:8px;padding:26px}
+.book .bk-confirm.show{display:block}
+.book .bk-confirm h3{font-family:"Fraunces",serif;font-weight:650;font-size:24px;margin-bottom:12px}
+.book .bk-confirm table{width:100%;border-collapse:collapse;margin-bottom:12px}
+.book .bk-confirm th,.book .bk-confirm td{border-bottom:1px solid var(--line);padding:9px 4px;text-align:left;vertical-align:top;font-size:16px}
+.book .bk-confirm th{font-style:italic;color:var(--muted);font-weight:400;width:30%}
+.book .bk-send{display:inline-block;background:var(--door);color:#f2ecdc;font-family:"Fraunces",serif;font-weight:650;text-decoration:none;padding:14px 28px;border-radius:999px;margin-top:14px}
+@media(max-width:840px){.book form{grid-template-columns:1fr}}
+.book .bk-chip:disabled{opacity:.45;text-decoration:line-through;cursor:not-allowed}
+.book .bk-demo{grid-column:1/-1;font-size:13px;opacity:.75;margin-top:10px}
 .callbar{display:none}
 @media(max-width:840px){
   .letter{grid-template-columns:1fr}
@@ -105,8 +137,8 @@ footer .demo{display:block;margin-top:8px;font-style:italic}
       <p>L&amp;S Garage Doors is husband and wife owned and operated by Libby and Shane Johns in Altoona. Sales, service, repair and openers, from the two people whose names are on the business.</p>
       <p class="sign">Libby and Shane Johns, <b>owners</b></p>
       <div class="ctas">
-        <a class="btn solid" href="tel:+15152407723">Call (515) 240-7723</a>
-        <a class="btn ghost" href="#services">See services</a>
+        <a class="btn solid" href="#book">Book a garage door visit</a>
+        <a class="btn ghost" href="tel:+15152407723">Call (515) 240-7723</a>
       </div>
     </header>
     <div class="door" aria-hidden="true">
@@ -124,6 +156,34 @@ footer .demo{display:block;margin-top:8px;font-style:italic}
     <div class="scrollcue">scroll to open</div>
   </div>
 </div>
+
+<section class="book" id="book">
+  <div class="bk-card">
+    <div class="bk-head">
+      <span class="bk-kicker">Book a garage door visit</span>
+      <h2>Roll up a day that suits you.</h2>
+      <p>Sales, service, repair and openers in Altoona, from Libby and Shane Johns. Pick a day and a time window, then send the request by text. This is a request only. Nothing is booked until Libby and Shane reply to confirm. Rather talk? Call <a href="tel:+15152407723">(515) 240-7723</a>.</p>
+    </div>
+    <form id="bk-form">
+      <div class="bk-full"><label for="bk-service">What does the door need?</label><select id="bk-service" name="service" required><option>Sales (new door)</option><option>Service (upkeep)</option><option>Repair</option><option>Openers</option></select></div>
+      <div class="bk-full"><span class="bk-label" id="bk-day-label">Day, Monday to Saturday, starting today</span><div class="bk-chips" id="bk-days" role="group" aria-labelledby="bk-day-label"></div></div>
+      <div class="bk-full"><span class="bk-label" id="bk-time-label">Time window</span><div class="bk-chips bk-times" id="bk-times" role="group" aria-labelledby="bk-time-label"></div></div>
+      <div><label for="bk-name">Your name</label><input id="bk-name" name="name" autocomplete="name" required></div>
+      <div><label for="bk-phone">Phone</label><input id="bk-phone" name="phone" type="tel" autocomplete="tel" required></div>
+      <div class="bk-full"><label for="bk-addr">Home address</label><input id="bk-addr" name="address" autocomplete="street-address" required></div>
+      <div class="bk-full"><label for="bk-notes">Anything Libby and Shane should know? (optional)</label><textarea id="bk-notes" name="notes" rows="3" placeholder="Tell Libby and Shane what the door is doing."></textarea></div>
+      <button class="bk-submit" type="submit">Review my visit request</button>
+      <p class="bk-fine">You review the details first, then send them by text from your phone.</p>
+      <p class="bk-demo">Demo note: live version syncs with your calendar so taken times close automatically.</p>
+    </form>
+    <div class="bk-confirm" id="bk-confirm" aria-live="polite">
+      <h3>All set to send, neighbor.</h3>
+      <table id="bk-table"></table>
+      <p>Tap below and a text to L&amp;S opens with everything filled in. Press send there and Libby and Shane will reply to confirm your visit.</p>
+      <a class="bk-send" id="bk-send" href="#book">Send request by text to L&amp;S</a>
+    </div>
+  </div>
+</section>
 
 <main class="letter">
   <article class="body">
@@ -159,27 +219,6 @@ footer .demo{display:block;margin-top:8px;font-style:italic}
   </aside>
 </main>
 
-<section class="write" id="estimate">
-  <div class="card">
-    <div>
-      <h2>Door trouble? Call the owners.</h2>
-      <p class="lede">Sales, service, repair and openers in Altoona. One number reaches Libby and Shane direct.</p>
-      <div class="direct">
-        Call: <a href="tel:+15152407723">(515) 240-7723</a><br>
-        Text: <a href="sms:+15152407723">send a text</a>
-      </div>
-    </div>
-    <form id="estimate-form">
-      <label for="f-name">Your name</label>
-      <input id="f-name" name="name" autocomplete="name">
-      <label for="f-msg">What does the door need?</label>
-      <textarea id="f-msg" name="msg" rows="4" placeholder="Tell Libby and Shane what it is doing."></textarea>
-      <button class="submit" type="submit">Text L&amp;S for an estimate</button>
-      <p class="fine">This opens a text message to L&amp;S, ready to send from your phone. Prefer to talk? Call (515) 240-7723.</p>
-    </form>
-  </div>
-</section>
-
 <footer>
   L&amp;S Garage Doors LLC. Husband and wife owned in Altoona, Iowa. Call <a href="tel:+15152407723">(515) 240-7723</a>.
   <span class="demo">Demo by VFXSYN Web Design</span>
@@ -187,7 +226,7 @@ footer .demo{display:block;margin-top:8px;font-style:italic}
 
 <nav class="callbar" aria-label="Call or text">
   <a href="tel:+15152407723">Call (515) 240-7723</a>
-  <a href="sms:+15152407723">Text us</a>
+  <a href="#book">Book a visit</a>
 </nav>
 
 <script>
@@ -204,12 +243,98 @@ footer .demo{display:block;margin-top:8px;font-style:italic}
     window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(update);}},{passive:true});
     update();
   }
-  document.getElementById('estimate-form').addEventListener('submit',function(ev){
+  /* ===== BOOKING AVAILABILITY CONFIG =====
+     Demo schedule only. These are not real open times.
+     Live version: replace AVAILABILITY with a Google Calendar free/busy,
+     Cal.com, or GoHighLevel feed. No UI change needed.
+     hours: day of week (0 Sunday to 6 Saturday) to [openHour, closeHour], null is closed.
+     blackouts: ISO dates with no bookings, e.g. ["2027-01-01"].
+     taken: ISO date to booked slot start minutes, e.g. {"2027-01-05":[480,600]}. */
+  var AVAILABILITY={hours:{0:null,1:[8,17],2:[8,17],3:[8,17],4:[8,17],5:[8,17],6:[9,14]},slotMinutes:90,bufferMinutes:30,blackouts:[],taken:{}};
+  var bkDay=null,bkTime=null;
+  var bkDayBox=document.getElementById('bk-days'),bkTimeBox=document.getElementById('bk-times');
+  var bkDayNames=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  var bkMonths=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function bkIso(dt){return dt.getFullYear()+'-'+String(dt.getMonth()+1).padStart(2,'0')+'-'+String(dt.getDate()).padStart(2,'0');}
+  function bkFmt(mins){var h=Math.floor(mins/60),m=mins%60,ap=h>=12?'PM':'AM',hh=h%12;if(hh===0)hh=12;return hh+':'+String(m).padStart(2,'0')+' '+ap;}
+  function bkSeedTaken(dt,index){
+    var seed=dt.getFullYear()*372+(dt.getMonth()+1)*31+dt.getDate();
+    return ((seed*31+index*17)%5)===0;
+  }
+  function bkSlotsFor(dt){
+    var hrs=AVAILABILITY.hours[dt.getDay()];
+    if(!hrs)return [];
+    var iso=bkIso(dt),now=new Date(),isToday=bkIso(now)===iso;
+    var nowMins=now.getHours()*60+now.getMinutes();
+    var blackout=AVAILABILITY.blackouts.indexOf(iso)>-1;
+    var booked=AVAILABILITY.taken[iso]||[];
+    var slots=[],start=hrs[0]*60,close=hrs[1]*60,index=0;
+    while(start+AVAILABILITY.slotMinutes<=close){
+      var state='open';
+      if(blackout||booked.indexOf(start)>-1||bkSeedTaken(dt,index))state='taken';
+      else if(isToday&&start<=nowMins)state='past';
+      slots.push({start:start,end:start+AVAILABILITY.slotMinutes,label:bkFmt(start)+' to '+bkFmt(start+AVAILABILITY.slotMinutes),state:state});
+      start+=AVAILABILITY.slotMinutes+AVAILABILITY.bufferMinutes;index++;
+    }
+    return slots;
+  }
+  function bkRenderTimes(dt){
+    bkTime=null;bkTimeBox.innerHTML='';
+    bkSlotsFor(dt).forEach(function(slot){
+      var b=document.createElement('button');b.type='button';b.className='bk-chip';b.setAttribute('aria-pressed','false');
+      if(slot.state==='open'){
+        b.textContent=slot.label;b.setAttribute('aria-label',slot.label);
+        b.addEventListener('click',function(){bkTime=slot.label;bkTimeBox.querySelectorAll('.bk-chip').forEach(function(c){c.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');});
+      }else{
+        var word=slot.state==='past'?'Past':'Taken';
+        b.innerHTML=slot.label+'<small>'+word+'</small>';
+        b.disabled=true;b.setAttribute('aria-label',slot.label+', '+word.toLowerCase());
+      }
+      bkTimeBox.appendChild(b);
+    });
+  }
+  function bkSelectDay(btn,dt,label){
+    bkDay=label;
+    bkDayBox.querySelectorAll('.bk-chip').forEach(function(c){c.setAttribute('aria-pressed','false');});
+    btn.setAttribute('aria-pressed','true');
+    bkRenderTimes(dt);
+  }
+  var bkAdded=0,bkDate=new Date(),bkFirstOpen=null;
+  while(bkAdded<14){
+    if(AVAILABILITY.hours[bkDate.getDay()]){
+      (function(dt){
+        var label=bkDayNames[dt.getDay()]+', '+bkMonths[dt.getMonth()]+' '+dt.getDate();
+        var open=bkSlotsFor(dt).some(function(s){return s.state==='open';});
+        var b=document.createElement('button');b.type='button';b.className='bk-chip';b.setAttribute('aria-pressed','false');
+        if(open){
+          b.innerHTML='<small>'+bkDayNames[dt.getDay()].slice(0,3)+'</small>'+bkMonths[dt.getMonth()]+' '+dt.getDate();
+          b.setAttribute('aria-label',label);
+          b.addEventListener('click',function(){bkSelectDay(b,dt,label);});
+          if(!bkFirstOpen)bkFirstOpen={btn:b,dt:dt,label:label};
+        }else{
+          b.innerHTML='<small>'+bkDayNames[dt.getDay()].slice(0,3)+'</small>'+bkMonths[dt.getMonth()]+' '+dt.getDate()+'<small>Fully booked</small>';
+          b.disabled=true;b.setAttribute('aria-label',label+', fully booked');
+        }
+        bkDayBox.appendChild(b);
+      })(new Date(bkDate));
+      bkAdded++;
+    }
+    bkDate.setDate(bkDate.getDate()+1);
+  }
+  if(bkFirstOpen)bkSelectDay(bkFirstOpen.btn,bkFirstOpen.dt,bkFirstOpen.label);
+  document.getElementById('bk-form').addEventListener('submit',function(ev){
     ev.preventDefault();
-    var name=document.getElementById('f-name').value.trim();
-    var msg=document.getElementById('f-msg').value.trim();
-    var body='Hi Libby and Shane, I would like an estimate.\n\n'+msg+(name?'\n\nName: '+name:'');
-    window.location.href='sms:+15152407723?&body='+encodeURIComponent(body);
+    if(!bkDay||!bkTime){alert('Pick a day and an open time first.');return;}
+    var f=new FormData(ev.target);
+    var rows=[['Service',f.get('service')],['Day',bkDay],['Time',bkTime],['Name',f.get('name')],['Phone',f.get('phone')],['Address',f.get('address')]];
+    if(f.get('notes'))rows.push(['Notes',f.get('notes')]);
+    document.getElementById('bk-table').innerHTML=rows.map(function(r){return '<tr><th>'+r[0]+'</th><td></td></tr>';}).join('');
+    var tds=document.querySelectorAll('#bk-table td');
+    rows.forEach(function(r,i){tds[i].textContent=r[1];});
+    var body='Hi Libby and Shane, garage door visit request. '+rows.map(function(r){return r[0]+': '+r[1];}).join('. ')+'. Please reply to confirm if that time works.';
+    document.getElementById('bk-send').href='sms:+15152407723?&body='+encodeURIComponent(body);
+    var c=document.getElementById('bk-confirm');c.classList.add('show');
+    c.scrollIntoView({behavior:reduced?'auto':'smooth',block:'start'});
   });
 })();
 </script>

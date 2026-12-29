@@ -68,6 +68,36 @@ h1 .hit{color:var(--accent);display:block;transform:rotate(-1.5deg)}
 .finalnum:hover{color:var(--accent)}
 footer{margin-top:50px;border-top:3px dashed var(--ink);padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-weight:700}
 .callbar{display:none}
+
+#book{scroll-margin-top:20px}
+.booking{margin-top:100px;background:#fff;border:5px solid var(--ink);padding:clamp(26px,5vw,52px);transform:rotate(-.4deg)}
+.booking h2{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(2.6rem,7vw,5rem);line-height:.92;margin:8px 0}
+.booking h2 span{color:var(--accent)}
+.booking p{font-weight:600;max-width:640px}
+.bookform{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px}
+.bookform label,.bookform legend{font-weight:900;text-transform:uppercase;letter-spacing:.08em;font-size:.85rem}
+.bookform input,.bookform select,.bookform textarea{width:100%;margin-top:8px;padding:14px;border:3px solid var(--ink);background:var(--paper);font:inherit;color:var(--ink);border-radius:0}
+.bookform .full{grid-column:1/-1}
+.bookform fieldset{border:3px dashed var(--ink);margin:0;padding:16px}
+.bookform legend{padding:0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{font-family:Anton,sans-serif;text-transform:uppercase;font-size:1.05rem;border:3px solid var(--ink);background:var(--paper);color:var(--ink);padding:10px 14px;cursor:pointer;text-align:center}
+.chip small{display:block;font-family:Archivo,sans-serif;font-weight:900;font-size:.65rem;letter-spacing:.16em}
+.chip[aria-pressed="true"]{background:var(--accent);color:#fff;transform:rotate(-1.5deg)}
+.booksubmit{background:var(--ink);color:var(--paper);font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(1.3rem,3vw,1.8rem);border:0;padding:18px 26px;cursor:pointer;width:100%}
+.booksubmit:hover{background:var(--accent);color:#fff}
+.confirm{display:none;border:5px solid var(--accent);background:var(--paper);padding:24px;margin-top:26px}
+.confirm.show{display:block}
+.confirm h3{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(1.8rem,4vw,2.6rem);margin:0 0 10px}
+.confirm table{width:100%;border-collapse:collapse}
+.confirm th,.confirm td{border-bottom:2px solid var(--ink);padding:10px 6px;text-align:left;vertical-align:top}
+.confirm th{font-family:Anton,sans-serif;text-transform:uppercase;color:var(--accent);width:32%}
+@media(max-width:640px){.bookform{grid-template-columns:1fr}.booking{transform:none}}
+
+.chip:disabled{opacity:.45;cursor:not-allowed;text-decoration:line-through}
+.chip em{display:block;font-style:normal;font-size:.65rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.demonote{font-size:.85rem;opacity:.75}
+
 @media(max-width:820px){.ticket{grid-template-columns:1fr}.ticket .stub{border-right:0;border-bottom:4px dashed var(--ink);padding:0 0 10px}.stampgrid{grid-template-columns:1fr}
 .sticker.s2{display:none}.cab{width:30%}
 .callbar{display:grid;grid-template-columns:1fr 1.4fr;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--ink)}
@@ -75,7 +105,7 @@ footer{margin-top:50px;border-top:3px dashed var(--ink);padding-top:20px;display
 .callbar a.hot{background:var(--accent);color:#fff}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}
 .loadscene{height:auto}.loadsticky{position:static;height:auto}.loaditem{opacity:1!important;transform:none!important}
-.sticker,.ticket,.owner,.stamp,.bigtext,h1 .hit{transform:none}}
+.sticker,.ticket,.owner,.stamp,.bigtext,h1 .hit,.booking,.chip[aria-pressed="true"]{transform:none}}
 </style></head><body>
 <div class="poster">
 <header class="masthead">
@@ -89,7 +119,7 @@ footer{margin-top:50px;border-top:3px dashed var(--ink);padding-top:20px;display
  <div class="sticker s1">Owner-operator on every job</div>
  <div class="sticker s2">Text a photo</div>
  <p class="lede">Knockout Junk Solutions hauls away the stuff taking over your garage, basement, or whole property. Owner-operator Jose F. Ceballos runs the job himself.</p>
- <a class="bigtext" href="sms:+15156759440">Text Jose: 515-675-9440</a>
+ <a class="bigtext" href="#book">Book a pickup</a>
  <a class="calllink" href="tel:+15156759440">or call</a>
  <p><b>Text is best.</b> Send a photo of what needs to go.</p>
 </section>
@@ -113,8 +143,8 @@ footer{margin-top:50px;border-top:3px dashed var(--ink);padding-top:20px;display
 <section class="tickets">
  <div class="kicker">Tear off a ticket</div>
  <h2>Two services. Done with hustle.</h2>
- <div class="ticket"><div class="stub">01</div><div><h3>Junk removal</h3><p>Furniture, clutter, and the pile that keeps growing. It gets loaded and hauled away so the space is yours again.</p></div><a href="sms:+15156759440">Text the pile</a></div>
- <div class="ticket"><div class="stub">02</div><div><h3>Cleanouts</h3><p>Bigger jobs that need a property cleared out. Talk through what is there and get it handled.</p></div><a href="sms:+15156759440">Text the property</a></div>
+ <div class="ticket"><div class="stub">01</div><div><h3>Junk removal</h3><p>Furniture, clutter, and the pile that keeps growing. It gets loaded and hauled away so the space is yours again.</p></div><a href="#book">Book junk removal</a></div>
+ <div class="ticket"><div class="stub">02</div><div><h3>Cleanouts</h3><p>Bigger jobs that need a property cleared out. Talk through what is there and get it handled.</p></div><a href="#book">Book a cleanout</a></div>
 </section>
 
 <section class="owner">
@@ -138,6 +168,31 @@ footer{margin-top:50px;border-top:3px dashed var(--ink);padding-top:20px;display
  </div>
 </section>
 
+
+<section class="booking" id="book">
+ <div class="kicker">Book a pickup</div>
+ <h2>Pick a day. <span>Jose hauls it.</span></h2>
+ <p>Choose the job, a day, and a time, then send the request to Jose by text. This is a request only. Nothing is booked until Jose replies and confirms your pickup.</p>
+ <p class="demonote">Demo note: live version syncs with your calendar so taken times close automatically.</p>
+ <form class="bookform" id="bookform">
+  <div class="full"><label for="bservice">Job</label><select id="bservice" name="service"><option>Junk removal</option><option>Cleanouts</option></select></div>
+  <fieldset class="full"><legend>Day, Monday to Saturday</legend><div class="chips" id="daychips" role="group" aria-label="Choose a pickup day"></div></fieldset>
+  <fieldset class="full"><legend>Time</legend><div class="chips" id="timechips" role="group" aria-label="Choose a pickup time"></div></fieldset>
+  <div><label for="bname">Your name</label><input id="bname" name="name" autocomplete="name" required></div>
+  <div><label for="bphone">Phone</label><input id="bphone" name="phone" type="tel" autocomplete="tel" required></div>
+  <div class="full"><label for="baddr">Pickup address</label><input id="baddr" name="address" autocomplete="street-address" required></div>
+  <div class="full"><label for="bnotes">What needs to go (optional)</label><textarea id="bnotes" name="notes" rows="3" placeholder="What it is and where it sits on the property"></textarea></div>
+  <div class="full"><button class="booksubmit" type="submit">Review my pickup request</button>
+  <p>Text is still best. You can attach a photo of the pile in your text app before you send.</p></div>
+ </form>
+ <div class="confirm" id="bookconfirm" aria-live="polite">
+  <h3>Almost done. Send it to Jose.</h3>
+  <table id="confirmtable"></table>
+  <p>Tap below and your text app opens with everything filled in. Press send there, and Jose will reply to confirm your pickup.</p>
+  <a class="bigtext" id="sendtext" href="sms:+15156759440">Send request by text to Jose</a>
+ </div>
+</section>
+
 <section class="posterfoot">
  <div class="reviews">Reviews <span>coming soon</span></div>
  <p>Customer reviews will live here once they are collected for this site. In the meantime, text Jose and ask anything you need to know before booking.</p>
@@ -151,7 +206,7 @@ footer{margin-top:50px;border-top:3px dashed var(--ink);padding-top:20px;display
  <div>Demo by VFXSYN Web Design</div>
 </footer>
 </div>
-<div class="callbar"><a href="tel:+15156759440">Call</a><a class="hot" href="sms:+15156759440">Text Jose: 515-675-9440</a></div>
+<div class="callbar"><a href="tel:+15156759440">Call Jose</a><a class="hot" href="#book">Book a pickup</a></div>
 <script>
 (function(){
  var scene=document.getElementById('loadscene');
@@ -177,6 +232,74 @@ footer{margin-top:50px;border-top:3px dashed var(--ink);padding-top:20px;display
  }
  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(update);}},{passive:true});
  window.addEventListener('resize',update);update();
+})();
+</script>
+<script>
+(function(){
+ /* AVAILABILITY CONFIG (demo data): the live version replaces this one object
+    with a Google Calendar free/busy, Cal.com, or GoHighLevel feed. No UI change.
+    hours: [open, close] in 24h by weekday (0 = Sunday, missing = closed).
+    taken / fullDays: demo seed keyed by days-from-today offset, slot indexes. */
+ var AVAILABILITY={hours:{1:[8,17],2:[8,17],3:[8,17],4:[8,17],5:[8,17],6:[9,14]},slotMinutes:90,bufferMinutes:30,blackouts:[],taken:{1:[0],2:[1],5:[0,2]},fullDays:[4]};
+ var selDay=null,selTime=null;
+ var dayBox=document.getElementById('daychips'),timeBox=document.getElementById('timechips');
+ var days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+ var months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+ 
+ function fmt(mins){var h=Math.floor(mins/60),m=mins%60,ap=h>=12?'PM':'AM';h=h%12;if(h===0)h=12;return h+':'+(m<10?'0':'')+m+' '+ap;}
+ function slotsFor(dt,offset){
+  var hrs=AVAILABILITY.hours[dt.getDay()];if(!hrs)return[];
+  var now=new Date(),out=[],i=0;
+  for(var start=hrs[0]*60;start+AVAILABILITY.slotMinutes<=hrs[1]*60;start+=AVAILABILITY.slotMinutes+AVAILABILITY.bufferMinutes){
+   var taken=(AVAILABILITY.taken[offset]||[]).indexOf(i)>=0||AVAILABILITY.fullDays.indexOf(offset)>=0||AVAILABILITY.blackouts.indexOf(offset)>=0;
+   var past=offset===0&&start<=now.getHours()*60+now.getMinutes();
+   out.push({label:fmt(start),taken:taken,past:past,open:!taken&&!past});i++;
+  }
+  return out;
+ }
+ function renderTimes(dt,offset){
+  selTime=null;timeBox.innerHTML='';
+  slotsFor(dt,offset).forEach(function(slot){
+   var b=document.createElement('button');b.type='button';b.className='chip';b.setAttribute('aria-pressed','false');
+   b.innerHTML=slot.label+(slot.open?'':'<em>'+(slot.past?'Past':'Taken')+'</em>');
+   b.setAttribute('aria-label',slot.label+(slot.open?'':', '+(slot.past?'Past':'Taken')));
+   if(!slot.open){b.disabled=true;}
+   else{b.addEventListener('click',function(){selTime=slot.label;timeBox.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true')});}
+   timeBox.appendChild(b);
+  });
+ }
+ var added=0,offset=0,firstOpen=null;
+ while(added<14&&offset<30){
+  (function(off){
+   var dt=new Date();dt.setDate(dt.getDate()+off);
+   if(!AVAILABILITY.hours[dt.getDay()])return;
+   var openCount=slotsFor(dt,off).filter(function(x){return x.open}).length;
+   var label=days[dt.getDay()]+', '+months[dt.getMonth()]+' '+dt.getDate();
+   var b=document.createElement('button');b.type='button';b.className='chip';b.setAttribute('aria-pressed','false');
+   b.setAttribute('aria-label',label+(openCount?'':', fully booked'));
+   b.innerHTML='<small>'+days[dt.getDay()].slice(0,3)+'</small>'+months[dt.getMonth()]+' '+dt.getDate()+(openCount?'':'<em>'+'Full'+'</em>');
+   if(!openCount){b.disabled=true;}
+   else{
+    b.addEventListener('click',function(){selDay=label;dayBox.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');renderTimes(dt,off);});
+    if(!firstOpen)firstOpen=b;
+   }
+   dayBox.appendChild(b);added++;
+  })(offset);
+  offset++;
+ }
+ if(firstOpen)firstOpen.click();
+ document.getElementById('bookform').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  if(!selDay||!selTime){alert('Pick a day and a time first.');return;}
+  var f=new FormData(ev.target);
+  var rows=(function(){var r=[['Job',f.get('service')],['Day',selDay],['Time',selTime],['Name',f.get('name')],['Phone',f.get('phone')],['Address',f.get('address')]];if(f.get('notes'))r.push(['Notes',f.get('notes')]);return r;})();
+  document.getElementById('confirmtable').innerHTML=rows.map(function(r){return '<tr><th>'+r[0]+'</th><td></td></tr>'}).join('');
+  var tds=document.querySelectorAll('#confirmtable td');
+  rows.forEach(function(r,i){tds[i].textContent=r[1]});
+  document.getElementById('sendtext').href='sms:+15156759440?&body='+encodeURIComponent('Hi Jose, pickup request. '+rows.map(function(r){return r[0]+': '+r[1]}).join('. ')+'. Please confirm if that time works.');
+  var c=document.getElementById('bookconfirm');c.classList.add('show');
+  c.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+ });
 })();
 </script>
 </body></html>

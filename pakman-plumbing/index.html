@@ -77,6 +77,35 @@ button{background:var(--accent);color:#fff;border:0;font:inherit;font-weight:800
 .reviews h2 span{color:var(--accent)}
 footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-weight:700}
 .callbar{display:none}
+
+#book{scroll-margin-top:110px}
+.booksplit{display:grid;grid-template-columns:1fr 1fr;border:3px solid var(--ink);margin-bottom:8px}
+.booksplit .bhalf{padding:clamp(22px,4vw,40px)}
+.booksplit .bhalf.en{background:var(--ink);color:#fff}
+.booksplit .bhalf.es{background:var(--paper)}
+.booksplit h2{font-size:clamp(1.8rem,4vw,3rem);margin:.25em 0}
+.booksplit p{margin:0}
+fieldset{border:0;margin:0;padding:0}
+legend{font-weight:800;font-size:.86rem;letter-spacing:.04em;padding:0 0 10px}
+legend span{color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{font-family:Sora,sans-serif;font-weight:800;border:2px solid var(--ink);background:var(--paper);color:var(--ink);padding:11px 14px;cursor:pointer;width:auto;text-align:center}
+.chip small{display:block;font-family:"Public Sans",sans-serif;font-weight:800;font-size:.65rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.chip[aria-pressed="true"] small{color:#fff}
+.confirm{display:none;border:3px solid var(--accent);background:var(--paper);padding:24px;margin-top:26px}
+.confirm.show{display:block}
+.confirm h3{font-size:1.6rem;margin:.2em 0 .4em}
+.confirm table{width:100%;border-collapse:collapse}
+.confirm th,.confirm td{border-bottom:1px solid var(--rule);padding:10px 6px;text-align:left;vertical-align:top}
+.confirm th{width:36%}
+.confirm .btn{display:inline-block;margin-top:16px}
+@media(max-width:840px){.booksplit{grid-template-columns:1fr}}
+
+.chip:disabled{opacity:.45;cursor:not-allowed;text-decoration:line-through}
+.chip em{display:block;font-style:normal;font-size:.65rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.demonote{font-size:.85rem;opacity:.75}
+
 @media(max-width:840px){
  .split{grid-template-columns:1fr}.split:before{left:0;right:0;top:auto;width:auto;height:14px;margin:0;border:0;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)}
  .svcrow{grid-template-columns:1fr}.svcrow .side.es{text-align:left}.svcrow .side.es p{margin-left:0}.svcrow .joint{justify-content:flex-start;padding:4px 8px}
@@ -98,7 +127,7 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:22px;display
   <span class="langtag">English</span>
   <h1>Plumbing for Des Moines homes.</h1>
   <p class="lede">Drain, gas line, and water line work for Des Moines homes, plus plumbing for bathroom additions and remodels.</p>
-  <div class="cta"><a class="btn" href="#estimate">Get an Estimate</a><a class="btn ghost" href="sms:+15153181072">Text 515-318-1072</a></div>
+  <div class="cta"><a class="btn" href="#book">Book a plumber</a><a class="btn ghost" href="sms:+15153181072">Text 515-318-1072</a></div>
   <p class="email"><a href="mailto:Pakmanplumbing@gmail.com">Pakmanplumbing@gmail.com</a></p>
   <p><b>Hours 7am to 6pm.</b> Call or text 515-318-1072.</p>
  </div>
@@ -106,7 +135,7 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:22px;display
   <span class="langtag">Español</span>
   <h1>Plomería para hogares de Des Moines.</h1>
   <p class="lede">Trabajo en desagües, líneas de gas y líneas de agua para hogares de Des Moines, además de plomería para ampliaciones y remodelaciones de baño.</p>
-  <div class="cta"><a class="btn" href="#estimate">Pedir un estimado</a><a class="btn ghost" href="sms:+15153181072">Enviar texto al 515-318-1072</a></div>
+  <div class="cta"><a class="btn" href="#book">Reserva un plomero</a><a class="btn ghost" href="sms:+15153181072">Enviar texto al 515-318-1072</a></div>
   <p class="email"><a href="mailto:Pakmanplumbing@gmail.com">Pakmanplumbing@gmail.com</a></p>
   <p><b>Horario de 7 a. m. a 6 p. m.</b> Llame o envíe un texto al 515-318-1072.</p>
  </div>
@@ -177,20 +206,36 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:22px;display
  </div>
 </section>
 
-<section class="formcard" id="estimate">
- <div class="eyebrow">Get an estimate / Pedir un estimado</div>
- <h2>Call, text, or email Pakman.</h2>
- <p>Hours 7am to 6pm. Hablamos Español. Describe the problem and get an estimate started. <span lang="es">Horario de 7 a. m. a 6 p. m. Describa el problema y comience su estimado.</span></p>
+<section class="formcard" id="book">
+ <div class="booksplit">
+  <div class="bhalf en"><div class="eyebrow">Book a plumber</div>
+   <h2>Pick a day. Pakman comes out.</h2>
+   <p>Hours 7am to 6pm. Choose the job, a day, and a time, then send the request by email. This is a request only. Nothing is booked until Pakman replies and confirms.</p></div>
+  <div class="bhalf es" lang="es"><div class="eyebrow">Reserva un plomero</div>
+   <h2>Escoja un día. Pakman va a su casa.</h2>
+   <p>Horario de 7 a. m. a 6 p. m. Escoja el trabajo, un día y una hora, y envíe la solicitud por correo. Es solo una solicitud. Nada queda reservado hasta que Pakman responda y confirme.</p></div>
+ </div>
+ <p class="demonote">Demo note: live version syncs with your calendar so taken times close automatically. <span lang="es">Nota de demostración: la versión en vivo se sincroniza con su calendario para que los horarios ocupados se cierren automáticamente.</span></p>
  <p><b><a href="tel:+15153181072">515-318-1072</a></b> · <a class="email" href="mailto:Pakmanplumbing@gmail.com"><b>Pakmanplumbing@gmail.com</b></a></p>
  <form id="pakform">
+  <div><label for="ktype">Service <span>/ Servicio</span></label><select id="ktype" name="service"><option>Drain work / Trabajo en desagües</option><option>Gas lines / Líneas de gas</option><option>Water lines / Líneas de agua</option><option>Bathroom additions and remodeling / Ampliaciones y remodelaciones de baño</option></select></div>
+  <div><label for="klang">Preferred language <span>/ Idioma preferido</span></label><select id="klang" name="lang"><option>English</option><option>Español</option></select></div>
+  <fieldset class="full"><legend>Day, Monday to Saturday <span>/ Día, de lunes a sábado</span></legend><div class="chips" id="daychips" role="group" aria-label="Choose a day / Escoja un día"></div></fieldset>
+  <fieldset class="full"><legend>Time <span>/ Hora</span></legend><div class="chips" id="timechips" role="group" aria-label="Choose a time / Escoja una hora"></div></fieldset>
   <div><label for="kname">Name <span>/ Nombre</span></label><input id="kname" name="name" autocomplete="name" required></div>
   <div><label for="kphone">Phone <span>/ Teléfono</span></label><input id="kphone" name="phone" type="tel" autocomplete="tel" required></div>
-  <div><label for="klang">Preferred language <span>/ Idioma preferido</span></label><select id="klang" name="lang"><option>English</option><option>Español</option></select></div>
-  <div><label for="ktype">Problem type <span>/ Tipo de problema</span></label><select id="ktype" name="type"><option>Drain / Desagüe</option><option>Gas line / Línea de gas</option><option>Water line / Línea de agua</option><option>Bathroom addition or remodel / Ampliación o remodelación de baño</option></select></div>
-  <div class="full"><label for="kdesc">Describe the problem <span>/ Describa el problema</span></label><textarea id="kdesc" name="desc" rows="4" required></textarea></div>
-  <div class="full"><button type="submit">Send by email / Enviar por correo</button>
-  <p class="fine">Submitting opens your email app addressed to Pakmanplumbing@gmail.com with the details filled in. Nothing is sent until you press send there. Prefer text? <a href="sms:+15153181072"><b>Text 515-318-1072</b></a>.</p></div>
+  <div class="full"><label for="kaddr">Address <span>/ Dirección</span></label><input id="kaddr" name="address" autocomplete="street-address" required></div>
+  <div class="full"><label for="kdesc">Describe the problem <span>/ Describa el problema</span></label><textarea id="kdesc" name="notes" rows="4"></textarea></div>
+  <div class="full"><button type="submit">Review my request / Revisar mi solicitud</button>
+  <p class="fine">No payment, no obligation. <span lang="es">Sin pago y sin compromiso.</span> Prefer text? <span lang="es">¿Prefiere texto?</span> <a href="sms:+15153181072"><b>Text 515-318-1072</b></a>.</p></div>
  </form>
+ <div class="confirm" id="bookconfirm" aria-live="polite">
+  <div class="eyebrow">Your request / Su solicitud</div>
+  <h3>Almost done. Send it to Pakman. <span lang="es">Casi listo. Envíelo a Pakman.</span></h3>
+  <table id="confirmtable"></table>
+  <p>Tap below and your email app opens addressed to Pakmanplumbing@gmail.com with everything filled in. Press send there, and Pakman will reply to confirm. <span lang="es">Toque abajo y su correo se abre dirigido a Pakmanplumbing@gmail.com con todo completado. Envíelo ahí y Pakman responderá para confirmar.</span></p>
+  <a class="btn" id="sendtext" href="mailto:Pakmanplumbing@gmail.com">Send request by email / Enviar por correo</a>
+ </div>
 </section>
 
 <section class="reviews">
@@ -205,7 +250,7 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:22px;display
  <div>Demo by VFXSYN Web Design</div>
 </footer>
 </div>
-<div class="callbar"><a href="tel:+15153181072">Call / Llamar</a><a href="sms:+15153181072">Text / Texto</a><a class="hot" href="#estimate">Estimate</a></div>
+<div class="callbar"><a href="tel:+15153181072">Call / Llamar</a><a href="sms:+15153181072">Text / Texto</a><a class="hot" href="#book">Book / Reservar</a></div>
 <script>
 (function(){
  var scene=document.getElementById('pipescene');
@@ -230,12 +275,72 @@ footer{margin-top:56px;border-top:1px solid var(--rule);padding-top:22px;display
   window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(update);}},{passive:true});
   window.addEventListener('resize',update);update();
  }
- document.getElementById('pakform').addEventListener('submit',function(ev){
-  ev.preventDefault();var f=new FormData(ev.target);
-  var subject='Estimate request / Solicitud de estimado: '+f.get('type');
-  var body='Name / Nombre: '+f.get('name')+'\nPhone / Telefono: '+f.get('phone')+'\nLanguage / Idioma: '+f.get('lang')+'\nProblem / Problema: '+f.get('type')+'\n\n'+f.get('desc');
-  location.href='mailto:Pakmanplumbing@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
- });
+ (function(){
+  /* AVAILABILITY CONFIG (demo data): the live version replaces this one object
+     with a Google Calendar free/busy, Cal.com, or GoHighLevel feed. No UI change.
+     hours: [open, close] in 24h by weekday (0 = Sunday, missing = closed).
+     taken / fullDays: demo seed keyed by days-from-today offset, slot indexes. */
+  var AVAILABILITY={hours:{1:[7,18],2:[7,18],3:[7,18],4:[7,18],5:[7,18],6:[7,18]},slotMinutes:120,bufferMinutes:30,blackouts:[],taken:{1:[0],2:[1],5:[0,2]},fullDays:[4]};
+  var selDay=null,selTime=null;
+  var dayBox=document.getElementById('daychips'),timeBox=document.getElementById('timechips');
+  var days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  var months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var esdays=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];var esabbr=['dom','lun','mar','mié','jue','vie','sáb'];
+  function fmt(mins){var h=Math.floor(mins/60),m=mins%60,ap=h>=12?'PM':'AM';h=h%12;if(h===0)h=12;return h+':'+(m<10?'0':'')+m+' '+ap;}
+  function slotsFor(dt,offset){
+   var hrs=AVAILABILITY.hours[dt.getDay()];if(!hrs)return[];
+   var now=new Date(),out=[],i=0;
+   for(var start=hrs[0]*60;start+AVAILABILITY.slotMinutes<=hrs[1]*60;start+=AVAILABILITY.slotMinutes+AVAILABILITY.bufferMinutes){
+    var taken=(AVAILABILITY.taken[offset]||[]).indexOf(i)>=0||AVAILABILITY.fullDays.indexOf(offset)>=0||AVAILABILITY.blackouts.indexOf(offset)>=0;
+    var past=offset===0&&start<=now.getHours()*60+now.getMinutes();
+    out.push({label:fmt(start),taken:taken,past:past,open:!taken&&!past});i++;
+   }
+   return out;
+  }
+  function renderTimes(dt,offset){
+   selTime=null;timeBox.innerHTML='';
+   slotsFor(dt,offset).forEach(function(slot){
+    var b=document.createElement('button');b.type='button';b.className='chip';b.setAttribute('aria-pressed','false');
+    b.innerHTML=slot.label+(slot.open?'':'<em>'+(slot.past?'Past / Pasado':'Taken / Ocupado')+'</em>');
+    b.setAttribute('aria-label',slot.label+(slot.open?'':', '+(slot.past?'Past / Pasado':'Taken / Ocupado')));
+    if(!slot.open){b.disabled=true;}
+    else{b.addEventListener('click',function(){selTime=slot.label;timeBox.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true')});}
+    timeBox.appendChild(b);
+   });
+  }
+  var added=0,offset=0,firstOpen=null;
+  while(added<14&&offset<30){
+   (function(off){
+    var dt=new Date();dt.setDate(dt.getDate()+off);
+    if(!AVAILABILITY.hours[dt.getDay()])return;
+    var openCount=slotsFor(dt,off).filter(function(x){return x.open}).length;
+    var label=days[dt.getDay()]+', '+months[dt.getMonth()]+' '+dt.getDate();
+    var b=document.createElement('button');b.type='button';b.className='chip';b.setAttribute('aria-pressed','false');
+    b.setAttribute('aria-label',label+' / '+esdays[dt.getDay()]+(openCount?'':', full / lleno'));
+    b.innerHTML='<small>'+days[dt.getDay()].slice(0,3)+' / '+esabbr[dt.getDay()]+'</small>'+months[dt.getMonth()]+' '+dt.getDate()+(openCount?'':'<em>'+'Full / Lleno'+'</em>');
+    if(!openCount){b.disabled=true;}
+    else{
+     b.addEventListener('click',function(){selDay=label;dayBox.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');renderTimes(dt,off);});
+     if(!firstOpen)firstOpen=b;
+    }
+    dayBox.appendChild(b);added++;
+   })(offset);
+   offset++;
+  }
+  if(firstOpen)firstOpen.click();
+  document.getElementById('pakform').addEventListener('submit',function(ev){
+   ev.preventDefault();
+   if(!selDay||!selTime){alert('Pick a day and a time first. / Escoja primero un día y una hora.');return;}
+   var f=new FormData(ev.target);
+   var rows=(function(){var r=[['Service / Servicio',f.get('service')],['Day / Día',selDay],['Time / Hora',selTime],['Name / Nombre',f.get('name')],['Phone / Teléfono',f.get('phone')],['Address / Dirección',f.get('address')],['Language / Idioma',f.get('lang')]];if(f.get('notes'))r.push(['Problem / Problema',f.get('notes')]);return r;})();
+   document.getElementById('confirmtable').innerHTML=rows.map(function(r){return '<tr><th>'+r[0]+'</th><td></td></tr>'}).join('');
+   var tds=document.querySelectorAll('#confirmtable td');
+   rows.forEach(function(r,i){tds[i].textContent=r[1]});
+   document.getElementById('sendtext').href='mailto:Pakmanplumbing@gmail.com?subject='+encodeURIComponent('Booking request / Solicitud de reserva: '+f.get('service'))+'&body='+encodeURIComponent(['Hi Pakman, booking request. / Hola Pakman, solicitud de reserva.',''].concat(rows.map(function(r){return r[0]+': '+r[1]})).concat(['','Please confirm if that time works. / Por favor confirme si esa hora funciona.']).join(String.fromCharCode(10)));
+   var c=document.getElementById('bookconfirm');c.classList.add('show');
+   c.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+  });
+ })();
 })();
 </script>
 </body></html>

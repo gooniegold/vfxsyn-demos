@@ -112,6 +112,40 @@ h1,h2,h3,.grotesk{font-family:"Space Grotesk",system-ui,sans-serif}
 .dial-card .fine{grid-column:1/-1;font-size:13px;color:var(--muted);margin-top:12px;text-align:center}
 footer{border-top:1px solid var(--line);padding:28px 24px 44px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:14px;max-width:1180px;margin:0 auto}
 footer a{color:var(--ink);font-weight:700}
+
+/* BOOKING: dial card */
+.book{max-width:980px;margin:0 auto;padding:clamp(44px,7vw,80px) 24px 10px}
+.book .bk-card{background:var(--card);border:3px solid var(--ink);border-radius:28px;padding:clamp(30px,5vw,56px)}
+.book .bk-top{display:grid;grid-template-columns:220px 1fr;gap:clamp(28px,5vw,56px);align-items:center}
+.book .bk-kicker{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.book h2{font-size:clamp(30px,4.4vw,48px);font-weight:700;line-height:1.08;margin-top:10px}
+.book .bk-lede{margin-top:14px;color:var(--muted);font-size:17px;max-width:52ch}
+.book .bk-emergency{border:2px solid var(--hot);border-radius:16px;padding:18px 20px;margin:28px 0 4px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.book .bk-emergency p{max-width:50ch}
+.book .bk-emergency a{background:var(--hot);color:#fff;font-weight:700;text-decoration:none;padding:13px 22px;border-radius:999px;white-space:nowrap}
+.book form{border-top:1px solid var(--line);margin-top:28px;padding-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.book .bk-full{grid-column:1/-1}
+.book label,.book .bk-label{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.book input,.book select,.book textarea{width:100%;background:var(--paper);border:1px solid var(--line);border-radius:10px;font:inherit;font-size:16px;padding:14px;margin-bottom:20px;color:var(--ink)}
+.book input:focus,.book select:focus,.book textarea:focus{outline:2px solid var(--hot);outline-offset:0}
+.bk-chips{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:22px}
+.book .bk-chip{background:var(--paper);border:2px solid var(--ink);border-radius:999px;color:var(--ink);font-family:"Space Grotesk",system-ui,sans-serif;font-weight:600;font-size:14px;padding:9px 18px;cursor:pointer;text-align:center}
+.book .bk-chip small{display:block;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.book .bk-chip[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.book .bk-chip[aria-pressed="true"] small{color:var(--paper)}
+.book .bk-times .bk-chip[aria-pressed="true"]{background:var(--hot);border-color:var(--hot);color:#fff}
+.book .bk-submit{grid-column:1/-1;background:var(--ink);color:var(--paper);border:2px solid var(--ink);border-radius:999px;font:inherit;font-weight:700;font-size:17px;padding:17px;cursor:pointer}
+.book .bk-fine{grid-column:1/-1;font-size:13px;color:var(--muted);margin-top:12px;text-align:center}
+.book .bk-confirm{display:none;border:2px dashed var(--line);border-radius:16px;padding:24px;margin-top:26px}
+.book .bk-confirm.show{display:block}
+.book .bk-confirm h3{font-size:24px;font-weight:700;margin-bottom:12px}
+.book .bk-confirm table{width:100%;border-collapse:collapse;margin-bottom:12px}
+.book .bk-confirm th,.book .bk-confirm td{border-bottom:1px solid var(--line);padding:9px 6px;text-align:left;vertical-align:top}
+.book .bk-confirm th{text-transform:uppercase;letter-spacing:.12em;font-size:11px;color:var(--muted);width:30%}
+.book .bk-send{display:inline-block;background:var(--cold);color:#fff;font-weight:700;text-decoration:none;padding:14px 26px;border-radius:999px;margin-top:14px}
+@media(max-width:820px){.book .bk-top{grid-template-columns:1fr;text-align:center}.book .bk-lede{margin-left:auto;margin-right:auto}.book form{grid-template-columns:1fr}.book .bk-emergency a{white-space:normal;text-align:center}}
+.book .bk-chip:disabled{opacity:.45;text-decoration:line-through;cursor:not-allowed}
+.book .bk-demo{grid-column:1/-1;font-size:13px;opacity:.75;margin-top:10px}
 .callbar{display:none}
 @media(max-width:820px){
   .split{grid-template-columns:1fr}
@@ -162,7 +196,7 @@ footer a{color:var(--ink);font-weight:700}
 
   <p class="sub">Baenisch Heating &amp; Cooling works on furnaces, air conditioning, mini-splits and boilers in Des Moines. Small business, friendly service, and John on the other end of the phone.</p>
   <div class="ctas">
-    <a class="btn solid" href="#estimate">Get an estimate</a>
+    <a class="btn solid" href="#book">Book a service call</a>
     <a class="btn ghost" href="sms:+15152402183">Text John</a>
   </div>
   <p class="note">Call or text <a href="tel:+15152402183">515-240-2183</a>. Furnace in January, AC in July, and everything between.</p>
@@ -186,6 +220,45 @@ footer a{color:var(--ink);font-weight:700}
       <li>Air conditioning <span>cool</span></li>
       <li>Mini-splits <span>heat and cool</span></li>
     </ul>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="bk-card">
+    <div class="bk-top">
+      <div class="mini-dial" aria-hidden="true">
+        <span class="colddot"></span><span class="hotdot"></span>
+        <div class="t">72&deg;</div>
+        <div class="m">Set a time</div>
+      </div>
+      <div>
+        <span class="bk-kicker">Book a service call</span>
+        <h2>Set a time. John confirms.</h2>
+        <p class="bk-lede">Furnaces, air conditioning, mini-splits and boilers in Des Moines. Pick a day and a time, then send the request by text. This is a request only. Nothing is booked until John replies to confirm.</p>
+      </div>
+    </div>
+    <div class="bk-emergency">
+      <p><b>Emergency?</b> No heat or no cooling right now should not wait on a form. Call John first and tell him what the system is doing.</p>
+      <a href="tel:+15152402183">Call 515-240-2183</a>
+    </div>
+    <form id="bk-form">
+      <div class="bk-full"><label for="bk-service">Which system?</label><select id="bk-service" name="service" required><option>Furnaces</option><option>Boilers</option><option>Mini-splits</option><option>Air conditioning</option></select></div>
+      <div class="bk-full"><span class="bk-label" id="bk-day-label">Day, Monday to Saturday, starting today</span><div class="bk-chips" id="bk-days" role="group" aria-labelledby="bk-day-label"></div></div>
+      <div class="bk-full"><span class="bk-label" id="bk-time-label">Time</span><div class="bk-chips bk-times" id="bk-times" role="group" aria-labelledby="bk-time-label"></div></div>
+      <div><label for="bk-name">Your name</label><input id="bk-name" name="name" autocomplete="name" required></div>
+      <div><label for="bk-phone">Phone</label><input id="bk-phone" name="phone" type="tel" autocomplete="tel" required></div>
+      <div class="bk-full"><label for="bk-addr">Home address</label><input id="bk-addr" name="address" autocomplete="street-address" required></div>
+      <div class="bk-full"><label for="bk-notes">What is it doing? (optional)</label><textarea id="bk-notes" name="notes" rows="3" placeholder="Tell John what the system is doing."></textarea></div>
+      <button class="bk-submit" type="submit">Review my service call request</button>
+      <p class="bk-fine">You review the details first, then send them by text from your phone.</p>
+      <p class="bk-demo">Demo note: live version syncs with your calendar so taken times close automatically.</p>
+    </form>
+    <div class="bk-confirm" id="bk-confirm" aria-live="polite">
+      <h3>Dialed in. Send it to John.</h3>
+      <table id="bk-table"></table>
+      <p>Tap below and a text to John opens with everything filled in. Press send there and he will reply to confirm your service call.</p>
+      <a class="bk-send" id="bk-send" href="#book">Send request by text to John</a>
+    </div>
   </div>
 </section>
 
@@ -237,40 +310,6 @@ footer a{color:var(--ink);font-weight:700}
   </aside>
 </section>
 
-<section class="estimate" id="estimate">
-  <div class="dial-card">
-    <div class="mini-dial" aria-hidden="true">
-      <span class="colddot"></span><span class="hotdot"></span>
-      <div class="t">72&deg;</div>
-      <div class="m">Set it and call</div>
-    </div>
-    <div>
-      <h2>Call or text John.</h2>
-      <p class="lede">Furnaces, air conditioning, mini-splits and boilers in Des Moines. Small business, friendly service.</p>
-      <div class="direct">
-        Call or text: <a href="tel:+15152402183">515-240-2183</a><br>
-        Fastest: send a text
-      </div>
-    </div>
-    <form id="estimate-form">
-      <div>
-        <label for="f-name">Your name</label>
-        <input id="f-name" name="name" autocomplete="name">
-      </div>
-      <div>
-        <label for="f-sys">Which system?</label>
-        <input id="f-sys" name="sys" placeholder="Furnace, AC, mini-split, boiler">
-      </div>
-      <div class="full">
-        <label for="f-msg">What is it doing?</label>
-        <textarea id="f-msg" name="msg" rows="3" placeholder="Tell John what the system is doing."></textarea>
-      </div>
-      <button class="submit" type="submit">Text John for an estimate</button>
-      <p class="fine">This opens a text message to John, ready to send from your phone. Prefer to talk? Call 515-240-2183.</p>
-    </form>
-  </div>
-</section>
-
 <footer>
   <span>Baenisch Heating &amp; Cooling. Heating and cooling in Des Moines, Iowa. Call or text John at <a href="tel:+15152402183">515-240-2183</a>.</span>
   <span>Demo by VFXSYN Web Design</span>
@@ -278,7 +317,7 @@ footer a{color:var(--ink);font-weight:700}
 
 <nav class="callbar" aria-label="Call or text">
   <a href="tel:+15152402183">Call 515-240-2183</a>
-  <a href="sms:+15152402183">Text John</a>
+  <a href="#book">Book service</a>
 </nav>
 
 <script>
@@ -318,13 +357,98 @@ footer a{color:var(--ink);font-weight:700}
     window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(update);}},{passive:true});
     update();
   }
-  document.getElementById('estimate-form').addEventListener('submit',function(ev){
+  /* ===== BOOKING AVAILABILITY CONFIG =====
+     Demo schedule only. These are not real open times.
+     Live version: replace AVAILABILITY with a Google Calendar free/busy,
+     Cal.com, or GoHighLevel feed. No UI change needed.
+     hours: day of week (0 Sunday to 6 Saturday) to [openHour, closeHour], null is closed.
+     blackouts: ISO dates with no bookings, e.g. ["2027-01-01"].
+     taken: ISO date to booked slot start minutes, e.g. {"2027-01-05":[480,600]}. */
+  var AVAILABILITY={hours:{0:null,1:[8,17],2:[8,17],3:[8,17],4:[8,17],5:[8,17],6:[9,14]},slotMinutes:90,bufferMinutes:30,blackouts:[],taken:{}};
+  var bkDay=null,bkTime=null;
+  var bkDayBox=document.getElementById('bk-days'),bkTimeBox=document.getElementById('bk-times');
+  var bkDayNames=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  var bkMonths=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function bkIso(dt){return dt.getFullYear()+'-'+String(dt.getMonth()+1).padStart(2,'0')+'-'+String(dt.getDate()).padStart(2,'0');}
+  function bkFmt(mins){var h=Math.floor(mins/60),m=mins%60,ap=h>=12?'PM':'AM',hh=h%12;if(hh===0)hh=12;return hh+':'+String(m).padStart(2,'0')+' '+ap;}
+  function bkSeedTaken(dt,index){
+    var seed=dt.getFullYear()*372+(dt.getMonth()+1)*31+dt.getDate();
+    return ((seed*31+index*17)%5)===0;
+  }
+  function bkSlotsFor(dt){
+    var hrs=AVAILABILITY.hours[dt.getDay()];
+    if(!hrs)return [];
+    var iso=bkIso(dt),now=new Date(),isToday=bkIso(now)===iso;
+    var nowMins=now.getHours()*60+now.getMinutes();
+    var blackout=AVAILABILITY.blackouts.indexOf(iso)>-1;
+    var booked=AVAILABILITY.taken[iso]||[];
+    var slots=[],start=hrs[0]*60,close=hrs[1]*60,index=0;
+    while(start+AVAILABILITY.slotMinutes<=close){
+      var state='open';
+      if(blackout||booked.indexOf(start)>-1||bkSeedTaken(dt,index))state='taken';
+      else if(isToday&&start<=nowMins)state='past';
+      slots.push({start:start,end:start+AVAILABILITY.slotMinutes,label:bkFmt(start)+' to '+bkFmt(start+AVAILABILITY.slotMinutes),state:state});
+      start+=AVAILABILITY.slotMinutes+AVAILABILITY.bufferMinutes;index++;
+    }
+    return slots;
+  }
+  function bkRenderTimes(dt){
+    bkTime=null;bkTimeBox.innerHTML='';
+    bkSlotsFor(dt).forEach(function(slot){
+      var b=document.createElement('button');b.type='button';b.className='bk-chip';b.setAttribute('aria-pressed','false');
+      if(slot.state==='open'){
+        b.textContent=slot.label;b.setAttribute('aria-label',slot.label);
+        b.addEventListener('click',function(){bkTime=slot.label;bkTimeBox.querySelectorAll('.bk-chip').forEach(function(c){c.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');});
+      }else{
+        var word=slot.state==='past'?'Past':'Taken';
+        b.innerHTML=slot.label+'<small>'+word+'</small>';
+        b.disabled=true;b.setAttribute('aria-label',slot.label+', '+word.toLowerCase());
+      }
+      bkTimeBox.appendChild(b);
+    });
+  }
+  function bkSelectDay(btn,dt,label){
+    bkDay=label;
+    bkDayBox.querySelectorAll('.bk-chip').forEach(function(c){c.setAttribute('aria-pressed','false');});
+    btn.setAttribute('aria-pressed','true');
+    bkRenderTimes(dt);
+  }
+  var bkAdded=0,bkDate=new Date(),bkFirstOpen=null;
+  while(bkAdded<14){
+    if(AVAILABILITY.hours[bkDate.getDay()]){
+      (function(dt){
+        var label=bkDayNames[dt.getDay()]+', '+bkMonths[dt.getMonth()]+' '+dt.getDate();
+        var open=bkSlotsFor(dt).some(function(s){return s.state==='open';});
+        var b=document.createElement('button');b.type='button';b.className='bk-chip';b.setAttribute('aria-pressed','false');
+        if(open){
+          b.innerHTML='<small>'+bkDayNames[dt.getDay()].slice(0,3)+'</small>'+bkMonths[dt.getMonth()]+' '+dt.getDate();
+          b.setAttribute('aria-label',label);
+          b.addEventListener('click',function(){bkSelectDay(b,dt,label);});
+          if(!bkFirstOpen)bkFirstOpen={btn:b,dt:dt,label:label};
+        }else{
+          b.innerHTML='<small>'+bkDayNames[dt.getDay()].slice(0,3)+'</small>'+bkMonths[dt.getMonth()]+' '+dt.getDate()+'<small>Fully booked</small>';
+          b.disabled=true;b.setAttribute('aria-label',label+', fully booked');
+        }
+        bkDayBox.appendChild(b);
+      })(new Date(bkDate));
+      bkAdded++;
+    }
+    bkDate.setDate(bkDate.getDate()+1);
+  }
+  if(bkFirstOpen)bkSelectDay(bkFirstOpen.btn,bkFirstOpen.dt,bkFirstOpen.label);
+  document.getElementById('bk-form').addEventListener('submit',function(ev){
     ev.preventDefault();
-    var name=document.getElementById('f-name').value.trim();
-    var sys=document.getElementById('f-sys').value.trim();
-    var msg=document.getElementById('f-msg').value.trim();
-    var body='Hi John, I would like an estimate.'+(sys?'\nSystem: '+sys:'')+'\n\n'+msg+(name?'\n\nName: '+name:'');
-    window.location.href='sms:+15152402183?&body='+encodeURIComponent(body);
+    if(!bkDay||!bkTime){alert('Pick a day and an open time first.');return;}
+    var f=new FormData(ev.target);
+    var rows=[['System',f.get('service')],['Day',bkDay],['Time',bkTime],['Name',f.get('name')],['Phone',f.get('phone')],['Address',f.get('address')]];
+    if(f.get('notes'))rows.push(['Notes',f.get('notes')]);
+    document.getElementById('bk-table').innerHTML=rows.map(function(r){return '<tr><th>'+r[0]+'</th><td></td></tr>';}).join('');
+    var tds=document.querySelectorAll('#bk-table td');
+    rows.forEach(function(r,i){tds[i].textContent=r[1];});
+    var body='Hi John, service call request. '+rows.map(function(r){return r[0]+': '+r[1];}).join('. ')+'. Please reply to confirm if that time works.';
+    document.getElementById('bk-send').href='sms:+15152402183?&body='+encodeURIComponent(body);
+    var c=document.getElementById('bk-confirm');c.classList.add('show');
+    c.scrollIntoView({behavior:reduced?'auto':'smooth',block:'start'});
   });
 })();
 </script>

@@ -80,6 +80,27 @@ button{background:var(--accent);color:#fff;border:0;font-family:"Barlow Condense
 .fine{font-size:.95rem;opacity:.75}
 footer{margin-top:64px;border-top:4px double var(--ink);padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:"Barlow Condensed",sans-serif;letter-spacing:.12em;text-transform:uppercase}
 .callbar{display:none}
+
+#book{scroll-margin-top:20px}
+fieldset{border:0;margin:0;padding:0}
+legend{font-family:"Barlow Condensed",sans-serif;letter-spacing:.14em;text-transform:uppercase;font-weight:700;font-size:.95rem;padding:0 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{font-family:"Barlow Condensed",sans-serif;letter-spacing:.1em;text-transform:uppercase;font-weight:700;font-size:1.05rem;border:1.5px solid var(--ink);background:var(--paper);color:var(--ink);padding:11px 15px;cursor:pointer;width:auto;text-align:center}
+.chip small{display:block;font-size:.72rem;letter-spacing:.2em;color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);box-shadow:inset 0 -5px 0 var(--accent)}
+.chip[aria-pressed="true"] small{color:var(--paper)}
+.confirm{display:none;border:1px solid var(--ink);outline:3px double var(--ink);outline-offset:5px;background:var(--paper);padding:24px;margin-top:30px}
+.confirm.show{display:block}
+.confirm h3{font-family:"Playfair Display",serif;font-size:1.7rem;margin:.2em 0 .4em}
+.confirm table{width:100%;border-collapse:collapse}
+.confirm th,.confirm td{border-bottom:1px solid var(--rule);padding:10px 6px;text-align:left;vertical-align:top}
+.confirm th{font-family:"Barlow Condensed",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);width:34%}
+.confirm .btn{display:inline-block;margin-top:16px}
+
+.chip:disabled{opacity:.45;cursor:not-allowed;text-decoration:line-through}
+.chip em{display:block;font-style:normal;font-size:.65rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.demonote{font-size:.85rem;opacity:.75}
+
 @media(max-width:860px){.columns,.steps,.twocol,form{grid-template-columns:1fr}
 .article+.article,.step+.step{border-left:0;border-top:1px solid var(--rule)}
 .aboutcol{padding-right:0}.aboutcol p{columns:1}.classified{margin-top:0}
@@ -97,7 +118,7 @@ footer{margin-top:64px;border-top:4px double var(--ink);padding-top:22px;display
    <div class="cond kicker">Johnston, Iowa · 7 days a week</div>
    <h1>Father and son do <em>all the work.</em></h1>
    <p>Garage door sales, service, and repair from a family-owned Johnston company. Terry Rushing and his son do all the work themselves.</p>
-   <div class="cta"><a class="btn" href="#ticket">Get an Estimate</a><a class="btn ghost" href="tel:+15152388472">Call Terry: (515) 238-8472</a></div>
+   <div class="cta"><a class="btn" href="#book">Book a door visit</a><a class="btn ghost" href="tel:+15152388472">Call Terry: (515) 238-8472</a></div>
   </div>
   <div class="door" id="door" aria-hidden="true">
    <div class="panels">
@@ -127,9 +148,9 @@ footer{margin-top:64px;border-top:4px double var(--ink);padding-top:22px;display
 </section>
 
 <section class="columns">
- <article class="article"><div class="no">Column one</div><h3>Garage door sales</h3><p>A new door chosen with straight advice from the people who will stand behind it. No strangers, no subcontractors, just the family name on the job.</p><a href="#ticket">Ask about a new door</a></article>
- <article class="article"><div class="no">Column two</div><h3>Garage door service</h3><p>Service that keeps your door running smooth and safe, day after day. When a door will not roll up panel by panel the way it should, that is the call to make, 7 days a week.</p><a href="#ticket">Book service</a></article>
- <article class="article"><div class="no">Column three</div><h3>Garage door repair</h3><p>Repairs handled by Terry and his son, including same-day spring replacement. A broken spring can leave a door stuck, and the car stuck inside with it.</p><a href="#ticket">Get a repair started</a></article>
+ <article class="article"><div class="no">Column one</div><h3>Garage door sales</h3><p>A new door chosen with straight advice from the people who will stand behind it. No strangers, no subcontractors, just the family name on the job.</p><a href="#book">Ask about a new door</a></article>
+ <article class="article"><div class="no">Column two</div><h3>Garage door service</h3><p>Service that keeps your door running smooth and safe, day after day. When a door will not roll up panel by panel the way it should, that is the call to make, 7 days a week.</p><a href="#book">Book service</a></article>
+ <article class="article"><div class="no">Column three</div><h3>Garage door repair</h3><p>Repairs handled by Terry and his son, including same-day spring replacement. A broken spring can leave a door stuck, and the car stuck inside with it.</p><a href="#book">Get a repair started</a></article>
 </section>
 
 <section class="twocol">
@@ -174,21 +195,32 @@ footer{margin-top:64px;border-top:4px double var(--ink);padding-top:22px;display
  <p style="margin-top:14px"><a href="tel:+15152388472"><b>(515) 238-8472</b></a></p>
 </section>
 
-<section class="ticket" id="ticket">
- <div class="stub"><div class="bignum">A</div><div class="cond">Service ticket / tear here</div></div>
+<section class="ticket" id="book">
+ <div class="stub"><div class="bignum">A</div><div class="cond">Book a door visit / tear here</div></div>
  <div class="ticketbody">
-  <div class="cond" style="color:var(--accent);font-weight:700">Service ticket</div>
-  <h2>Call Terry. Get the door moving.</h2>
-  <p>Sales, service, or repair, 7 days a week in Johnston. Same-day spring replacement when a spring lets go. Fill in the ticket and it opens a text to Terry, ready to send.</p>
+  <div class="cond" style="color:var(--accent);font-weight:700">Book a door visit</div>
+  <h2>Pick a day. Terry comes out.</h2>
+  <p>Sales, service, or repair, 7 days a week in Johnston. Same-day spring replacement when a spring lets go. Choose a day and time, then send the request by text. This is a request only. Nothing is booked until Terry replies and confirms.</p>
+  <p class="demonote">Demo note: live version syncs with your calendar so taken times close automatically.</p>
   <form id="ticketform">
+   <div><label for="ttype">Job type</label><select id="ttype" name="service"><option>Garage door repair</option><option>Garage door service</option><option>Garage door sales</option><option>Broken spring</option></select></div>
+   <div><label for="tcar">Car stuck inside?</label><select id="tcar" name="car"><option>No</option><option>Yes</option><option>Not sure</option></select></div>
+   <fieldset class="full"><legend>Day, seven days a week</legend><div class="chips" id="daychips" role="group" aria-label="Choose a visit day"></div></fieldset>
+   <fieldset class="full"><legend>Time</legend><div class="chips" id="timechips" role="group" aria-label="Choose a visit time"></div></fieldset>
    <div><label for="tname">Name</label><input id="tname" name="name" autocomplete="name" required></div>
    <div><label for="tphone">Phone</label><input id="tphone" name="phone" type="tel" autocomplete="tel" required></div>
-   <div><label for="ttype">Job type</label><select id="ttype" name="type"><option>Garage door repair</option><option>Garage door service</option><option>Garage door sales</option><option>Broken spring</option></select></div>
-   <div><label for="tcar">Car stuck inside?</label><select id="tcar" name="car"><option>No</option><option>Yes</option><option>Not sure</option></select></div>
-   <div class="full"><label for="tdesc">What the door is doing, or not doing</label><textarea id="tdesc" name="desc" rows="4" required></textarea></div>
-   <div class="full"><button type="submit">Send ticket by text to (515) 238-8472</button>
-   <p class="fine">Submitting opens your text app with the ticket filled in. Nothing is sent until you press send there. Prefer to talk? <a href="tel:+15152388472"><b>Call (515) 238-8472</b></a>.</p></div>
+   <div class="full"><label for="taddr">Address</label><input id="taddr" name="address" autocomplete="street-address" required></div>
+   <div class="full"><label for="tdesc">What the door is doing, or not doing (optional)</label><textarea id="tdesc" name="notes" rows="4"></textarea></div>
+   <div class="full"><button type="submit">Review my door visit request</button>
+   <p class="fine">No payment, no obligation. Prefer to talk? <a href="tel:+15152388472"><b>Call (515) 238-8472</b></a>.</p></div>
   </form>
+  <div class="confirm" id="bookconfirm" aria-live="polite">
+   <div class="cond" style="color:var(--accent);font-weight:700">Notice / your request</div>
+   <h3>Almost done. Send it to Terry.</h3>
+   <table id="confirmtable"></table>
+   <p>Tap below and your text app opens with everything filled in. Press send there, and Terry will reply to confirm your visit.</p>
+   <a class="btn" id="sendtext" href="sms:+15152388472">Send request by text to (515) 238-8472</a>
+  </div>
  </div>
 </section>
 
@@ -197,7 +229,7 @@ footer{margin-top:64px;border-top:4px double var(--ink);padding-top:22px;display
  <div><a href="tel:+15152388472">(515) 238-8472</a> · Demo by VFXSYN Web Design</div>
 </footer>
 </div>
-<div class="callbar"><a class="hot" href="tel:+15152388472">Call Terry</a><a href="sms:+15152388472">Text</a><a href="#ticket">Estimate</a></div>
+<div class="callbar"><a href="tel:+15152388472">Call Terry</a><a href="sms:+15152388472">Text</a><a class="hot" href="#book">Book a visit</a></div>
 <script>
 (function(){
  var scene=document.getElementById('doorscene');
@@ -216,11 +248,72 @@ footer{margin-top:64px;border-top:4px double var(--ink);padding-top:22px;display
   window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(update);}},{passive:true});
   window.addEventListener('resize',update);update();
  }
- document.getElementById('ticketform').addEventListener('submit',function(ev){
-  ev.preventDefault();var f=new FormData(ev.target);
-  var body='Hi Terry, service ticket from '+f.get('name')+' ('+f.get('phone')+'). Job: '+f.get('type')+'. Car stuck inside: '+f.get('car')+'. Door: '+f.get('desc');
-  location.href='sms:+15152388472?&body='+encodeURIComponent(body);
- });
+ (function(){
+  /* AVAILABILITY CONFIG (demo data): the live version replaces this one object
+     with a Google Calendar free/busy, Cal.com, or GoHighLevel feed. No UI change.
+     hours: [open, close] in 24h by weekday (0 = Sunday, missing = closed).
+     taken / fullDays: demo seed keyed by days-from-today offset, slot indexes. */
+  var AVAILABILITY={hours:{0:[8,18],1:[8,18],2:[8,18],3:[8,18],4:[8,18],5:[8,18],6:[8,18]},slotMinutes:90,bufferMinutes:30,blackouts:[],taken:{1:[0],2:[1],5:[0,2]},fullDays:[4]};
+  var selDay=null,selTime=null;
+  var dayBox=document.getElementById('daychips'),timeBox=document.getElementById('timechips');
+  var days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  var months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  
+  function fmt(mins){var h=Math.floor(mins/60),m=mins%60,ap=h>=12?'PM':'AM';h=h%12;if(h===0)h=12;return h+':'+(m<10?'0':'')+m+' '+ap;}
+  function slotsFor(dt,offset){
+   var hrs=AVAILABILITY.hours[dt.getDay()];if(!hrs)return[];
+   var now=new Date(),out=[],i=0;
+   for(var start=hrs[0]*60;start+AVAILABILITY.slotMinutes<=hrs[1]*60;start+=AVAILABILITY.slotMinutes+AVAILABILITY.bufferMinutes){
+    var taken=(AVAILABILITY.taken[offset]||[]).indexOf(i)>=0||AVAILABILITY.fullDays.indexOf(offset)>=0||AVAILABILITY.blackouts.indexOf(offset)>=0;
+    var past=offset===0&&start<=now.getHours()*60+now.getMinutes();
+    out.push({label:fmt(start),taken:taken,past:past,open:!taken&&!past});i++;
+   }
+   return out;
+  }
+  function renderTimes(dt,offset){
+   selTime=null;timeBox.innerHTML='';
+   slotsFor(dt,offset).forEach(function(slot){
+    var b=document.createElement('button');b.type='button';b.className='chip';b.setAttribute('aria-pressed','false');
+    b.innerHTML=slot.label+(slot.open?'':'<em>'+(slot.past?'Past':'Taken')+'</em>');
+    b.setAttribute('aria-label',slot.label+(slot.open?'':', '+(slot.past?'Past':'Taken')));
+    if(!slot.open){b.disabled=true;}
+    else{b.addEventListener('click',function(){selTime=slot.label;timeBox.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true')});}
+    timeBox.appendChild(b);
+   });
+  }
+  var added=0,offset=0,firstOpen=null;
+  while(added<14&&offset<30){
+   (function(off){
+    var dt=new Date();dt.setDate(dt.getDate()+off);
+    if(!AVAILABILITY.hours[dt.getDay()])return;
+    var openCount=slotsFor(dt,off).filter(function(x){return x.open}).length;
+    var label=days[dt.getDay()]+', '+months[dt.getMonth()]+' '+dt.getDate();
+    var b=document.createElement('button');b.type='button';b.className='chip';b.setAttribute('aria-pressed','false');
+    b.setAttribute('aria-label',label+(openCount?'':', fully booked'));
+    b.innerHTML='<small>'+days[dt.getDay()].slice(0,3)+'</small>'+months[dt.getMonth()]+' '+dt.getDate()+(openCount?'':'<em>'+'Full'+'</em>');
+    if(!openCount){b.disabled=true;}
+    else{
+     b.addEventListener('click',function(){selDay=label;dayBox.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');renderTimes(dt,off);});
+     if(!firstOpen)firstOpen=b;
+    }
+    dayBox.appendChild(b);added++;
+   })(offset);
+   offset++;
+  }
+  if(firstOpen)firstOpen.click();
+  document.getElementById('ticketform').addEventListener('submit',function(ev){
+   ev.preventDefault();
+   if(!selDay||!selTime){alert('Pick a day and a time first.');return;}
+   var f=new FormData(ev.target);
+   var rows=(function(){var r=[['Job',f.get('service')],['Day',selDay],['Time',selTime],['Name',f.get('name')],['Phone',f.get('phone')],['Address',f.get('address')],['Car stuck inside',f.get('car')]];if(f.get('notes'))r.push(['Door',f.get('notes')]);return r;})();
+   document.getElementById('confirmtable').innerHTML=rows.map(function(r){return '<tr><th>'+r[0]+'</th><td></td></tr>'}).join('');
+   var tds=document.querySelectorAll('#confirmtable td');
+   rows.forEach(function(r,i){tds[i].textContent=r[1]});
+   document.getElementById('sendtext').href='sms:+15152388472?&body='+encodeURIComponent('Hi Terry, door visit request. '+rows.map(function(r){return r[0]+': '+r[1]}).join('. ')+'. Please confirm if that time works.');
+   var c=document.getElementById('bookconfirm');c.classList.add('show');
+   c.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+  });
+ })();
 })();
 </script>
 </body></html>

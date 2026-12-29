@@ -108,6 +108,27 @@ section .lede{color:var(--muted);margin-top:14px;max-width:62ch}
 .console .fine{font-size:12px;color:var(--muted);margin-top:12px}
 footer{margin-top:84px;border-top:1px solid var(--line);padding:28px 0 40px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:13px}
 footer a{color:var(--ink);font-weight:600}
+
+/* BOOKING: service console */
+.book .console .body{align-items:start}
+.book select{width:100%;background:var(--bg);border:1px solid var(--line);color:var(--ink);font:inherit;font-size:15px;padding:14px;margin-bottom:18px;border-radius:0}
+.book select:focus{outline:2px solid var(--accent);outline-offset:0}
+.book .bk-label{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.bk-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.book .bk-chip{background:var(--bg);border:1px solid var(--line);color:var(--ink);font:inherit;font-size:13px;font-weight:600;padding:10px 12px;cursor:pointer;text-align:center}
+.book .bk-chip small{display:block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.book .bk-chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#141310}
+.book .bk-chip[aria-pressed="true"] small{color:#141310}
+.book .bk-confirm{display:none;border-top:1px solid var(--line);padding:clamp(24px,4vw,44px)}
+.book .bk-confirm.show{display:block}
+.book .bk-confirm h3{font-size:clamp(20px,2.6vw,28px);margin-bottom:14px}
+.book .bk-confirm table{width:100%;border-collapse:collapse;margin-bottom:14px}
+.book .bk-confirm th,.book .bk-confirm td{border-bottom:1px solid var(--line);padding:9px 6px;text-align:left;vertical-align:top;font-size:14px}
+.book .bk-confirm th{color:var(--accent);text-transform:uppercase;letter-spacing:.12em;font-size:11px;width:30%}
+.book .bk-confirm p{color:var(--muted);font-size:14px}
+.book .bk-send{display:inline-block;background:var(--accent);color:#141310;font-weight:700;text-decoration:none;padding:15px 24px;margin-top:16px}
+.book .bk-chip:disabled{opacity:.45;text-decoration:line-through;cursor:not-allowed}
+.book .bk-demo{grid-column:1/-1;font-size:13px;opacity:.75;margin-top:10px}
 .callbar{display:none}
 @media(max-width:980px){
   .rail{position:static;width:auto;border-right:0;border-bottom:1px solid var(--line);padding:20px}
@@ -145,7 +166,7 @@ footer a{color:var(--ink);font-weight:600}
     <a href="#work"><b>02</b>The work</a>
     <a href="#about"><b>03</b>About</a>
     <a href="#reviews"><b>04</b>Reviews</a>
-    <a href="#estimate"><b>05</b>Estimate</a>
+    <a href="#book"><b>05</b>Book</a>
   </nav>
   <div class="spacer"></div>
   <div class="status">
@@ -169,7 +190,7 @@ footer a{color:var(--ink);font-weight:600}
       <h1>Power, handled by <em>family.</em></h1>
       <p>Dream Weaver Electric is a family owned and operated electrical business in Des Moines, with 10 years in the trade. Call or text and talk to the people who will actually do the work.</p>
       <div class="ctas">
-        <a class="btn solid" href="#estimate">Get an estimate</a>
+        <a class="btn solid" href="#book">Book a service call</a>
         <a class="btn ghost" href="sms:+15156318443">Text us</a>
       </div>
     </div>
@@ -233,30 +254,38 @@ footer a{color:var(--ink);font-weight:600}
     </div>
   </section>
 
-  <section id="estimate">
-    <span class="sec-tag">05 / Estimate</span>
+  <section class="book" id="book">
+    <span class="sec-tag">05 / Book a service call</span>
     <div class="console">
-      <div class="bar"><span>Estimate request</span><span>Line <span class="on">open</span></span></div>
+      <div class="bar"><span>Service call request</span><span>Line <span class="on">open</span></span></div>
       <div class="body">
         <div>
-          <h3>Flip the switch. Call us.</h3>
-          <p>Electrical work in Des Moines from a family crew with 10 years in the trade. Call, text, or send the form and we will take it from there.</p>
+          <h3>Flip the switch. Pick a time.</h3>
+          <p>Electrical work in Des Moines from a family crew with 10 years in the trade. Choose a day and a time window, then send the request by email. This is a request only. Nothing is booked until we reply to confirm.</p>
           <div class="direct">
             Call or text: <a href="tel:+15156318443">515-631-8443</a><br>
             Email: <a href="mailto:Dreamweaverelectric@gmail.com">Dreamweaverelectric@gmail.com</a>
           </div>
         </div>
-        <form id="estimate-form">
-          <label for="f-name">Your name</label>
-          <input id="f-name" name="name" autocomplete="name">
-          <label for="f-phone">Your phone</label>
-          <input id="f-phone" name="phone" type="tel" autocomplete="tel">
-          <label for="f-msg">The electrical work</label>
-          <textarea id="f-msg" name="msg" rows="4" placeholder="What is going on, and where?"></textarea>
-          <button class="submit" type="submit">Email for an estimate</button>
-          <p class="fine">This opens an email to Dream Weaver Electric, ready to send from your own mail app. Fastest is a text to 515-631-8443.</p>
+        <form id="bk-form">
+      <div class="bk-full"><label for="bk-service">What do you need?</label><select id="bk-service" name="service" required><option>Electrical work</option><option>Other electrical work (describe it below)</option></select></div>
+      <div class="bk-full"><span class="bk-label" id="bk-day-label">Day, Monday to Saturday, starting today</span><div class="bk-chips" id="bk-days" role="group" aria-labelledby="bk-day-label"></div></div>
+      <div class="bk-full"><span class="bk-label" id="bk-time-label">Time window</span><div class="bk-chips bk-times" id="bk-times" role="group" aria-labelledby="bk-time-label"></div></div>
+      <div><label for="bk-name">Your name</label><input id="bk-name" name="name" autocomplete="name" required></div>
+      <div><label for="bk-phone">Phone</label><input id="bk-phone" name="phone" type="tel" autocomplete="tel" required></div>
+      <div class="bk-full"><label for="bk-addr">Service address</label><input id="bk-addr" name="address" autocomplete="street-address" required></div>
+      <div class="bk-full"><label for="bk-notes">What is going on? (optional)</label><textarea id="bk-notes" name="notes" rows="3" placeholder="What is the electrical work, and where?"></textarea></div>
+          <button class="submit" type="submit">Review my service call request</button>
+          <p class="fine">You review the details first, then send them by email. Fastest is a text to 515-631-8443.</p>
+          <p class="bk-demo">Demo note: live version syncs with your calendar so taken times close automatically.</p>
         </form>
       </div>
+      <div class="bk-confirm" id="bk-confirm" aria-live="polite">
+      <h3>Request ready. Send it over.</h3>
+      <table id="bk-table"></table>
+      <p>Tap below and your email app opens with everything filled in. Press send there and we will reply to confirm your service call.</p>
+      <a class="bk-send" id="bk-send" href="#book">Send request by email</a>
+    </div>
     </div>
   </section>
 
@@ -268,7 +297,7 @@ footer a{color:var(--ink);font-weight:600}
 
 <nav class="callbar" aria-label="Call or text">
   <a href="tel:+15156318443">Call 515-631-8443</a>
-  <a href="sms:+15156318443">Text us</a>
+  <a href="#book">Book a service call</a>
 </nav>
 
 <script>
@@ -297,13 +326,98 @@ footer a{color:var(--ink);font-weight:600}
     },{threshold:.3});
     tiles.forEach(function(t){io.observe(t);});
   }
-  document.getElementById('estimate-form').addEventListener('submit',function(ev){
+  /* ===== BOOKING AVAILABILITY CONFIG =====
+     Demo schedule only. These are not real open times.
+     Live version: replace AVAILABILITY with a Google Calendar free/busy,
+     Cal.com, or GoHighLevel feed. No UI change needed.
+     hours: day of week (0 Sunday to 6 Saturday) to [openHour, closeHour], null is closed.
+     blackouts: ISO dates with no bookings, e.g. ["2027-01-01"].
+     taken: ISO date to booked slot start minutes, e.g. {"2027-01-05":[480,600]}. */
+  var AVAILABILITY={hours:{0:null,1:[8,18],2:[8,18],3:[8,18],4:[8,18],5:[8,18],6:[9,14]},slotMinutes:120,bufferMinutes:30,blackouts:[],taken:{}};
+  var bkDay=null,bkTime=null;
+  var bkDayBox=document.getElementById('bk-days'),bkTimeBox=document.getElementById('bk-times');
+  var bkDayNames=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  var bkMonths=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function bkIso(dt){return dt.getFullYear()+'-'+String(dt.getMonth()+1).padStart(2,'0')+'-'+String(dt.getDate()).padStart(2,'0');}
+  function bkFmt(mins){var h=Math.floor(mins/60),m=mins%60,ap=h>=12?'PM':'AM',hh=h%12;if(hh===0)hh=12;return hh+':'+String(m).padStart(2,'0')+' '+ap;}
+  function bkSeedTaken(dt,index){
+    var seed=dt.getFullYear()*372+(dt.getMonth()+1)*31+dt.getDate();
+    return ((seed*31+index*17)%5)===0;
+  }
+  function bkSlotsFor(dt){
+    var hrs=AVAILABILITY.hours[dt.getDay()];
+    if(!hrs)return [];
+    var iso=bkIso(dt),now=new Date(),isToday=bkIso(now)===iso;
+    var nowMins=now.getHours()*60+now.getMinutes();
+    var blackout=AVAILABILITY.blackouts.indexOf(iso)>-1;
+    var booked=AVAILABILITY.taken[iso]||[];
+    var slots=[],start=hrs[0]*60,close=hrs[1]*60,index=0;
+    while(start+AVAILABILITY.slotMinutes<=close){
+      var state='open';
+      if(blackout||booked.indexOf(start)>-1||bkSeedTaken(dt,index))state='taken';
+      else if(isToday&&start<=nowMins)state='past';
+      slots.push({start:start,end:start+AVAILABILITY.slotMinutes,label:bkFmt(start)+' to '+bkFmt(start+AVAILABILITY.slotMinutes),state:state});
+      start+=AVAILABILITY.slotMinutes+AVAILABILITY.bufferMinutes;index++;
+    }
+    return slots;
+  }
+  function bkRenderTimes(dt){
+    bkTime=null;bkTimeBox.innerHTML='';
+    bkSlotsFor(dt).forEach(function(slot){
+      var b=document.createElement('button');b.type='button';b.className='bk-chip';b.setAttribute('aria-pressed','false');
+      if(slot.state==='open'){
+        b.textContent=slot.label;b.setAttribute('aria-label',slot.label);
+        b.addEventListener('click',function(){bkTime=slot.label;bkTimeBox.querySelectorAll('.bk-chip').forEach(function(c){c.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');});
+      }else{
+        var word=slot.state==='past'?'Past':'Taken';
+        b.innerHTML=slot.label+'<small>'+word+'</small>';
+        b.disabled=true;b.setAttribute('aria-label',slot.label+', '+word.toLowerCase());
+      }
+      bkTimeBox.appendChild(b);
+    });
+  }
+  function bkSelectDay(btn,dt,label){
+    bkDay=label;
+    bkDayBox.querySelectorAll('.bk-chip').forEach(function(c){c.setAttribute('aria-pressed','false');});
+    btn.setAttribute('aria-pressed','true');
+    bkRenderTimes(dt);
+  }
+  var bkAdded=0,bkDate=new Date(),bkFirstOpen=null;
+  while(bkAdded<14){
+    if(AVAILABILITY.hours[bkDate.getDay()]){
+      (function(dt){
+        var label=bkDayNames[dt.getDay()]+', '+bkMonths[dt.getMonth()]+' '+dt.getDate();
+        var open=bkSlotsFor(dt).some(function(s){return s.state==='open';});
+        var b=document.createElement('button');b.type='button';b.className='bk-chip';b.setAttribute('aria-pressed','false');
+        if(open){
+          b.innerHTML='<small>'+bkDayNames[dt.getDay()].slice(0,3)+'</small>'+bkMonths[dt.getMonth()]+' '+dt.getDate();
+          b.setAttribute('aria-label',label);
+          b.addEventListener('click',function(){bkSelectDay(b,dt,label);});
+          if(!bkFirstOpen)bkFirstOpen={btn:b,dt:dt,label:label};
+        }else{
+          b.innerHTML='<small>'+bkDayNames[dt.getDay()].slice(0,3)+'</small>'+bkMonths[dt.getMonth()]+' '+dt.getDate()+'<small>Fully booked</small>';
+          b.disabled=true;b.setAttribute('aria-label',label+', fully booked');
+        }
+        bkDayBox.appendChild(b);
+      })(new Date(bkDate));
+      bkAdded++;
+    }
+    bkDate.setDate(bkDate.getDate()+1);
+  }
+  if(bkFirstOpen)bkSelectDay(bkFirstOpen.btn,bkFirstOpen.dt,bkFirstOpen.label);
+  document.getElementById('bk-form').addEventListener('submit',function(ev){
     ev.preventDefault();
-    var name=document.getElementById('f-name').value.trim();
-    var phone=document.getElementById('f-phone').value.trim();
-    var msg=document.getElementById('f-msg').value.trim();
-    var body='Hi, I would like an estimate for electrical work.\n\n'+msg+'\n\nName: '+name+(phone?'\nPhone: '+phone:'');
-    window.location.href='mailto:Dreamweaverelectric@gmail.com?subject='+encodeURIComponent('Estimate request')+'&body='+encodeURIComponent(body);
+    if(!bkDay||!bkTime){alert('Pick a day and an open time first.');return;}
+    var f=new FormData(ev.target);
+    var rows=[['Service',f.get('service')],['Day',bkDay],['Time',bkTime],['Name',f.get('name')],['Phone',f.get('phone')],['Address',f.get('address')]];
+    if(f.get('notes'))rows.push(['Notes',f.get('notes')]);
+    document.getElementById('bk-table').innerHTML=rows.map(function(r){return '<tr><th>'+r[0]+'</th><td></td></tr>';}).join('');
+    var tds=document.querySelectorAll('#bk-table td');
+    rows.forEach(function(r,i){tds[i].textContent=r[1];});
+    var body='Hi, service call request. '+rows.map(function(r){return r[0]+': '+r[1];}).join('. ')+'. Please reply to confirm if that time works.';
+    document.getElementById('bk-send').href='mailto:Dreamweaverelectric@gmail.com?subject='+encodeURIComponent('Service call request')+'&body='+encodeURIComponent(body);
+    var c=document.getElementById('bk-confirm');c.classList.add('show');
+    c.scrollIntoView({behavior:reduced?'auto':'smooth',block:'start'});
   });
 })();
 </script>

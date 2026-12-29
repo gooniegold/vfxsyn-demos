@@ -74,6 +74,37 @@ footer b{color:#fff}
 .sticky a{flex:1;text-align:center;padding:18px 8px;text-decoration:none;font-weight:800;color:#fff}
 .sticky a:first-child{background:var(--acc)}}
 .rv{opacity:0;transform:translateY(18px);transition:opacity .55s,transform .55s}.rv.in{opacity:1;transform:none}
+
+/* BOOKING, PRICE BOARD */
+.bk-board{background:var(--paper);border:4px solid var(--ink);border-radius:18px;overflow:hidden;box-shadow:10px 12px 0 rgba(34,32,27,.18)}
+.bk-head{background:var(--acc);color:#fff;padding:30px 36px;display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.bk-head h2{font-size:clamp(30px,4.6vw,48px);line-height:1}
+.bk-head p{color:#ffd9d2;font-family:Verdana,sans-serif;max-width:440px}
+.bk-body{padding:30px 36px 36px}
+.bk-form{display:grid;grid-template-columns:1fr 1fr;gap:18px;font-family:Verdana,sans-serif}
+.bk-form label,.bk-label{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:800;color:var(--mut);display:block}
+.bk-form input,.bk-form select,.bk-form textarea{width:100%;margin-top:7px;padding:13px 16px;border:3px solid var(--ink);background:#fff;font:inherit;font-size:16px;color:var(--ink);border-radius:12px}
+.bk-full{grid-column:1/-1}
+.bk-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.bk-chip{background:#fff;border:3px solid var(--ink);border-radius:999px;color:var(--ink);padding:11px 18px;font-family:"Arial Rounded MT Bold","Trebuchet MS",sans-serif;font-weight:800;font-size:15px;cursor:pointer;text-align:center}
+.bk-chip small{display:block;font-family:Verdana,sans-serif;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}
+.bk-chip[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#fff}
+.bk-chip[aria-pressed="true"] small{color:#ffd9d2}
+.bk-chip:focus-visible,.bk-submit:focus-visible,.bk-confirm a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.bk-submit{grid-column:1/-1;background:var(--acc);color:#fff;border:3px solid var(--acc);border-radius:999px;padding:17px;font-family:"Arial Rounded MT Bold","Trebuchet MS",sans-serif;font-weight:800;font-size:17px;cursor:pointer}
+.bk-fine{grid-column:1/-1;color:var(--mut);font-size:14px;text-align:center}
+.bk-confirm{display:none;border:3.5px dashed var(--ink);border-radius:16px;padding:26px;margin-top:24px;background:var(--bg);font-family:Verdana,sans-serif}
+.bk-confirm.show{display:block}
+.bk-confirm h3{font-family:"Arial Rounded MT Bold","Trebuchet MS",sans-serif;font-size:26px;margin:6px 0 14px}
+.bk-confirm table{width:100%;border-collapse:collapse}
+.bk-confirm th,.bk-confirm td{border-bottom:2px dashed var(--line);padding:9px 6px;text-align:left;vertical-align:top}
+.bk-confirm th{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);width:30%}
+.bk-confirm .bigbtn{margin-top:16px;font-size:18px;padding:16px 32px}
+@media(max-width:680px){.bk-form{grid-template-columns:1fr}.bk-body{padding:24px 20px 28px}.bk-head{padding:24px 20px}.bk-chip{flex:1 1 28%}}
+
+.bk-chip:disabled{opacity:.45;cursor:not-allowed;text-decoration:line-through}
+.bk-chip:disabled small{text-decoration:none}
+.bk-empty{color:var(--mut);font-size:15px;padding:10px 2px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.shine{display:none}.sign{transform:none}}
 </style></head><body>
 <header class="wrap top">
@@ -87,10 +118,10 @@ footer b{color:#fff}
 <h1>Detailed at home<br><span class="hl">or at work.</span></h1>
 <p class="lede">Juan's Car Detailing is mobile in Des Moines, so the detail happens at your home or your job. DM or call to book your spot.</p>
 <div class="funnel">
-<a class="bigbtn solid" href="tel:+15153055578">Call 515-305-5578</a>
-<a class="bigbtn ghost" href="#prices">See the price board</a>
+<a class="bigbtn solid" href="#book">Book a detail</a>
+<a class="bigbtn ghost" href="tel:+15153055578">Call 515-305-5578</a>
 </div>
-<p style="color:var(--mut);font-family:Verdana,sans-serif">DM or call to book · Mon to Fri, 10 AM to 4 PM</p>
+<p style="color:var(--mut);font-family:Verdana,sans-serif">Book below, DM, or call · Mon to Fri, 10 AM to 4 PM · <a href="#prices" style="font-weight:800;color:var(--acc)">See the price board</a></p>
 <div class="suvbox" aria-hidden="true">
 <svg viewBox="0 0 860 280"><path fill="#d93a2b" d="M70 210 L84 150 Q88 132 118 128 L196 120 Q232 62 318 56 L560 56 Q640 62 688 118 L762 130 Q796 138 798 172 L796 210 Q794 224 778 224 L722 224 A50 50 0 0 0 622 224 L292 224 A50 50 0 0 0 192 224 L92 224 Q70 224 70 210 Z"/><path fill="#fff6df" d="M230 116 Q262 72 326 68 L420 68 L420 116 Z M440 68 L552 68 Q616 74 656 116 L440 116 Z"/><circle cx="242" cy="224" r="42" fill="#22201b"/><circle cx="242" cy="224" r="18" fill="#fff6df"/><circle cx="672" cy="224" r="42" fill="#22201b"/><circle cx="672" cy="224" r="18" fill="#fff6df"/><rect x="104" y="158" width="36" height="11" rx="5" fill="#fff6df"/><rect x="744" y="158" width="36" height="11" rx="5" fill="#fff6df"/></svg>
 <div class="shine" id="shine"></div></div>
@@ -113,6 +144,40 @@ footer b{color:#fff}
 </div>
 </div></section>
 
+<section id="book" style="padding-top:0"><div class="wrap">
+<div class="bk-board rv">
+<div class="bk-head">
+<h2>Book a detail</h2>
+<p>Pick your package, an open weekday, and a start time. Juan confirms by text reply, so nothing is booked until he answers.</p>
+</div>
+<div class="bk-body">
+<form class="bk-form" id="bookForm">
+<div class="bk-full"><label for="bk-service">Package</label><select id="bk-service" name="service">
+<option>Sedan to Truck Crew Cab, starting at $150+</option>
+<option>SUV to Truck Regular Cab, starting at $195+</option>
+<option>Mini Van to King Cab, starting at $250+</option>
+<option>Interior Only, starting at $130+</option></select></div>
+<div class="bk-full"><span class="bk-label" id="bk-day-label">Day, Monday to Friday</span><div class="bk-chips" id="bk-days" role="group" aria-labelledby="bk-day-label"></div></div>
+<div class="bk-full"><span class="bk-label" id="bk-time-label">Start time</span><div class="bk-chips" id="bk-times" role="group" aria-labelledby="bk-time-label"></div></div>
+<div><label for="bk-name">Your name</label><input id="bk-name" name="name" autocomplete="name" required></div>
+<div><label for="bk-phone">Phone</label><input id="bk-phone" name="phone" type="tel" autocomplete="tel" required></div>
+<div class="bk-full"><label for="bk-addr">Where should Juan meet you? Home or job address</label><input id="bk-addr" name="address" autocomplete="street-address" required></div>
+<div class="bk-full"><label for="bk-notes">Vehicle and anything else (optional)</label><textarea id="bk-notes" name="notes" rows="3" placeholder="Year, make, model, and anything Juan should know..."></textarea></div>
+<button class="bk-submit" type="submit">Review my detail request</button>
+<p class="bk-fine">Request only, no payment here. Juan replies by text to confirm. Prefer to talk? <a href="tel:+15153055578" style="font-weight:800;color:var(--acc)">Call 515-305-5578</a></p>
+</form>
+<p class="bk-fine" style="margin-top:14px">Demo note: live version syncs with your calendar so taken times close automatically.</p>
+<div class="bk-confirm" id="bk-confirm" aria-live="polite">
+<p class="kick">Your request</p>
+<h3>Almost done. Send it to Juan.</h3>
+<table id="bk-table"></table>
+<p style="margin-top:14px;color:var(--mut)">Tap below and your text app opens with everything filled in. Press send there, and Juan will reply to confirm your detail.</p>
+<a class="bigbtn solid" id="bk-send" href="sms:+15153055578">Send request by text</a>
+</div>
+</div>
+</div>
+</div></section>
+
 <div class="road" aria-hidden="true"><span class="edge t"></span><div class="dashes" data-dash></div><span class="edge b"></span></div>
 
 <section><div class="wrap split">
@@ -126,7 +191,7 @@ footer b{color:#fff}
 <p class="kick">Mile markers</p>
 <h2 style="font-size:clamp(32px,4.6vw,48px);line-height:1.02;margin:12px 0 22px">Three stops and<br>you are booked.</h2>
 <div class="markers">
-<div class="marker rv"><b class="n">1</b><h3>DM or call</h3><p>Message Juan or call 515-305-5578 with your vehicle and location.</p></div>
+<div class="marker rv"><b class="n">1</b><h3>Book, DM, or call</h3><p>Pick an open day above, message Juan, or call 515-305-5578 with your vehicle and location.</p></div>
 <div class="marker rv"><b class="n">2</b><h3>Pick your time</h3><p>Booking hours run Monday to Friday, 10 AM to 4 PM.</p></div>
 <div class="marker rv"><b class="n">3</b><h3>We come to you</h3><p>Mobile detailing at your home or your job in Des Moines.</p></div>
 </div>
@@ -144,10 +209,10 @@ footer b{color:#fff}
 <div class="wrap final">
 <p class="kick">Book your detail</p>
 <h2>Your driveway<br>is the shop.</h2>
-<p>DM or call Juan's Car Detailing to book mobile detailing at your home or job in Des Moines.</p>
+<p>Book a detail above, or DM or call Juan's Car Detailing for mobile detailing at your home or job in Des Moines.</p>
 <div class="funnel">
-<a class="bigbtn solid" href="tel:+15153055578">Call 515-305-5578</a>
-<a class="bigbtn ghost" href="#prices">See prices</a>
+<a class="bigbtn solid" href="#book">Book a detail</a>
+<a class="bigbtn ghost" href="tel:+15153055578">Call 515-305-5578</a>
 </div>
 </div>
 </main>
@@ -155,7 +220,7 @@ footer b{color:#fff}
 <span><b>Juan's Car Detailing</b><br>Mobile detailing · Des Moines, Iowa<br>Mon to Fri, 10 AM to 4 PM</span>
 <span><a href="tel:+15153055578">515-305-5578</a><br>Demo by VFXSYN Web Design</span>
 </div></footer>
-<div class="sticky"><a href="tel:+15153055578">Call 515-305-5578</a><a href="#prices">Prices</a></div>
+<div class="sticky"><a href="#book">Book a detail</a><a href="tel:+15153055578">Call 515-305-5578</a></div>
 <script>
 var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 var dashes=document.querySelectorAll('.dashes'),shine=document.getElementById('shine'),box=shine.parentElement;
@@ -167,4 +232,95 @@ shine.style.transform='translateX('+(-220+p*(r.width+400))+'px) skewX(-18deg)';}
 addEventListener('scroll',drive,{passive:true});drive();
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in')})},{threshold:.15});
 document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+(function(){
+ /* AVAILABILITY CONFIG: edit this one object to set real availability.
+    hours: open hours by weekday (0=Sunday, 6=Saturday), [open, close] in 24h.
+    slotMinutes: length of one booking. bufferMinutes: gap kept between bookings.
+    blackouts: closed dates as "YYYY-MM-DD". taken: booked starts by date,
+    e.g. {"2027-01-05":["8:00 AM"]}.
+    Live version: replace this object with a Google Calendar free/busy,
+    Cal.com, or GoHighLevel feed. The booking UI below does not change. */
+ var AVAILABILITY={hours:{1:[10,16],2:[10,16],3:[10,16],4:[10,16],5:[10,16]},slotMinutes:180,bufferMinutes:0,blackouts:[],taken:{}};
+ var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ var selDay=null,selTime=null;
+ var dayBox=document.getElementById('bk-days'),timeBox=document.getElementById('bk-times');
+ var days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+ var months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+ function fmt(mins){var h=Math.floor(mins/60),m=mins%60,ap=h>=12?'PM':'AM';h=h%12;if(h===0)h=12;
+  return h+':'+(m<10?'0':'')+m+' '+ap;}
+ function iso(dt){return dt.getFullYear()+'-'+('0'+(dt.getMonth()+1)).slice(-2)+'-'+('0'+dt.getDate()).slice(-2);}
+ /* Demo seed only, so taken and full states show before a calendar is connected.
+    Deterministic per date. The live feed fills AVAILABILITY.taken instead. */
+ function demoTaken(dt,idx,dayIdx){if(dayIdx===4)return true;
+  return (dt.getFullYear()*372+(dt.getMonth()+1)*31+dt.getDate()+idx*13)%4===0;}
+ function slotsFor(dt,dayIdx){
+  var h=AVAILABILITY.hours[dt.getDay()];if(!h)return[];
+  if(AVAILABILITY.blackouts.indexOf(iso(dt))>-1)return[];
+  var out=[],start=h[0]*60,close=h[1]*60,now=new Date();
+  while(start+AVAILABILITY.slotMinutes<=close){
+   var end=start+AVAILABILITY.slotMinutes;
+   var when=new Date(dt.getFullYear(),dt.getMonth(),dt.getDate(),Math.floor(start/60),start%60);
+   var taken=(AVAILABILITY.taken[iso(dt)]||[]).indexOf(fmt(start))>-1||demoTaken(dt,out.length,dayIdx);
+   out.push({label:fmt(start)+' to '+fmt(end),start:fmt(start),past:when<=now,taken:taken});
+   start=end+AVAILABILITY.bufferMinutes;
+  }
+  if(out.length&&out.every(function(x){return x.taken&&!x.past})&&dayIdx!==4)out[out.length-1].taken=false;
+  return out;
+ }
+ function renderTimes(dt,dayIdx){
+  selTime=null;timeBox.innerHTML='';
+  slotsFor(dt,dayIdx).forEach(function(sl){
+   var b=document.createElement('button');b.type='button';b.className='bk-chip';
+   b.setAttribute('aria-pressed','false');
+   if(sl.past||sl.taken){b.disabled=true;
+    b.innerHTML=sl.label+'<small>'+(sl.past?'Passed':'Taken')+'</small>';
+    b.setAttribute('aria-label',sl.label+(sl.past?', already passed':', taken'));}
+   else{b.textContent=sl.label;
+    b.addEventListener('click',function(){selTime=sl.label;
+     timeBox.querySelectorAll('.bk-chip').forEach(function(c){c.setAttribute('aria-pressed','false')});
+     b.setAttribute('aria-pressed','true')});}
+   timeBox.appendChild(b);
+  });
+ }
+ var added=0,d=new Date(),firstOpen=null;
+ while(added<14){
+  if(AVAILABILITY.hours[d.getDay()]){
+   (function(dt,dayIdx){
+    var label=days[dt.getDay()]+', '+months[dt.getMonth()]+' '+dt.getDate();
+    var open=slotsFor(dt,dayIdx).some(function(x){return !x.past&&!x.taken});
+    var b=document.createElement('button');b.type='button';b.className='bk-chip';
+    b.setAttribute('aria-pressed','false');
+    b.innerHTML='<small>'+days[dt.getDay()].slice(0,3)+'</small>'+months[dt.getMonth()]+' '+dt.getDate()+(open?'':'<small>Full</small>');
+    if(!open){b.disabled=true;b.setAttribute('aria-label',label+', fully booked');}
+    else{b.setAttribute('aria-label',label);
+     b.addEventListener('click',function(){selDay=label;
+      dayBox.querySelectorAll('.bk-chip').forEach(function(c){c.setAttribute('aria-pressed','false')});
+      b.setAttribute('aria-pressed','true');renderTimes(dt,dayIdx)});
+     if(!firstOpen)firstOpen=b;}
+    dayBox.appendChild(b);
+   })(new Date(d),added);
+   added++;
+  }
+  d.setDate(d.getDate()+1);
+ }
+ if(firstOpen)firstOpen.click();
+ else timeBox.innerHTML='<span class="bk-empty">No open times in the next two weeks. Please call.</span>';
+ document.getElementById('bookForm').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  if(!selDay||!selTime){alert('Pick an open day and time first.');return;}
+  var f=new FormData(ev.target);
+  var rows=[['Service',f.get('service')],['Day',selDay],['Time',selTime],['Name',f.get('name')],['Phone',f.get('phone')],['Address',f.get('address')]];
+  
+  if(f.get('notes'))rows.push(['Notes',f.get('notes')]);
+  var tbl=document.getElementById('bk-table');
+  tbl.innerHTML=rows.map(function(r){return '<tr><th scope="row">'+r[0]+'</th><td></td></tr>'}).join('');
+  var tds=tbl.querySelectorAll('td');
+  rows.forEach(function(r,i){tds[i].textContent=r[1]});
+  var body='Hi Juan, detail request. '+rows.map(function(r){return r[0]+': '+r[1]}).join('. ')+'. Please confirm if that time works.';
+  document.getElementById('bk-send').href='sms:+15153055578?&body='+encodeURIComponent(body);
+  var c=document.getElementById('bk-confirm');c.classList.add('show');
+  c.scrollIntoView({behavior:rm?'auto':'smooth',block:'start'});
+ });
+})();
+
 </script></body></html>

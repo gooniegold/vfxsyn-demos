@@ -64,6 +64,33 @@ p.lede{font-size:19px;color:var(--mut);max-width:560px}
 .sticky a{flex:1;text-align:center;padding:17px 8px;text-decoration:none;font-weight:800;color:#fff}
 .sticky a:first-child{background:var(--acc)}}
 .rv{opacity:0;transform:translateY(16px);transition:opacity .55s,transform .55s}.rv.in{opacity:1;transform:none}
+
+/* BOOKING, WINDOW PANES */
+.bookpane{grid-column:1/-1}
+.bk-form{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+.bk-form label,.bk-label{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:800;color:var(--mut);display:block}
+.bk-form input,.bk-form select,.bk-form textarea{width:100%;margin-top:7px;padding:13px 14px;border:2px solid var(--frame);background:var(--white);font:inherit;font-size:16px;color:var(--ink);border-radius:0}
+.bk-full{grid-column:1/-1}
+.bk-chips{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;background:var(--frame);border:5px solid var(--frame);margin-top:10px}
+.bk-chips.times{grid-template-columns:repeat(3,1fr)}
+.bk-chip{background:var(--pane);border:0;color:var(--ink);padding:12px 6px;font:inherit;font-weight:800;font-size:15px;cursor:pointer;text-align:center}
+.bk-chip small{display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}
+.bk-chip[aria-pressed="true"]{background:var(--acc);color:#fff}
+.bk-chip[aria-pressed="true"] small{color:#bfe0e2}
+.bk-chip:focus-visible,.bk-form button:focus-visible,.bk-confirm a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.bk-submit{grid-column:1/-1;background:var(--acc);color:#fff;border:0;padding:17px;font:inherit;font-weight:800;font-size:16px;cursor:pointer;border-radius:4px}
+.bk-fine{grid-column:1/-1;color:var(--mut);font-size:14px;text-align:center}
+.bk-confirm{display:none;border:3px solid var(--frame);background:var(--pane);padding:26px;margin-top:24px}
+.bk-confirm.show{display:block}
+.bk-confirm h3{font-size:26px;margin:6px 0 14px}
+.bk-confirm table{width:100%;border-collapse:collapse}
+.bk-confirm th,.bk-confirm td{border-bottom:1px solid #c8dcd9;padding:9px 6px;text-align:left;vertical-align:top}
+.bk-confirm th{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);width:30%}
+@media(max-width:760px){.bk-form{grid-template-columns:1fr}.bk-chips{grid-template-columns:repeat(4,1fr)}.bk-chips.times{grid-template-columns:repeat(3,1fr)}}
+
+.bk-chip:disabled{opacity:.45;cursor:not-allowed;text-decoration:line-through}
+.bk-chip:disabled small{text-decoration:none}
+.bk-empty{color:var(--mut);font-size:15px;padding:10px 2px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.sweep{display:none}}
 </style></head><body>
 <div class="shell"><main class="panes">
@@ -78,13 +105,13 @@ p.lede{font-size:19px;color:var(--mut);max-width:560px}
 <p class="kick">Residential and commercial cleaning · Des Moines</p>
 <h1>Twenty years of<br>clean done right.</h1>
 <p class="lede">Jireh's Cleaning Service is a family run crew in Des Moines with 20 years of experience. Homes, offices, deep cleans, moves, and post construction, handled with care.</p>
-<div><a class="btn" href="tel:+15154198935">Call or text (515) 419-8935</a><a class="btn ghost" href="#services">See services</a></div>
+<div><a class="btn" href="#book">Book a cleaning</a><a class="btn ghost" href="tel:+15154198935">Call or text (515) 419-8935</a></div>
 </div>
 <div class="hero-side">
 <div class="mini"><div class="sweep" data-sweep></div><span>Experience</span><b>20 years</b></div>
 <div class="mini"><span>Crew</span><b>Family run</b></div>
 <div class="mini"><span>Coverage</span><b>Insured and licensed</b></div>
-<div class="mini"><span>Booking</span><b>Call or text</b></div>
+<div class="mini"><span>Booking</span><b>Pick a day below</b></div>
 </div>
 
 <section class="pane white story rv" id="story">
@@ -123,8 +150,34 @@ p.lede{font-size:19px;color:var(--mut);max-width:560px}
 <div><h3>Post construction</h3><p>Dust and debris cleared after the build, so the space can shine.</p></div>
 <div class="label"><span>Pane 05</span><b>Job sites</b></div></article>
 
+<section class="pane white bookpane rv" id="book">
+<p class="kick">Book a cleaning</p>
+<h2>Choose your day.<br>The family confirms it.</h2>
+<p class="lede">Pick the clean, a day, and a start time. Your request goes to the crew by text, and they reply to confirm. Nothing is booked until they answer.</p>
+<form class="bk-form" id="bookForm">
+<div class="bk-full"><label for="bk-service">Kind of clean</label><select id="bk-service" name="service">
+<option>Residential cleaning</option><option>Commercial cleaning</option><option>Deep cleaning</option><option>Move in and move out</option><option>Post construction</option></select></div>
+<div class="bk-full"><span class="bk-label" id="bk-day-label">Day, Monday to Saturday</span><div class="bk-chips" id="bk-days" role="group" aria-labelledby="bk-day-label"></div></div>
+<div class="bk-full"><span class="bk-label" id="bk-time-label">Start time</span><div class="bk-chips times" id="bk-times" role="group" aria-labelledby="bk-time-label"></div></div>
+<div><label for="bk-name">Your name</label><input id="bk-name" name="name" autocomplete="name" required></div>
+<div><label for="bk-phone">Phone</label><input id="bk-phone" name="phone" type="tel" autocomplete="tel" required></div>
+<div class="bk-full"><label for="bk-addr">Address</label><input id="bk-addr" name="address" autocomplete="street-address" required></div>
+<div class="bk-full"><label for="bk-notes">Anything the crew should know (optional)</label><textarea id="bk-notes" name="notes" rows="3" placeholder="Home size, pets, priorities..."></textarea></div>
+<button class="bk-submit" type="submit">Review my cleaning request</button>
+<p class="bk-fine">Request only, no payment here. The crew confirms by text reply. Prefer to talk? <a href="tel:+15154198935" style="font-weight:800;color:var(--acc)">Call (515) 419-8935</a></p>
+</form>
+<p class="bk-fine" style="margin-top:14px">Demo note: live version syncs with your calendar so taken times close automatically.</p>
+<div class="bk-confirm" id="bk-confirm" aria-live="polite">
+<p class="kick">Your request</p>
+<h3>Almost done. Send it to the crew.</h3>
+<table id="bk-table"></table>
+<p style="margin:14px 0 6px;color:var(--mut)">Tap below and your text app opens with everything filled in. Press send there, and the crew will reply to confirm your cleaning.</p>
+<a class="btn" id="bk-send" href="sms:+15154198935">Send request by text</a>
+</div>
+</section>
+
 <div class="pane svc-head"><p class="kick">How it works</p><h2>Simple from first call to done.</h2></div>
-<div class="pane step rv"><b class="n">1</b><h3>Call or text</h3><p>Reach the crew at (515) 419-8935 and describe your home or project.</p></div>
+<div class="pane step rv"><b class="n">1</b><h3>Book or call</h3><p>Pick a day above, or reach the crew at (515) 419-8935 and describe your home or project.</p></div>
 <div class="pane alt step rv"><b class="n">2</b><h3>Get your quote</h3><p>Talk through the space and the kind of clean you need.</p></div>
 <div class="pane step rv"><b class="n">3</b><h3>Come back to clean</h3><p>Residential, commercial, deep, move, or post construction, done right.</p></div>
 
@@ -137,8 +190,8 @@ p.lede{font-size:19px;color:var(--mut);max-width:560px}
 <div class="sweep" data-sweep></div>
 <p class="kick">Book your clean</p>
 <h2>Let the family handle it.</h2>
-<p>Call or text Jireh's Cleaning Service in Des Moines for residential, commercial, deep, move in and move out, or post construction cleaning.</p>
-<a class="btn" href="tel:+15154198935">Call or text (515) 419-8935</a>
+<p>Pick a day above, or call or text Jireh's Cleaning Service in Des Moines for residential, commercial, deep, move in and move out, or post construction cleaning.</p>
+<a class="btn" href="#book">Book a cleaning</a> <a class="btn" href="tel:+15154198935">Call or text (515) 419-8935</a>
 </section>
 
 <footer class="pane foot">
@@ -146,7 +199,7 @@ p.lede{font-size:19px;color:var(--mut);max-width:560px}
 <span><a href="tel:+15154198935">(515) 419-8935</a><br>Demo by VFXSYN Web Design</span>
 </footer>
 </main></div>
-<div class="sticky"><a href="tel:+15154198935">Call (515) 419-8935</a><a href="#services">Services</a></div>
+<div class="sticky"><a href="#book">Book a cleaning</a><a href="tel:+15154198935">Call (515) 419-8935</a></div>
 <script>
 var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 var sweeps=document.querySelectorAll('[data-sweep]');
@@ -157,4 +210,96 @@ s.style.transform='translateX('+(-320+p*(r.width+560))+'px) skewX(-16deg)';});}
 addEventListener('scroll',sweep,{passive:true});sweep();
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in')})},{threshold:.15});
 document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+
+(function(){
+ /* AVAILABILITY CONFIG: edit this one object to set real availability.
+    hours: open hours by weekday (0=Sunday, 6=Saturday), [open, close] in 24h.
+    slotMinutes: length of one booking. bufferMinutes: gap kept between bookings.
+    blackouts: closed dates as "YYYY-MM-DD". taken: booked starts by date,
+    e.g. {"2027-01-05":["8:00 AM"]}.
+    Live version: replace this object with a Google Calendar free/busy,
+    Cal.com, or GoHighLevel feed. The booking UI below does not change. */
+ var AVAILABILITY={hours:{1:[8,18],2:[8,18],3:[8,18],4:[8,18],5:[8,18],6:[8,18]},slotMinutes:180,bufferMinutes:30,blackouts:[],taken:{}};
+ var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ var selDay=null,selTime=null;
+ var dayBox=document.getElementById('bk-days'),timeBox=document.getElementById('bk-times');
+ var days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+ var months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+ function fmt(mins){var h=Math.floor(mins/60),m=mins%60,ap=h>=12?'PM':'AM';h=h%12;if(h===0)h=12;
+  return h+':'+(m<10?'0':'')+m+' '+ap;}
+ function iso(dt){return dt.getFullYear()+'-'+('0'+(dt.getMonth()+1)).slice(-2)+'-'+('0'+dt.getDate()).slice(-2);}
+ /* Demo seed only, so taken and full states show before a calendar is connected.
+    Deterministic per date. The live feed fills AVAILABILITY.taken instead. */
+ function demoTaken(dt,idx,dayIdx){if(dayIdx===4)return true;
+  return (dt.getFullYear()*372+(dt.getMonth()+1)*31+dt.getDate()+idx*13)%4===0;}
+ function slotsFor(dt,dayIdx){
+  var h=AVAILABILITY.hours[dt.getDay()];if(!h)return[];
+  if(AVAILABILITY.blackouts.indexOf(iso(dt))>-1)return[];
+  var out=[],start=h[0]*60,close=h[1]*60,now=new Date();
+  while(start+AVAILABILITY.slotMinutes<=close){
+   var end=start+AVAILABILITY.slotMinutes;
+   var when=new Date(dt.getFullYear(),dt.getMonth(),dt.getDate(),Math.floor(start/60),start%60);
+   var taken=(AVAILABILITY.taken[iso(dt)]||[]).indexOf(fmt(start))>-1||demoTaken(dt,out.length,dayIdx);
+   out.push({label:fmt(start)+' to '+fmt(end),start:fmt(start),past:when<=now,taken:taken});
+   start=end+AVAILABILITY.bufferMinutes;
+  }
+  if(out.length&&out.every(function(x){return x.taken&&!x.past})&&dayIdx!==4)out[out.length-1].taken=false;
+  return out;
+ }
+ function renderTimes(dt,dayIdx){
+  selTime=null;timeBox.innerHTML='';
+  slotsFor(dt,dayIdx).forEach(function(sl){
+   var b=document.createElement('button');b.type='button';b.className='bk-chip';
+   b.setAttribute('aria-pressed','false');
+   if(sl.past||sl.taken){b.disabled=true;
+    b.innerHTML=sl.label+'<small>'+(sl.past?'Passed':'Taken')+'</small>';
+    b.setAttribute('aria-label',sl.label+(sl.past?', already passed':', taken'));}
+   else{b.textContent=sl.label;
+    b.addEventListener('click',function(){selTime=sl.label;
+     timeBox.querySelectorAll('.bk-chip').forEach(function(c){c.setAttribute('aria-pressed','false')});
+     b.setAttribute('aria-pressed','true')});}
+   timeBox.appendChild(b);
+  });
+ }
+ var added=0,d=new Date(),firstOpen=null;
+ while(added<14){
+  if(AVAILABILITY.hours[d.getDay()]){
+   (function(dt,dayIdx){
+    var label=days[dt.getDay()]+', '+months[dt.getMonth()]+' '+dt.getDate();
+    var open=slotsFor(dt,dayIdx).some(function(x){return !x.past&&!x.taken});
+    var b=document.createElement('button');b.type='button';b.className='bk-chip';
+    b.setAttribute('aria-pressed','false');
+    b.innerHTML='<small>'+days[dt.getDay()].slice(0,3)+'</small>'+months[dt.getMonth()]+' '+dt.getDate()+(open?'':'<small>Full</small>');
+    if(!open){b.disabled=true;b.setAttribute('aria-label',label+', fully booked');}
+    else{b.setAttribute('aria-label',label);
+     b.addEventListener('click',function(){selDay=label;
+      dayBox.querySelectorAll('.bk-chip').forEach(function(c){c.setAttribute('aria-pressed','false')});
+      b.setAttribute('aria-pressed','true');renderTimes(dt,dayIdx)});
+     if(!firstOpen)firstOpen=b;}
+    dayBox.appendChild(b);
+   })(new Date(d),added);
+   added++;
+  }
+  d.setDate(d.getDate()+1);
+ }
+ if(firstOpen)firstOpen.click();
+ else timeBox.innerHTML='<span class="bk-empty">No open times in the next two weeks. Please call.</span>';
+ document.getElementById('bookForm').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  if(!selDay||!selTime){alert('Pick an open day and time first.');return;}
+  var f=new FormData(ev.target);
+  var rows=[['Service',f.get('service')],['Day',selDay],['Time',selTime],['Name',f.get('name')],['Phone',f.get('phone')],['Address',f.get('address')]];
+  
+  if(f.get('notes'))rows.push(['Notes',f.get('notes')]);
+  var tbl=document.getElementById('bk-table');
+  tbl.innerHTML=rows.map(function(r){return '<tr><th scope="row">'+r[0]+'</th><td></td></tr>'}).join('');
+  var tds=tbl.querySelectorAll('td');
+  rows.forEach(function(r,i){tds[i].textContent=r[1]});
+  var body='Hi Jireh\'s Cleaning, cleaning request. '+rows.map(function(r){return r[0]+': '+r[1]}).join('. ')+'. Please confirm if that time works.';
+  document.getElementById('bk-send').href='sms:+15154198935?&body='+encodeURIComponent(body);
+  var c=document.getElementById('bk-confirm');c.classList.add('show');
+  c.scrollIntoView({behavior:rm?'auto':'smooth',block:'start'});
+ });
+})();
+
 </script></body></html>
