@@ -20,7 +20,7 @@ a{color:inherit}
 .grain{position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.055;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
 .rail{position:fixed;left:0;top:0;bottom:0;width:var(--rail);z-index:80;background:var(--ink);color:var(--paper);display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:18px 0;border-right:1px solid var(--ink)}
 .rail .mark{font-family:Oswald,sans-serif;font-weight:700;font-size:20px;letter-spacing:.06em;line-height:.9;text-align:center;text-decoration:none}
-.rail .mark b{display:block;color:var(--acc);font-size:11px;letter-spacing:.34em;margin-top:3px}
+.rail .mark b{display:block;color:var(--acc);font-size:9px;letter-spacing:.16em;margin-top:3px}
 .rail nav{display:flex;flex-direction:column;gap:26px;align-items:center}
 .rail nav a{writing-mode:vertical-rl;transform:rotate(180deg);text-decoration:none;font-size:10px;letter-spacing:.3em;text-transform:uppercase;opacity:.72}
 .rail nav a:hover{opacity:1;color:var(--acc)}
@@ -36,8 +36,8 @@ main{margin-left:var(--rail)}
 .specrow{position:relative;z-index:3;display:flex;justify-content:space-between;gap:18px;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);padding:10px 0}
 .specrow .acc{color:var(--acc);font-weight:600}
 h1{position:relative;z-index:3;font-weight:600;text-transform:uppercase;line-height:.84;letter-spacing:-.01em;margin-top:2.2vh;white-space:nowrap}
-h1 .l1{display:block;font-size:clamp(96px,15.8vw,238px);transform:translateX(calc(-.14em - var(--p,0)*.1em))}
-h1 .l2{display:block;font-size:clamp(96px,15.8vw,238px);color:transparent;-webkit-text-stroke:2.5px var(--ink);transform:translateX(calc(1.05em + var(--p,0)*.1em))}
+h1 .l1{display:block;font-size:clamp(96px,16.6vw,252px);transform:translateX(calc(-.3em - var(--p,0)*.08em))}
+h1 .l2{display:block;font-size:clamp(96px,16.6vw,252px);color:transparent;-webkit-text-stroke:2.5px var(--ink);transform:translateX(calc(.98em + var(--p,0)*.08em))}
 h1 .l2 i{font-style:normal;color:var(--acc);-webkit-text-stroke:0}
 .hero-bottom{position:relative;z-index:3;margin-top:auto;display:grid;grid-template-columns:minmax(280px,430px) 1fr;gap:30px;align-items:end}
 .hero-copy .kicker{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--acc);font-weight:600;margin-bottom:12px}
@@ -55,8 +55,8 @@ h1 .l2 i{font-style:normal;color:var(--acc);-webkit-text-stroke:0}
 .stack{position:relative;height:318px;justify-self:end;width:min(600px,54vw);margin-right:1vw}
 .layer{position:absolute;left:6%;right:0;height:60px;transform:skewX(-17deg) translateY(calc(var(--p,0)*var(--sep)));box-shadow:0 22px 30px rgba(22,25,29,.22);border-bottom:9px solid rgba(22,25,29,.55)}
 .layer .tag{position:absolute;right:16px;top:50%;transform:translateY(-50%) skewX(17deg);font-size:11px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;white-space:nowrap}
-.layer .idx{position:absolute;left:-64px;top:50%;transform:translateY(-50%) skewX(17deg);font-size:10.5px;letter-spacing:.18em;color:var(--paper);white-space:nowrap}
-.layer .idx::after{content:"";display:inline-block;width:34px;height:1px;background:var(--paper);vertical-align:middle;margin-left:8px;opacity:.6}
+.layer .idx{position:absolute;left:-64px;top:50%;transform:translateY(-50%) skewX(17deg);font-size:10.5px;letter-spacing:.18em;color:var(--ink);font-weight:600;white-space:nowrap}
+.layer .idx::after{content:"";display:inline-block;width:34px;height:2px;background:var(--acc);vertical-align:middle;margin-left:8px}
 .l-surface{top:52px;--sep:-86px;z-index:4;background-color:var(--ink);color:var(--paper);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='46' height='60'%3E%3Cpath d='M1 0v60' stroke='%23f3efe7' stroke-opacity='.28'/%3E%3C/svg%3E")}
 .l-under{top:82px;--sep:-29px;z-index:3;background-color:var(--acc);color:#fff;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18'%3E%3Cpath d='M0 18L18 0' stroke='%2316191d' stroke-opacity='.22'/%3E%3C/svg%3E")}
 .l-deck{top:112px;--sep:29px;z-index:2;background-color:#d9d0ba;color:var(--ink);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='60'%3E%3Cpath d='M1 0v60M0 30h72' stroke='%2316191d' stroke-opacity='.25'/%3E%3C/svg%3E")}
@@ -115,8 +115,8 @@ section{padding:clamp(64px,9vh,110px) clamp(20px,3.4vw,52px);border-top:2px soli
 .reviews .quote{font-family:Oswald,sans-serif;font-size:clamp(34px,5vw,72px);font-weight:500;text-transform:uppercase;line-height:1.02;max-width:18ch;margin-top:36px}
 .reviews .quote .acc{color:var(--acc)}
 .reviews p{margin-top:22px;font-size:13.5px;line-height:1.65;max-width:52ch;color:#33373c}
-.est-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(36px,5vw,80px);margin-top:44px}
-.est-left .phone-big{font-family:Oswald,sans-serif;font-size:clamp(40px,5.4vw,76px);font-weight:600;line-height:1;text-decoration:none;display:block}
+.est-grid{display:grid;grid-template-columns:.9fr 1.25fr;gap:clamp(36px,5vw,80px);margin-top:44px}
+.est-left .phone-big{font-family:Oswald,sans-serif;font-size:clamp(36px,4.4vw,62px);white-space:nowrap;font-weight:600;line-height:1;text-decoration:none;display:block}
 .est-left .phone-big:hover{color:var(--acc)}
 .est-left p{font-size:13.5px;line-height:1.65;color:#33373c;margin-top:18px;max-width:42ch}
 .est-left .rows{margin-top:30px;font-size:11px;letter-spacing:.18em;text-transform:uppercase}
@@ -129,6 +129,45 @@ form{display:flex;flex-direction:column}
 .field:focus-within{border-top-color:var(--acc)}
 form .btn{justify-content:center;margin-top:26px;cursor:pointer;width:100%}
 .form-note{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:14px;text-align:center}
+.field label b{color:var(--acc);font-weight:600}
+.book-form .field input,.book-form .field select{font-size:21px}
+.book-form .field textarea{min-height:64px}
+.chip-label{display:block;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted)}
+.chip-label b{color:var(--acc);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:12px 0 16px}
+.chip{border:1.5px solid var(--ink);background:transparent;color:var(--ink);font-family:"IBM Plex Mono",monospace;font-size:12.5px;font-weight:600;letter-spacing:.06em;padding:10px 13px;cursor:pointer;text-align:center;border-radius:0}
+.chip small{display:block;font-size:9.5px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.chip:hover{border-color:var(--acc);color:var(--acc)}
+.chip[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#fff}
+.chip[aria-pressed="true"] small{color:#ffe9df}
+.chip:focus-visible,.btn:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.chip .chip-sub{display:block;font-size:9px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;margin-top:3px;color:var(--muted)}
+.chip[aria-pressed="true"] .chip-sub{color:#ffe9df}
+.chip:disabled{cursor:not-allowed;background:var(--paper2);border-color:var(--line);color:var(--muted)}
+.chip:disabled .chip-main{text-decoration:line-through}
+.chip:disabled:hover{border-color:var(--line);color:var(--muted)}
+.demo-note{border:1.5px dashed var(--acc);padding:14px 16px;margin-bottom:6px;font-size:12px;line-height:1.65;color:#33373c}
+.demo-note b{color:var(--acc);text-transform:uppercase;letter-spacing:.14em;font-size:10.5px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;padding:2px 0 14px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.legend i{width:14px;height:14px;border:1.5px solid var(--ink);display:inline-block}
+.legend i.lg-open{background:transparent}
+.legend i.lg-taken{background:var(--paper2);border-color:var(--line)}
+.legend i.lg-sel{background:var(--acc);border-color:var(--acc)}
+.book-error{display:none;border:1.5px solid var(--acc);color:var(--acc);font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:12px 14px;margin-top:18px}
+.book-error.show{display:block}
+.confirm{display:none;border:1.5px solid var(--ink);background:var(--paper2);padding:clamp(20px,3vw,32px);margin-top:28px}
+.confirm.show{display:block}
+.confirm .c-no{font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--acc);font-weight:600}
+.confirm h3{font-size:clamp(28px,3.4vw,40px);font-weight:600;text-transform:uppercase;line-height:1;margin:10px 0 6px}
+.confirm>p{font-size:13px;line-height:1.65;color:#33373c;max-width:52ch}
+.confirm table{width:100%;border-collapse:collapse;margin:18px 0 4px}
+.confirm th,.confirm td{border-top:1px solid var(--line);padding:10px 6px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.confirm th{font-size:10.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);width:32%}
+.confirm td{font-size:13.5px;font-weight:600}
+.confirm .send-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.confirm .send-row .btn{justify-content:center;text-align:center}
+.est-left .rows span:last-child{text-align:right;overflow-wrap:anywhere}
 footer{border-top:2px solid var(--ink);padding:30px clamp(20px,3.4vw,52px) 40px;display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
 footer a{text-decoration:none}
 footer a:hover{color:var(--acc)}
@@ -140,31 +179,38 @@ footer a:hover{color:var(--acc)}
   .topstrip .mark{font-family:Oswald,sans-serif;font-weight:700;font-size:19px;letter-spacing:.08em;text-decoration:none}
   .topstrip .mark b{color:var(--acc)}
   .topstrip a.tel{color:var(--paper);text-decoration:none;font-weight:600}
-  .hero-stick{padding:72px 18px 96px;min-height:560px}
+  .hero-stick{padding:68px 18px 86px;min-height:560px}
+  .topstrip span{display:none}
   .diag .plane,.diag .edge{right:-55vw;width:130vw}
   .specrow{font-size:9px;letter-spacing:.16em}
   .specrow .hide-m{display:none}
-  h1 .l1,h1 .l2{font-size:23.5vw}
-  h1 .l2{transform:translateX(calc(.42em + var(--p,0)*.1em));-webkit-text-stroke-width:1.6px}
+  h1 .l1,h1 .l2{font-size:22.8vw}
+  h1 .l2{transform:translateX(calc(.04em + var(--p,0)*.08em));-webkit-text-stroke-width:1.6px}
   .hero-bottom{grid-template-columns:1fr;gap:18px}
   .hero-copy p{font-size:13px}
-  .readout{gap:18px;margin-top:16px}
-  .stack{width:88vw;height:238px;justify-self:center;margin-right:0}
+  .readout{display:none}
+  .cta-row{flex-wrap:nowrap;margin-top:16px}
+  .cta-row .btn{padding:13px 14px;font-size:13.5px;white-space:nowrap}
+  .stack{width:88vw;height:196px;justify-self:center;margin-right:0}
   .layer{height:44px;left:10%}
   .layer .tag{font-size:9.5px;right:10px}
   .layer .idx{left:-46px;font-size:9px}
   .layer .idx::after{width:18px}
-  .l-surface{top:34px;--sep:-62px}.l-under{top:58px;--sep:-21px}.l-deck{top:82px;--sep:21px}.l-struct{top:106px;--sep:62px}
+  .l-surface{top:52px;--sep:-52px}.l-under{top:74px;--sep:-18px}.l-deck{top:96px;--sep:18px}.l-struct{top:118px;--sep:52px}
   .stack-note{display:none}
   .scroll-cue{display:none}
   .sec-head{flex-wrap:wrap}
   .sec-head .meta{display:none}
-  .panel{flex-basis:84vw;min-height:440px}
+  .panel{flex-basis:84vw;min-height:390px}
   .split{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr;border-left:0}
   .step{min-height:0;border-right:0;border-bottom:1px solid var(--line);padding:24px 2px 28px}
   .step h3{margin-top:16px}
   .est-grid{grid-template-columns:1fr}
+  .chip{padding:9px 10px;font-size:12px}
+  .confirm .send-row{grid-template-columns:1fr}
+  .callbar a{font-size:15px;letter-spacing:.08em;white-space:nowrap}
+  form .btn{font-size:15px}
   .spec-table .n{display:none}
   footer{padding-bottom:110px}
   .callbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:85;padding-bottom:env(safe-area-inset-bottom);background:var(--ink)}
@@ -186,7 +232,7 @@ footer a:hover{color:var(--acc)}
     <a href="#services">01 Services</a>
     <a href="#spec">02 Spec</a>
     <a href="#process">03 Process</a>
-    <a href="#estimate">04 Estimate</a>
+    <a href="#book">04 Book</a>
   </nav>
   <div>
     <div class="tick" aria-hidden="true" style="margin:0 auto 16px"></div>
@@ -216,8 +262,8 @@ footer a:hover{color:var(--acc)}
           <div class="kicker">DTR Roofing LLC — Ask for Devon</div>
           <p>Metal, flat, EPDM rubber, and shingle roofs, plus gutters. <b>Commercial and residential</b> across Ankeny and the Des Moines metro. One crew, every layer accounted for.</p>
           <div class="cta-row">
-            <a class="btn btn-solid" href="tel:+15152692984" aria-label="Call Devon at DTR Roofing, (515) 269-2984">Call (515) 269-2984</a>
-            <a class="btn btn-ghost" href="#estimate">Free estimate</a>
+            <a class="btn btn-solid" href="#book" aria-label="Book a free roofing inspection with Devon">Book inspection</a>
+            <a class="btn btn-ghost" href="tel:+15152692984" aria-label="Call Devon at DTR Roofing, (515) 269-2984">Call Devon</a>
           </div>
           <div class="readout" aria-hidden="true">
             <span>Systems<b>05</b></span>
@@ -233,7 +279,6 @@ footer a:hover{color:var(--acc)}
           <div class="stack-note">Fig. 01 — Roof assembly, exploded</div>
         </div>
       </div>
-      <div class="scroll-cue" aria-hidden="true">Scroll — assembly separates ↓</div>
     </div>
   </div>
 
@@ -324,8 +369,8 @@ footer a:hover{color:var(--acc)}
       <span class="meta">Steps 01—05<br>No runaround</span>
     </div>
     <div class="steps">
-      <div class="step"><div class="s-no">01</div><h3>Call Devon</h3><p>Talk to the person whose name is on the job. (515) 269-2984.</p></div>
-      <div class="step"><div class="s-no">02</div><h3>Free estimate</h3><p>Your roof gets looked at and priced. The estimate costs nothing.</p></div>
+      <div class="step"><div class="s-no">01</div><h3>Book or call</h3><p>Pick a day below, or call Devon direct. (515) 269-2984.</p></div>
+      <div class="step"><div class="s-no">02</div><h3>Inspection visit</h3><p>Devon looks at the roof and prices it. The estimate is free.</p></div>
       <div class="step"><div class="s-no">03</div><h3>Pick the system</h3><p>Metal, flat, EPDM, shingles, gutters — matched to your building.</p></div>
       <div class="step"><div class="s-no">04</div><h3>Roof work</h3><p>Surface to structure, every layer in the assembly handled.</p></div>
       <div class="step"><div class="s-no">05</div><h3>Done right</h3><p>Finished roof, finished edge. Then it just has to weather Iowa.</p></div>
@@ -343,35 +388,60 @@ footer a:hover{color:var(--acc)}
     <div class="cta-row"><a class="btn btn-ghost" href="tel:+15152692984" aria-label="Call Devon at DTR Roofing, (515) 269-2984">Ask Devon — (515) 269-2984</a></div>
   </section>
 
-    <section id="estimate" aria-label="Request a free estimate">
+    <section id="book" aria-label="Book a free roofing inspection">
+    <span id="estimate" aria-hidden="true"></span>
     <div class="sec-head">
       <span class="no">05 / Work Order</span>
-      <h2>Free estimate.</h2>
-      <span class="meta">Form W-01<br>Opens your email app</span>
+      <h2>Book an<br>inspection.</h2>
+      <span class="meta">Form W-01 · Mon—Sat<br>Devon confirms himself</span>
     </div>
     <div class="est-grid">
       <div class="est-left">
         <a class="phone-big" href="tel:+15152692984" aria-label="Call DTR Roofing at (515) 269-2984">(515) 269-2984</a>
-        <p>Fastest route is a call. Prefer writing? Fill the work order and it opens your email app with everything addressed to DTR — you hit send.</p>
+        <p>Pick a service, a day, and a time. This builds a request you send Devon by text or email — <b>it is a request only. Nothing is booked until Devon replies and confirms it himself.</b></p>
+        <p>Prefer talking? Call him direct at the number above.</p>
         <div class="rows">
           <div><span>Company</span><span>DTR Roofing LLC</span></div>
           <div><span>Base</span><span>Ankeny, IA</span></div>
+          <div><span>Inspection</span><span>Free estimate visit</span></div>
+          <div><span>Booking days</span><span>Mon—Sat</span></div>
           <div><span>Email</span><span>DTR.ROOFINGCOMPANY@GMAIL.COM</span></div>
           <div><span>Coverage</span><span>Licensed · Insured</span></div>
         </div>
       </div>
-      <form id="estForm">
-        <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" placeholder="Name" required></div>
-        <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="(515) 000-0000" required></div>
-        <div class="field"><label for="f-need">What do you need?</label>
-          <select id="f-need" name="need">
-            <option>Metal roof</option><option>Flat roof</option><option>EPDM rubber roof</option>
-            <option>Shingle roof</option><option>Gutters</option><option>Not sure — come look</option>
+      <div>
+      <div class="demo-note"><b>Demo availability</b> — the open / taken times below are sample data, not DTR's real calendar. Devon confirms real availability himself when he replies. This is a request only.</div>
+      <form id="bookForm" class="book-form">
+        <div class="field"><label for="b-service"><b>01</b> — Service</label>
+          <select id="b-service" name="service">
+            <option>Metal roofing</option><option>Flat roofing</option><option>EPDM rubber roofing</option>
+            <option>Shingle roofing</option><option>Gutters</option><option>Not sure, come take a look</option>
           </select></div>
-        <div class="field"><label for="f-about">About the job</label><textarea id="f-about" name="about" placeholder="Address or neighborhood, building type, what's going on with the roof…"></textarea></div>
-        <button class="btn btn-solid" type="submit">Send via my email app →</button>
-        <div class="form-note">Opens your email app — nothing sends until you hit send</div>
+        <div class="field"><span class="chip-label" id="dayLabel"><b>02</b> — Day, Monday to Saturday</span>
+          <div class="chips" id="dayChips" role="group" aria-labelledby="dayLabel"></div></div>
+        <div class="field"><span class="chip-label" id="timeLabel"><b>03</b> — Time</span>
+          <div class="chips" id="timeChips" role="group" aria-labelledby="timeLabel"></div>
+          <div class="legend" aria-hidden="true"><span><i class="lg-open"></i>Open</span><span><i class="lg-taken"></i>Taken / past</span><span><i class="lg-sel"></i>Selected</span></div></div>
+        <div class="field"><label for="b-name"><b>04</b> — Your name</label><input id="b-name" name="name" type="text" autocomplete="name" placeholder="Name" required></div>
+        <div class="field"><label for="b-phone">Phone</label><input id="b-phone" name="phone" type="tel" autocomplete="tel" placeholder="(515) 000-0000" required></div>
+        <div class="field"><label for="b-addr">Property address</label><input id="b-addr" name="address" type="text" autocomplete="street-address" placeholder="Street address, city" required></div>
+        <div class="field"><label for="b-notes">Anything Devon should know (optional)</label><textarea id="b-notes" name="notes" placeholder="Leaks, building type, gate or dog notes…"></textarea></div>
+        <div class="book-error" id="bookError" role="alert">Pick an open day and time first.</div>
+        <button class="btn btn-solid" type="submit">Review my inspection request →</button>
+        <div class="form-note">No payment, no obligation — Devon confirms by reply</div>
       </form>
+      <div class="confirm" id="bookConfirm" aria-live="polite">
+        <div class="c-no">Work order — request ready</div>
+        <h3>Not booked yet.</h3>
+        <p>Check it over, then send it to Devon by text or email. Your app opens with everything filled in — press send there, and Devon will reply to confirm your inspection.</p>
+        <table id="confirmTable" aria-label="Your inspection request summary"></table>
+        <div class="send-row">
+          <a class="btn btn-solid" id="sendText" href="sms:+15152692984" aria-label="Send inspection request by text to Devon at (515) 269-2984">Text Devon →</a>
+          <a class="btn btn-ghost" id="sendEmail" href="mailto:DTR.ROOFINGCOMPANY@GMAIL.COM" aria-label="Send inspection request by email to DTR Roofing">Email Devon →</a>
+        </div>
+        <div class="form-note">Nothing is booked until Devon replies</div>
+      </div>
+      </div>
     </div>
   </section>
 
@@ -383,7 +453,7 @@ footer a:hover{color:var(--acc)}
 
 <nav class="callbar" aria-label="Quick contact">
   <a href="tel:+15152692984" aria-label="Call DTR Roofing now at (515) 269-2984">Call now</a>
-  <a class="est" href="#estimate" aria-label="Request a free roofing estimate">Free estimate</a>
+  <a class="est" href="#book" aria-label="Book a free roofing inspection">Book inspection</a>
 </nav>
 
 <script>
@@ -419,15 +489,154 @@ footer a:hover{color:var(--acc)}
   }
   strip.addEventListener('scroll',stripUI,{passive:true});
   stripUI();
-  document.getElementById('estForm').addEventListener('submit',function(e){
+  /* ===== Booking availability engine =====
+     LIVE VERSION: swap BOOKING_CONFIG for a real feed (Google Calendar /
+     Cal.com / GoHighLevel) — working hours, blackouts, and taken slots
+     come from Devon's actual calendar, and confirmed bookings write back.
+     Until then this is DEMO data: the seeded taken slots / blackouts below
+     exist only so every state is visible. They are not DTR's real slots. */
+  function demoDay(workingDaysAhead){ /* demo seeds stay relative so states always show */
+    var dt=new Date();dt.setHours(0,0,0,0);
+    var left=workingDaysAhead;
+    while(left>0){dt.setDate(dt.getDate()+1);if(dt.getDay()!==0)left--;}
+    return isoDate(dt);
+  }
+  function isoDate(dt){
+    return dt.getFullYear()+'-'+('0'+(dt.getMonth()+1)).slice(-2)+'-'+('0'+dt.getDate()).slice(-2);
+  }
+  var BOOKING_CONFIG={
+    daysAhead:14,                 /* working days shown, Mon-Sat */
+    slotMinutes:60,               /* inspection length */
+    bufferMinutes:60,             /* gap between jobs; slot starts step by slot+buffer */
+    leadMinutes:120,              /* earliest bookable start from now */
+    workingHours:{                /* 0=Sun .. 6=Sat; null = closed */
+      0:null,
+      1:{open:'08:00',close:'17:00'},
+      2:{open:'08:00',close:'17:00'},
+      3:{open:'08:00',close:'17:00'},
+      4:{open:'08:00',close:'17:00'},
+      5:{open:'08:00',close:'17:00'},
+      6:{open:'08:00',close:'13:00'}
+    },
+    blackoutDates:[demoDay(3),demoDay(8)],   /* demo: whole days off */
+    takenSlots:[                              /* demo: already-booked starts */
+      {date:demoDay(1),time:'10:00'},
+      {date:demoDay(2),time:'08:00'},
+      {date:demoDay(2),time:'14:00'},
+      {date:demoDay(5),time:'12:00'},
+      {date:demoDay(6),time:'08:00'},
+      {date:demoDay(6),time:'10:00'}
+    ]
+  };
+  var dayBox=document.getElementById('dayChips'),timeBox=document.getElementById('timeChips'),
+      bookError=document.getElementById('bookError');
+  var days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  var months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var selDay=null,selTime=null;
+  function toMin(hm){var a=hm.split(':');return (+a[0])*60+(+a[1]);}
+  function fmtTime(min){
+    var h=Math.floor(min/60),m=min%60,ap=h>=12?'PM':'AM',h12=h%12||12;
+    return h12+':'+('0'+m).slice(-2)+' '+ap;
+  }
+  function slotsFor(dt){
+    var hours=BOOKING_CONFIG.workingHours[dt.getDay()];
+    if(!hours)return[];
+    var iso=isoDate(dt),blackout=BOOKING_CONFIG.blackoutDates.indexOf(iso)>-1;
+    var earliest=Date.now()+BOOKING_CONFIG.leadMinutes*60000;
+    var out=[],step=BOOKING_CONFIG.slotMinutes+BOOKING_CONFIG.bufferMinutes;
+    for(var t=toMin(hours.open);t+BOOKING_CONFIG.slotMinutes<=toMin(hours.close);t+=step){
+      var start=new Date(dt);start.setHours(Math.floor(t/60),t%60,0,0);
+      var hm=('0'+Math.floor(t/60)).slice(-2)+':'+('0'+(t%60)).slice(-2);
+      var taken=BOOKING_CONFIG.takenSlots.some(function(x){return x.date===iso&&x.time===hm});
+      var status='open';
+      if(blackout||taken)status='taken';
+      else if(start.getTime()<Date.now())status='past';
+      else if(start.getTime()<earliest)status='soon';
+      out.push({label:fmtTime(t),status:status});
+    }
+    return out;
+  }
+  function chipEl(top,main,sub){
+    var b=document.createElement('button');
+    b.type='button';b.className='chip';b.setAttribute('aria-pressed','false');
+    if(top){var sm=document.createElement('small');sm.textContent=top;b.appendChild(sm);}
+    var mn=document.createElement('span');mn.className='chip-main';mn.textContent=main;b.appendChild(mn);
+    if(sub){var sb=document.createElement('span');sb.className='chip-sub';sb.textContent=sub;b.appendChild(sb);}
+    return b;
+  }
+  function renderTimes(day){
+    timeBox.innerHTML='';selTime=null;
+    day.slots.forEach(function(slot){
+      var open=slot.status==='open';
+      var sub=open?'Open':(slot.status==='taken'?'Taken':(slot.status==='past'?'Past':'Too soon'));
+      var b=chipEl(null,slot.label,sub);
+      b.disabled=!open;
+      b.setAttribute('aria-label',slot.label+(open?', open':', '+sub.toLowerCase()+', not available'));
+      if(open)b.addEventListener('click',function(){
+        selTime=slot.label;
+        timeBox.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed','false')});
+        b.setAttribute('aria-pressed','true');
+        bookError.classList.remove('show');
+      });
+      timeBox.appendChild(b);
+    });
+  }
+  var schedule=[],cursor=new Date();cursor.setHours(0,0,0,0);
+  while(schedule.length<BOOKING_CONFIG.daysAhead){
+    if(BOOKING_CONFIG.workingHours[cursor.getDay()]){
+      var dt=new Date(cursor),slots=slotsFor(dt);
+      schedule.push({date:dt,slots:slots,
+        label:days[dt.getDay()]+', '+months[dt.getMonth()]+' '+dt.getDate()+', '+dt.getFullYear(),
+        openCount:slots.filter(function(x){return x.status==='open'}).length});
+    }
+    cursor.setDate(cursor.getDate()+1);
+  }
+  schedule.forEach(function(day){
+    var full=day.openCount===0;
+    var pastOnly=full&&day.slots.every(function(x){return x.status==='past'||x.status==='soon'});
+    var b=chipEl(days[day.date.getDay()].slice(0,3),
+                 months[day.date.getMonth()]+' '+day.date.getDate(),
+                 full?(pastOnly?'No times left':'Fully booked'):day.openCount+' open');
+    b.disabled=full;
+    b.setAttribute('aria-label',day.label+(full?(pastOnly?', no times left today':', fully booked'):', '+day.openCount+' open times'));
+    if(!full)b.addEventListener('click',function(){
+      selDay=day.label;
+      dayBox.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed','false')});
+      b.setAttribute('aria-pressed','true');
+      bookError.classList.remove('show');
+      renderTimes(day);
+    });
+    dayBox.appendChild(b);
+    day.el=b;
+  });
+  var firstOpen=schedule.filter(function(d){return d.openCount>0})[0];
+  if(firstOpen)firstOpen.el.click();
+  document.getElementById('bookForm').addEventListener('submit',function(e){
     e.preventDefault();
-    var name=document.getElementById('f-name').value.trim(),
-        phone=document.getElementById('f-phone').value.trim(),
-        need=document.getElementById('f-need').value,
-        about=document.getElementById('f-about').value.trim();
-    var subject='Free estimate request — '+need+' ('+name+')';
-    var body='Hi Devon,\n\nI would like a free estimate.\n\nName: '+name+'\nPhone: '+phone+'\nI need: '+need+'\n\nAbout the job:\n'+(about||'(no details added)')+'\n';
-    window.location.href='mailto:DTR.ROOFINGCOMPANY@GMAIL.COM?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+    if(!selDay||!selTime){
+      bookError.classList.add('show');
+      bookError.scrollIntoView({behavior:reduced?'auto':'smooth',block:'center'});
+      return;
+    }
+    var f=new FormData(e.target);
+    var rows=[['Service',f.get('service')],['Day',selDay],['Time',selTime],
+              ['Name',f.get('name')],['Phone',f.get('phone')],['Address',f.get('address')]];
+    if((f.get('notes')||'').trim())rows.push(['Notes',f.get('notes').trim()]);
+    var table=document.getElementById('confirmTable');
+    table.innerHTML='';
+    rows.forEach(function(r){
+      var tr=document.createElement('tr'),th=document.createElement('th'),td=document.createElement('td');
+      th.textContent=r[0];td.textContent=r[1];tr.appendChild(th);tr.appendChild(td);table.appendChild(tr);
+    });
+    var lines=rows.map(function(r){return r[0]+': '+r[1]});
+    var textBody='Hi Devon, inspection request (free estimate visit). '+lines.join('. ')+'. Please confirm if that time works.';
+    document.getElementById('sendText').href='sms:+15152692984?&body='+encodeURIComponent(textBody);
+    var subject='Inspection request — '+f.get('service')+' — '+selDay+' at '+selTime+' ('+f.get('name')+')';
+    var emailBody='Hi Devon,\n\nI would like to book a free inspection / estimate visit.\n\n'+lines.join('\n')+'\n\nPlease confirm if that time works. Nothing is booked until you reply — understood.\n';
+    document.getElementById('sendEmail').href='mailto:DTR.ROOFINGCOMPANY@GMAIL.COM?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(emailBody);
+    var c=document.getElementById('bookConfirm');
+    c.classList.add('show');
+    c.scrollIntoView({behavior:reduced?'auto':'smooth',block:'start'});
   });
 })();
 </script>

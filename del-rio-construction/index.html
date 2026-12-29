@@ -11,7 +11,7 @@
 :root{--paper:#faf5ec;--ink:#221a14;--muted:#6d5f52;--clay:#a84a24;--line:#cbb99e;--hair:#e3d5bd;--rail:228px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Archivo,system-ui,sans-serif;background-color:var(--paper);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;
+body{overflow-x:clip;font-family:Archivo,system-ui,sans-serif;background-color:var(--paper);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;
 background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cpath d='M24 0v120M48 0v120M72 0v120M96 0v120M0 24h120M0 48h120M0 72h120M0 96h120' stroke='%23e9dcc4' stroke-width='1'/%3E%3Cpath d='M120 0H0v120' fill='none' stroke='%23d8c6a4' stroke-width='1'/%3E%3C/svg%3E")}
 body::after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.05;z-index:60;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
 h1,h2,h3{text-wrap:balance;line-height:1.02}
@@ -26,7 +26,7 @@ a{color:inherit}.num{font-variant-numeric:tabular-nums}
 .reg i{position:absolute;inset:6px;border:1.5px solid var(--clay);border-radius:50%}
 .reg.tl{top:-13px;left:-13px}.reg.tr{top:-13px;right:-13px}.reg.bl{bottom:-13px;left:-13px}.reg.br{bottom:-13px;right:-13px}
 .layout{display:grid;grid-template-columns:var(--rail) minmax(0,1fr)}
-/* ---- side rail ---- */
+
 .rail{position:sticky;top:0;height:100dvh;border-right:1.5px solid var(--ink);display:flex;flex-direction:column;padding:26px 20px;gap:22px;background:rgba(250,245,236,.88)}
 .rail .brand{text-decoration:none}
 .rail .brand b{font-family:"Zilla Slab",serif;font-size:27px;line-height:1.02;display:block}
@@ -51,13 +51,13 @@ h2{font-family:"Zilla Slab",serif;font-weight:700;font-size:clamp(36px,4.6vw,60p
 .btn.solid{background:var(--clay);border-color:var(--clay);color:#fff}
 .btn:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink)}
 .btn:active{transform:translateY(1px);box-shadow:none}
-/* ---- hero / assembling frame ---- */
+
 .hero{height:210vh;padding:0;border-bottom:1.5px solid var(--ink)}
 .hero-sticky{position:sticky;top:0;height:100dvh;display:flex;flex-direction:column;justify-content:center;padding:clamp(18px,3.5vh,40px) clamp(22px,5vw,72px);overflow:hidden}
 .hero-top{display:flex;justify-content:space-between;gap:16px;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:12px}
 .hero-top b{color:var(--clay)}
-.hero-grid{display:grid;grid-template-columns:minmax(280px,.9fr) 1.35fr;gap:clamp(20px,4vw,56px);align-items:center;flex:1;min-height:0}
-.hero h1{font-family:"Zilla Slab",serif;font-weight:700;font-size:clamp(44px,5.6vw,82px)}
+.hero-grid{display:grid;grid-template-columns:minmax(300px,1fr) 1.2fr;gap:clamp(20px,4vw,56px);align-items:center;flex:1;min-height:0}
+.hero h1{font-family:"Zilla Slab",serif;font-weight:700;font-size:clamp(42px,4.7vw,68px)}
 .hero h1 em{font-style:normal;color:var(--clay)}
 .hero .sub{color:var(--muted);font-size:17px;margin:18px 0 26px;max-width:30em}
 .hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
@@ -73,7 +73,7 @@ h2{font-family:"Zilla Slab",serif;font-weight:700;font-size:clamp(36px,4.6vw,60p
 .stamp{position:absolute;right:2%;bottom:6%;transform:rotate(-7deg);border:2.5px solid var(--clay);color:var(--clay);padding:9px 14px;font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-align:center;background:rgba(250,245,236,.85);outline:1px solid var(--clay);outline-offset:3px}
 .stamp b{display:block;font-size:15px}
 .scroll-cue{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:12px}
-/* ---- services callouts ---- */
+
 .callouts{display:grid;grid-template-columns:1fr minmax(220px,.85fr) 1fr;gap:clamp(18px,3vw,44px);align-items:center;margin-top:44px}
 .group h3{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--clay);border-bottom:1.5px solid var(--ink);padding-bottom:10px;margin-bottom:6px}
 .group ul{list-style:none}
@@ -85,7 +85,7 @@ h2{font-family:"Zilla Slab",serif;font-weight:700;font-size:clamp(36px,4.6vw,60p
 .diagram{border:1px solid var(--line);padding:18px 12px 8px;background:rgba(255,253,248,.6)}
 .diagram figcaption{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-align:center;padding:10px 4px 8px;border-top:1px solid var(--line);margin-top:8px}
 .diagram svg{width:100%;height:auto;display:block}
-/* ---- process notes ---- */
+
 .notes{margin-top:40px;border:1.5px solid var(--ink)}
 .notes article{display:grid;grid-template-columns:110px 1fr 1.4fr;gap:clamp(16px,3vw,40px);padding:26px clamp(18px,3vw,34px);border-bottom:1px solid var(--line);align-items:baseline}
 .notes article:last-child{border-bottom:0}
@@ -95,7 +95,7 @@ h2{font-family:"Zilla Slab",serif;font-weight:700;font-size:clamp(36px,4.6vw,60p
 .reviews{margin-top:44px;border:1.5px dashed var(--muted);padding:clamp(24px,4vw,40px);display:flex;flex-wrap:wrap;gap:22px;align-items:center;justify-content:space-between}
 .reviews h3{font-family:"Zilla Slab",serif;font-size:27px;margin-bottom:6px}
 .reviews p{color:var(--muted);max-width:38em}
-/* ---- estimate sheet ---- */
+
 .est-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(32px,5vw,72px);margin-top:10px}
 .big-phone{font-family:"Zilla Slab",serif;font-size:clamp(36px,4.4vw,56px);font-weight:700;text-decoration:none;display:block;margin:22px 0 6px}
 .big-phone:hover{color:var(--clay)}
@@ -113,10 +113,66 @@ form .form-head{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spac
 .field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--clay);outline-offset:1px}
 form .btn{justify-content:center;cursor:pointer;font:inherit;font-weight:700}
 .form-note{font-size:14px;color:var(--muted)}
+/* A-104 booking */
+.book-note{margin-top:26px;border:1.5px dashed var(--clay);padding:16px 20px;max-width:52em;background:rgba(255,253,248,.65)}
+.book-note b{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--clay);display:block;margin-bottom:5px}
+.book-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:clamp(28px,4vw,56px);margin-top:38px;align-items:start}
+.book-step{border-top:1.5px solid var(--ink);padding:22px 0 26px}
+.book-step>h3{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.15em;text-transform:uppercase;display:flex;gap:12px;align-items:baseline;margin-bottom:16px}
+.book-step>h3 b{color:var(--clay)}
+.book-step>h3 span{color:var(--muted);letter-spacing:.08em}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{font:inherit;font-size:15px;font-weight:600;padding:11px 16px;border:1.5px solid var(--ink);background:var(--paper);color:var(--ink);cursor:pointer;border-radius:0;text-align:left}
+.chip:hover:not(:disabled){background:#f3ead8}
+.chip[aria-pressed="true"]{background:var(--clay);border-color:var(--clay);color:#fff;box-shadow:3px 3px 0 var(--ink)}
+.chip small{display:block;font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+.chip[aria-pressed="true"] small{color:#f6ddd2}
+.chip:focus-visible,.day:focus-visible,.slot:focus-visible,.send:focus-visible{outline:2px solid var(--clay);outline-offset:2px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.day{font:inherit;border:1.5px solid var(--ink);background:rgba(255,253,248,.65);color:var(--ink);cursor:pointer;padding:10px 4px 9px;text-align:center;border-radius:0}
+.day small{display:block;font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.day b{font-family:"Zilla Slab",serif;font-size:22px;line-height:1.1;display:block}
+.day i{display:block;font-style:normal;font-family:"IBM Plex Mono",monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--clay);min-height:13px}
+.day:hover:not(:disabled){background:#f3ead8}
+.day[aria-pressed="true"]{background:var(--ink);color:var(--paper);box-shadow:3px 3px 0 var(--clay)}
+.day[aria-pressed="true"] small,.day[aria-pressed="true"] i{color:var(--hair)}
+.day:disabled,.slot:disabled{cursor:not-allowed;border-style:dashed;border-color:var(--line);color:var(--muted);background:transparent}
+.day:disabled b{text-decoration:line-through;text-decoration-color:var(--clay);text-decoration-thickness:2px}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:9px}
+.slot{font:inherit;border:1.5px solid var(--ink);background:rgba(255,253,248,.65);color:var(--ink);cursor:pointer;padding:12px 8px;text-align:center;border-radius:0}
+.slot b{font-size:17px;display:block}
+.slot small{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.slot:hover:not(:disabled){background:#f3ead8}
+.slot[aria-pressed="true"]{background:var(--clay);border-color:var(--clay);color:#fff;box-shadow:3px 3px 0 var(--ink)}
+.slot[aria-pressed="true"] small{color:#f6ddd2}
+.slot:disabled b{text-decoration:line-through;text-decoration-color:var(--clay);text-decoration-thickness:2px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:14px;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.06em;color:var(--muted);text-transform:uppercase}
+.legend i{display:inline-block;width:11px;height:11px;border:1.5px solid var(--ink);margin-right:7px;vertical-align:-1px;background:rgba(255,253,248,.65)}
+.legend .lg-taken i{border-style:dashed;border-color:var(--line)}
+.legend .lg-sel i{background:var(--clay);border-color:var(--clay)}
+.book-fields{display:grid;gap:16px}
+.confirm{border:1.5px solid var(--ink);background:rgba(255,253,248,.65);position:sticky;top:24px}
+.confirm .form-head{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--clay);display:flex;justify-content:space-between;border-bottom:1.5px solid var(--ink);padding:14px 20px}
+.confirm table{width:100%;border-collapse:collapse;font-size:15px}
+.confirm th,.confirm td{padding:11px 20px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.confirm th{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.11em;text-transform:uppercase;color:var(--muted);font-weight:600;width:38%;padding-top:14px}
+.confirm td{font-weight:600;overflow-wrap:anywhere}
+.confirm td.empty{color:var(--muted);font-weight:400}
+.confirm .send-wrap{padding:18px 20px 20px;display:grid;gap:11px}
+.send{display:block;text-align:center;padding:15px 14px;border:1.5px solid var(--ink);font-weight:800;text-decoration:none;background:var(--paper);color:var(--ink)}
+.send.solid{background:var(--clay);border-color:var(--clay);color:#fff}
+.send small{display:block;font-weight:600;font-size:12.5px;opacity:.85;margin-top:2px}
+.send[aria-disabled="true"]{opacity:.42;cursor:not-allowed;box-shadow:none}
+.send:not([aria-disabled="true"]):hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink)}
+.book-hint{font-size:14px;color:var(--muted)}
+.book-hint b{color:var(--clay)}
+@media(max-width:1020px){.book-grid{grid-template-columns:1fr}.confirm{position:static}}
+@media(max-width:680px){.days{grid-template-columns:repeat(4,1fr)}.slots{grid-template-columns:repeat(2,1fr)}.chip{font-size:14.5px;padding:10px 13px}}
 footer{padding:30px clamp(22px,5vw,72px) 38px;display:flex;flex-wrap:wrap;gap:12px 34px;justify-content:space-between;font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.06em;color:var(--muted)}
 footer b{color:var(--ink)}
 .callbar{display:none}
 @media(max-width:1020px){
+ section{scroll-margin-top:78px}
  .layout{grid-template-columns:1fr}
  .rail{position:sticky;top:0;height:auto;z-index:40;flex-direction:row;align-items:center;padding:14px 18px;border-right:0;border-bottom:1.5px solid var(--ink);gap:16px}
  .rail .brand b{font-size:20px;white-space:nowrap}
@@ -124,23 +180,30 @@ footer b{color:var(--ink)}
  .rail nav a{border-bottom:0;padding:8px 10px}
  .rail nav a span{display:none}
  .titleblock{display:none}
- .hero-sticky{padding-top:16px}
+ .hero-sticky{top:74px;height:calc(100dvh - 74px);padding-top:16px}
  .callouts{grid-template-columns:1fr 1fr}
  .diagram{grid-column:1/-1;order:-1;max-width:440px;margin:0 auto;width:100%}
  .group.right li{flex-direction:row;text-align:left}
 }
 @media(max-width:680px){
  .sheet{margin:8px}
+ .reg{width:16px;height:16px}.reg i{inset:4px}
+ .reg.tl{top:-8px;left:-8px}.reg.tr{top:-8px;right:-8px}.reg.bl{bottom:-8px;left:-8px}.reg.br{bottom:-8px;right:-8px}
+ .rail{padding:12px 14px;gap:10px}
+ .rail .brand b{font-size:17px}
  .rail .brand span{display:none}
- .rail nav a{padding:8px 7px;font-size:11px}
+ .rail nav a{padding:8px 5px;font-size:10.5px}
  .hero{height:195vh}
- .hero-grid{grid-template-columns:1fr;gap:8px;align-content:center}
- .hero h1{font-size:clamp(38px,11vw,52px)}
- .hero .sub{font-size:15.5px;margin:12px 0 18px}
- .hero-ctas .btn{padding:13px 18px}
- .steps{margin-top:18px}
- .steps li{padding:6px 2px;font-size:11.5px}
- .frame-svg{max-height:38dvh}
+ .hero-sticky{justify-content:flex-start}.hero-grid{grid-template-columns:1fr;gap:6px;align-content:start}
+ .hero h1{font-size:clamp(36px,10.5vw,46px)}
+ .hero .sub{font-size:15px;margin:10px 0 14px}
+ .hero-ctas{flex-wrap:nowrap}.hero-ctas .btn{padding:12px 10px;font-size:14.5px}
+ .hero-top{flex-wrap:nowrap;white-space:nowrap;font-size:10px;overflow:hidden}
+ .steps{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;column-gap:18px}
+ .hero-ctas .btn{flex:1;justify-content:center;white-space:nowrap}
+ .scroll-cue span:last-child{display:none}
+ .steps li{padding:6px 2px;font-size:10.5px;letter-spacing:.04em;white-space:nowrap}
+ .frame-svg{max-height:25dvh}
  .stamp{font-size:10px;padding:6px 9px;bottom:2%}
  .stamp b{font-size:12px}
  .hero-top .hide-m{display:none}
@@ -175,6 +238,7 @@ footer b{color:var(--ink)}
     <a href="#services"><b>A-101</b><span>Services</span></a>
     <a href="#process"><b>A-102</b><span>Process</span></a>
     <a href="#estimate"><b>A-103</b><span>Estimate</span></a>
+    <a href="#book"><b>A-104</b><span>Book / Reserva</span></a>
   </nav>
   <dl class="titleblock" aria-label="Project title block">
     <div><dt>Project</dt><dd>Del Rio Construction LLC</dd></div>
@@ -187,7 +251,7 @@ footer b{color:var(--ink)}
 </aside>
 
 <main id="top">
-<!-- HERO : frame assembles in place -->
+
 <div class="hero" id="hero">
  <div class="hero-sticky">
   <div class="hero-top"><span><b>DWG A-100</b> · Cover sheet</span><span class="hide-m">Scale: as built</span><span>Des Moines, Iowa</span></div>
@@ -197,7 +261,7 @@ footer b{color:var(--ink)}
     <p class="sub">Del Rio Construction builds the structure and seals the surface — framing and roofing, plus siding, decks, doors, windows, and garages across Des Moines. Keep scrolling: the frame goes up.</p>
     <div class="hero-ctas">
       <a class="btn solid" href="tel:+15155534120">Call <span class="num">(515) 553-4120</span></a>
-      <a class="btn" href="#estimate">Free Estimate</a>
+      <a class="btn" href="#book">Book an Estimate / Reserva</a>
     </div>
     <ol class="steps" aria-label="Frame assembly sequence">
       <li data-step="0"><b class="num">01</b>Posts &amp; walls<span class="tick" aria-hidden="true">✓</span></li>
@@ -214,7 +278,7 @@ footer b{color:var(--ink)}
       <pattern id="shingle" width="34" height="22" patternUnits="userSpaceOnUse"><rect width="34" height="22" fill="#a84a24"/><path d="M0 21h34M0 10h34M8 10v11M25 10v11M17 0v10" stroke="#7e3517" stroke-width="2.4"/></pattern>
       <pattern id="shingleD" width="34" height="22" patternUnits="userSpaceOnUse"><rect width="34" height="22" fill="#8a3c1c"/><path d="M0 21h34M0 10h34M8 10v11M25 10v11M17 0v10" stroke="#652b12" stroke-width="2.4"/></pattern>
      </defs>
-     <!-- dimension lines -->
+     
      <g stroke="#6d5f52" stroke-width="1.4">
        <path d="M92 492h448M92 484v16M540 484v16" fill="none"/>
        <path d="M92 492l12-4v8zM540 492l-12-4v8z" fill="#6d5f52"/>
@@ -226,7 +290,7 @@ footer b{color:var(--ink)}
      <ellipse cx="340" cy="472" rx="262" ry="14" fill="rgba(34,26,20,.16)"/>
      <polygon points="78,464 540,464 606,420 144,420" fill="#ddd0b8" stroke="#b7a586" stroke-width="2"/>
      <polygon points="78,464 540,464 540,476 78,476" fill="#b7a586"/>
-     <!-- 01 posts & walls -->
+     
      <g data-part="0">
        <g fill="url(#grainS)" stroke="#3c2a19" stroke-width="1.5">
          <rect x="168" y="206" width="22" height="226"/><rect x="300" y="206" width="22" height="226"/>
@@ -240,7 +304,7 @@ footer b{color:var(--ink)}
        <path d="M124 448 L244 448 M256 448 L362 448" stroke="#5d3f22" stroke-width="10"/>
        <rect x="84" y="444" width="450" height="16" fill="#3c2a19"/>
      </g>
-     <!-- 02 beams -->
+     
      <g data-part="1">
        <rect x="152" y="182" width="442" height="26" fill="url(#grainS)" stroke="#3c2a19" stroke-width="1.5"/>
        <path d="M98 230 L168 188 M520 230 L590 188" stroke="#5d3f22" stroke-width="18"/>
@@ -248,7 +312,7 @@ footer b{color:var(--ink)}
        <rect x="98" y="340" width="422" height="15" fill="url(#grainS)"/>
        <path d="M124 262 L230 340 M494 262 L388 340" stroke="#6e4c28" stroke-width="11"/>
      </g>
-     <!-- 03 rafters -->
+     
      <g data-part="2" fill="none" stroke-linejoin="round">
        <path d="M140 196 L373 50 L606 196" stroke="#8a6238" stroke-width="17"/>
        <path d="M140 196 L373 50 L606 196" stroke="#5d3f22" stroke-width="17" stroke-dasharray="3 26" opacity=".55"/>
@@ -258,7 +322,7 @@ footer b{color:var(--ink)}
        <path d="M309 110 V224 M202 160 V224 M416 160 V224" stroke="#5d3f22" stroke-width="15"/>
        <path d="M373 50 L309 94" stroke="#3c2a19" stroke-width="10"/>
      </g>
-     <!-- 04 roof -->
+     
      <g data-part="3">
        <polygon points="309,74 373,30 626,206 562,250" fill="url(#shingleD)" stroke="#652b12" stroke-width="2"/>
        <path d="M52 252 L309 74 L562 252 L524 252 L309 108 L90 252 Z" fill="url(#shingle)" stroke="#7e3517" stroke-width="2"/>
@@ -273,7 +337,7 @@ footer b{color:var(--ink)}
  </div>
 </div>
 
-<!-- A-101 SERVICES -->
+
 <section id="services" aria-labelledby="services-h">
   <p class="sheet-no">Sheet A-101 · Services</p>
   <h2 id="services-h">Callouts, not guesswork.</h2>
@@ -319,13 +383,13 @@ footer b{color:var(--ink)}
   </div>
 </section>
 
-<!-- A-102 PROCESS -->
+
 <section id="process" aria-labelledby="process-h">
   <p class="sheet-no">Sheet A-102 · Process</p>
   <h2 id="process-h">Sheet notes.</h2>
   <p class="lead">How a job runs, written the way it would sit in the margin of the drawing. Open Monday through Saturday, 8:00am to 6:00pm — built around homeowners who work weekdays too.</p>
   <div class="notes">
-    <article><span class="n num">NOTE 01</span><h3>Call or send the form</h3><p>Describe the project — a roof, a deck, a garage, a frame-up. Photos of the space help, but a plain description works.</p></article>
+    <article><span class="n num">NOTE 01</span><h3>Book, call, or send the form</h3><p>Pick a day and time on sheet A-104 below, call, or send the estimate form. Describe the project — a roof, a deck, a garage, a frame-up. Photos of the space help, but a plain description works.</p></article>
     <article><span class="n num">NOTE 02</span><h3>Get a free estimate</h3><p>The crew looks at the job and gives you a clear, free estimate before any work starts. No charge for the estimate itself.</p></article>
     <article><span class="n num">NOTE 03</span><h3>Built and finished</h3><p>Framing, roofing, and exterior work completed by one crew that owns the whole job, structure to surface.</p></article>
   </div>
@@ -338,13 +402,13 @@ footer b{color:var(--ink)}
   </div>
 </section>
 
-<!-- A-103 ESTIMATE -->
+
 <section id="estimate" aria-labelledby="estimate-h">
   <p class="sheet-no">Sheet A-103 · Estimate</p>
   <div class="est-grid">
     <div>
       <h2 id="estimate-h">Tell us what you're building.</h2>
-      <p class="lead">Call the crew directly, or fill in the sheet and it opens your email app with the request ready to send. Estimates are free.</p>
+      <p class="lead">Want a specific day and time? <a href="#book"><b>Book an estimate on sheet A-104 ↓</b></a> Or call the crew directly, or fill in this sheet and it opens your email app with the request ready to send. Estimates are free.</p>
       <a class="big-phone num" href="tel:+15155534120">(515) 553-4120</a>
       <a class="email" href="mailto:delrioconstruccion0@gmail.com?subject=Free%20estimate%20request">delrioconstruccion0@gmail.com</a>
       <dl class="spec" aria-label="Estimate details">
@@ -375,6 +439,70 @@ footer b{color:var(--ink)}
   </div>
 </section>
 
+<section id="book" aria-labelledby="book-h">
+  <p class="sheet-no">Sheet A-104 · Book / Reserva</p>
+  <h2 id="book-h">Book an estimate.<br>Reserva tu estimado.</h2>
+  <p class="lead">Pick the job, a day, and a time — Monday to Saturday, 8:00am to 6:00pm. Then send the request by text or email and the crew confirms. <span lang="es">Elige el trabajo, el día y la hora, y envía tu solicitud por texto o correo.</span></p>
+  <div class="book-note" role="note">
+    <b>Please note / Nota</b>
+    <p>Demo availability is shown on this page — this sends a <b style="display:inline;font-family:inherit;font-size:inherit;letter-spacing:0;text-transform:none;color:inherit">request only</b>, and the crew confirms your real time by phone or text. Nothing is booked until they reply. <span lang="es">La disponibilidad mostrada es de demostración; es solo una solicitud y el equipo confirma tu hora real. Nada queda reservado hasta que te respondan.</span></p>
+  </div>
+
+  <div class="book-grid">
+    <div>
+      <div class="book-step">
+        <h3><b class="num">01</b> Service <span lang="es">/ Servicio</span></h3>
+        <div class="chips" id="bk-services" role="group" aria-label="Choose a service / Elige un servicio"></div>
+      </div>
+
+      <div class="book-step">
+        <h3><b class="num">02</b> Day <span lang="es">/ Día — next 14 days · próximos 14 días</span></h3>
+        <div class="days" id="bk-days" role="group" aria-label="Choose a day / Elige un día"></div>
+        <p class="legend" aria-hidden="true"><span><i></i>Open / Libre</span><span class="lg-sel"><i></i>Selected / Elegido</span><span class="lg-taken"><i></i>Full or closed / Lleno o cerrado</span></p>
+      </div>
+
+      <div class="book-step">
+        <h3><b class="num">03</b> Time <span lang="es">/ Hora</span></h3>
+        <div class="slots" id="bk-times" role="group" aria-label="Choose a time / Elige una hora"></div>
+        <p class="legend" aria-hidden="true"><span><i></i>Open / Libre</span><span class="lg-sel"><i></i>Selected / Elegido</span><span class="lg-taken"><i></i>Taken or past / Ocupado o pasado</span></p>
+      </div>
+
+      <div class="book-step">
+        <h3><b class="num">04</b> Your details <span lang="es">/ Tus datos</span></h3>
+        <div class="book-fields">
+          <div class="frow">
+            <div class="field"><label for="bk-name">Name / Nombre *</label><input id="bk-name" type="text" autocomplete="name" placeholder="Your name"></div>
+            <div class="field"><label for="bk-phone">Phone / Teléfono *</label><input id="bk-phone" type="tel" autocomplete="tel" placeholder="(515) 555-0100"></div>
+          </div>
+          <div class="field"><label for="bk-address">Job address / Dirección del trabajo</label><input id="bk-address" type="text" autocomplete="street-address" placeholder="Street, Des Moines, IA"></div>
+          <div class="field"><label for="bk-notes">Notes / Notas</label><textarea id="bk-notes" rows="3" placeholder="Tell us about the job… / Cuéntanos del trabajo…"></textarea></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="confirm" aria-labelledby="bk-confirm-h">
+      <p class="form-head"><span id="bk-confirm-h">Confirm / Confirma</span><span class="num">A-104</span></p>
+      <table aria-label="Booking request summary / Resumen de tu solicitud">
+        <tbody>
+          <tr><th scope="row">Service<br><span lang="es">Servicio</span></th><td id="sum-service" class="empty">Not chosen yet / Sin elegir</td></tr>
+          <tr><th scope="row">Day<br><span lang="es">Día</span></th><td id="sum-day" class="empty">Not chosen yet / Sin elegir</td></tr>
+          <tr><th scope="row">Time<br><span lang="es">Hora</span></th><td id="sum-time" class="empty">Not chosen yet / Sin elegir</td></tr>
+          <tr><th scope="row">Name<br><span lang="es">Nombre</span></th><td id="sum-name" class="empty">—</td></tr>
+          <tr><th scope="row">Phone<br><span lang="es">Teléfono</span></th><td id="sum-phone" class="empty">—</td></tr>
+          <tr><th scope="row">Address<br><span lang="es">Dirección</span></th><td id="sum-address" class="empty">—</td></tr>
+          <tr><th scope="row">Notes<br><span lang="es">Notas</span></th><td id="sum-notes" class="empty">—</td></tr>
+        </tbody>
+      </table>
+      <div class="send-wrap">
+        <a class="send solid" id="bk-send-sms" href="#" aria-disabled="true" aria-label="Send booking request by text message to Del Rio Construction">Text My Request<small lang="es">Enviar por texto · (515) 553-4120</small></a>
+        <a class="send" id="bk-send-email" href="#" aria-disabled="true" aria-label="Send booking request by email to Del Rio Construction">Email My Request<small lang="es">Enviar por correo · delrioconstruccion0@gmail.com</small></a>
+        <p class="book-hint" id="bk-hint" aria-live="polite"></p>
+        <p class="book-hint">Request only — the crew confirms your real time. <span lang="es">Solo es una solicitud; el equipo confirma tu hora real.</span> Prefer to talk? Call <a class="num" href="tel:+15155534120">(515) 553-4120</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <footer>
   <span><b>Del Rio Construction LLC</b> · Des Moines, Iowa</span>
   <span>Framing · Roofing · Siding · Decks · Garages</span>
@@ -386,7 +514,7 @@ footer b{color:var(--ink)}
 
 <div class="callbar">
   <a class="call" href="tel:+15155534120" aria-label="Call Del Rio Construction at (515) 553-4120">Call Now</a>
-  <a class="est" href="#estimate" aria-label="Get a free estimate from Del Rio Construction">Free Estimate</a>
+  <a class="est" href="#book" aria-label="Book a free estimate with Del Rio Construction">Book Estimate</a>
 </div>
 
 <script>
@@ -429,6 +557,230 @@ document.getElementById('estimate-form').addEventListener('submit',function(e){
   window.addEventListener('scroll',kick,{passive:true});
   window.addEventListener('resize',kick);
   measure();current=target;render(current);
+})();
+</script>
+<script>
+/* ===== A-104 booking / reserva — availability engine =====
+   ONE config object drives everything below. This demo seeds a few taken
+   slots and one fully-booked day (relative dates, so the states always
+   show). Live version: swap this config for a real feed — Google Calendar,
+   Cal.com, or GoHighLevel — and the rendering/validation stays the same. */
+(function(){
+  function pad(n){return (n<10?'0':'')+n;}
+  function iso(d){return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());}
+  function demoDay(offset){ /* demo seed helper: skip Sundays so seeded states land on open days */
+    var d=new Date(); d.setHours(0,0,0,0); d.setDate(d.getDate()+offset);
+    while(d.getDay()===0) d.setDate(d.getDate()+1);
+    return iso(d);
+  }
+
+  var BOOKING_CONFIG = {
+    daysAhead: 14,
+    slotLengthMinutes: 90,   /* estimate visit length */
+    bufferMinutes: 30,       /* gap between visits -> starts at 8, 10, 12, 2, 4 */
+    leadTimeMinutes: 120,    /* slots starting within this window count as past */
+    workingHours: {          /* 0=Sunday … 6=Saturday; null = closed */
+      0: null,
+      1: {open:'08:00', close:'18:00'},
+      2: {open:'08:00', close:'18:00'},
+      3: {open:'08:00', close:'18:00'},
+      4: {open:'08:00', close:'18:00'},
+      5: {open:'08:00', close:'18:00'},
+      6: {open:'08:00', close:'18:00'}
+    },
+    blackoutDates: [demoDay(4)], /* demo: one fully-booked day */
+    takenSlots: [                /* demo: a few taken slots, "YYYY-MM-DDTHH:MM" */
+      demoDay(1)+'T08:00', demoDay(1)+'T10:00',
+      demoDay(2)+'T14:00',
+      demoDay(3)+'T12:00', demoDay(3)+'T16:00',
+      demoDay(6)+'T08:00'
+    ],
+    services: [
+      ['Roofing','Techos'],['Framing','Estructura'],['Siding','Revestimiento'],
+      ['Deck or deck cover','Terraza o cubierta'],['Doors or windows','Puertas o ventanas'],
+      ['Garage','Garaje'],['Soffit & fascia','Sofito y fascia'],
+      ['Wood fence','Cerca de madera'],['Shed','Cobertizo'],['Something else','Otra cosa']
+    ],
+    phoneDisplay: '(515) 553-4120',
+    smsNumber: '+15155534120',
+    email: 'delrioconstruccion0@gmail.com'
+  };
+
+  var state = {service:null, dateISO:null, time:null};
+  var $ = function(id){return document.getElementById(id);};
+  var taken = {}; BOOKING_CONFIG.takenSlots.forEach(function(k){taken[k]=true;});
+  var blackout = {}; BOOKING_CONFIG.blackoutDates.forEach(function(k){blackout[k]=true;});
+
+  function parseISO(s){var p=s.split('-');return new Date(+p[0],+p[1]-1,+p[2]);}
+  function toMin(hm){var p=hm.split(':');return (+p[0])*60+(+p[1]);}
+  function toHM(min){return pad(Math.floor(min/60))+':'+pad(min%60);}
+  function fmtTime(min){
+    var h=Math.floor(min/60), m=min%60, ap=h>=12?'PM':'AM', h12=h%12||12;
+    return h12+':'+pad(m)+' '+ap;
+  }
+  function dayLabel(d,locale){return d.toLocaleDateString(locale,{weekday:'long',month:'short',day:'numeric'});}
+
+  /* All slots for a date with their state: open | taken | past | blackout */
+  function slotsFor(dateISO){
+    var d=parseISO(dateISO), hours=BOOKING_CONFIG.workingHours[d.getDay()];
+    if(!hours) return [];
+    var now=new Date(), cutoff=now.getTime()+BOOKING_CONFIG.leadTimeMinutes*60000, out=[];
+    for(var start=toMin(hours.open);
+        start+BOOKING_CONFIG.slotLengthMinutes<=toMin(hours.close);
+        start+=BOOKING_CONFIG.slotLengthMinutes+BOOKING_CONFIG.bufferMinutes){
+      var when=new Date(d.getFullYear(),d.getMonth(),d.getDate(),Math.floor(start/60),start%60);
+      var key=dateISO+'T'+toHM(start), st='open';
+      if(blackout[dateISO]) st='blackout';
+      else if(taken[key]) st='taken';
+      else if(when.getTime()<=cutoff) st='past';
+      out.push({start:start, end:start+BOOKING_CONFIG.slotLengthMinutes, state:st});
+    }
+    return out;
+  }
+  function openCount(dateISO){
+    return slotsFor(dateISO).filter(function(s){return s.state==='open';}).length;
+  }
+
+  /* --- 01 services --- */
+  var svcWrap=$('bk-services');
+  BOOKING_CONFIG.services.forEach(function(svc){
+    var b=document.createElement('button');
+    b.type='button'; b.className='chip'; b.setAttribute('aria-pressed','false');
+    b.setAttribute('aria-label',svc[0]+' / '+svc[1]);
+    b.innerHTML=svc[0]+'<small lang="es">'+svc[1]+'</small>';
+    b.addEventListener('click',function(){
+      state.service=svc[0];
+      svcWrap.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed',c===b?'true':'false');});
+      update();
+    });
+    svcWrap.appendChild(b);
+  });
+
+  /* --- 02 days: next 14, closed/full shown disabled --- */
+  var daysWrap=$('bk-days'), today=new Date(); today.setHours(0,0,0,0);
+  var firstOpen=null;
+  for(var i=0;i<BOOKING_CONFIG.daysAhead;i++){
+    (function(offset){
+      var d=new Date(today); d.setDate(d.getDate()+offset);
+      var dateISO=iso(d), closed=!BOOKING_CONFIG.workingHours[d.getDay()];
+      var full=!closed && openCount(dateISO)===0;
+      var b=document.createElement('button');
+      b.type='button'; b.className='day'; b.setAttribute('aria-pressed','false');
+      b.dataset.date=dateISO;
+      var allPast=full && slotsFor(dateISO).every(function(s){return s.state==='past';});
+      var tag=closed?'Closed / Cerrado':(allPast?'Past / Pasado':(full?'Full / Lleno':(offset===0?'Today / Hoy':'')));
+      b.innerHTML='<small>'+d.toLocaleDateString('en-US',{weekday:'short'})+' · '+
+        d.toLocaleDateString('es-US',{weekday:'short'}).replace('.','')+'</small><b class="num">'+d.getDate()+'</b>'+
+        '<small>'+d.toLocaleDateString('en-US',{month:'short'})+'</small><i>'+tag+'</i>';
+      b.setAttribute('aria-label',dayLabel(d,'en-US')+(closed?', closed':full?', fully booked':', open'));
+      if(closed||full){ b.disabled=true; }
+      else{
+        if(!firstOpen) firstOpen=dateISO;
+        b.addEventListener('click',function(){ selectDay(dateISO); });
+      }
+      daysWrap.appendChild(b);
+    })(i);
+  }
+
+  function selectDay(dateISO){
+    state.dateISO=dateISO; state.time=null;
+    daysWrap.querySelectorAll('.day').forEach(function(c){
+      c.setAttribute('aria-pressed',c.dataset.date===dateISO?'true':'false');
+    });
+    renderTimes(); update();
+  }
+
+  /* --- 03 times for the chosen day --- */
+  var timesWrap=$('bk-times');
+  function renderTimes(){
+    timesWrap.innerHTML='';
+    if(!state.dateISO){
+      timesWrap.innerHTML='<p class="book-hint">Pick a day first. <span lang="es">Primero elige un día.</span></p>';
+      return;
+    }
+    var labels={open:'Open / Libre',taken:'Taken / Ocupado',past:'Past / Pasado',blackout:'Full / Lleno'};
+    slotsFor(state.dateISO).forEach(function(slot){
+      var b=document.createElement('button');
+      b.type='button'; b.className='slot'; b.setAttribute('aria-pressed','false');
+      b.innerHTML='<b class="num">'+fmtTime(slot.start)+'</b><small>'+labels[slot.state]+'</small>';
+      b.setAttribute('aria-label',fmtTime(slot.start)+' — '+labels[slot.state]);
+      if(slot.state!=='open'){ b.disabled=true; }
+      else b.addEventListener('click',function(){
+        state.time=slot.start;
+        timesWrap.querySelectorAll('.slot').forEach(function(c){c.setAttribute('aria-pressed',c===b?'true':'false');});
+        update();
+      });
+      timesWrap.appendChild(b);
+    });
+  }
+
+  /* --- 04 details + confirm summary + send links --- */
+  var fields={name:$('bk-name'),phone:$('bk-phone'),address:$('bk-address'),notes:$('bk-notes')};
+  Object.keys(fields).forEach(function(k){fields[k].addEventListener('input',update);});
+
+  function setSum(id,value,placeholder){
+    var el=$(id); el.textContent=value||placeholder;
+    el.classList.toggle('empty',!value);
+  }
+  function details(){
+    return {
+      name:fields.name.value.trim(), phone:fields.phone.value.trim(),
+      address:fields.address.value.trim(), notes:fields.notes.value.trim()
+    };
+  }
+  function missing(d){
+    var m=[];
+    if(!state.service) m.push('a service / un servicio');
+    if(!state.dateISO) m.push('a day / un día');
+    if(state.time===null) m.push('a time / una hora');
+    if(!d.name) m.push('your name / tu nombre');
+    if(d.phone.replace(/\D/g,'').length<7) m.push('your phone / tu teléfono');
+    return m;
+  }
+  function message(d){
+    var day=parseISO(state.dateISO);
+    return 'Hi Del Rio Construction, I would like to book a free estimate. '+
+      '(Hola, quiero reservar un estimado gratis.)\n\n'+
+      'Service / Servicio: '+state.service+'\n'+
+      'Day / Día: '+dayLabel(day,'en-US')+' ('+dayLabel(day,'es-US')+')\n'+
+      'Time / Hora: '+fmtTime(state.time)+' - '+fmtTime(state.time+BOOKING_CONFIG.slotLengthMinutes)+'\n'+
+      'Name / Nombre: '+d.name+'\n'+
+      'Phone / Teléfono: '+d.phone+'\n'+
+      'Address / Dirección: '+(d.address||'-')+'\n'+
+      'Notes / Notas: '+(d.notes||'-')+'\n\n'+
+      'Please confirm if this time works. Gracias!';
+  }
+  function update(){
+    var d=details();
+    setSum('sum-service',state.service,'Not chosen yet / Sin elegir');
+    setSum('sum-day',state.dateISO?dayLabel(parseISO(state.dateISO),'en-US')+' · '+dayLabel(parseISO(state.dateISO),'es-US'):null,'Not chosen yet / Sin elegir');
+    setSum('sum-time',state.time!==null?fmtTime(state.time)+' – '+fmtTime(state.time+BOOKING_CONFIG.slotLengthMinutes):null,'Not chosen yet / Sin elegir');
+    setSum('sum-name',d.name,'—'); setSum('sum-phone',d.phone,'—');
+    setSum('sum-address',d.address,'—'); setSum('sum-notes',d.notes,'—');
+
+    var miss=missing(d), sms=$('bk-send-sms'), email=$('bk-send-email'), hint=$('bk-hint');
+    if(miss.length){
+      [sms,email].forEach(function(a){a.setAttribute('aria-disabled','true');a.href='#';});
+      hint.innerHTML='Still needed / Falta: <b>'+miss.join(', ')+'</b>.';
+    }else{
+      var body=message(d);
+      sms.href='sms:'+BOOKING_CONFIG.smsNumber+'?&body='+encodeURIComponent(body);
+      email.href='mailto:'+BOOKING_CONFIG.email+'?subject='+
+        encodeURIComponent('Estimate booking request — '+state.service+' — '+
+          dayLabel(parseISO(state.dateISO),'en-US')+' '+fmtTime(state.time))+
+        '&body='+encodeURIComponent(body);
+      [sms,email].forEach(function(a){a.removeAttribute('aria-disabled');});
+      hint.innerHTML='Ready — send it by text or email and the crew confirms. '+
+        '<span lang="es">Listo: envíalo por texto o correo y el equipo confirma.</span>';
+    }
+  }
+  [$('bk-send-sms'),$('bk-send-email')].forEach(function(a){
+    a.addEventListener('click',function(e){
+      if(a.getAttribute('aria-disabled')==='true') e.preventDefault();
+    });
+  });
+
+  if(firstOpen) selectDay(firstOpen); else { renderTimes(); update(); }
 })();
 </script>
 </body>

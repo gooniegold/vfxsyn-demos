@@ -16,7 +16,8 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--black);color:var(--cream);font-family:var(--sans);font-variant-numeric:tabular-nums;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+html,body{overflow-x:clip}
+body{background:var(--black);color:var(--cream);font-family:var(--sans);font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
 ::selection{background:var(--gold);color:var(--black)}
 a{color:inherit;text-decoration:none}
 h1,h2,h3{text-wrap:balance;font-weight:300}
@@ -49,7 +50,7 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opa
 .scroll-cue{font-family:var(--mono);font-size:10px;letter-spacing:.34em;text-transform:uppercase;color:var(--muted);text-align:right;white-space:nowrap}
 .scroll-cue::after{content:"";display:block;width:1px;height:44px;background:var(--gold);margin:12px 0 0 auto;opacity:.7}
 .chapter{position:relative;padding:22vh 9vw;overflow:hidden}
-.ghost{position:absolute;top:4vh;right:2vw;font-family:var(--serif);font-style:italic;font-size:clamp(14rem,30vw,30rem);line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(195,154,43,.22);pointer-events:none;user-select:none;will-change:transform}
+.ghost{position:absolute;top:4vh;right:2vw;font-family:var(--serif);font-style:italic;font-size:clamp(14rem,30vw,30rem);line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(195,154,43,.3);pointer-events:none;user-select:none;will-change:transform}
 .chapter.flip .ghost{right:auto;left:2vw}
 .chapter .inner{position:relative;z-index:2;max-width:640px}
 .chapter.flip .inner{margin-left:auto}
@@ -103,6 +104,50 @@ input::placeholder,textarea::placeholder{color:rgba(168,158,136,.55)}
 button{width:100%;background:var(--gold);color:var(--black);border:1px solid var(--gold);font-family:var(--mono);font-size:12px;letter-spacing:.32em;text-transform:uppercase;padding:20px;cursor:pointer;transition:background .3s,color .3s}
 button:hover{background:transparent;color:var(--gold)}
 .form-note{margin-top:18px;text-align:center;color:var(--muted);font-size:13px;line-height:1.6}
+.hero-foot .text-link{margin-top:24px}
+.book form{max-width:680px}
+.book h2 .es{display:block;font-size:.42em;font-style:italic;color:var(--muted);margin-top:20px}
+.book .lede.es{margin-top:16px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.chip{width:auto;flex:1 1 108px;max-width:calc(20% - 8px);background:transparent;color:var(--cream);border:1px solid var(--hair);padding:15px 6px;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;transition:border-color .3s,color .3s,background .3s}
+.chip small{display:block;font-size:9px;letter-spacing:.22em;color:var(--muted);margin-bottom:7px}
+.chip[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--black)}
+.chip[aria-pressed="true"] small{color:rgba(11,10,8,.65)}
+".timechips .chip{flex-basis:104px;max-width:none}
+.chip{min-height:88px}
+.chip .st{display:block;margin-top:8px;font-size:8.5px;letter-spacing:.16em;color:var(--muted)}
+.chip .st.open{color:var(--gold)}
+.chip[aria-pressed="true"] .st{color:rgba(11,10,8,.65)}
+.chip:not(:disabled):hover{border-color:var(--line);color:var(--gold)}
+.chip:disabled{cursor:not-allowed;color:rgba(168,158,136,.42);border-color:rgba(242,234,216,.07)}
+.chip:disabled small,.chip:disabled .st{color:rgba(168,158,136,.45)}
+.chip.taken .t{text-decoration:line-through;text-decoration-color:var(--gold);text-decoration-thickness:1px}
+.avail-note{border-top:1px solid var(--line);border-bottom:1px solid var(--hair);padding:22px 2px;margin-bottom:40px;color:var(--muted);font-size:14px;line-height:1.75}
+.avail-note strong{color:var(--cream);font-weight:500}
+.avail-note p+p{margin-top:10px}
+.avail-legend{display:flex;flex-wrap:wrap;gap:8px 24px;font-family:var(--mono);font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin:2px 0 14px}
+.avail-legend i{display:inline-block;width:9px;height:9px;border:1px solid var(--hair);margin-right:8px;vertical-align:-1px}
+.avail-legend i.open{border-color:var(--gold)}
+.avail-legend i.taken{background:rgba(242,234,216,.16)}
+.avail-legend i.full{border-color:rgba(242,234,216,.07);background:rgba(242,234,216,.05)}
+.book-error{display:none;margin-top:20px;text-align:center;font-family:var(--serif);font-style:italic;font-size:17px;color:var(--gold)}
+.book-error.show{display:block}
+.confirm{display:none;max-width:680px;margin:72px auto 0;border-top:1px solid var(--line);padding-top:52px;text-align:left}
+.confirm.show{display:block}
+.confirm .tag{margin-bottom:18px}
+.confirm h3{font-family:var(--serif);font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.12}
+.confirm h3 em{font-style:italic;color:var(--gold)}
+.confirm table{width:100%;border-collapse:collapse;margin:38px 0}
+.confirm th,.confirm td{border-bottom:1px solid var(--hair);padding:15px 2px;text-align:left;vertical-align:top;font-size:15px;line-height:1.55}
+.confirm th{font-family:var(--mono);font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);font-weight:400;width:38%;padding-top:19px}
+.confirm p{color:var(--muted);font-size:15px;line-height:1.75;margin-bottom:14px}
+.confirm p strong{color:var(--cream);font-weight:500}
+.confirm-actions{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:34px}
+.confirm-actions a{text-align:center;font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;padding:21px 12px;border:1px solid var(--gold);transition:background .3s,color .3s}
+.confirm-actions a:first-child{background:var(--gold);color:var(--black)}
+.confirm-actions a:first-child:hover{background:transparent;color:var(--gold)}
+.confirm-actions a:last-child{color:var(--gold)}
+.confirm-actions a:last-child:hover{background:var(--gold);color:var(--black)}
 footer{padding:56px 9vw 72px;border-top:1px solid var(--hair);display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-family:var(--mono);font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
 footer a:hover{color:var(--gold)}
 .callbar{display:none}
@@ -110,14 +155,14 @@ html.js .reveal{opacity:0;transform:translateY(34px);transition:opacity 1s ease,
 html.js .reveal.in{opacity:1;transform:none}
 @media (max-width:760px){
   .frame{inset:10px;bottom:calc(74px + env(safe-area-inset-bottom))}
-  .corner{top:26px}
+  .corner{top:26px;letter-spacing:.2em;font-size:10px}
   .corner.left{left:28px}
   .corner.right{right:28px}
   .corner small{display:none}
   .hero{padding:0 8vw}
   .hero h1{font-size:clamp(3rem,14.5vw,4.6rem)}
   .roofline{top:56%}
-  .hero-foot{left:8vw;right:8vw;bottom:9vh}
+  .hero-foot{left:8vw;right:8vw;bottom:calc(104px + env(safe-area-inset-bottom))}
   .hero-foot p{font-size:14px;max-width:26ch}
   .scroll-cue{display:none}
   .chapter{padding:16vh 8vw}
@@ -125,10 +170,16 @@ html.js .reveal.in{opacity:1;transform:none}
   .svc a{gap:16px;padding:20px 2px}
   .svc .note{display:none}
   .statement,.estimate{padding-left:8vw;padding-right:8vw}
+  .chip{flex-basis:calc(25% - 8px);max-width:none;padding:13px 2px;font-size:11px;letter-spacing:.08em}
+  .chip small{letter-spacing:.1em}
+  #dayChips .chip{max-width:calc(25% - 8px)}
+  .timechips .chip{flex-basis:calc(33.333% - 7px)}
+  .confirm-actions{grid-template-columns:1fr}
+  .confirm th{width:42%}
   .reviews{margin:0 8vw}
   footer{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
   .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:95;background:var(--black);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
-  .callbar a{flex:1;text-align:center;padding:19px 8px;font-family:var(--mono);font-size:11px;letter-spacing:.24em;text-transform:uppercase}
+  .callbar a{flex:1;text-align:center;padding:19px 6px;font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap}
   .callbar a:first-child{color:var(--cream);border-right:1px solid var(--hair)}
   .callbar a:last-child{background:var(--gold);color:var(--black)}
 }
@@ -137,7 +188,7 @@ html.js .reveal.in{opacity:1;transform:none}
   .hero-track{height:auto}
   .hero{position:relative;min-height:100svh}
   html.js .reveal{opacity:1;transform:none;transition:none}
-  .svc a,button,.text-link{transition:none}
+  .svc a,button,.text-link,.chip,.confirm-actions a{transition:none}
 }
 </style>
 </head>
@@ -158,7 +209,10 @@ html.js .reveal.in{opacity:1;transform:none}
       <p class="eyebrow">Roofing <i>·</i> Siding <i>·</i> Gutters — Des Moines</p>
       <h1 id="heroTitle">Protecting <em>Iowa homes,</em> one project <span class="gold">at a time.</span></h1>
       <div class="hero-foot" id="heroFoot">
-        <p><strong>Family owned. Licensed and insured.</strong><br>Free inspections and free estimates across Des Moines and surrounding areas.</p>
+        <div>
+          <p><strong>Family owned. Licensed and insured.</strong><br>Free inspections and free estimates across Des Moines and surrounding areas.</p>
+          <a class="text-link" href="#book" aria-label="Book a free inspection with Lalos Roofing — Reserva tu inspección gratis">Book a free inspection · Reserva tu inspección gratis</a>
+        </div>
         <p class="scroll-cue" aria-hidden="true">Scroll</p>
       </div>
     </div>
@@ -176,7 +230,7 @@ html.js .reveal.in{opacity:1;transform:none}
         <li><span>Siding &amp; gutters</span><span>Checked</span></li>
         <li><span>Honest next step</span><span>Free estimate</span></li>
       </ul>
-      <a class="text-link" href="#estimate">Book a free inspection</a>
+      <a class="text-link" href="#book">Book a free inspection · Reserva tu inspección gratis</a>
     </div>
   </section>
 
@@ -205,12 +259,12 @@ html.js .reveal.in{opacity:1;transform:none}
     <div class="services reveal">
       <p class="services-head">The work</p>
       <ul class="svc">
-        <li><a href="#estimate"><span class="no">01</span><span class="name">Roof Replacement</span><span class="note">Free estimate</span></a></li>
-        <li><a href="#estimate"><span class="no">02</span><span class="name">Roof Repair &amp; Leak Detection</span><span class="note">Storm damage too</span></a></li>
-        <li><a href="#estimate"><span class="no">03</span><span class="name">Siding</span><span class="note">Exterior</span></a></li>
-        <li><a href="#estimate"><span class="no">04</span><span class="name">Gutters</span><span class="note">Exterior</span></a></li>
-        <li><a href="#estimate"><span class="no">05</span><span class="name">Decking</span><span class="note">Exterior</span></a></li>
-        <li><a href="#estimate"><span class="no">06</span><span class="name">Windows</span><span class="note">Exterior</span></a></li>
+        <li><a href="#book" data-book="Roof replacement"><span class="no">01</span><span class="name">Roof Replacement</span><span class="note">Free estimate</span></a></li>
+        <li><a href="#book" data-book="Roof repair / leak"><span class="no">02</span><span class="name">Roof Repair &amp; Leak Detection</span><span class="note">Storm damage too</span></a></li>
+        <li><a href="#book" data-book="Siding"><span class="no">03</span><span class="name">Siding</span><span class="note">Exterior</span></a></li>
+        <li><a href="#book" data-book="Gutters"><span class="no">04</span><span class="name">Gutters</span><span class="note">Exterior</span></a></li>
+        <li><a href="#book" data-book="Decking"><span class="no">05</span><span class="name">Decking</span><span class="note">Exterior</span></a></li>
+        <li><a href="#book" data-book="Windows"><span class="no">06</span><span class="name">Windows</span><span class="note">Exterior</span></a></li>
       </ul>
     </div>
   </section>
@@ -226,41 +280,72 @@ html.js .reveal.in{opacity:1;transform:none}
     <p>Customer reviews coming soon — in the meantime, <a href="tel:+19453506129" aria-label="Call or text Brayan and ask about recent work, (945) 350-6129">call or text Brayan</a> and ask about recent work.</p>
   </section>
 
-  <section class="estimate" id="estimate" aria-labelledby="estimateTitle">
+  <section class="estimate book" id="book" aria-labelledby="bookTitle">
+    <span id="estimate" aria-hidden="true"></span>
     <div class="reveal">
-      <p class="tag">Free Estimate</p>
-      <h2 id="estimateTitle">Tell Brayan <em>what you need.</em></h2>
-      <p class="lede">Send the details below, or reach him directly — call or text <a href="tel:+19453506129" aria-label="Call or text Brayan, (945) 350-6129">(945) 350-6129</a>, or email <a href="mailto:Lalosroofing09@gmail.com">Lalosroofing09@gmail.com</a>.</p>
-      <form id="estimateForm" novalidate>
+      <p class="tag">Booking · Reservas</p>
+      <h2 id="bookTitle">Book a free <em>inspection.</em><span class="es">Reserva tu inspección gratis.</span></h2>
+      <p class="lede">Pick a service, a day, and a time, then send the request to Brayan by text or email. <strong>He confirms it himself — nothing is booked until he replies.</strong> Prefer to talk first? Call or text <a href="tel:+19453506129" aria-label="Call or text Brayan, (945) 350-6129">(945) 350-6129</a>.</p>
+      <p class="lede es" lang="es">Elige un servicio, un día y una hora, y envía la solicitud a Brayan por texto o correo. <strong>Él confirma personalmente: nada queda reservado hasta que responda.</strong></p>
+      <form id="bookForm">
         <div class="field">
-          <label for="f-name">Your name</label>
-          <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Name" required>
-        </div>
-        <div class="field">
-          <label for="f-phone">Phone</label>
-          <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="(515) 555-0100" required>
-        </div>
-        <div class="field">
-          <label for="f-need">What do you need?</label>
-          <select id="f-need" name="need">
-            <option>Free inspection</option>
-            <option>Roof replacement</option>
-            <option>Roof repair / leak</option>
-            <option>Storm damage</option>
-            <option>Siding</option>
-            <option>Gutters</option>
-            <option>Decking</option>
-            <option>Windows</option>
-            <option>Something else</option>
+          <label for="b-service">Service · Servicio</label>
+          <select id="b-service" name="service">
+            <option value="Free roof inspection">Free roof inspection — Inspección gratis del techo</option>
+            <option value="Roof replacement">Roof replacement — Reemplazo de techo</option>
+            <option value="Roof repair / leak">Roof repair / leak — Reparación / gotera</option>
+            <option value="Storm damage">Storm damage — Daño por tormenta</option>
+            <option value="Siding">Siding — Revestimiento</option>
+            <option value="Gutters">Gutters — Canaletas</option>
+            <option value="Decking">Decking — Terraza</option>
+            <option value="Windows">Windows — Ventanas</option>
           </select>
         </div>
-        <div class="field">
-          <label for="f-about">About the project</label>
-          <textarea id="f-about" name="about" placeholder="Where in the Des Moines area, what you are seeing, how soon it matters…"></textarea>
+        <div class="avail-note">
+          <p><strong>Demo availability.</strong> The open and taken times below are examples, not Lalos' real schedule. Send a request and Brayan confirms the real availability himself — nothing is booked until he replies.</p>
+          <p lang="es"><strong>Disponibilidad de demostración.</strong> Los horarios libres y ocupados son ejemplos, no el horario real de Lalos. Envía tu solicitud y Brayan confirma personalmente la disponibilidad real: nada queda reservado hasta que responda.</p>
         </div>
-        <button type="submit">Send to Lalos Roofing</button>
-        <p class="form-note">This opens your email app with the message addressed to Lalosroofing09@gmail.com — nothing is sent until you hit send there.</p>
+        <div class="field">
+          <label id="dayLabel">Day, Monday to Saturday · Día, lunes a sábado</label>
+          <p class="avail-legend" aria-hidden="true"><span><i class="open"></i>Open · Libre</span><span><i class="taken"></i>Taken · Ocupado</span><span><i class="full"></i>Fully booked / closed · Lleno / cerrado</span></p>
+          <div class="chips" id="dayChips" role="group" aria-labelledby="dayLabel"></div>
+        </div>
+        <div class="field">
+          <label id="timeLabel">Time · Hora <span id="timeDay"></span></label>
+          <div class="chips timechips" id="timeChips" role="group" aria-labelledby="timeLabel"></div>
+        </div>
+        <div class="field">
+          <label for="b-name">Your name · Tu nombre</label>
+          <input id="b-name" name="name" type="text" autocomplete="name" placeholder="Name / Nombre" required>
+        </div>
+        <div class="field">
+          <label for="b-phone">Phone · Teléfono</label>
+          <input id="b-phone" name="phone" type="tel" autocomplete="tel" placeholder="(515) 555-0100" required>
+        </div>
+        <div class="field">
+          <label for="b-address">Property address · Dirección de la propiedad</label>
+          <input id="b-address" name="address" type="text" autocomplete="street-address" placeholder="Street address, city / Dirección y ciudad" required>
+        </div>
+        <div class="field">
+          <label for="b-notes">Notes (optional) · Notas (opcional)</label>
+          <textarea id="b-notes" name="notes" placeholder="What you are seeing, how soon it matters… / Qué estás viendo, qué tan urgente es…"></textarea>
+        </div>
+        <button type="submit">Review my request · Revisar mi solicitud</button>
+        <p class="book-error" id="bookError" role="alert">Pick a day and a time first. · Elige un día y una hora primero.</p>
+        <p class="form-note">Free inspection, free estimate, no obligation. This only builds your request — Brayan confirms by reply. · Inspección y estimado gratis, sin compromiso. Esto solo prepara tu solicitud; Brayan confirma al responder.</p>
+        <noscript><p class="form-note">Booking needs JavaScript — call or text Brayan at (945) 350-6129 instead. · La reserva necesita JavaScript: llama o envía un texto a Brayan al (945) 350-6129.</p></noscript>
       </form>
+      <div class="confirm" id="bookConfirm" aria-live="polite">
+        <p class="tag">Your request · Tu solicitud</p>
+        <h3>Almost done — <em>send it to Brayan.</em></h3>
+        <table id="confirmTable"></table>
+        <p><strong>This is a request only.</strong> Tap below and your text or email app opens with everything filled in. Press send there, and Brayan will reply to confirm the real availability (the times above were demo examples) — <strong>nothing is booked until he does.</strong></p>
+        <p lang="es"><strong>Esto es solo una solicitud.</strong> Toca abajo y tu aplicación de textos o correo se abrirá con todo listo. Envía el mensaje y Brayan responderá para confirmar la disponibilidad real (los horarios eran ejemplos de demostración): <strong>nada queda reservado hasta que él responda.</strong></p>
+        <div class="confirm-actions">
+          <a id="sendText" href="sms:+19453506129" aria-label="Send booking request by text to Brayan at (945) 350-6129 — Enviar solicitud por texto a Brayan">Text Brayan · Enviar texto</a>
+          <a id="sendEmail" href="mailto:Lalosroofing09@gmail.com" aria-label="Send booking request by email to Lalosroofing09@gmail.com — Enviar solicitud por correo a Brayan">Email Brayan · Enviar correo</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>
@@ -272,7 +357,7 @@ html.js .reveal.in{opacity:1;transform:none}
 
 <nav class="callbar" aria-label="Quick contact">
   <a href="tel:+19453506129" aria-label="Call or text Brayan at Lalos Roofing, (945) 350-6129">Call or Text</a>
-  <a href="#estimate" aria-label="Request a free inspection from Lalos Roofing">Free Inspection</a>
+  <a href="#book" aria-label="Book a free inspection with Lalos Roofing — Reserva tu inspección gratis">Book Inspection</a>
 </nav>
 
 <script>
@@ -286,9 +371,20 @@ document.documentElement.classList.add('js');
   var track = document.querySelector('.hero-track');
   var ghosts = Array.prototype.slice.call(document.querySelectorAll('[data-parallax]'));
   var len = path.getTotalLength();
+  var pts = [[-20,190],[330,190],[600,34],[870,190],[1220,190]];
+  function screenLen(){
+    var m = path.getScreenCTM(), total = 0;
+    for (var i = 1; i < pts.length; i++){
+      var dx = (pts[i][0]-pts[i-1][0]) * m.a + (pts[i][1]-pts[i-1][1]) * m.c;
+      var dy = (pts[i][0]-pts[i-1][0]) * m.b + (pts[i][1]-pts[i-1][1]) * m.d;
+      total += Math.sqrt(dx*dx + dy*dy);
+    }
+    return total;
+  }
   function draw(p){
-    path.style.strokeDasharray = len;
-    path.style.strokeDashoffset = len * (1 - p);
+    var sl = screenLen();
+    path.style.strokeDasharray = sl;
+    path.style.strokeDashoffset = sl * (1 - p);
     var pt = path.getPointAtLength(len * p);
     tip.setAttribute('cx', pt.x);
     tip.setAttribute('cy', pt.y);
@@ -311,7 +407,7 @@ document.documentElement.classList.add('js');
       if (Math.abs(target - current) < 0.0004) current = target;
       draw(current);
       title.style.transform = 'translateY(' + (-26 * current) + 'px)';
-      title.style.opacity = 1 - 0.18 * current;
+      title.style.opacity = 1 - 0.08 * current;
       foot.style.opacity = 0.35 + 0.65 * current;
       foot.style.transform = 'translateY(' + (14 * (1 - current)) + 'px)';
       for (var i = 0; i < ghosts.length; i++){
@@ -330,18 +426,179 @@ document.documentElement.classList.add('js');
     });
   }, {threshold: 0.14});
   document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
-  document.getElementById('estimateForm').addEventListener('submit', function(ev){
+  /* ===== Booking availability engine =====
+     DEMO DATA: the taken slots and blackout below are seeded examples so every
+     state is visible — they are NOT Lalos' real schedule (the page says so).
+     LIVE VERSION: swap this one config object for a feed from Google Calendar,
+     Cal.com, or GoHighLevel that returns the same shape (hours, blackoutDates
+     as 'YYYY-MM-DD', takenSlots as {date, time:'HH:MM'}). The engine below
+     reads only this object, so nothing else changes. */
+  function pad(n){ return (n < 10 ? '0' : '') + n; }
+  function isoOf(dt){ return dt.getFullYear() + '-' + pad(dt.getMonth() + 1) + '-' + pad(dt.getDate()); }
+  function demoDay(n){ /* ISO date of the nth Mon-Sat day from today — keeps demo seeds in view; delete with demo data */
+    var dt = new Date(); dt.setHours(0, 0, 0, 0);
+    for (var seen = -1;; dt.setDate(dt.getDate() + 1)){
+      if (dt.getDay() !== 0 && ++seen === n) return isoOf(dt);
+    }
+  }
+  var BOOKING = {
+    daysAhead: 14,        /* Mon-Sat days shown, starting today (Sundays closed) */
+    slotMinutes: 60,      /* length of one inspection visit */
+    bufferMinutes: 60,    /* travel/turnaround between jobs; slots step slot + buffer */
+    leadMinutes: 120,     /* minimum notice: today's slots inside this window close */
+    hours: {              /* per weekday [open, close] 24h local; null = closed */
+      0: null,            /* Sunday */
+      1: [8, 17], 2: [8, 17], 3: [8, 17], 4: [8, 17], 5: [8, 17],
+      6: [8, 14]          /* Saturday */
+    },
+    blackoutDates: [demoDay(5)],   /* whole days closed (demo seed) */
+    takenSlots: [                  /* already-booked slots (demo seeds) */
+      {date: demoDay(1), time: '08:00'}, {date: demoDay(1), time: '10:00'},
+      {date: demoDay(2), time: '12:00'},
+      {date: demoDay(3), time: '08:00'}, {date: demoDay(3), time: '10:00'},
+      {date: demoDay(3), time: '12:00'}, {date: demoDay(3), time: '14:00'},
+      {date: demoDay(3), time: '16:00'}   /* demoDay(3) ends up fully booked */
+    ]
+  };
+  var takenSet = {};
+  BOOKING.takenSlots.forEach(function(t){ takenSet[t.date + '|' + t.time] = true; });
+
+  var selDay = null, selTime = null;
+  var dayBox = document.getElementById('dayChips');
+  var timeBox = document.getElementById('timeChips');
+  var bookError = document.getElementById('bookError');
+  var days = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  var dias = ['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
+  var diasCorto = ['Dom','Lun','Mar','Mié','Jue','Vie','Sáb'];
+  var months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var meses = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+  var slotState = {
+    open:  ['Open · Libre', 'open, selectable / libre, se puede elegir'],
+    taken: ['Taken · Ocupado', 'taken, not selectable / ocupado, no se puede elegir'],
+    past:  ['Passed · Pasó', 'already passed, not selectable / ya pasó, no se puede elegir'],
+    lead:  ['Too soon · Pronto', 'too soon to book, not selectable / muy pronto, no se puede elegir']
+  };
+  function fmt(mins){
+    var h = Math.floor(mins / 60), ap = h >= 12 ? 'PM' : 'AM';
+    return (h % 12 || 12) + ':' + pad(mins % 60) + ' ' + ap;
+  }
+  function slotsFor(dt){
+    var hrs = BOOKING.hours[dt.getDay()];
+    if (!hrs) return [];
+    var iso = isoOf(dt), now = new Date(), out = [];
+    var blackout = BOOKING.blackoutDates.indexOf(iso) > -1;
+    for (var m = hrs[0] * 60; m + BOOKING.slotMinutes <= hrs[1] * 60;
+         m += BOOKING.slotMinutes + BOOKING.bufferMinutes){
+      var start = new Date(dt); start.setHours(0, m, 0, 0);
+      var key = pad(Math.floor(m / 60)) + ':' + pad(m % 60);
+      var state = 'open';
+      if (blackout || takenSet[iso + '|' + key]) state = 'taken';
+      else if (start <= now) state = 'past';
+      else if (start - now < BOOKING.leadMinutes * 60000) state = 'lead';
+      out.push({label: fmt(m), state: state});
+    }
+    return out;
+  }
+  function pick(box, btn){
+    box.querySelectorAll('.chip').forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+    btn.setAttribute('aria-pressed','true');
+    bookError.classList.remove('show');
+    document.getElementById('bookConfirm').classList.remove('show');
+  }
+  function renderTimes(info){
+    selTime = null;
+    document.getElementById('timeDay').textContent = '— ' + info.label;
+    timeBox.innerHTML = '';
+    info.slots.forEach(function(slot){
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'chip' + (slot.state === 'taken' ? ' taken' : '');
+      b.setAttribute('aria-pressed','false');
+      b.setAttribute('aria-label', 'Time ' + slot.label + ', ' + slotState[slot.state][1]);
+      b.innerHTML = '<span class="t">' + slot.label + '</span>' +
+        '<span class="st' + (slot.state === 'open' ? ' open' : '') + '">' + slotState[slot.state][0] + '</span>';
+      if (slot.state === 'open'){
+        b.addEventListener('click', function(){ selTime = slot.label; pick(timeBox, b); });
+      } else {
+        b.disabled = true;
+      }
+      timeBox.appendChild(b);
+    });
+  }
+  var dayInfos = [], cursor = new Date();
+  cursor.setHours(0, 0, 0, 0);
+  while (dayInfos.length < BOOKING.daysAhead){
+    if (BOOKING.hours[cursor.getDay()]){
+      var dt = new Date(cursor), slots = slotsFor(dt);
+      dayInfos.push({
+        date: dt, slots: slots,
+        blackout: BOOKING.blackoutDates.indexOf(isoOf(dt)) > -1,
+        open: slots.filter(function(x){ return x.state === 'open'; }).length,
+        label: days[dt.getDay()] + ', ' + months[dt.getMonth()] + ' ' + dt.getDate()
+      });
+    }
+    cursor.setDate(cursor.getDate() + 1);
+  }
+  dayInfos.forEach(function(info){
+    var dt = info.date, b = document.createElement('button');
+    var dayOver = info.slots.every(function(x){ return x.state === 'past' || x.state === 'lead'; });
+    var status = info.blackout || dayOver ? 'Closed · Cerrado'
+      : info.open ? info.open + ' open · libres' : 'Full · Lleno';
+    b.type = 'button'; b.className = 'chip'; b.setAttribute('aria-pressed','false');
+    b.setAttribute('aria-label', info.label + ' / ' + dias[dt.getDay()] + ' ' + dt.getDate() +
+      ' de ' + meses[dt.getMonth()] + ' — ' + (info.blackout || dayOver ? 'closed, no times left / cerrado, sin horarios'
+      : info.open ? info.open + ' open times / horarios libres' : 'fully booked / lleno'));
+    b.innerHTML = '<small>' + days[dt.getDay()].slice(0,3) + ' · ' + diasCorto[dt.getDay()] + '</small>' +
+      '<span class="t">' + months[dt.getMonth()] + ' ' + dt.getDate() + '</span>' +
+      '<span class="st' + (info.open ? ' open' : '') + '">' + status + '</span>';
+    if (info.open){
+      b.addEventListener('click', function(){ selDay = info.label; pick(dayBox, b); renderTimes(info); });
+    } else {
+      b.disabled = true;
+    }
+    info.btn = b;
+    dayBox.appendChild(b);
+  });
+  var firstOpen = dayInfos.filter(function(i){ return i.open; })[0];
+  if (firstOpen){ selDay = firstOpen.label; pick(dayBox, firstOpen.btn); renderTimes(firstOpen); }
+  document.querySelectorAll('[data-book]').forEach(function(a){
+    a.addEventListener('click', function(){
+      document.getElementById('b-service').value = a.getAttribute('data-book');
+    });
+  });
+  document.getElementById('bookForm').addEventListener('submit', function(ev){
     ev.preventDefault();
-    var name = document.getElementById('f-name').value.trim();
-    var phone = document.getElementById('f-phone').value.trim();
-    var need = document.getElementById('f-need').value;
-    var about = document.getElementById('f-about').value.trim();
-    var subject = 'Free estimate request — ' + need + (name ? ' (' + name + ')' : '');
-    var body = 'Hi Brayan,\n\nI would like a free estimate.\n\n' +
-      'Name: ' + name + '\nPhone: ' + phone + '\nNeed: ' + need +
-      (about ? '\n\nAbout the project:\n' + about : '') + '\n';
-    window.location.href = 'mailto:Lalosroofing09@gmail.com?subject=' +
-      encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    if (!selDay || !selTime){
+      bookError.classList.add('show');
+      (!selDay ? dayBox : timeBox).querySelector('.chip:not(:disabled)').focus();
+      return;
+    }
+    var f = new FormData(ev.target);
+    var rows = [
+      ['Service · Servicio', f.get('service')],
+      ['Day · Día', selDay],
+      ['Time · Hora', selTime],
+      ['Name · Nombre', f.get('name')],
+      ['Phone · Teléfono', f.get('phone')],
+      ['Address · Dirección', f.get('address')]
+    ];
+    if (f.get('notes')) rows.push(['Notes · Notas', f.get('notes')]);
+    var table = document.getElementById('confirmTable');
+    table.innerHTML = rows.map(function(r){ return '<tr><th scope="row"></th><td></td></tr>'; }).join('');
+    var ths = table.querySelectorAll('th'), tds = table.querySelectorAll('td');
+    rows.forEach(function(r, i){ ths[i].textContent = r[0]; tds[i].textContent = r[1]; });
+    var lines = rows.map(function(r){ return r[0].split(' · ')[0] + ': ' + r[1]; });
+    var smsBody = 'Hi Brayan, booking request. / Hola Brayan, solicitud de reserva. ' +
+      lines.join('. ') + '. Please confirm if that time works. / Por favor confirma si ese horario funciona.';
+    document.getElementById('sendText').href = 'sms:+19453506129?&body=' + encodeURIComponent(smsBody);
+    var subject = 'Booking request — ' + f.get('service') + ' (' + f.get('name') + ') / Solicitud de reserva';
+    var mailBody = 'Hi Brayan,\n\nI would like to book: / Quisiera reservar:\n\n' +
+      lines.join('\n') + '\n\nPlease confirm if that time works. / Por favor confirma si ese horario funciona.\n';
+    document.getElementById('sendEmail').href = 'mailto:Lalosroofing09@gmail.com?subject=' +
+      encodeURIComponent(subject) + '&body=' + encodeURIComponent(mailBody);
+    var c = document.getElementById('bookConfirm');
+    c.classList.add('show');
+    c.scrollIntoView({behavior: reduced ? 'auto' : 'smooth', block: 'start'});
   });
 })();
 </script>
