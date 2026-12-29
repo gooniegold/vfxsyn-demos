@@ -287,8 +287,10 @@ footer{padding-top:40px;padding-bottom:calc(40px + env(safe-area-inset-bottom))}
             <path d="M90 230 L320 90 L550 230"/>
             <path d="M185 172 V230 M320 90 V230 M455 172 V230" stroke-width="6"/>
           </g>
+          <ellipse cx="320" cy="442" rx="230" ry="14" fill="rgba(34,26,20,.18)"/>
           <g data-part="3">
             <path d="M70 238 L320 78 L570 238 L540 238 L320 104 L100 238 Z" fill="#a84a24"/>
+            <path d="M110 224 L320 96 L530 224 M150 200 L320 116 L490 200" fill="none" stroke="rgba(34,26,20,.28)" stroke-width="3"/>
           </g>
         </svg>
       </div>
@@ -423,16 +425,21 @@ document.getElementById('estimate-form').addEventListener('submit', function (e)
     steps.forEach(function(el,i){ el.classList.toggle('on', p > i*0.22); });
   }
   if(reduced){ render(1); return; }
-  var ticking=false;
-  function update(){
-    ticking=false;
+  var target=0,current=0,raf=null;
+  function measure(){
     var r=sec.getBoundingClientRect();
     var total=sec.offsetHeight-window.innerHeight;
-    var p=total>0?clamp01(-r.top/total):0;
-    render(p);
+    target=total>0?clamp01(-r.top/total):0;
   }
-  window.addEventListener('scroll',function(){ if(!ticking){ticking=true;requestAnimationFrame(update);} },{passive:true});
-  window.addEventListener('resize',update); update();
+  function loop(){
+    current+=(target-current)*0.085;
+    if(Math.abs(target-current)<0.0004) current=target;
+    render(current);
+    raf=Math.abs(target-current)>0.0004?requestAnimationFrame(loop):null;
+  }
+  function kick(){ measure(); if(!raf) raf=requestAnimationFrame(loop); }
+  window.addEventListener('scroll',kick,{passive:true});
+  window.addEventListener('resize',kick); measure(); current=target; render(current);
 })();
 </script>
 </body>
