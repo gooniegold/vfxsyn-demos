@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Lorenzo's Professional Tree Service | Knoxville, TN</title>
 <meta name="description" content="Knoxville tree service and 24 hour emergency tree work. Angi 4.9 stars. Call 865-867-4843 for a free estimate.">
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('anim');setTimeout(function(){if(!window.__revealsReady)document.documentElement.classList.remove('anim')},5000)}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -125,46 +126,86 @@ footer .f-name{font-family:'Fraunces',serif;font-size:20px;color:var(--bone)}
 footer a{color:var(--amber2);font-weight:600;text-decoration:none}
 
 .sticky-call{display:none}
-.reveal{opacity:0;transform:translateY(34px)}
-.no-js .reveal,.reduced .reveal{opacity:1;transform:none}
+.reveal{opacity:1;transform:none}
+html.anim .reveal{opacity:0;transform:translateY(34px)}
+.reduced .reveal{opacity:1!important;transform:none!important}
 .fallback-note{display:none}
 
 @media (max-width:820px){
+  .topbar{padding:12px 16px 30px;gap:10px;align-items:flex-start;
+    background:linear-gradient(180deg,rgba(4,10,17,.88) 0%,rgba(4,10,17,.52) 58%,rgba(4,10,17,0) 100%);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    -webkit-mask-image:linear-gradient(180deg,#000 55%,transparent);mask-image:linear-gradient(180deg,#000 55%,transparent)}
+  .wordmark{display:flex;flex-direction:column;justify-content:center;min-height:44px}
   .top-proof{display:none}
-  .wordmark .name{font-size:19px}
-  .phone-pill{font-size:13.5px;padding:10px 14px;min-height:46px;white-space:nowrap}
-  .spine{left:auto;right:18px;top:86px;transform:none;align-items:flex-end;gap:8px}
-  .clock{font-size:23px}
-  .spine-track{display:none}
+  .wordmark .name{font-size:20px;white-space:nowrap}
+  .wordmark .sub{font-size:9.5px;letter-spacing:.17em;white-space:nowrap;margin-top:2px}
+  .phone-pill{font-size:13.5px;padding:10px 15px;min-height:44px;white-space:nowrap;margin-left:auto}
+  .spine{left:auto;right:14px;top:72px;transform:none;align-items:flex-end;gap:7px;
+    background:rgba(5,13,22,.5);border:1px solid rgba(242,234,217,.14);border-radius:14px;
+    padding:8px 11px;backdrop-filter:blur(8px)}
+  .clock{font-size:22px}
+  .spine-track{display:block;width:86px;height:2px}
+  .spine-fill{transform-origin:left}
   .spine-label{display:none}
-  section{padding:104px 20px 104px;align-items:flex-end;min-height:112vh}
-  .proof{margin-top:20px}
-  .cta-row{margin-top:26px}
-  .lede{margin-top:16px;font-size:15.5px;line-height:1.5}
-  #hero{min-height:100dvh;padding-top:92px;padding-bottom:92px}
-  #hero .btn{min-height:52px;padding:13px 24px}
-  #hero .cta-row{gap:10px;margin-top:22px}
-  #hero .proof{margin-top:16px;font-size:14px}
-  .copy .time{margin-bottom:14px}
-  .scrim{background:linear-gradient(0deg,rgba(4,10,17,.9) 0%,rgba(4,10,17,.55) 42%,rgba(4,10,17,0) 68%)}
-  h1{font-size:clamp(42px,11.5vw,56px)}
-  h2{font-size:clamp(40px,11vw,56px)}
-  .lede{font-size:16.5px}
+  section{padding:96px 20px calc(104px + env(safe-area-inset-bottom));align-items:flex-end;min-height:108svh}
+  .copy{width:100%}
+  .copy .time{display:inline-block;font-size:12px;letter-spacing:.2em;margin-bottom:12px;
+    background:rgba(5,13,22,.52);border:1px solid rgba(232,163,76,.28);border-radius:999px;
+    padding:7px 12px;backdrop-filter:blur(8px)}
+  h1{font-size:clamp(41px,11.2vw,52px);line-height:1}
+  h2{font-size:clamp(37px,10.2vw,48px);line-height:1.02}
+  .lede{margin-top:16px;font-size:16px;line-height:1.55;max-width:37ch;text-shadow:0 2px 18px rgba(2,6,11,.95),0 1px 4px rgba(2,6,11,.9)}
+  #hero{min-height:100svh;padding-top:92px;padding-bottom:calc(88px + env(safe-area-inset-bottom))}
+  #hero .cta-row{margin-top:22px;gap:10px}
+  #hero .btn{min-height:54px;padding:13px 24px}
+  #hero .btn-ghost{display:none}
   .cta-row .btn{flex:1 1 100%}
+  .proof{margin-top:16px;font-size:13px;line-height:1.35;width:fit-content;max-width:100%;gap:8px;
+    background:rgba(5,13,22,.58);border:1px solid rgba(242,234,217,.16);border-radius:999px;
+    padding:9px 13px;backdrop-filter:blur(8px)}
+  .proof .stars{letter-spacing:1px;font-size:12px;flex:none}
   .drag-note{display:none}
-  .step{grid-template-columns:60px 1fr;gap:14px}
-  .services .what{font-size:21px}
-  .book{padding:22px}
-  footer{padding:40px 20px 150px}
-  .sticky-call{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:30;gap:10px}
+  .scrim{background:linear-gradient(180deg,rgba(4,10,17,.55) 0%,rgba(4,10,17,.08) 24%,rgba(4,10,17,.58) 50%,rgba(4,10,17,.94) 80%)}
+  .steps{margin-top:28px}
+  .step{grid-template-columns:56px 1fr;gap:14px;padding:17px 0}
+  .step p{font-size:16px}
+  .services{margin-top:28px}
+  .services li{gap:14px;padding:16px 2px}
+  .services .what{font-size:20px}
+  .services .note{font-size:13.5px;flex:none}
+  #dawn{align-items:flex-start;padding-top:104px;scroll-margin-top:0}
+  .book{padding:22px 20px;border-radius:18px;background:rgba(8,20,32,.84)}
+  .book h3{font-size:25px}
+  .field input,.field select{min-height:52px;font-size:16px}
+  .field textarea{min-height:78px;font-size:16px}
+  .book .btn{min-height:56px;font-size:15.5px;line-height:1.25;padding:14px 20px}
+  .field input::placeholder,.field textarea::placeholder{color:#a7b8c4;opacity:1}
+  .book .fine a{display:inline-block;padding:6px 2px}
+  footer{padding:40px 20px calc(104px + env(safe-area-inset-bottom))}
+  footer a{display:inline-flex;align-items:center;min-height:44px}
+  .sticky-call{display:flex;position:fixed;left:12px;right:12px;bottom:max(10px,env(safe-area-inset-bottom));z-index:30;gap:10px;
+    transition:transform 220ms var(--ease-out),opacity 220ms ease}
   .sticky-call a{flex:1;display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:16px;
-    font-weight:700;font-size:16px;text-decoration:none;box-shadow:0 14px 40px rgba(0,0,0,.55)}
-  .sticky-call .call{background:var(--amber);color:#1a1206;flex:1.35}
-  .sticky-call .est{background:rgba(10,24,38,.92);color:var(--bone);border:1px solid rgba(242,234,217,.35)}
+    font-weight:700;font-size:15.5px;text-decoration:none;box-shadow:0 14px 40px rgba(0,0,0,.55);
+    transition:transform 160ms var(--ease-out)}
+  .sticky-call a:active{transform:scale(.97)}
+  .sticky-call .call{background:var(--amber);color:#1a1206;flex:1.3}
+  .sticky-call .est{background:rgba(10,24,38,.94);color:var(--bone);border:1px solid rgba(242,234,217,.35)}
+  body.form-focus .sticky-call,body.book-inview .sticky-call{transform:translateY(calc(100% + 24px));opacity:0;pointer-events:none}
+}
+@media (max-width:380px){
+  h1{font-size:40px}
+  .wordmark .sub{letter-spacing:.12em}
+  .phone-pill{padding:10px 12px;font-size:13px}
+  .lede{font-size:15.5px}
+  .proof{font-size:12px;padding:8px 11px;gap:6px}
+  .proof .stars{font-size:11px}
 }
 @media (prefers-reduced-motion:reduce){
   .grain{animation:none}
-  .btn,.phone-pill{transition:none}
+  .btn,.phone-pill,.sticky-call,.sticky-call a{transition:none}
+  .reveal{opacity:1!important;transform:none!important}
 }
 </style>
 </head>
@@ -247,7 +288,7 @@ footer a{color:var(--amber2);font-weight:600;text-decoration:none}
         </div>
         <div class="field">
           <label for="fPhone">Phone number</label>
-          <input id="fPhone" name="phone" type="tel" autocomplete="tel" placeholder="Your best number">
+          <input id="fPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="Your best number">
         </div>
         <div class="field">
           <label for="fNeed">What do you need?</label>
@@ -293,7 +334,7 @@ import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 
 const params = new URLSearchParams(location.search);
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches || params.has('rm');
-const isMobile = Math.min(innerWidth, innerHeight) < 700 || /Mobi|Android/i.test(navigator.userAgent);
+const isMobile = innerWidth <= 820 || Math.min(innerWidth, innerHeight) < 700 || /Mobi|Android/i.test(navigator.userAgent);
 if (reduced) document.body.classList.add('reduced');
 const forcedP = params.has('p') ? Math.min(1, Math.max(0, parseFloat(params.get('p')))) : null;
 
@@ -426,7 +467,7 @@ try {
   holder.style.background = 'linear-gradient(180deg,#2b4258 0%,#7d6a58 55%,#16241c 56%)';
   throw e;
 }
-renderer.setPixelRatio(params.has('lite') ? 1 : Math.min(devicePixelRatio, isMobile ? 1.35 : 1.6));
+renderer.setPixelRatio(params.has('lite') ? 1 : Math.min(devicePixelRatio, isMobile ? 1.25 : 1.6));
 renderer.setSize(innerWidth, innerHeight);
 renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
@@ -436,7 +477,7 @@ holder.appendChild(renderer.domElement);
 
 const scene = new THREE.Scene();
 scene.fog = new THREE.FogExp2(0x0a1622, 0.026);
-const camera = new THREE.PerspectiveCamera(42, innerWidth / innerHeight, .1, 300);
+const camera = new THREE.PerspectiveCamera(isMobile ? 47 : 42, innerWidth / innerHeight, .1, 300);
 const pmrem = new THREE.PMREMGenerator(renderer);
 scene.environment = pmrem.fromScene(new RoomEnvironment(), .04).texture;
 scene.environmentIntensity = .22;
@@ -478,7 +519,7 @@ scene.add(sky);
 
 /* stars, night only */
 {
-  const n = isMobile ? 260 : 520, pos = new Float32Array(n * 3);
+  const n = isMobile ? 170 : 520, pos = new Float32Array(n * 3);
   for (let i = 0; i < n; i++) {
     const a = rand() * Math.PI * 2, e = rr(.18, 1.35), r = 145;
     pos.set([Math.cos(a) * Math.cos(e) * r, Math.sin(e) * r, Math.sin(a) * Math.cos(e) * r - 30], i * 3);
@@ -495,7 +536,7 @@ scene.add(hemi);
 const key = new THREE.DirectionalLight(0x9db8d8, 1.15);
 key.position.set(-16, 22, 10);
 key.castShadow = !params.has('lite');
-key.shadow.mapSize.set(1024, 1024);
+key.shadow.mapSize.set(isMobile ? 512 : 1024, isMobile ? 512 : 1024);
 key.shadow.camera.left = -20; key.shadow.camera.right = 20;
 key.shadow.camera.top = 20; key.shadow.camera.bottom = -8;
 key.shadow.camera.far = 70; key.shadow.bias = -0.0006; key.shadow.radius = 4;
@@ -578,7 +619,7 @@ puddleSpots.forEach(([x, z, sc]) => {
 const ripples = [];
 {
   const ringGeo = new THREE.RingGeometry(.82, 1, 28);
-  for (let i = 0; i < (isMobile ? 18 : 34); i++) {
+  for (let i = 0; i < (isMobile ? 12 : 34); i++) {
     const spot = puddleSpots[Math.floor(rand() * puddleSpots.length)];
     const m = new THREE.Mesh(ringGeo, new THREE.MeshBasicMaterial({
       color: 0xc4d8e6, transparent: true, opacity: 0, depthWrite: false, side: THREE.DoubleSide }));
@@ -701,11 +742,12 @@ const trunkCurve = new THREE.CatmullRomCurve3([
   new THREE.Vector3(-1.7, 6.8, .15),
   new THREE.Vector3(-2.6, 8.6, 0)
 ]);
-const trunkGeo = new THREE.TubeGeometry(trunkCurve, 24, .42, 10, false);
+const trunkSeg = isMobile ? 18 : 24, trunkRad = isMobile ? 8 : 10;
+const trunkGeo = new THREE.TubeGeometry(trunkCurve, trunkSeg, .42, trunkRad, false);
 {
-  const pos = trunkGeo.attributes.position, ring = 11;
+  const pos = trunkGeo.attributes.position, ring = trunkRad + 1;
   for (let i = 0; i < pos.count; i++) {
-    const t = Math.floor(i / ring) / 24;
+    const t = Math.floor(i / ring) / trunkSeg;
     const c = trunkCurve.getPoint(Math.min(1, t));
     const s = lerp(1.25, .34, Math.pow(t, .8));
     pos.setXYZ(i, c.x + (pos.getX(i) - c.x) * s, pos.getY(i), c.z + (pos.getZ(i) - c.z) * s);
@@ -731,7 +773,7 @@ const branchEnds = [];
 function branch(from, dir, len, rad, depth) {
   const end = from.clone().addScaledVector(dir, len);
   end.y += len * .12;
-  const geo = new THREE.CylinderGeometry(rad * .62, rad, len, 7);
+  const geo = new THREE.CylinderGeometry(rad * .62, rad, len, isMobile ? 6 : 7);
   const mesh = new THREE.Mesh(geo, barkMat);
   mesh.position.copy(from).lerp(end, .5);
   mesh.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0),
@@ -794,7 +836,7 @@ function makeCanopy(points, count) {
 const overRoof = branchEnds.filter(p => p.x < -2.4);
 const lowSide = branchEnds.filter(p => p.x >= -2.4 && p.y < 9.3);
 const topCrown = branchEnds.filter(p => p.y >= 8.1);
-const density = isMobile ? .55 : 1;
+const density = isMobile ? .48 : 1;
 const canopyA = makeCanopy(overRoof.length ? overRoof : branchEnds, Math.round(420 * density));
 const canopyB = makeCanopy(lowSide.length ? lowSide : branchEnds, Math.round(360 * density));
 const canopyC = makeCanopy(topCrown.length ? topCrown : branchEnds, Math.round(560 * density));
@@ -810,12 +852,12 @@ function pine(x, z, h) {
   t.position.y = h * .21;
   t.castShadow = true;
   g.add(t);
-  const tiers = 9;
+  const tiers = isMobile ? 7 : 9;
   for (let i = 0; i < tiers; i++) {
     const f = i / (tiers - 1);
     const y = h * (.3 + f * .66);
     const rad = h * .2 * (1 - f * .78);
-    const per = 5;
+    const per = isMobile ? 4 : 5;
     for (let j = 0; j < per; j++) {
       const a = (j / per) * Math.PI * 2 + i * .7 + rand() * .5;
       const leaf = new THREE.Mesh(leafGeo, pineLeafMat);
@@ -831,11 +873,11 @@ function pine(x, z, h) {
   g.rotation.y = rand() * Math.PI;
   world.add(g);
 }
-pine(-14.5, -9, 10.5); pine(-17.5, -5, 8); pine(15.5, -10, 11.5);
-pine(18, -6, 8.5); pine(-11, -13, 12); pine(12, -14.5, 13); pine(-20, -11, 13);
+pine(-14.5, -9, 10.5); pine(15.5, -10, 11.5); pine(-11, -13, 12); pine(12, -14.5, 13);
+if (!isMobile) { pine(-17.5, -5, 8); pine(18, -6, 8.5); pine(-20, -11, 13); }
 
 /* ---------- rain ---------- */
-const rainCount = isMobile ? 340 : 950;
+const rainCount = isMobile ? 220 : 950;
 const rainPos = new Float32Array(rainCount * 6);
 const rainSeed = [];
 for (let i = 0; i < rainCount; i++) {
@@ -903,11 +945,11 @@ function applyState(p) {
   scene.fog.density = lerp(.026, .011, dawn);
   hemi.color.lerpColors(palette.hemiSky[0], palette.hemiSky[1], dawn);
   hemi.groundColor.lerpColors(palette.hemiGround[0], palette.hemiGround[1], dawn);
-  hemi.intensity = lerp(.72, 1.25, dawn);
+  hemi.intensity = lerp(isMobile ? .9 : .72, 1.25, dawn);
   key.color.lerpColors(palette.key[0], palette.key[1], dawn);
   key.intensity = lerp(1.15, 2.5, dawn);
   key.position.set(lerp(-16, -22, dawn), lerp(22, 9, dawn), lerp(10, 6, dawn));
-  rim.intensity = lerp(.8, .35, dawn);
+  rim.intensity = lerp(isMobile ? 1.1 : .8, .35, dawn);
   scene.environmentIntensity = lerp(.22, .5, dawn);
   ridgeFar.material.color.lerpColors(palette.ridgeFar[0], palette.ridgeFar[1], dawn);
   ridgeMid.material.color.lerpColors(palette.ridgeMid[0], palette.ridgeMid[1], dawn);
@@ -915,7 +957,7 @@ function applyState(p) {
   starMat.opacity = .5 * (1 - smooth(.25, .6, p));
   puddleMat.color.lerpColors(C(0x243d52), C(0x7d7466), dawn);
   puddleMat.opacity = lerp(.8, .52, dawn);
-  rainMat.opacity = .3 * (1 - smooth(.5, .82, p));
+  rainMat.opacity = (isMobile ? .4 : .3) * (1 - smooth(.5, .82, p));
   rain.visible = rainMat.opacity > .01 && !reduced;
 
   /* the lean: worse before it gets better, then pruned clear */
@@ -947,46 +989,52 @@ function applyState(p) {
   const hh = Math.floor(mins / 60), mm = mins % 60;
   clockEl.textContent = hh + ':' + String(mm).padStart(2, '0');
   ampmEl.textContent = 'am';
-  fillEl.style.transform = 'scaleY(' + p + ')';
+  fillEl.style.transform = innerWidth <= 820 ? 'scaleX(' + p + ')' : 'scaleY(' + p + ')';
 }
 
 /* ---------- camera and drag ---------- */
 let dragAz = 0, dragVel = 0, dragging = false, lastX = 0;
 const cvs = renderer.domElement;
-cvs.addEventListener('pointerdown', e => { dragging = true; lastX = e.clientX; dragVel = 0; });
+addEventListener('pointerdown', e => {
+  if (e.target.closest('a,button,input,select,textarea,label,form')) return;
+  dragging = true; lastX = e.clientX; dragVel = 0;
+});
 addEventListener('pointermove', e => {
   if (!dragging) return;
   const dx = e.clientX - lastX; lastX = e.clientX;
   dragVel = dx * .00022;
-  dragAz = Math.max(-.55, Math.min(.55, dragAz + dx * .0016));
+  const lim = innerWidth <= 820 ? .42 : .55;
+  dragAz = Math.max(-lim, Math.min(lim, dragAz + dx * .0016));
 });
 addEventListener('pointerup', () => { dragging = false; });
 addEventListener('pointercancel', () => { dragging = false; });
 
 function placeCamera(p, t) {
   const az = lerp(-.14, .16, smooth(0, 1, p)) + dragAz;
-  const radius = (isMobile ? 34 : 28.5) + Math.sin(p * Math.PI) * -2.2;
+  const narrow = innerWidth <= 820;
+  const radius = (narrow ? 37 : 28.5) + Math.sin(p * Math.PI) * -2.2;
   const height = lerp(3.6, 5.6, smooth(.3, 1, p));
   const cx = Math.sin(az) * radius, cz = Math.cos(az) * radius;
   camera.position.set(cx, height, cz);
-  camera.lookAt(isMobile ? .4 : .2, lerp(4.1, 3.7, p), 0);
-  world.position.x = isMobile ? 0 : lerp(3.4, 2.6, p);
-  world.position.y = isMobile ? 1.1 : 0;
+  camera.lookAt(narrow ? .2 : .2, lerp(4.3, 3.9, p), 0);
+  world.position.x = narrow ? -1.05 : lerp(3.4, 2.6, p);
+  world.position.y = narrow ? 2.15 : 0;
 }
 
 /* ---------- scroll wiring ---------- */
-gsap.registerPlugin(ScrollTrigger);
+if (window.gsap && window.ScrollTrigger) gsap.registerPlugin(ScrollTrigger);
 let lenis = null;
 if (!reduced && forcedP === null && window.Lenis) {
-  lenis = new Lenis({ lerp: .075, wheelMultiplier: 1, smoothWheel: true });
-  lenis.on('scroll', ScrollTrigger.update);
-  gsap.ticker.add(time => lenis.raf(time * 1000));
-  gsap.ticker.lagSmoothing(0);
+  lenis = new Lenis({ lerp: .075, wheelMultiplier: 1, smoothWheel: true, syncTouch: false });
+  if (window.ScrollTrigger) lenis.on('scroll', ScrollTrigger.update);
+  if (window.gsap) { gsap.ticker.add(time => lenis.raf(time * 1000)); gsap.ticker.lagSmoothing(0); }
+  else { const raf = t => { lenis.raf(t); requestAnimationFrame(raf); }; requestAnimationFrame(raf); }
 }
 if (forcedP !== null) { progress = forcedP; displayP = forcedP; }
 applyState(progress);
 
-if (!reduced && forcedP === null) {
+window.__revealsReady = true;
+if (!reduced && forcedP === null && window.gsap) {
   const state = { p: 0 };
   gsap.to(state, {
     p: 1, ease: 'none',
@@ -1000,6 +1048,7 @@ if (!reduced && forcedP === null) {
     });
   });
 } else {
+  document.documentElement.classList.remove('anim');
   document.querySelectorAll('.reveal').forEach(el => { el.style.opacity = 1; el.style.transform = 'none'; });
 }
 
@@ -1073,13 +1122,22 @@ function frame() {
 frame();
 
 addEventListener('resize', () => {
+  camera.fov = innerWidth <= 820 ? 47 : 42;
   camera.aspect = innerWidth / innerHeight;
   camera.updateProjectionMatrix();
   renderer.setSize(innerWidth, innerHeight);
 });
 
 /* ---------- booking form composes a text ---------- */
-document.getElementById('bookForm').addEventListener('submit', e => {
+const bookForm = document.getElementById('bookForm');
+bookForm.addEventListener('focusin', () => document.body.classList.add('form-focus'));
+if ('IntersectionObserver' in window && innerWidth <= 820) {
+  new IntersectionObserver(es => es.forEach(e =>
+    document.body.classList.toggle('book-inview', e.isIntersecting)),
+    { threshold: .18 }).observe(bookForm);
+}
+bookForm.addEventListener('focusout', () => document.body.classList.remove('form-focus'));
+bookForm.addEventListener('submit', e => {
   e.preventDefault();
   const name = document.getElementById('fName').value.trim();
   const phone = document.getElementById('fPhone').value.trim();

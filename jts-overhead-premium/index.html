@@ -14,7 +14,8 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:auto}
-body{font-family:'Barlow',system-ui,sans-serif;color:var(--ink);background:linear-gradient(180deg,#bfe0e4 0%,#e8e3c8 46%,var(--sand) 100%);overflow-x:hidden}
+html,body{overflow-x:clip}
+body{font-family:'Barlow',system-ui,sans-serif;color:var(--ink);background:linear-gradient(180deg,#bfe0e4 0%,#e8e3c8 46%,var(--sand) 100%)}
 ::selection{background:var(--teal);color:#fff}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--clay);outline-offset:2px;border-radius:4px}
@@ -68,23 +69,28 @@ h1 .teal{color:var(--teal)}
 .card{background:linear-gradient(180deg,rgba(248,240,220,.96),rgba(238,224,196,.96));border:1px solid rgba(34,36,31,.22);border-radius:18px;box-shadow:0 34px 70px rgba(58,42,18,.30);overflow:hidden}
 .card-head{padding:16px 20px 11px;border-bottom:2px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;gap:12px}
 .card-head h2{font-family:'Barlow Condensed';font-size:34px;text-transform:uppercase;line-height:.95;color:var(--char)}
-.card-head span{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--clay);white-space:nowrap}
+.card-head span{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#96431f;white-space:nowrap}
 .card-body{padding:11px 18px 14px}
 .field-label{font-size:13px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--teal-d);margin:11px 0 8px}
 .field-label:first-child{margin-top:2px}
 .seg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .seg button{border:1.5px solid var(--line);background:rgba(255,255,255,.45);border-radius:12px;padding:11px 6px;font:700 15px 'Barlow';color:var(--ink);cursor:pointer;min-height:48px;transition:background 160ms,border-color 160ms,transform 160ms var(--ease-out)}
 .seg button:active{transform:scale(.97)}
+.seg button{position:relative}
 .seg button[aria-pressed="true"]{background:var(--char);color:var(--sand2);border-color:var(--char)}
-.swatches{display:flex;gap:10px;flex-wrap:wrap}
-.swatch{width:46px;height:46px;border-radius:50%;border:2px solid rgba(34,36,31,.25);cursor:pointer;position:relative;transition:transform 160ms var(--ease-out);padding:0}
-.swatch:active{transform:scale(.94)}
-.swatch[aria-pressed="true"]{border-color:var(--char);box-shadow:0 0 0 3px var(--sand2),0 0 0 5.5px var(--char)}
+.seg button[aria-pressed="true"]::after{content:"\2713";position:absolute;top:4px;right:8px;font-size:11px;color:#9fd8c0}
+.swatches{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.swatch{background:none;border:0;cursor:pointer;display:grid;justify-items:center;gap:5px;padding:2px 0;min-height:64px;font-family:'Barlow'}
+.swatch:active .sw-dot{transform:scale(.92)}
+.sw-dot{width:46px;height:46px;border-radius:50%;border:2px solid rgba(34,36,31,.28);display:block;transition:transform 160ms var(--ease-out)}
+.swatch[aria-pressed="true"] .sw-dot{border-color:var(--char);box-shadow:0 0 0 3px var(--sand2),0 0 0 5.5px var(--char)}
+.sw-name{font-size:11px;font-weight:600;color:#55523f;line-height:1.1;text-align:center}
+.swatch[aria-pressed="true"] .sw-name{color:var(--char);font-weight:700}
 .finish-name{font-weight:700;font-size:16px;margin-top:10px}
 .finish-name span{color:var(--teal-d);font-weight:600}
 .summary{margin-top:12px;background:rgba(20,102,92,.10);border:1px dashed rgba(20,102,92,.45);border-radius:12px;padding:12px 14px;font-size:15px;line-height:1.45}
 .card .btn{width:100%;margin-top:12px;font-size:17px}
-.card-note{font-size:12.5px;color:#5c5a4c;margin-top:9px;text-align:center;line-height:1.45}
+.card-note{font-size:12.5px;color:#55523f;margin-top:9px;text-align:center;line-height:1.45}
 
 /* panel sections */
 .panel{max-width:560px;width:100%;background:linear-gradient(180deg,rgba(248,240,220,.97),rgba(236,221,192,.97));border:1px solid rgba(34,36,31,.22);border-radius:18px;box-shadow:0 34px 70px rgba(58,42,18,.28);overflow:hidden}
@@ -97,14 +103,14 @@ h1 .teal{color:var(--teal)}
 .svc-row:first-of-type{margin-top:14px}
 .svc-row .tick{flex:none;width:26px;height:26px;border-radius:7px;background:var(--teal);color:#fff;display:grid;place-items:center;font-weight:700;font-size:15px;transform:translateY(5px)}
 .svc-row h3{font-family:'Barlow Condensed';font-size:26px;text-transform:uppercase;letter-spacing:.02em;color:var(--char)}
-.svc-row p{font-size:15.5px;color:#4c4a3e}
+.svc-row p{font-size:15.5px;color:#454336}
 .right{justify-content:flex-end}
 .big-stats{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:8px}
 .big-stats div{padding:18px 18px 18px 0;border-top:2px solid var(--line)}
 .big-stats b{font-family:'Barlow Condensed';font-size:clamp(48px,5vw,68px);line-height:.9;color:var(--teal);display:block}
-.big-stats span{font-size:14.5px;font-weight:600;color:#4c4a3e}
+.big-stats span{font-size:14.5px;font-weight:600;color:#454336}
 .tagline{font-family:'Barlow Condensed';font-size:clamp(30px,3.4vw,42px);text-transform:uppercase;color:var(--char);line-height:1;margin-top:20px}
-.tagline span{color:var(--clay)}
+.tagline span{color:#96431f}
 
 /* booking form */
 form{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
@@ -113,9 +119,11 @@ label{font-size:13px;font-weight:700;letter-spacing:.09em;text-transform:upperca
 input,select,textarea{width:100%;margin-top:7px;border:1.5px solid var(--line);border-radius:12px;background:rgba(255,255,255,.65);padding:13px 14px;font:500 16px 'Barlow';color:var(--ink);min-height:50px}
 textarea{min-height:84px;resize:vertical}
 form .btn{grid-column:1/-1;font-size:17px}
-.form-note{grid-column:1/-1;font-size:14px;color:#5c5a4c;line-height:1.5}
-footer{margin-top:22px;padding-top:16px;border-top:2px solid var(--line);font-size:14px;color:#5c5a4c;line-height:1.6}
+.form-note{grid-column:1/-1;font-size:14px;color:#55523f;line-height:1.5}
+footer{margin-top:22px;padding-top:16px;border-top:2px solid var(--line);font-size:14px;color:#55523f;line-height:1.6}
 footer b{color:var(--char)}
+footer a,.form-note a{display:inline-block;padding:12px 4px;margin:-12px -2px}
+input,select,textarea,button,a{scroll-margin-bottom:118px}
 
 /* bottom panel nav */
 .bottom-nav{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom));z-index:30;width:min(940px,calc(100vw - 24px));display:grid;grid-template-columns:repeat(4,1fr) 1.35fr;background:rgba(34,36,31,.94);backdrop-filter:blur(12px);border-radius:16px;overflow:hidden;box-shadow:0 24px 50px rgba(34,36,31,.4);border:1px solid rgba(244,234,210,.18)}
@@ -128,29 +136,91 @@ footer b{color:var(--char)}
 .no-anim .reveal{opacity:1;transform:none}
 
 @media(max-width:900px){
-  .hero-grid{grid-template-columns:1fr;gap:26px}
-  .hero{align-items:flex-start;padding-top:86px}
-  h1{font-size:clamp(48px,13.5vw,76px);margin:14px 0 12px}
-  .lede{padding:12px 15px}
-  .proof-row{gap:8px;margin:14px 0 16px}
-  .proof-chip{padding:8px 12px;font-size:13.5px}
-  .proof-chip b{font-size:20px}
-  .vig{background:linear-gradient(180deg,rgba(244,234,210,.5) 0%,rgba(244,234,210,.14) 46%,transparent 68%),radial-gradient(120% 90% at 50% 42%,transparent 58%,rgba(60,44,20,.18) 100%)}
-  .brand b{font-size:18px}.brand>span:last-child>span{display:none}
-  .brand-mark{width:38px;height:38px}
-  .phone-pill{white-space:nowrap}
+  /* header: one line, 44+ taps, scrim for contrast over sky and door */
+  header{padding:10px 12px 20px;background:linear-gradient(180deg,rgba(244,234,210,.95) 0%,rgba(244,234,210,.82) 62%,rgba(244,234,210,0) 100%)}
+  .brand{gap:9px;min-height:48px;min-width:0}
+  .brand-mark{width:38px;height:38px;flex:none}
+  .brand b{font-size:17px}
+  .brand>span:last-child>span{display:none}
   .head-actions .btn{display:none}
-  .phone-pill{font-size:14px;padding:8px 12px}
-  section{padding:96px 14px 120px;align-items:flex-start}
+  .phone-pill{white-space:nowrap;font-size:14.5px;padding:10px 13px;min-height:44px;background:rgba(244,234,210,.96)}
+  .phone-pill svg{width:15px;height:15px;flex:none}
+  /* hero: compact copy, proof and CTA above fold, then a clear door window */
+  section{padding:84px 14px calc(108px + env(safe-area-inset-bottom));align-items:flex-start;scroll-margin-top:58px}
+  .hero{align-items:flex-start;padding-top:74px;padding-bottom:24px}
+  .hero-grid::after{content:"";display:block;height:52dvh}
+  .hero-grid{display:block}
+  .hero-grid>*{min-width:0}
+  .kicker{font-size:11.5px;letter-spacing:.09em;padding:7px 11px}
+  h1{font-size:clamp(45px,12.6vw,58px);margin:11px 0 10px}
+  h1 .teal{color:var(--teal-d)}
+  .lede{font-size:15.5px;line-height:1.45;padding:11px 13px;background:rgba(244,234,210,.86)}
+  .proof-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:13px 0}
+  .proof-chip{padding:8px 9px;font-size:11.5px;line-height:1.3;background:rgba(34,36,31,.94)}
+  .proof-chip b{display:block;font-size:21px;line-height:1;margin:0 0 2px}
+  .hero .cta-row{display:grid;grid-template-columns:1.28fr 1fr;gap:9px}
+  .hero .cta-row .btn{min-height:52px;padding:10px 8px;font-size:14.5px;line-height:1.15;text-align:center}
+  .vig{background:linear-gradient(180deg,rgba(244,234,210,.42) 0%,rgba(244,234,210,.08) 40%,transparent 62%),radial-gradient(120% 90% at 50% 42%,transparent 58%,rgba(60,44,20,.16) 100%)}
+  /* configurator: sticky showroom sheet, door stays visible below it */
+  .card{margin-top:27dvh;position:sticky;top:70px;z-index:6}
+  .card-head{padding:13px 16px 9px}
+  .card-head h2{font-size:31px}
+  .card-head span{font-size:11px}
+  .card-body{padding:9px 14px 13px}
+  .field-label{margin:11px 0 7px;font-size:12.5px}
+  .seg{gap:8px}
+  .seg button{min-height:58px;padding:10px 4px;font-size:15px;line-height:1.15;min-width:0}
+  .swatches{gap:6px}
+  .swatch{min-height:72px;padding:3px 0}
+  .sw-dot{width:min(54px,100%);height:auto;aspect-ratio:1}
+  .sw-name{font-size:11px}
+  .finish-name{margin-top:8px;font-size:15.5px}
+  .summary{margin-top:9px;padding:10px 12px;font-size:14.5px}
+  .card .btn{min-height:54px;margin-top:10px;font-size:16.5px}
+  .card-note{margin-top:8px;font-size:12px}
+  /* panels and booking: full width, thumb sized, clear of bottom nav */
   .panel{max-width:none}
-  form{grid-template-columns:1fr}
-  .bottom-nav a{font-size:16px;padding:12px 2px 10px}
-  .bottom-nav a.call{font-size:17px}
-  .lede{font-size:16.5px}
+  .panel-in{padding:21px 16px 24px}
+  .panel h2{font-size:clamp(38px,10.6vw,46px);margin-bottom:11px}
+  .panel p{font-size:16px;line-height:1.52}
+  .svc-row{gap:12px;padding:14px 0}
+  .svc-row h3{font-size:24px}
+  .svc-row p{font-size:15px}
+  .panel .cta-row{display:grid;grid-template-columns:1.28fr 1fr;gap:9px}
+  .panel .cta-row .btn{min-height:52px;padding:10px 8px;font-size:14.5px;line-height:1.15;text-align:center}
+  #proof{margin-top:46dvh}
+  .big-stats{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .big-stats div{padding:14px 12px 14px 0}
+  .big-stats b{font-size:46px}
+  .big-stats span{font-size:13.5px}
+  .tagline{font-size:34px;margin-top:16px}
+  form{grid-template-columns:1fr;gap:12px;margin-top:15px}
+  label{font-size:12.5px}
+  input,select,textarea{min-height:54px;padding:14px;font-size:16px;min-width:0}
+  textarea{min-height:88px}
+  form .btn{min-height:56px;font-size:17px}
+  /* bottom panel nav: five door sections, no vw overflow, safe area */
+  .bottom-nav{left:10px;right:10px;width:auto;transform:none;bottom:calc(10px + env(safe-area-inset-bottom));border-radius:14px}
+  .bottom-nav a{font-size:15.5px;padding:10px 2px;min-height:56px;white-space:nowrap;min-width:0}
+  .bottom-nav a.call{font-size:16.5px}
+}
+@media(max-width:400px){
+  .brand b{font-size:15.5px}
+  .phone-pill{font-size:13.5px;padding:10px 11px}
+  h1{font-size:43px}
+  .lede{font-size:14.5px}
+  .kicker{font-size:10.5px}
+  .seg button{font-size:14px}
+  .sw-name{font-size:10.5px}
+  .bottom-nav a{font-size:14.5px}
+  .bottom-nav a.call{font-size:15.5px}
 }
 @media(prefers-reduced-motion:reduce){
   .reveal{opacity:1;transform:none}
   *{transition-duration:.01ms !important}
+  .hero-grid::after{height:18dvh}
+  .card{margin-top:15dvh}
+  #proof{margin-top:15dvh}
 }
 </style>
 </head>
@@ -201,11 +271,11 @@ footer b{color:var(--char)}
           </div>
           <p class="field-label" id="finish-label">Finish</p>
           <div class="swatches" role="group" aria-labelledby="finish-label">
-            <button type="button" class="swatch" data-finish="sandstone" aria-pressed="false" aria-label="Sandstone finish" style="background:#d9c49c"></button>
-            <button type="button" class="swatch" data-finish="agave" aria-pressed="true" aria-label="Agave teal finish" style="background:#14665c"></button>
-            <button type="button" class="swatch" data-finish="charcoal" aria-pressed="false" aria-label="Charcoal finish" style="background:#2e302b"></button>
-            <button type="button" class="swatch" data-finish="clay" aria-pressed="false" aria-label="Desert clay finish" style="background:#b45a32"></button>
-            <button type="button" class="swatch" data-finish="white" aria-pressed="false" aria-label="White finish" style="background:#f2ede0"></button>
+            <button type="button" class="swatch" data-finish="sandstone" aria-pressed="false" aria-label="Sandstone finish"><span class="sw-dot" style="background:#d9c49c"></span><span class="sw-name">Sandstone</span></button>
+            <button type="button" class="swatch" data-finish="agave" aria-pressed="true" aria-label="Agave teal finish"><span class="sw-dot" style="background:#14665c"></span><span class="sw-name">Agave teal</span></button>
+            <button type="button" class="swatch" data-finish="charcoal" aria-pressed="false" aria-label="Charcoal finish"><span class="sw-dot" style="background:#2e302b"></span><span class="sw-name">Charcoal</span></button>
+            <button type="button" class="swatch" data-finish="clay" aria-pressed="false" aria-label="Desert clay finish"><span class="sw-dot" style="background:#b45a32"></span><span class="sw-name">Desert clay</span></button>
+            <button type="button" class="swatch" data-finish="white" aria-pressed="false" aria-label="White finish"><span class="sw-dot" style="background:#f2ede0"></span><span class="sw-name">White</span></button>
           </div>
           <p class="finish-name" id="finish-name">Agave teal <span>the desert plant, on your door</span></p>
           <p class="summary" id="design-summary">Your pick: Raised panel in Agave teal. Jeff quotes this exact combo at your free estimate.</p>
@@ -260,8 +330,8 @@ footer b{color:var(--char)}
         <h2>Free estimate, <span class="teal">no runaround.</span></h2>
         <p>Tell us what the door is doing, or send the design you picked above. This opens a text to JT's with everything filled in. You hit send, Jeff replies, and that reply is your confirmation. Already booking through Housecall Pro? Keep using it, this page just gets your design and details to Jeff faster.</p>
         <form id="book-form">
-          <div><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" placeholder="First and last"></div>
-          <div><label for="f-phone">Best phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="(480) 555-0100"></div>
+          <div><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" enterkeyhint="next" placeholder="First and last"></div>
+          <div><label for="f-phone">Best phone</label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" enterkeyhint="next" placeholder="(480) 555-0100"></div>
           <div><label for="f-service">What do you need</label>
             <select id="f-service" name="service">
               <option>New door estimate</option>
@@ -349,8 +419,9 @@ syncPickUI();
 const hasGsap = typeof gsap !== 'undefined' && !params.has('shot');
 if(hasGsap) gsap.registerPlugin(ScrollTrigger); else document.body.classList.add('no-anim');
 let lenis = null;
-if(!reduced && hasGsap && window.Lenis && !params.has('shot')){
-  lenis = new Lenis({ lerp:.085, wheelMultiplier:1 });
+const coarsePointer = matchMedia('(pointer:coarse)').matches;
+if(!reduced && hasGsap && window.Lenis && !params.has('shot') && !coarsePointer){
+  lenis = new Lenis({ lerp:.085, wheelMultiplier:1, syncTouch:false, smoothWheel:true });
   lenis.on('scroll', ScrollTrigger.update);
   gsap.ticker.add(t=>lenis.raf(t*1000));
   gsap.ticker.lagSmoothing(0);
@@ -368,18 +439,18 @@ else{
 }
 if(hasGsap) ['design','repair','proof','book'].forEach(id=>{
   ScrollTrigger.create({trigger:'#'+id,start:'top 55%',end:'bottom 55%',
-    onToggle:s=>{ if(s.isActive) document.querySelectorAll('[data-nav]').forEach(a=>a.classList.toggle('active',a.dataset.nav===id)); }});
+    onToggle:s=>{ if(s.isActive) document.querySelectorAll('[data-nav]').forEach(a=>{const on=a.dataset.nav===id;a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');}); }});
 });
 
 /* scroll state shared with 3D */
-const state = { p: reduced ? .55 : 0, open: reduced ? .8 : 0 };
+const state = { p: 0, open: reduced ? .8 : 0 };
 if(params.has('p')){ state.p = parseFloat(params.get('p')); }
 if(hasGsap) ScrollTrigger.create({ trigger: document.body, start:'top top', end:'bottom bottom',
-  onUpdate:s=>{ if(!params.has('p')) state.p = s.progress; } });
+  onUpdate:s=>{ if(!params.has('p') && !reduced) state.p = s.progress; } });
 
 if(!hasGsap) addEventListener('scroll',()=>{
   const max=document.documentElement.scrollHeight-innerHeight;
-  if(!params.has('p')) state.p = max>0 ? scrollY/max : 0;
+  if(!params.has('p') && !reduced) state.p = max>0 ? scrollY/max : 0;
 },{passive:true});
 
 /* ---------- 3D ---------- */
@@ -387,7 +458,7 @@ try{
   const THREE = await import('three');
   const canvas = document.getElementById('gl');
   const renderer = new THREE.WebGLRenderer({canvas, antialias:true});
-  renderer.setPixelRatio(params.has('shot')?.45:Math.min(devicePixelRatio, isMobile?1.5:1.75));
+  renderer.setPixelRatio(params.has('shot')?.45:Math.min(devicePixelRatio, isMobile?1.3:1.75));
   renderer.shadowMap.enabled = true; renderer.shadowMap.autoUpdate=false; renderer.shadowMap.needsUpdate=true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
   renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.04;
   renderer.outputColorSpace = THREE.SRGBColorSpace;
@@ -410,7 +481,7 @@ try{
     scene.environment = pmrem.fromScene(envScene,.04).texture;
   }
   scene.environmentIntensity = .5;
-  const camera = new THREE.PerspectiveCamera(isMobile?52:40, 1, .1, 160);
+  const camera = new THREE.PerspectiveCamera(isMobile?50:40, 1, .1, 160);
 
   /* sky dome */
   const sky = new THREE.Mesh(new THREE.SphereGeometry(90,24,14), new THREE.ShaderMaterial({
@@ -424,7 +495,7 @@ try{
 
   const sun = new THREE.DirectionalLight(0xffe3b3, 2.75);
   sun.position.set(-14,16,12); sun.castShadow = true;
-  const shSize=params.has('shot')?512:(isMobile?1024:2048); sun.shadow.mapSize.set(shSize,shSize);
+  const shSize=params.has('shot')?512:(isMobile?768:2048); sun.shadow.mapSize.set(shSize,shSize);
   Object.assign(sun.shadow.camera,{left:-16,right:16,top:14,bottom:-6,near:2,far:50});
   sun.shadow.bias = -0.0004; sun.shadow.radius = 4;
   scene.add(sun);
@@ -432,11 +503,12 @@ try{
 
   /* procedural textures */
   function tex(w,h,fn,rx=1,ry=1){
+    if(isMobile && w>=512){ w>>=1; h>>=1; }
     const c=document.createElement('canvas'); c.width=w; c.height=h;
     fn(c.getContext('2d'),w,h);
     const t=new THREE.CanvasTexture(c);
     t.wrapS=t.wrapT=THREE.RepeatWrapping; t.repeat.set(rx,ry);
-    t.colorSpace=THREE.SRGBColorSpace; t.anisotropy=8; t.userData.canvas=c; return t;
+    t.colorSpace=THREE.SRGBColorSpace; t.anisotropy=isMobile?4:8; t.userData.canvas=c; return t;
   }
   function normalFrom(t,strength=2){
     const c=t.userData.canvas,w=c.width,h=c.height;
@@ -452,7 +524,7 @@ try{
       img.data[i+2]=(inv*.5+.5)*255; img.data[i+3]=255; }
     g.putImageData(img,0,0);
     const n=new THREE.CanvasTexture(out);
-    n.wrapS=n.wrapT=THREE.RepeatWrapping; n.repeat.copy(t.repeat); n.anisotropy=8; return n;
+    n.wrapS=n.wrapT=THREE.RepeatWrapping; n.repeat.copy(t.repeat); n.anisotropy=isMobile?4:8; return n;
   }
   const rnd=(a,b)=>a+Math.random()*(b-a);
   const stuccoTex = tex(512,512,(g,w,h)=>{ g.fillStyle='#dec69e'; g.fillRect(0,0,w,h);
@@ -640,7 +712,7 @@ try{
   }
   [-1,1].forEach(side=>{
     const pts=[]; for(let s=.15;s<7.4;s+=.22){ const p=pathPoint(s); pts.push(new THREE.Vector3(GAR_X+side*(GAR_W/2+.1),p.y,p.z-.12)); }
-    const tube=new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),64,.035,8),M.steel);
+    const tube=new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),isMobile?32:64,.035,8),M.steel);
     tube.castShadow=true; house.add(tube);
   });
 
@@ -760,7 +832,7 @@ try{
     r.position.set(x,s*.3,z); r.rotation.set(rnd(0,3),rnd(0,3),rnd(0,3));
     r.scale.y=.55; r.castShadow=r.receiveShadow=true; world.add(r); });
   // scattered gravel stones near camera (reduced on mobile)
-  const stoneCount=isMobile?130:240;
+  const stoneCount=isMobile?80:240;
   const stones=new THREE.InstancedMesh(new THREE.DodecahedronGeometry(.05,0),rockMat,stoneCount);
   const dummy=new THREE.Object3D();
   for(let i=0;i<stoneCount;i++){
@@ -781,10 +853,11 @@ try{
 
   /* camera path: Sweet Tape hold, Lando object, Oryzo weight */
   const shots = isMobile ? [
-    {pos:[.2,3.2,26.5], look:[.2,2.25,0]},
-    {pos:[3.4,2.7,19.5], look:[2.2,1.6,0]},
-    {pos:[-2.2,3.0,20.5], look:[-.4,1.7,0]},
-    {pos:[2.8,2.4,19.5], look:[2.0,1.55,-1]},
+    {pos:[2.4,2.7,16.3], look:[2.4,1.9,0], vy:-.20},
+    {pos:[2.5,2.6,15.3], look:[2.4,1.85,0], vy:-.18},
+    {pos:[3.7,2.9,17.5], look:[2.2,1.8,-.5], vy:-.06},
+    {pos:[1.1,3.1,19], look:[2.0,1.9,-1], vy:.03},
+    {pos:[3.2,2.5,17], look:[2.2,1.7,-1], vy:-.17},
   ] : [
     {pos:[-4.4,3.2,21.5], look:[.9,1.95,0]},
     {pos:[5.6,2.6,16.5], look:[2.3,1.85,-.4]},
@@ -797,16 +870,27 @@ try{
     const local=smooth(THREE.MathUtils.clamp(p*(shots.length-1)-seg,0,1));
     const a=shots[seg], b=shots[seg+1];
     return { pos:a.pos.map((v,i)=>v+(b.pos[i]-v)*local),
-             look:a.look.map((v,i)=>v+(b.look[i]-v)*local) };
+             look:a.look.map((v,i)=>v+(b.look[i]-v)*local),
+             vy:(a.vy||0)+((b.vy||0)-(a.vy||0))*local };
   }
 
   /* drag rotate with velocity decay */
-  let yaw=0, yawVel=0, dragging=false, lastX=0;
-  canvas.addEventListener('pointerdown',e=>{dragging=true;lastX=e.clientX;canvas.setPointerCapture(e.pointerId);});
-  canvas.addEventListener('pointermove',e=>{ if(!dragging) return;
+  const yawMax=isMobile?.22:.34;
+  let yaw=0, yawVel=0, dragging=false, pending=false, lastX=0, startX=0, startY=0;
+  canvas.addEventListener('pointerdown',e=>{ if(!e.isPrimary) return;
+    pending=true; dragging=false; startX=lastX=e.clientX; startY=e.clientY; });
+  canvas.addEventListener('pointermove',e=>{ if(!pending && !dragging) return;
+    if(!dragging){
+      const adx=Math.abs(e.clientX-startX), ady=Math.abs(e.clientY-startY);
+      if(ady>10 && ady>=adx){ pending=false; return; }
+      if(adx<8 || adx<=ady) return;
+      dragging=true; lastX=e.clientX;
+      try{ canvas.setPointerCapture(e.pointerId); }catch(_){}
+      return;
+    }
     const dx=e.clientX-lastX; lastX=e.clientX;
-    yawVel=THREE.MathUtils.clamp(dx*.00016,-.02,.02); yaw=THREE.MathUtils.clamp(yaw+dx*.0016,-.34,.34); });
-  ['pointerup','pointercancel'].forEach(ev=>canvas.addEventListener(ev,()=>dragging=false));
+    yawVel=THREE.MathUtils.clamp(dx*.00016,-.02,.02); yaw=THREE.MathUtils.clamp(yaw+dx*.0016,-yawMax,yawMax); });
+  ['pointerup','pointercancel'].forEach(ev=>canvas.addEventListener(ev,()=>{dragging=false;pending=false;}));
 
   function resize(){
     renderer.setSize(innerWidth,innerHeight,false);
@@ -825,7 +909,7 @@ try{
     const dt=Math.min(clock.getDelta(),.05);
     curP += (state.p-curP)*(reduced?1:1-Math.pow(.0018,dt)); // heavy inertia lerp
     if(Math.abs(state.p-curP)<.0002) curP=state.p;
-    const openTarget = reduced ? .8 : THREE.MathUtils.clamp((curP-.06)/.34,0,1);
+    const openTarget = reduced ? .8 : (isMobile ? THREE.MathUtils.clamp((curP-.24)/.28,0,1) : THREE.MathUtils.clamp((curP-.06)/.34,0,1));
     state.open = (reduced||params.has('shot')) ? openTarget : state.open+(openTarget-state.open)*(1-Math.pow(.004,dt));
     const travel = state.open*2.95;
     panels.forEach((panel,i)=>{
@@ -836,14 +920,16 @@ try{
     interiorLight.intensity = state.open*64;
     bulb.material.emissiveIntensity = state.open*2.6;
     spill.material.opacity = state.open*.3;
-    doorMat.color.lerp(targetColor,.12);
+    if(reduced) doorMat.color.copy(targetColor); else doorMat.color.lerp(targetColor,.12);
     if((Math.abs(openTarget-state.open)>.0008 && frameCount%2===0) || frameCount<3) renderer.shadowMap.needsUpdate=true;
-    if(!dragging){ yaw=THREE.MathUtils.clamp(yaw+yawVel,-.34,.34); yawVel*=.94; yaw*=.996; }
+    if(!dragging){ yaw=THREE.MathUtils.clamp(yaw+yawVel,-yawMax,yawMax); yawVel*=.94; yaw*=.996; }
     const shot=sampleShot(THREE.MathUtils.clamp(curP,0,1));
     const cx=shot.pos[0], cz=shot.pos[2];
     const rx=cx*Math.cos(yaw)+cz*Math.sin(yaw), rz=-cx*Math.sin(yaw)+cz*Math.cos(yaw);
     camera.position.set(rx,shot.pos[1],rz);
     camera.lookAt(shot.look[0],shot.look[1],shot.look[2]);
+    if(isMobile) camera.setViewOffset(innerWidth,innerHeight,0,shot.vy*innerHeight,innerWidth,innerHeight);
+    if(document.hidden) return;
     renderer.render(scene,camera);
   }
   frame(); document.body.dataset.gl='ready';
