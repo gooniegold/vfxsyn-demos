@@ -1,125 +1,242 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Refined Gentlemen Salon — Ankeny</title><meta name="description" content="Classic cuts, kids cuts and the Royale with Kara and Kat in Ankeny. Menu first, book by request.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-*{box-sizing:border-box}html,body{overflow-x:clip}body{margin:0;background:#f7f1e6;color:#221d16;font-family:Jost,sans-serif;line-height:1.6}
-a{color:inherit}:focus-visible{outline:2px solid #8a6d3b;outline-offset:3px}
-.top{position:sticky;top:0;background:rgba(247,241,230,.94);backdrop-filter:blur(8px);border-bottom:1px solid #ddd2bd;display:flex;justify-content:space-between;align-items:center;padding:0 clamp(18px,4vw,48px);z-index:5}
-.top .brand{font-family:"Cormorant Garamond",serif;font-size:24px;font-weight:600;letter-spacing:.04em;padding:10px 0}
-.top nav{display:flex}.top nav a{min-height:52px;display:inline-flex;align-items:center;padding:0 14px;text-decoration:none;font-size:13px;letter-spacing:.16em;text-transform:uppercase}
-.top nav a:hover{color:#8a6d3b}
-.wrap{max-width:860px;margin:0 auto;padding:0 22px}
-.intro{text-align:center;padding:38px 0 4px}
-.eyebrow{font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:#8a6d3b}
-h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(48px,6.5vw,78px);line-height:.95;margin:16px 0 14px}h1 em{font-style:italic;color:#8a6d3b}
-.intro p{max-width:52ch;margin:0 auto;color:#5c5344}
-.trust{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 34px;margin:28px 0 0;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#5c5344}.trust b{color:#221d16}
-.menu{margin:36px 0 0;border-block:1px solid #cbbd9d;padding:44px 0 36px}
-.menu h2,.sec h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(38px,5vw,58px);text-align:center;margin:0 0 6px;line-height:1}
-.menu .sub{text-align:center;color:#8a6d3b;letter-spacing:.28em;font-size:12px;text-transform:uppercase;margin-bottom:30px}
-.item{display:flex;align-items:baseline;gap:14px;width:100%;background:none;border:0;border-bottom:1px solid #e4dac4;font:inherit;text-align:left;padding:6px 4px;min-height:64px;cursor:pointer;transition:background .18s,padding .18s}
-.item:hover,.item.sel{background:#fffaf0;padding-left:14px}
-.item .nm{font-family:"Cormorant Garamond",serif;font-size:clamp(26px,4vw,36px);font-weight:600}
-.item .ds{color:#7a6f5c;font-size:14px}.item .dots{flex:1;border-bottom:1px dotted #b8a67f;transform:translateY(-6px)}
-.item .pr{font-family:"Cormorant Garamond",serif;font-size:clamp(26px,4vw,36px);color:#8a6d3b;font-weight:600;white-space:nowrap}
-.fine{text-align:center;color:#7a6f5c;font-size:13px;margin-top:20px}
-.sec{padding:72px 0 0}.sec .lead{text-align:center;color:#5c5344;max-width:54ch;margin:10px auto 34px}
-.receipt{max-width:520px;margin:0 auto;background:#fffdf7;border:1px solid #ddd2bd;padding:34px;box-shadow:0 24px 50px rgba(90,70,30,.10)}
-.receipt h3{text-align:center;font-size:12px;letter-spacing:.3em;text-transform:uppercase;margin:0 0 24px;color:#8a6d3b;font-weight:600}
-.pills{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-bottom:20px}
-.pill{min-height:52px;padding:11px 18px;border:1px solid #cbbd9d;background:transparent;font:inherit;cursor:pointer;border-radius:999px;transition:.18s}
-.pill[aria-pressed="true"]{background:#221d16;color:#f7f1e6;border-color:#221d16}
-.guests{display:flex;justify-content:center;align-items:center;gap:18px;margin:6px 0 20px}
-.guests button{width:52px;height:52px;border-radius:50%;border:1px solid #cbbd9d;background:transparent;font-size:22px;cursor:pointer}
-.line{display:flex;justify-content:space-between;border-top:1px dotted #cbbd9d;padding:13px 0}
-.total{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid #221d16;padding-top:16px}
-.total b{font-family:"Cormorant Garamond",serif;font-size:44px}
-.btn{min-height:58px;width:100%;margin-top:22px;background:#221d16;color:#f7f1e6;border:0;font:inherit;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;padding:15px}
-.btn:hover{background:#8a6d3b}
-.people{display:grid;grid-template-columns:1fr 1fr;gap:0;border-block:1px solid #ddd2bd}
-.person{padding:38px;text-align:center}.person+.person{border-left:1px solid #ddd2bd}
-.person .nm{font-family:"Cormorant Garamond",serif;font-size:52px;font-weight:600;line-height:1}.person p{color:#5c5344;margin:8px 0 0}
-.visit{text-align:center;color:#5c5344}.visit .addr{font-family:"Cormorant Garamond",serif;font-size:clamp(26px,4vw,36px);color:#221d16;line-height:1.25}
-form{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:680px;margin:0 auto}
-label{display:grid;gap:8px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#7a6f5c}
-.full{grid-column:1/-1}input,select,textarea{min-height:56px;background:transparent;border:0;border-bottom:1px solid #cbbd9d;font:inherit;font-size:17px;color:#221d16;padding:12px 2px;width:100%;border-radius:0}
-input:focus,select:focus,textarea:focus{outline:none;border-bottom:2px solid #8a6d3b}textarea{min-height:100px}
-.confirm{display:none;max-width:680px;margin:28px auto 0;background:#221d16;color:#f7f1e6;padding:32px;text-align:center}.confirm.on{display:block}
-.confirm .big{font-family:"Cormorant Garamond",serif;font-size:40px}.confirm pre{white-space:pre-wrap;font:inherit;color:#e8dfca;text-align:left}
-.gal{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;padding-bottom:8px}
-figure{margin:0;background:#e9dfca}figure img{width:100%;height:190px;object-fit:cover;display:block;filter:sepia(.18)}
-figcaption{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#7a6f5c;padding:9px 4px}
-footer{text-align:center;padding:56px 22px 46px;color:#7a6f5c;font-size:13px;border-top:1px solid #ddd2bd;margin-top:72px}
-@media(max-width:700px){.top nav a{padding:0 8px;font-size:11px}.top .brand{font-size:19px}.item .ds{display:none}
-.people,form{grid-template-columns:1fr}.person+.person{border-left:0;border-top:1px solid #ddd2bd}.gal{grid-template-columns:repeat(2,1fr)}figure img{height:160px}.intro{padding-top:44px}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
-</style></head><body>
-<header class="top"><span class="brand">Refined Gentlemen</span><nav><a href="#menu">Menu</a><a href="#estimate">Estimate</a><a href="#book">Book</a><a href="tel:+15156614937">Call</a></nav></header>
-<main class="wrap">
-<section class="intro"><div class="eyebrow">Ankeny, Iowa · By appointment</div>
-<h1>Refined,<br><em>by appointment.</em></h1>
-<p>A quieter chair in Ankeny — classic cuts, kids' cuts, and the Royale, with Kara and Kat. The menu is the whole pitch. Book here instead of chasing a DM.</p>
-<div class="trust"><span><b>5.0</b> Google · 74 reviews</span><span><b>5.0</b> Booksy · 77–78 reviews</span><span>@refinedgentlemensalon</span></div></section>
-<section class="menu" id="menu"><h2>The Menu</h2><div class="sub">Tap a service to estimate it</div>
-<div id="items"></div>
-<p class="fine">Prices as listed on Booksy when checked. Confirm your service total when the shop replies.</p></section>
-<section class="sec" id="estimate"><h2>Know the total<br>before the chair.</h2>
-<p class="lead">Pick a service, bring the kids, set your tip — the receipt does the maths. No surprises at the till.</p>
-<div class="receipt"><h3>Refined Gentlemen · Price estimator</h3>
-<div class="pills" id="svc"></div>
-<div class="guests"><span>Guests</span><button type="button" id="minus" aria-label="Fewer guests">−</button><b id="gcount">1</b><button type="button" id="plus" aria-label="More guests">+</button></div>
-<div class="pills" id="tips"></div>
-<div class="line"><span id="rline">Classic Cut × 1</span><span id="rsub">$40</span></div>
-<div class="line"><span>Tip</span><span id="rtip">$8</span></div>
-<div class="total"><span>TOTAL</span><b id="rtotal">$48</b></div>
-<button class="btn" type="button" id="put">Put this on my request</button>
-<p class="fine">Estimate from listed prices. Royale estimated at $95, the middle of $90–100. Shop confirms final total.</p></div></section>
-<section class="sec"><h2>Behind the chair</h2><p class="lead">Two names on the roster. Ask for either by name.</p>
-<div class="people"><div class="person"><div class="nm">Kara</div><p>Owner. Book with Kara by name in the form below.</p></div>
-<div class="person"><div class="nm">Kat</div><p>Artist on the Booksy roster. Book with Kat by name in the form below.</p></div></div></section>
-<section class="sec visit"><h2>Visit</h2>
-<p class="addr">1605 SE Delaware Ave, Suite F Room 106<br>Ankeny, IA 50021</p>
-<p>Call <a href="tel:+15156614937">(515) 661-4937</a><br>Hours: listings conflict, so we won't guess — put your preferred date in the form or call to confirm today's hours.</p></section>
-<section class="sec" id="book"><h2>Request a chair</h2>
-<p class="lead">This demo form shows your confirmation on screen; it does not send yet. Or call <a href="tel:+15156614937">(515) 661-4937</a>.</p>
-<form id="f">
-<label>Your name<input name="name" required autocomplete="name"></label>
-<label>Phone<input name="phone" required type="tel" autocomplete="tel"></label>
-<label>Service<select name="service" id="fsvc"><option>Classic Cut — $40</option><option>Buzz — $25</option><option>Kids 10 &amp; under — $30</option><option>Royale — $90–100</option><option>Not sure — ask in notes</option></select></label>
-<label>Barber<select name="barber"><option>Kara</option><option>Kat</option><option>First available</option></select></label>
-<label class="full">Preferred date<input name="date" type="date"></label>
-<label class="full">Notes<textarea name="notes"></textarea></label>
-<button class="btn full" type="submit">Request this chair</button></form>
-<div class="confirm" id="confirm" role="status"><div class="big">Request noted.</div><pre id="summary"></pre>
-<p>Demo confirmation only — nothing was sent. The shop confirms service, total and time before you sit down.</p></div></section>
-<section class="sec"><h2>From the listing</h2><p class="lead">Demo photos: the shop's public Booksy photos, swapped for owner photos at launch.</p>
-<div class="gal"><figure><img onerror="this.style.opacity=0" alt="Design work — Booksy listing" loading="lazy" src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1796891/inspiration/0fa681cde1c6428bae240a18f24881-refined-gentlemen-salon-inspiration-39120f95bd464fbd8021974423ca82-booksy.jpeg?size=360x360"><figcaption>Design work — Booksy listing</figcaption></figure><figure><img onerror="this.style.opacity=0" alt="Beard work — Booksy listing" loading="lazy" src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1796891/inspiration/8ca6f1c3b1db442db330ebb1ff43e9-refined-gentlemen-salon-inspiration-527beaad707c4baca8023f93504cbf-booksy.jpeg?size=360x360"><figcaption>Beard work — Booksy listing</figcaption></figure><figure><img onerror="this.style.opacity=0" alt="Kids' cut — Booksy listing" loading="lazy" src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1796891/inspiration/298f3b72143747258e4956b3f03215-refined-gentlemen-salon-inspiration-5c0393d632cc4262a287aba18a7efc-booksy.jpeg?size=360x360"><figcaption>Kids' cut — Booksy listing</figcaption></figure><figure><img onerror="this.style.opacity=0" alt="The RG mark — Booksy listing" loading="lazy" src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1796891/inspiration/0d3a8f7fdec64f33a122d897c032d8-refined-gentlemen-salon-inspiration-a2759dc06cc14a92807505b0126754-booksy.jpeg?size=360x360"><figcaption>The RG mark — Booksy listing</figcaption></figure><figure><img onerror="this.style.opacity=0" alt="Refined Gentlemen Salon — Booksy listing" loading="lazy" src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1796891/biz_photo/5b781f2ed9b2461894cdcda42c4eeb-refined-gentlemen-salon-biz-photo-7d02893406d9459cab12d37d391432-booksy.jpeg?size=640x427"><figcaption>Refined Gentlemen Salon — Booksy listing</figcaption></figure></div></section>
-</main>
-<footer>Refined Gentlemen Salon · Ankeny · Demo preview — details checked Dec 2026, confirm hours with the shop.</footer>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Refined Gentlemen Salon — Ankeny</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;600;800&display=swap" rel="stylesheet"><style>*{box-sizing:border-box}html{scroll-behavior:smooth}.lb{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:99;display:none;place-items:center;padding:20px}.lb.open{display:grid}.lb img{max-width:100%;max-height:88vh;border-radius:6px;cursor:zoom-out}.lb button{position:absolute;top:14px;right:18px;background:none;border:0;color:#fff;font-size:38px;cursor:pointer}img{max-width:100%}[data-zoom] img{cursor:zoom-in}
+body{margin:0;background:#f6f1e7;color:#211a12;font-family:Jost,sans-serif;padding-bottom:0}
+.rail{position:fixed;left:0;top:0;bottom:0;width:64px;border-right:1px solid #c9b489;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:22px 0;z-index:20;background:#f6f1e7}
+.rail b{writing-mode:vertical-rl;letter-spacing:.35em;font-size:11px;text-transform:uppercase}
+.rail a{color:#8a6420;text-decoration:none;font-size:20px}
+main{margin-left:64px}
+.hero{min-height:100svh;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:4vw;padding:6vh 6vw 4vh;position:relative;overflow:hidden}
+.hero:before{content:"RG";position:absolute;right:-2vw;top:-6vh;font-family:'Cormorant Garamond',serif;font-size:34vw;line-height:1;color:transparent;-webkit-text-stroke:1px #e0cf9f;pointer-events:none}
+.kick{letter-spacing:.4em;text-transform:uppercase;font-size:11px;color:#8a6420}
+h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(3.6rem,9vw,8.5rem);line-height:.88;margin:.15em 0}
+h1 em{font-style:italic;color:#8a6420}
+.lede{font-size:clamp(1.05rem,2vw,1.35rem);max-width:34ch;line-height:1.55}
+.proof{display:flex;gap:22px;flex-wrap:wrap;border-top:1px solid #c9b489;border-bottom:1px solid #c9b489;padding:12px 0;margin:26px 0;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.cta{display:inline-block;background:#211a12;color:#f6f1e7;padding:16px 34px;text-decoration:none;letter-spacing:.25em;text-transform:uppercase;font-size:12px;transition:.35s}
+.cta:hover{background:#8a6420;transform:translateY(-2px)}
+.archwrap{perspective:1100px;position:relative;z-index:2}
+.arch{border-radius:999px 999px 8px 8px;overflow:hidden;aspect-ratio:3/4.1;transform-style:preserve-3d;will-change:transform;box-shadow:0 40px 80px rgba(60,40,10,.28)}
+.arch img{width:100%;height:112%;object-fit:cover;display:block;transform:translateZ(30px) scale(1.05)}
+.ring{position:absolute;width:170px;height:170px;border:1px solid #c79a3d;border-radius:50%;left:-70px;bottom:-40px;display:grid;place-items:center;text-align:center;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:#8a6420;animation:spin 24s linear infinite;background:rgba(246,241,231,.75);backdrop-filter:blur(3px)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.strip{display:flex;gap:14px;overflow-x:auto;padding:10px 6vw 26px;scroll-snap-type:x mandatory;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip figure{margin:0;flex:0 0 min(300px,72vw);scroll-snap-align:start}
+.strip img{width:100%;height:340px;object-fit:cover;border-radius:150px 150px 6px 6px;display:block}
+.strip figcaption,.credit{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#8a6420;padding:8px 2px}
+.credit{padding:0 6vw 30px}
+section{padding:9vh 6vw}
+h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(2.6rem,6vw,5rem);margin:0 0 .4em;line-height:.95}
+h2 em{color:#8a6420}
+.ledger{max-width:820px}
+.row{display:flex;align-items:baseline;gap:14px;padding:20px 0;border-bottom:1px solid #ddd0b2;font-size:clamp(1.2rem,3vw,1.8rem)}
+.row i{flex:1;border-bottom:2px dotted #c9b489}
+.row b{font-family:'Cormorant Garamond',serif;font-size:1.5em;color:#8a6420}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:start}
+.receipt{background:#fffaf0;max-width:460px;margin:auto;padding:34px 30px;box-shadow:0 30px 60px rgba(60,40,10,.18);position:relative;font-family:'Courier New',monospace;transform:rotate(-1.2deg)}
+.receipt:before,.receipt:after{content:"";position:absolute;left:0;right:0;height:12px;background:radial-gradient(circle at 8px 6px,transparent 7px,#fffaf0 7.5px);background-size:18px 12px}
+.receipt:before{top:-11px;transform:rotate(180deg)}.receipt:after{bottom:-11px}
+.receipt h3{text-align:center;letter-spacing:.3em;margin:0 0 4px}.receipt .sub{text-align:center;font-size:12px;border-bottom:1px dashed #999;padding-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.chips button{font:inherit;font-size:13px;background:none;border:1px solid #211a12;padding:9px 13px;cursor:pointer;border-radius:999px;transition:.25s}
+.chips button.on{background:#211a12;color:#fffaf0}
+.rline{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px dotted #bbb;font-size:14px}
+.rtotal{display:flex;justify-content:space-between;font-size:24px;font-weight:bold;padding:16px 0 4px}
+.stepper{display:flex;align-items:center;gap:14px}.stepper button{width:38px;height:38px;border-radius:50%;border:1px solid #211a12;background:none;font-size:20px;cursor:pointer}
+.apply{width:100%;background:#8a6420;color:#fff;border:0;padding:15px;font:inherit;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;margin-top:16px}
+.people{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid #c9b489}
+.person{padding:34px 30px 34px 0}.person+.person{border-left:1px solid #c9b489;padding-left:30px}
+.person h3{font-family:'Cormorant Garamond',serif;font-size:3rem;margin:0;font-weight:500}
+.visit{background:#211a12;color:#f6f1e7}
+.visit h2 em{color:#e8d5a8}.visit a{color:#e8d5a8}
+form.book{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form label{display:flex;flex-direction:column;gap:7px;font-size:11px;letter-spacing:.25em;text-transform:uppercase}
+form input,form select,form textarea{background:transparent;border:0;border-bottom:1px solid #8a7a55;color:#f6f1e7;padding:12px 2px;font:inherit;font-size:17px;letter-spacing:0;text-transform:none;border-radius:0}
+form select option{color:#211a12}
+.wide,.submit,.fine{grid-column:1/-1}
+.submit{background:#c79a3d;color:#211a12;border:0;padding:18px;letter-spacing:.3em;text-transform:uppercase;cursor:pointer;font:inherit}
+.fine{font-size:13px;opacity:.8;text-transform:none;letter-spacing:0}
+.confirm{margin-top:18px;border:1px solid #c79a3d;padding:18px;line-height:1.6}
+footer{padding:26px 6vw;font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:#8a6420}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(max-width:760px){.rail{width:44px}main{margin-left:44px}.hero{grid-template-columns:1fr;padding-top:5vh;min-height:auto}.arch{aspect-ratio:3/3.4}.ring{width:110px;height:110px;left:6px;right:auto;bottom:-16px}.split,.people{grid-template-columns:1fr}.person+.person{border-left:0;padding-left:0;border-top:1px solid #c9b489}form.book{grid-template-columns:1fr}}
+/*overflowfix*/html,body{overflow-x:hidden}.hero>*{min-width:0}
+/* batchB-premium: halo spotlight, marquee, micro-interactions, action clarity */
+::selection{background:#c79a3d;color:#111}
+html{scroll-behavior:smooth}
+body{overflow-x:clip}
+.spotlight{position:absolute;inset:0;z-index:6;pointer-events:none;opacity:0;transition:opacity .5s ease;
+ background:radial-gradient(560px circle at var(--mx,72%) var(--my,28%),rgba(199,154,61,.28),transparent 62%);mix-blend-mode:soft-light}
+.hero:hover .spotlight{opacity:1}
+@keyframes heroRise{from{opacity:0;transform:translateY(38px)}to{opacity:1;transform:none}}
+.hero h1{animation:heroRise .95s cubic-bezier(.16,.84,.24,1) both}
+.hero .lede{animation:heroRise .95s .14s cubic-bezier(.16,.84,.24,1) both}
+.hero .proof{animation:heroRise .95s .26s cubic-bezier(.16,.84,.24,1) both}
+.hero .cta{animation:heroRise .95s .38s cubic-bezier(.16,.84,.24,1) both}
+.mq{overflow:hidden;white-space:nowrap;padding:14px 0;position:relative;z-index:2}
+.mq-track{display:flex;width:max-content;animation:mqMove 30s linear infinite;will-change:transform}
+.mq:hover .mq-track{animation-play-state:paused}
+.mq-track span{padding-right:.6em}
+@keyframes mqMove{to{transform:translateX(-50%)}}
+.marquee:hover>*{animation-play-state:paused}
+.chips button{border-radius:2px!important;min-height:48px}
+.chips button:active,.cta:active,.submit:active{transform:scale(.975)}
+a,button,input,select,textarea{outline:none}
+a:focus-visible,button:focus-visible{outline:3px solid #c79a3d;outline-offset:3px}
+form.book input,form.book select,form.book textarea{font-size:16px;min-height:52px;transition:border-color .25s,box-shadow .25s}
+form.book input:focus,form.book select:focus,form.book textarea:focus{box-shadow:0 0 0 3px rgba(199,154,61,.28);border-color:#c79a3d}
+.submit{min-height:60px;transition:filter .25s,transform .15s}
+.submit:hover{filter:brightness(1.08)}
+.strip figure{overflow:hidden}
+.strip img{transition:transform .8s cubic-bezier(.16,.84,.24,1),filter .5s}
+.strip figure:hover img{transform:scale(1.06)}
+.rv{transition-duration:1s}
+.sticky{transition:transform .45s cubic-bezier(.16,.84,.24,1);padding-bottom:env(safe-area-inset-bottom)}
+.sticky a{min-height:56px;display:flex;align-items:center;justify-content:center}
+body.book-in .sticky{transform:translateY(115%)}
+.confirm{scroll-margin-top:90px}
+#book{scroll-margin-top:24px}
+@media(max-width:640px){body{padding-bottom:64px} .mq{padding:11px 0}}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto} .mq-track,.marquee>*{animation:none!important}
+ .hero h1,.hero .lede,.hero .proof,.hero .cta{animation:none!important}
+ .rv{opacity:1!important;transform:none!important;transition:none!important}
+ .spotlight{display:none} .strip img{transition:none}
+}
+.mq{border-top:1px solid #c9b489;border-bottom:1px solid #c9b489}
+/* batchB-critic2 */
+@media(max-width:820px){.ring{width:104px;height:104px;left:auto;right:10px;bottom:10px;font-size:8px;letter-spacing:.22em}}
+</style><style id="uiarc-css">
+/* uiarc-layer */
+:root{--arc-accent:#b08d4f;--arc-r:999px;--arc-snappy:cubic-bezier(.2,1.4,.3,1);--arc-smooth:cubic-bezier(.22,1,.36,1);--arc-morph:cubic-bezier(.65,0,.2,1)}
+html{scroll-behavior:smooth}body{overflow-x:clip}img{max-width:100%}
+::selection{background:var(--arc-accent);color:#fff}
+:focus-visible{outline:2px solid var(--arc-accent);outline-offset:3px;border-radius:4px}
+a,button,input,select,textarea{transition:border-color .25s var(--arc-smooth),box-shadow .35s var(--arc-smooth),transform .18s var(--arc-snappy),background-color .25s,opacity .25s}
+button:active,.btn:active,.cta:active,.book:active,.join:active{transform:scale(.97)}
+@media(hover:hover){
+ button:hover,.btn:hover,.cta:hover,.book:hover{transform:translateY(-2px);box-shadow:0 10px 24px -14px rgba(0,0,0,.45)}
+ img{transition:transform .8s var(--arc-smooth),filter .5s}
+ figure:hover img,.photo:hover img,.card:hover img{transform:scale(1.04)}
+}
+input:focus,select:focus,textarea:focus{border-color:var(--arc-accent)!important;box-shadow:0 0 0 4px color-mix(in srgb,var(--arc-accent) 22%,transparent);outline:none}
+.arc-spot{position:relative}
+.arc-spot::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .4s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--arc-accent) 16%,transparent),transparent 65%)}
+.arc-spot:hover::after{opacity:1}
+.arc-rv{opacity:0;transform:translateY(22px);transition:opacity .7s var(--arc-smooth),transform .7s var(--arc-smooth)}
+.arc-rv.arc-in{opacity:1;transform:none}
+#arc-progress{position:fixed;inset:0 auto auto 0;height:3px;width:0;background:var(--arc-accent);z-index:9999;pointer-events:none}
+#arc-toast{position:fixed;left:50%;bottom:92px;transform:translate(-50%,16px);background:#111;color:#fff;padding:13px 20px;border-radius:var(--arc-r);font:500 15px/1.35 system-ui,sans-serif;opacity:0;pointer-events:none;transition:.45s var(--arc-snappy);z-index:10000;box-shadow:0 18px 44px rgba(0,0,0,.35);max-width:88vw;text-align:center}
+#arc-toast.show{opacity:1;transform:translate(-50%,0)}
+details{transition:.3s}details summary{cursor:pointer;min-height:48px}
+.arc-chip-on{box-shadow:inset 0 0 0 2px var(--arc-accent)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.arc-rv{opacity:1;transform:none}}
+</style></head><body><nav class="rail"><b>Refined Gentlemen — Ankeny</b><a href="#book" aria-label="Book">↓</a><a href="tel:+15156614937" aria-label="Call"></a></nav><main>
+<header class="hero"><div><h1>Refined,<br><em>by appointment.</em></h1>
+<p class="lede">A quieter chair in Ankeny — classic cuts, kids' cuts, and the Royale, with Kara and Kat. Book here instead of chasing a DM.</p>
+<div class="proof"><span> 5.0 Google · 74 reviews</span><span> 5.0 Booksy · 77–78 reviews</span><span>@refinedgentlemensalon</span></div>
+<a class="cta" href="#book">Request a chair</a></div>
+<div class="archwrap"><div class="arch" id="arch" data-zoom><img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1796891/inspiration/0fa681cde1c6428bae240a18f24881-refined-gentlemen-salon-inspiration-39120f95bd464fbd8021974423ca82-booksy.jpeg?size=360x360" alt="Cut from Refined Gentlemen's Booksy listing"></div><div class="ring">Kara · Kat · Ankeny · Kara · Kat ·</div></div></header>
+<div class="mq" aria-hidden="true" style="background:#211a12;color:#e8d5a8;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(22px,3vw,34px);letter-spacing:.04em;text-transform:none"><div class="mq-track"><span>Kara  Kat  Classic Cut $40  The Royale  Kids 10 &amp; under $30  Ankeny  Kara  Kat  Classic Cut $40  The Royale  Kids 10 &amp; under $30  Ankeny  </span><span>Kara  Kat  Classic Cut $40  The Royale  Kids 10 &amp; under $30  Ankeny  Kara  Kat  Classic Cut $40  The Royale  Kids 10 &amp; under $30  Ankeny  </span></div></div>
+<div class="strip" data-zoom><figure><img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1796891/inspiration/8ca6f1c3b1db442db330ebb1ff43e9-refined-gentlemen-salon-inspiration-527beaad707c4baca8023f93504cbf-booksy.jpeg?size=360x360" alt="Barbershop photo 1" loading="lazy"><figcaption>Design work — Booksy listing</figcaption></figure><figure><img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1796891/inspiration/298f3b72143747258e4956b3f03215-refined-gentlemen-salon-inspiration-5c0393d632cc4262a287aba18a7efc-booksy.jpeg?size=360x360" alt="Barbershop photo 2" loading="lazy"><figcaption>Beard work — Booksy listing</figcaption></figure><figure><img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1796891/inspiration/0d3a8f7fdec64f33a122d897c032d8-refined-gentlemen-salon-inspiration-a2759dc06cc14a92807505b0126754-booksy.jpeg?size=360x360" alt="Barbershop photo 3" loading="lazy"><figcaption>Kids' cut — Booksy listing</figcaption></figure><figure><img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1796891/biz_photo/5b781f2ed9b2461894cdcda42c4eeb-refined-gentlemen-salon-biz-photo-7d02893406d9459cab12d37d391432-booksy.jpeg?size=640x427" alt="Barbershop photo 4" loading="lazy"><figcaption>The RG mark — Booksy listing</figcaption></figure></div>
+<p class="credit">Demo photos: public listing/stock, swapped for owner photos at launch. Shown: the shop's public Booksy photos.</p>
+<section class="rv"><h2>The <em>menu</em></h2><div class="ledger">
+<div class="row"><span>Buzz</span><i></i><b>$25</b></div><div class="row"><span>Kids — 10 &amp; under</span><i></i><b>$30</b></div>
+<div class="row"><span>Classic Cut</span><i></i><b>$40</b></div><div class="row"><span>Royale</span><i></i><b>$90–100</b></div>
+<div class="row"><span>Anything else</span><i></i><b>Ask</b></div></div>
+<p>Prices as listed on Booksy when checked. Confirm your service total when the shop replies.</p></section>
+<section class="split rv"><div><h2>Know the total<br><em>before the chair.</em></h2><p class="lede">Pick a service, bring the kids, set your tip — the receipt does the maths. No surprises at the till.</p></div>
+<div class="receipt" id="estimator"><h3>REFINED GENTLEMEN</h3><p class="sub">price estimator · Ankeny, IA</p>
+<div class="chips" id="svc"><button type="button" data-lo="25" data-hi="25" data-name="Buzz">Buzz</button><button type="button" data-lo="30" data-hi="30" data-name="Kids 10 & under">Kids 10 & under</button><button type="button" data-lo="40" data-hi="40" data-name="Classic Cut">Classic Cut</button><button type="button" data-lo="90" data-hi="100" data-name="Royale">Royale</button></div>
+<div class="rline"><span>Guests</span><span class="stepper"><button type="button" id="gminus" aria-label="Fewer guests">−</button><b id="guests">1</b><button type="button" id="gplus" aria-label="More guests">+</button></span></div>
+<div class="chips" id="tip"><button type="button" data-tip="0">Tip 0%</button><button type="button" data-tip="15">Tip 15%</button><button type="button" data-tip="20">Tip 20%</button><button type="button" data-tip="25">Tip 25%</button></div>
+<div class="rline"><span id="rname">Classic Cut × 1</span><span id="rsub">$40</span></div>
+<div class="rline"><span>Tip</span><span id="rtip">$8</span></div>
+<div class="rtotal"><span>TOTAL</span><span id="rtotal">$48</span></div>
+<button class="apply" type="button" id="apply">Put this on my request ↓</button>
+<p class="sub" style="border:0;padding-top:12px">Estimate from listed prices. Shop confirms final total.</p></div></section>
+<section class="rv"><h2>Behind <em>the chair</em></h2><div class="people">
+<article class="person"><h3>Kara</h3><p>Owner. Book with Kara by name in the form below.</p></article>
+<article class="person"><h3>Kat</h3><p>Artist on the Booksy roster. Book with Kat by name in the form below.</p></article></div></section>
+<section class="visit"><div class="split"><div class="rv"><h2>Visit</h2><p><strong>1605 SE Delaware Ave, Suite F Room 106<br>Ankeny, IA 50021</strong></p>
+<p>Call <a href="tel:+15156614937">(515) 661-4937</a></p><p><strong>Hours:</strong> listings conflict, so we won't guess — put your preferred date in the form or call to confirm today's hours.</p></div>
+<div id="book" class="rv"><h2>Book</h2><form class="book" aria-label="Booking request form"><label>Your name<input name="name" required autocomplete="name" placeholder="Full name"></label><label>Phone<input name="phone" required type="tel" autocomplete="tel" placeholder="(515) 000-0000"></label><label>Service<select name="service" required><option>Classic Cut — $40</option><option>Buzz — $25</option><option>Kids 10 & under — $30</option><option>Royale — $90–100</option><option>Not sure — ask in notes</option></select></label><label>Barber<select name="barber" required><option>Kara</option><option>Kat</option><option>First available</option></select></label><label>Preferred date<input name="date" required type="date"></label><label class="wide">Notes<textarea name="notes" rows="3" placeholder="Style, timing, anything the shop should know"></textarea></label><button class="submit" type="submit">Request this chair →</button><p class="fine">Or call <a href="tel:+15156614937">(515) 661-4937</a>. This demo form shows your confirmation on screen; it does not send yet.</p></form><div class="confirm" hidden tabindex="-1" role="status"></div></div></div></section>
+</main><footer>Refined Gentlemen Salon · Ankeny · Demo preview — details checked Dec 2026, confirm hours with the shop.</footer>
 <script>
-const services=[["Buzz",25,"$25","A clean, quick buzz"],["Kids — 10 & under",30,"$30","For the young gentlemen"],["Classic Cut",40,"$40","The house standard"],["Royale",95,"$90–100","The full treatment"],["Anything else",0,"Ask","Ask in your notes"]];
-let svc=2,guests=1,tip=.2;
-const items=document.getElementById('items');
-services.forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.className='item'+(i===svc?' sel':'');
-b.innerHTML='<span class="nm">'+s[0]+'</span><span class="ds">'+s[3]+'</span><span class="dots"></span><span class="pr">'+s[2]+'</span>';
-b.onclick=()=>{if(s[1]){svc=i;sync()}document.getElementById('estimate').scrollIntoView({behavior:'smooth'})};items.appendChild(b)});
-const svcBox=document.getElementById('svc');
-services.slice(0,4).forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.className='pill';b.textContent=s[0];b.onclick=()=>{svc=i;sync()};svcBox.appendChild(b)});
-const tipBox=document.getElementById('tips');
-[0,.15,.2,.25].forEach(t=>{const b=document.createElement('button');b.type='button';b.className='pill';b.textContent='Tip '+Math.round(t*100)+'%';b.onclick=()=>{tip=t;sync()};tipBox.appendChild(b)});
-function sync(){document.querySelectorAll('.item').forEach((el,i)=>el.classList.toggle('sel',i===svc));
-[...svcBox.children].forEach((el,i)=>el.setAttribute('aria-pressed',i===svc));
-[...tipBox.children].forEach((el,i)=>el.setAttribute('aria-pressed',[0,.15,.2,.25][i]===tip));
-document.getElementById('gcount').textContent=guests;const sub=services[svc][1]*guests,t=Math.round(sub*tip);
-document.getElementById('rline').textContent=services[svc][0]+' × '+guests;
-document.getElementById('rsub').textContent='$'+sub;document.getElementById('rtip').textContent='$'+t;
-document.getElementById('rtotal').textContent='$'+(sub+t)}
-document.getElementById('plus').onclick=()=>{guests=Math.min(6,guests+1);sync()};
-document.getElementById('minus').onclick=()=>{guests=Math.max(1,guests-1);sync()};sync();
-document.getElementById('put').onclick=()=>{const sel=document.getElementById('fsvc');sel.selectedIndex=[1,2,0,3][svc];
-const n=document.querySelector('[name=notes]');n.value='Estimate: '+document.getElementById('rline').textContent+', tip '+Math.round(tip*100)+'%, total '+document.getElementById('rtotal').textContent+'. ';
-document.getElementById('book').scrollIntoView({behavior:'smooth'})};
-document.getElementById('f').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);
-document.getElementById('summary').textContent=['Name: '+d.get('name'),'Phone: '+d.get('phone'),'Service: '+d.get('service'),'Barber: '+d.get('barber'),'Preferred date: '+(d.get('date')||'—'),'Notes: '+(d.get('notes')||'—')].join('\n');
-const c=document.getElementById('confirm');c.classList.add('on');c.scrollIntoView({behavior:'smooth',block:'center'})};
-</script></body></html>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.querySelectorAll('form.book').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(f),o=f.parentElement.querySelector('.confirm'),esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+o.innerHTML='<strong>Request ready, '+esc(d.get('name'))+'.</strong><br>'+esc(d.get('service'))+' with '+esc(d.get('barber'))+' \u00b7 '+esc(d.get('date'))+(d.get('notes')?'<br>Notes: '+esc(d.get('notes')):'')+'<br><span>Demo preview \u2014 call the shop to lock this in.</span>';o.hidden=false;o.focus();}));
+const lb=document.createElement('div');lb.className='lb';lb.innerHTML='<button aria-label="Close photo">\u00d7</button><img alt="" aria-hidden="true">';document.body.append(lb);
+lb.onclick=()=>lb.classList.remove('open');
+document.querySelectorAll('[data-zoom] img').forEach(im=>im.addEventListener('click',()=>{lb.querySelector('img').src=im.src;lb.classList.add('open')}));
+function setForm(sel,val){const el=document.querySelector(sel);if(!el)return;[...el.options||[]].forEach(o=>{if(o.text===val)el.selectedIndex=[...el.options].indexOf(o)});}
+function addNote(t){const n=document.querySelector('textarea[name=notes]');if(n&&!n.value.includes(t))n.value=(n.value?n.value+' ':'')+t;}
+</script><script>
+const arch=document.getElementById('arch');let tx=0,ty=0,cx=0,cy=0;
+addEventListener('pointermove',e=>{tx=(e.clientX/innerWidth-.5)*10;ty=(e.clientY/innerHeight-.5)*-8});
+(function loop(){cx+=(tx-cx)*.06;cy+=(ty-cy)*.06;arch.style.transform=`rotateY(${cx}deg) rotateX(${cy}deg)`;requestAnimationFrame(loop)})();
+let lo=40,hi=40,name='Classic Cut',guests=1,tip=20;
+const money=v=>'$'+Math.round(v);
+function calc(){const sLo=lo*guests,sHi=hi*guests,tLo=sLo*tip/100,tHi=sHi*tip/100;
+document.getElementById('rname').textContent=name+' × '+guests;
+document.getElementById('rsub').textContent=sLo===sHi?money(sLo):money(sLo)+'–'+money(sHi);
+document.getElementById('rtip').textContent=tLo===tHi?money(tLo):money(tLo)+'–'+money(tHi);
+document.getElementById('rtotal').textContent=(sLo+tLo)===(sHi+tHi)?money(sLo+tLo):money(sLo+tLo)+'–'+money(sHi+tHi);
+document.getElementById('guests').textContent=guests;}
+document.querySelectorAll('#svc button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#svc button').forEach(x=>x.classList.remove('on'));b.classList.add('on');lo=+b.dataset.lo;hi=+b.dataset.hi;name=b.dataset.name;calc();});
+document.querySelectorAll('#tip button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#tip button').forEach(x=>x.classList.remove('on'));b.classList.add('on');tip=+b.dataset.tip;calc();});
+document.querySelector('#svc button[data-name="Classic Cut"]').classList.add('on');
+document.querySelector('#tip button[data-tip="20"]').classList.add('on');
+document.getElementById('gplus').onclick=()=>{guests=Math.min(6,guests+1);calc()};
+document.getElementById('gminus').onclick=()=>{guests=Math.max(1,guests-1);calc()};
+document.getElementById('apply').onclick=()=>{const map={'Buzz':'Buzz — $25','Kids 10 & under':'Kids 10 & under — $30','Classic Cut':'Classic Cut — $40','Royale':'Royale — $90–100'};setForm('select[name=service]',map[name]);addNote('Estimator: '+name+' × '+guests+', tip '+tip+'%, est. '+document.getElementById('rtotal').textContent+'.');document.getElementById('book').scrollIntoView({behavior:'smooth'});};
+calc();
+</script>
+<script>/* batchB-premium */
+(function(){
+ var hero=document.querySelector('.hero');
+ if(hero&&matchMedia('(pointer:fine)').matches){
+  var s=document.createElement('div');s.className='spotlight';s.setAttribute('aria-hidden','true');hero.appendChild(s);
+  var raf=0;hero.addEventListener('pointermove',function(e){if(raf)return;raf=requestAnimationFrame(function(){
+   var r=hero.getBoundingClientRect();
+   s.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');
+   s.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%');raf=0;});});
+ }
+ var book=document.querySelector('#book');
+ if(book&&'IntersectionObserver' in window){
+  new IntersectionObserver(function(es){es.forEach(function(e){
+   document.body.classList.toggle('book-in',e.isIntersecting);});},{threshold:.12}).observe(book);
+ }
+ var d=document.querySelector('form.book input[type=date]');
+ if(d){var n=new Date();d.min=n.toISOString().slice(0,10);}
+ var nm=document.querySelector('form.book input[type=text],form.book input:not([type])');
+ if(nm){nm.autocomplete='name';}
+ var tel=document.querySelector('form.book input[type=tel]');
+ if(tel){tel.autocomplete='tel';tel.inputMode='tel';}
+ document.querySelectorAll('form.book').forEach(function(f){
+  f.addEventListener('submit',function(){
+   setTimeout(function(){var c=f.parentElement.querySelector('.confirm');
+    if(c&&c.textContent.trim()){c.setAttribute('tabindex','-1');c.scrollIntoView({behavior:'smooth',block:'center'});}},60);
+  });
+ });
+})();
+</script>
+
+
+
+<script id="uiarc-js">
+(()=>{const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const bar=document.createElement('div');bar.id='arc-progress';document.body.append(bar);
+const toast=document.createElement('div');toast.id='arc-toast';toast.setAttribute('role','status');document.body.append(toast);
+let tt;window.arcToast=m=>{toast.textContent=m;toast.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('show'),3400)};
+addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100||0)+'%'},{passive:true});
+document.querySelectorAll('.card,figure,.photo,.ticket,.board,.note').forEach(el=>{el.classList.add('arc-spot');el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();el.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');el.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%')})});
+if(!rm&&'IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach((e,i)=>{if(e.isIntersecting){e.target.style.transitionDelay=(Math.min(i,4)*70)+'ms';e.target.classList.add('arc-in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('section,.card,figure').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight*.85){el.classList.add('arc-rv');io.observe(el)}})}
+document.querySelectorAll('form').forEach(f=>f.addEventListener('submit',()=>setTimeout(()=>arcToast('Request received. The shop will confirm your spot.'),60)));
+document.querySelectorAll('button').forEach(b=>{if(/copy/i.test(b.textContent))b.addEventListener('click',()=>arcToast('Copied'))});
+document.querySelectorAll('.chips button,.chip').forEach(b=>b.addEventListener('click',()=>{b.parentElement.querySelectorAll('button,.chip').forEach(x=>x.classList.remove('arc-chip-on'));b.classList.add('arc-chip-on')}));
+})();
+</script>
+</body></html>

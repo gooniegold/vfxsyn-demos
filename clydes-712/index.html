@@ -1,88 +1,253 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Clyde's 712 Barbershop — Sioux City</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;600;800&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
-<style>
-*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{background:#08182e;color:#f2ead8;font-family:Barlow,system-ui,sans-serif;line-height:1.55;overflow-x:hidden}
-a{color:inherit}img{display:block;width:100%;height:100%;object-fit:cover}
-:root{--navy:#0b1f3a;--deep:#08182e;--orange:#ff7a1a;--cream:#f2ead8;--line:#2a4a73}
-.roadline{height:10px;background:repeating-linear-gradient(90deg,var(--cream) 0 54px,transparent 54px 92px);opacity:.85}
-.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px clamp(16px,4vw,44px);font:700 12px "IBM Plex Mono",monospace;letter-spacing:.16em;text-transform:uppercase}
-.top a{min-height:48px;display:inline-flex;align-items:center;padding:0 16px;background:var(--orange);color:#1a0e02;border-radius:6px;text-decoration:none;font-weight:800}
-.wrap{max-width:1160px;margin:auto;padding:clamp(16px,4vw,42px) clamp(14px,4vw,40px) 70px}
-.hero{display:grid;grid-template-columns:auto 1fr;gap:clamp(18px,4vw,44px);align-items:center;padding:clamp(22px,4vw,44px) 0 34px}
-.shield{width:clamp(160px,22vw,230px);aspect-ratio:.92;background:var(--cream);color:var(--navy);border-radius:18px 18px 90px 90px/18px 18px 70px 70px;border:6px solid var(--navy);outline:3px solid var(--cream);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:18px;overflow:hidden}
-.shield small{font:700 12px "IBM Plex Mono",monospace;letter-spacing:.28em;text-transform:uppercase}
-.shield b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:clamp(58px,7vw,88px);line-height:.95}
-.shield span{font:700 12px "IBM Plex Mono",monospace;letter-spacing:.2em;text-transform:uppercase}
-.kicker{font:700 12px "IBM Plex Mono",monospace;letter-spacing:.24em;text-transform:uppercase;color:var(--orange)}
-h1{font-family:"Barlow Condensed",sans-serif;font-size:clamp(56px,9vw,118px);line-height:.9;text-transform:uppercase;margin:8px 0}
-.lede{max-width:600px;font-size:clamp(17px,2vw,21px);color:#d8e2f0}
-.trust{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;font:700 13px "IBM Plex Mono",monospace}
-.trust span{border:1.5px solid var(--line);border-radius:999px;padding:9px 13px}
-.board{background:#0d2748;border:2px solid var(--line);border-radius:16px;overflow:hidden}
-.board-head{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:20px clamp(18px,3vw,30px);border-bottom:3px solid var(--orange);align-items:end}
-h2{font-family:"Barlow Condensed",sans-serif;font-size:clamp(36px,5vw,58px);line-height:.95;text-transform:uppercase}
-.board-head p{color:#b9c9de;max-width:520px}
-.row{display:grid;grid-template-columns:110px 1fr auto auto;gap:14px;align-items:center;width:100%;text-align:left;padding:16px clamp(18px,3vw,30px);background:transparent;border:0;border-bottom:1px solid var(--line);color:var(--cream);font:600 17px Barlow,sans-serif;cursor:pointer;min-height:64px}
-.row:hover{background:#12325c}.row[aria-pressed="true"]{background:var(--orange);color:#1a0e02}
-.row time{font:700 20px "IBM Plex Mono",monospace}.row .dest{font-family:"Barlow Condensed",sans-serif;font-size:26px;text-transform:uppercase;letter-spacing:.04em}
-.row .status{font:700 12px "IBM Plex Mono",monospace;letter-spacing:.16em;text-transform:uppercase}
-.board-foot{padding:18px clamp(18px,3vw,30px);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center}
-.cta{min-height:56px;display:inline-flex;align-items:center;padding:14px 24px;background:var(--orange);color:#1a0e02;border-radius:8px;text-decoration:none;font-weight:900;border:0;cursor:pointer;font-size:16px}
-.note{font-size:13px;color:#9fb4cc;margin-top:12px}
-section{margin-top:clamp(44px,7vw,76px)}
-.fares{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.fare{border:2px solid var(--line);border-radius:16px;padding:26px;background:var(--navy)}
-.fare b{font-family:"Barlow Condensed",sans-serif;font-size:64px;color:var(--orange);line-height:1}
-.fare h3{font-family:"Barlow Condensed",sans-serif;font-size:34px;text-transform:uppercase}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.gallery figure{height:280px;border-radius:14px;overflow:hidden;background:#24466e;position:relative;border:2px solid var(--line)}
-.gallery figcaption{position:absolute;left:10px;bottom:10px;background:var(--deep);border:1px solid var(--line);border-radius:999px;padding:6px 11px;font:700 12px "IBM Plex Mono",monospace}
-form.board{padding:clamp(22px,4vw,40px)}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
-label{font:700 12px "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;display:block}
-input,select{width:100%;min-height:54px;margin-top:7px;padding:13px 14px;border:2px solid var(--line);border-radius:8px;background:#08182e;font:600 16px Barlow,sans-serif;color:var(--cream)}
-.confirm{display:none;margin-top:20px;border:2px dashed var(--orange);border-radius:14px;padding:20px}.confirm.show{display:block}
-footer{padding:26px clamp(16px,4vw,44px);font:600 13px "IBM Plex Mono",monospace;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid var(--line)}
-@media(max-width:720px){.hero{grid-template-columns:1fr}.shield{width:170px}.row{grid-template-columns:84px 1fr auto}.row .status{display:none}.fares,.grid{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.gallery figure{height:230px}.top span{display:none}.top{justify-content:flex-end}}
-</style></head><body><div class="roadline"></div>
-<header class="top"><span>712 W 7th St · Sioux City</span><span>Route 712 · One chair</span><a href="tel:+17122554298">(712) 255-4298</a></header>
-<main class="wrap">
-<div class="hero"><div class="shield"><small>Route</small><b>712</b><span>W 7th St</span></div>
-<div><p class="kicker">Sioux City, Iowa · @clydeshinall</p><h1>Clyde's 712</h1><p class="lede">One master barber, one chair, W 7th St. Clyde Shinall books by phone — now you can send the request first and call to lock it.</p>
-<div class="trust"><span>4.5 Google · 51 reviews</span><span>Master Barber</span><span>712 W 7th St, Sioux City, IA</span></div></div></div>
-
-<div class="board" id="board"><div class="board-head"><div><p class="kicker">Departure board</p><h2>The chair today</h2></div>
-<p>Demo timetable — one chair means one slot at a time. Clyde confirms the real slot by phone; hours weren't posted in the listings we checked, so no hours are guessed here.</p></div>
-<div id="rows"></div>
-<div class="board-foot"><p id="slotMsg">No slot picked yet — tap a row to put it on your request.</p><a class="cta" href="#book">Put this slot on my request</a></div></div>
-
-<section><p class="kicker">On the board</p><h2 style="margin-bottom:20px">Fares, posted plain</h2>
-<div class="fares"><div class="fare"><h3>Cut</h3><b>$25*</b><p>*Summer promo price posted Apr 2026. Confirm today's price in the form or by phone.</p></div>
-<div class="fare"><h3>Cut + beard</h3><b>$30*</b><p>*Same promo. Anything else — ask in the notes, Clyde confirms before you sit down.</p></div></div></section>
-
-<section><p class="kicker">The work</p><h2 style="margin-bottom:20px">Stock frames, honest label</h2>
-<div class="gallery">
-<figure><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=1000&auto=format&fit=crop" alt="Stock demo photo of barber work"><figcaption>Stock demo photo</figcaption></figure>
-<figure><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?q=80&w=1000&auto=format&fit=crop" alt="Stock demo photo of a barbershop"><figcaption>Stock demo photo</figcaption></figure>
-<figure><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?q=80&w=1000&auto=format&fit=crop" alt="Stock demo photo of beard work"><figcaption>Stock demo photo</figcaption></figure></div>
-<p class="note">Demo photos: public listing/stock, swapped for owner photos at launch. Stock shown — no hotlinkable shop photos found in public listings.</p></section>
-
-<section id="book"><form class="board" id="form"><p class="kicker">Request the chair</p><h2>Next departure: you</h2>
-<p class="note" style="font-size:15px">Solo chair — every request goes to Clyde Shinall, master barber. 712 W 7th St, Sioux City, IA.</p>
-<div class="grid"><label>Your name<input name="name" required autocomplete="name"></label><label>Phone<input name="phone" required type="tel" autocomplete="tel"></label>
-<label>Service<select name="service"><option>Cut — confirm today's price</option><option>Cut + beard — confirm today's price</option><option>Not sure — ask in notes</option></select></label>
-<label>Barber<select name="barber"><option>Clyde Shinall</option></select></label>
-<label>Preferred date<input name="date" type="date"></label><label>Preferred time (demo board)<input name="slot" id="slotInput" placeholder="Pick a row above"></label>
-<label style="grid-column:1/-1">Notes<input name="notes" placeholder="Anything Clyde should know"></label></div>
-<p style="margin-top:20px"><button class="cta" type="submit">Request the chair</button></p>
-<p class="note">Or call <a href="tel:+17122554298">(712) 255-4298</a>. This demo form shows your confirmation on screen; it does not send yet.</p>
-<div class="confirm" id="confirm" tabindex="-1"></div></form></section></main>
-<footer><span>Clyde's 712 Barbershop · Sioux City</span><span>Demo preview — details checked Dec 2026, confirm price/hours with Clyde</span></footer>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Clyde's 712 Barbershop — Sioux City</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet"><style>*{box-sizing:border-box}html{scroll-behavior:smooth}.lb{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:99;display:none;place-items:center;padding:20px}.lb.open{display:grid}.lb img{max-width:100%;max-height:88vh;border-radius:6px;cursor:zoom-out}.lb button{position:absolute;top:14px;right:18px;background:none;border:0;color:#fff;font-size:38px;cursor:pointer}img{max-width:100%}[data-zoom] img{cursor:zoom-in}
+body{margin:0;background:#0e2238;color:#f4ead8;font-family:'Barlow Condensed',sans-serif;overflow-x:hidden}
+.road{position:fixed;left:26px;top:0;bottom:0;width:6px;background:repeating-linear-gradient(#f4ead8 0 34px,transparent 34px 62px);opacity:.28;z-index:1}
+.roadfill{position:fixed;left:23px;top:0;width:12px;height:0;background:#f07d1a;z-index:2;border-radius:6px}
+main{position:relative;z-index:3;padding-left:64px}
+.top{display:flex;justify-content:space-between;padding:24px 6vw 0;text-transform:uppercase;letter-spacing:.3em;font-size:14px}
+.top a{color:#f07d1a;text-decoration:none;font-weight:700}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:4vw;align-items:center;padding:5vh 6vw 7vh;min-height:92svh}
+.shieldwrap{perspective:1000px;display:flex;justify-content:center}
+.shield{width:min(340px,72vw);aspect-ratio:1;background:#f4ead8;color:#0e2238;clip-path:polygon(50% 0,92% 10%,100% 42%,88% 82%,50% 100%,12% 82%,0 42%,8% 10%);display:grid;place-items:center;text-align:center;transform-style:preserve-3d;will-change:transform;box-shadow:0 40px 80px rgba(0,0,0,.45)}
+.shield small{display:block;letter-spacing:.45em;text-transform:uppercase;font-weight:700;color:#c85f0d}
+.shield b{font-size:clamp(6rem,17vw,11rem);line-height:.85;display:block}
+.shield span{letter-spacing:.35em;text-transform:uppercase;font-weight:700}
+h1{font-size:clamp(4.4rem,13vw,11rem);line-height:.85;margin:0;text-transform:uppercase}
+h1 span{color:#f07d1a}
+.lede{font-size:clamp(1.25rem,2.6vw,1.6rem);line-height:1.45;max-width:36ch}
+.proof{display:flex;gap:24px;flex-wrap:wrap;text-transform:uppercase;letter-spacing:.14em;font-weight:700;margin:22px 0}
+.proof span{border-left:5px solid #f07d1a;padding-left:10px}
+.cta{display:inline-block;background:#f07d1a;color:#0a1828;padding:17px 36px;text-decoration:none;font-weight:700;text-transform:uppercase;letter-spacing:.22em;font-size:19px;transition:.3s}
+.cta:hover{transform:translateX(7px)}
+.strip{display:flex;overflow-x:auto;scrollbar-width:none;border-top:6px solid #f07d1a;border-bottom:6px solid #f07d1a}
+.strip::-webkit-scrollbar{display:none}
+.strip figure{margin:0;flex:0 0 min(340px,80vw);position:relative}
+.strip img{width:100%;height:350px;object-fit:cover;display:block}
+.strip figcaption,.credit{position:absolute;left:14px;bottom:14px;background:#0e2238;color:#f4ead8;padding:7px 12px;text-transform:uppercase;letter-spacing:.2em;font-size:13px;font-weight:700}
+.credit{position:static;display:block;background:none;color:#f07d1a;padding:14px 6vw}
+section{padding:9vh 6vw}
+h2{font-size:clamp(3.2rem,9vw,7rem);text-transform:uppercase;line-height:.88;margin:0 0 24px}
+h2 span{color:#f07d1a}
+.signs{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.hsign{background:#12314f;border:4px solid #f4ead8;border-radius:18px;padding:34px;position:relative}
+.hsign:before{content:"";position:absolute;inset:8px;border:2px solid #f4ead866;border-radius:12px;pointer-events:none}
+.hsign h3{text-transform:uppercase;letter-spacing:.25em;margin:0;font-size:22px}
+.hsign .p{font-size:clamp(4.5rem,11vw,8rem);line-height:.9;margin:10px 0;color:#f07d1a;font-weight:700}
+.hsign p{font-size:19px;line-height:1.4}
+.days{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0}
+.days button{font:inherit;background:#12314f;color:#f4ead8;border:3px solid #f4ead8;border-radius:14px;padding:13px 20px;cursor:pointer;text-transform:uppercase;letter-spacing:.12em;font-weight:700;font-size:18px;transition:.25s}
+.days button.on{background:#f07d1a;color:#0a1828;border-color:#f07d1a;transform:translateY(-4px)}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:12px;max-width:900px}
+.slots button{font:inherit;font-size:21px;font-weight:700;background:#f4ead8;color:#0e2238;border:0;border-radius:10px;padding:16px 8px;cursor:pointer;transition:.25s}
+.slots button:hover{transform:translateY(-3px)}
+.slots button.taken{background:#173a5c;color:#f4ead866;text-decoration:line-through;cursor:not-allowed}
+.slots button.on{background:#f07d1a;color:#0a1828;box-shadow:0 12px 26px rgba(240,125,26,.4)}
+.chosen{font-size:24px;margin-top:24px}.chosen b{color:#f07d1a}
+.note{font-size:18px;opacity:.85;max-width:62ch;line-height:1.45}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.gallery figure{margin:0;background:#f4ead8;padding:10px 10px 34px;position:relative;transform:rotate(-1.4deg)}
+.gallery figure:nth-child(2){transform:rotate(1.6deg) translateY(16px)}
+.gallery img{width:100%;height:300px;object-fit:cover;display:block}
+.gallery figcaption{color:#0e2238;font-weight:700;text-transform:uppercase;letter-spacing:.16em;padding-top:9px}
+.shop{display:grid;grid-template-columns:1fr 1fr;gap:5vw}
+.bigaddr{font-size:clamp(2.8rem,7vw,5.4rem);line-height:.92;text-transform:uppercase;font-weight:700}
+.bigaddr span{color:#f07d1a}
+.bookwrap{background:#f4ead8;color:#0e2238}
+.bookwrap h2 span{color:#c85f0d}
+form.book{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:920px}
+form label{display:flex;flex-direction:column;gap:7px;font-size:14px;font-weight:700;letter-spacing:.24em;text-transform:uppercase}
+form input,form select,form textarea{border:3px solid #0e2238;background:#fff;padding:14px;font:inherit;font-size:20px;letter-spacing:0;text-transform:none}
+.wide,.submit,.fine{grid-column:1/-1}
+.submit{background:#f07d1a;color:#0a1828;border:0;padding:19px;font:inherit;font-size:23px;font-weight:700;text-transform:uppercase;letter-spacing:.2em;cursor:pointer}
+.fine{font-size:17px}.confirm{margin-top:18px;border:3px solid #c85f0d;padding:18px;line-height:1.6;max-width:920px;font-size:19px}
+footer{padding:26px 6vw 110px;text-transform:uppercase;letter-spacing:.18em;font-size:14px;opacity:.8}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1.4fr 1fr}
+.sticky a{padding:18px;text-align:center;font-weight:700;text-transform:uppercase;letter-spacing:.18em;text-decoration:none;font-size:19px}
+.sticky .a{background:#f07d1a;color:#0a1828}.sticky .b{background:#0a1828;color:#f4ead8}
+.rv{opacity:0;transform:translateY(36px);transition:all .85s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+@media(max-width:820px){main{padding-left:38px}.road{left:15px}.roadfill{left:12px}.hero,.signs,.shop,form.book{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr}.gallery img{height:210px}.hero{min-height:auto}}
+/*overflowfix*/html,body{overflow-x:hidden}.hero>*,.signs>*,.shop>*{min-width:0}.top{flex-wrap:wrap;gap:8px}@media(max-width:820px){h1{font-size:clamp(3.4rem,17vw,5rem)}.slots{grid-template-columns:repeat(auto-fill,minmax(104px,1fr))}section{padding-left:5vw;padding-right:5vw}}
+/* batchB-premium: halo spotlight, marquee, micro-interactions, action clarity */
+::selection{background:#f07d1a;color:#111}
+html{scroll-behavior:smooth}
+body{overflow-x:clip}
+.spotlight{position:absolute;inset:0;z-index:6;pointer-events:none;opacity:0;transition:opacity .5s ease;
+ background:radial-gradient(560px circle at var(--mx,72%) var(--my,28%),rgba(240,125,26,.30),transparent 62%);mix-blend-mode:soft-light}
+.hero:hover .spotlight{opacity:1}
+@keyframes heroRise{from{opacity:0;transform:translateY(38px)}to{opacity:1;transform:none}}
+.hero h1{animation:heroRise .95s cubic-bezier(.16,.84,.24,1) both}
+.hero .lede{animation:heroRise .95s .14s cubic-bezier(.16,.84,.24,1) both}
+.hero .proof{animation:heroRise .95s .26s cubic-bezier(.16,.84,.24,1) both}
+.hero .cta{animation:heroRise .95s .38s cubic-bezier(.16,.84,.24,1) both}
+.mq{overflow:hidden;white-space:nowrap;padding:14px 0;position:relative;z-index:2}
+.mq-track{display:flex;width:max-content;animation:mqMove 30s linear infinite;will-change:transform}
+.mq:hover .mq-track{animation-play-state:paused}
+.mq-track span{padding-right:.6em}
+@keyframes mqMove{to{transform:translateX(-50%)}}
+.marquee:hover>*{animation-play-state:paused}
+.chips button{border-radius:2px!important;min-height:48px}
+.chips button:active,.cta:active,.submit:active{transform:scale(.975)}
+a,button,input,select,textarea{outline:none}
+a:focus-visible,button:focus-visible{outline:3px solid #f07d1a;outline-offset:3px}
+form.book input,form.book select,form.book textarea{font-size:16px;min-height:52px;transition:border-color .25s,box-shadow .25s}
+form.book input:focus,form.book select:focus,form.book textarea:focus{box-shadow:0 0 0 3px rgba(240,125,26,.30);border-color:#f07d1a}
+.submit{min-height:60px;transition:filter .25s,transform .15s}
+.submit:hover{filter:brightness(1.08)}
+.strip figure{overflow:hidden}
+.strip img{transition:transform .8s cubic-bezier(.16,.84,.24,1),filter .5s}
+.strip figure:hover img{transform:scale(1.06)}
+.rv{transition-duration:1s}
+.sticky{transition:transform .45s cubic-bezier(.16,.84,.24,1);padding-bottom:env(safe-area-inset-bottom)}
+.sticky a{min-height:56px;display:flex;align-items:center;justify-content:center}
+body.book-in .sticky{transform:translateY(115%)}
+.confirm{scroll-margin-top:90px}
+#book{scroll-margin-top:24px}
+@media(max-width:640px){body{padding-bottom:64px} .mq{padding:11px 0}}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto} .mq-track,.marquee>*{animation:none!important}
+ .hero h1,.hero .lede,.hero .proof,.hero .cta{animation:none!important}
+ .rv{opacity:1!important;transform:none!important;transition:none!important}
+ .spotlight{display:none} .strip img{transition:none}
+}
+/* batchB-critic2 */
+@media(max-width:820px){.hero{min-height:auto;gap:28px;padding-top:3vh;padding-bottom:6vh}.shield{width:min(250px,62vw)}}
+</style><style id="uiarc-css">
+/* uiarc-layer */
+:root{--arc-accent:#f07d1a;--arc-r:8px;--arc-snappy:cubic-bezier(.2,1.4,.3,1);--arc-smooth:cubic-bezier(.22,1,.36,1);--arc-morph:cubic-bezier(.65,0,.2,1)}
+html{scroll-behavior:smooth}body{overflow-x:clip}img{max-width:100%}
+::selection{background:var(--arc-accent);color:#fff}
+:focus-visible{outline:2px solid var(--arc-accent);outline-offset:3px;border-radius:4px}
+a,button,input,select,textarea{transition:border-color .25s var(--arc-smooth),box-shadow .35s var(--arc-smooth),transform .18s var(--arc-snappy),background-color .25s,opacity .25s}
+button:active,.btn:active,.cta:active,.book:active,.join:active{transform:scale(.97)}
+@media(hover:hover){
+ button:hover,.btn:hover,.cta:hover,.book:hover{transform:translateY(-2px);box-shadow:0 10px 24px -14px rgba(0,0,0,.45)}
+ img{transition:transform .8s var(--arc-smooth),filter .5s}
+ figure:hover img,.photo:hover img,.card:hover img{transform:scale(1.04)}
+}
+input:focus,select:focus,textarea:focus{border-color:var(--arc-accent)!important;box-shadow:0 0 0 4px color-mix(in srgb,var(--arc-accent) 22%,transparent);outline:none}
+.arc-spot{position:relative}
+.arc-spot::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .4s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--arc-accent) 16%,transparent),transparent 65%)}
+.arc-spot:hover::after{opacity:1}
+.arc-rv{opacity:0;transform:translateY(22px);transition:opacity .7s var(--arc-smooth),transform .7s var(--arc-smooth)}
+.arc-rv.arc-in{opacity:1;transform:none}
+#arc-progress{position:fixed;inset:0 auto auto 0;height:3px;width:0;background:var(--arc-accent);z-index:9999;pointer-events:none}
+#arc-toast{position:fixed;left:50%;bottom:92px;transform:translate(-50%,16px);background:#111;color:#fff;padding:13px 20px;border-radius:var(--arc-r);font:500 15px/1.35 system-ui,sans-serif;opacity:0;pointer-events:none;transition:.45s var(--arc-snappy);z-index:10000;box-shadow:0 18px 44px rgba(0,0,0,.35);max-width:88vw;text-align:center}
+#arc-toast.show{opacity:1;transform:translate(-50%,0)}
+details{transition:.3s}details summary{cursor:pointer;min-height:48px}
+.arc-chip-on{box-shadow:inset 0 0 0 2px var(--arc-accent)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.arc-rv{opacity:1;transform:none}}
+</style></head><body><div class="road" aria-hidden="true"></div><div class="roadfill" id="roadfill" aria-hidden="true"></div><main>
+<div class="top"><span>Sioux City, Iowa</span><a href="tel:+17122554298">(712) 255-4298</a></div>
+<header class="hero"><div><h1>Clyde's <span>712</span></h1>
+<p class="lede">One master barber, one chair, W 7th St. Clyde Shinall books by phone — now you can send the request first and call to lock it.</p>
+<div class="proof"><span> 4.5 Google · 51 reviews</span><span>Master Barber</span><span>@clydeshinall</span></div>
+<a class="cta" href="#today">See today's chair →</a></div>
+<div class="shieldwrap"><div class="shield" id="shield"><div><small>Route</small><b>712</b><span>W 7th St</span></div></div></div></header>
+<div class="mq" aria-hidden="true" style="background:#f07d1a;color:#0a1828;font-weight:700;text-transform:uppercase;font-size:clamp(18px,2.6vw,28px);letter-spacing:.14em"><div class="mq-track"><span>One chair — Clyde Shinall, Master Barber — 712 W 7th St, Sioux City — (712) 255-4298 — One chair — Clyde Shinall, Master Barber — 712 W 7th St, Sioux City — (712) 255-4298 — </span><span>One chair — Clyde Shinall, Master Barber — 712 W 7th St, Sioux City — (712) 255-4298 — One chair — Clyde Shinall, Master Barber — 712 W 7th St, Sioux City — (712) 255-4298 — </span></div></div>
+<div class="strip" data-zoom><figure><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=1000&auto=format&fit=crop" alt="Barbershop photo 1" loading="lazy"><figcaption>Stock demo photo</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?q=80&w=1000&auto=format&fit=crop" alt="Barbershop photo 2" loading="lazy"><figcaption>Stock demo photo</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?q=80&w=1000&auto=format&fit=crop" alt="Barbershop photo 3" loading="lazy"><figcaption>Stock demo photo</figcaption></figure></div>
+<p class="credit">Demo photos: public listing/stock, swapped for owner photos at launch. Stock shown — no hotlinkable shop photos found in public listings.</p>
+<section class="rv"><h2>On the <span>board</span></h2><div class="signs">
+<article class="hsign"><h3>Cut</h3><p class="p">$25*</p><p>*Summer promo price posted Apr 2026. Confirm today's price in the form or by phone.</p></article>
+<article class="hsign"><h3>Cut + beard</h3><p class="p">$30*</p><p>*Same promo. Anything else — ask in the notes, Clyde confirms before you sit down.</p></article></div></section>
+<section id="today" class="rv"><h2>The chair <span>today</span></h2>
+<p class="note">One chair means one slot at a time. Pick a day, grab an open time, and it loads straight into your request. Demo timetable — Clyde confirms the real slot by phone, and hours weren't posted in the listings we checked.</p>
+<div class="days" id="days"></div><div class="slots" id="slots"></div>
+<p class="chosen" id="chosen">No slot picked yet — tap an open time.</p>
+<button class="cta" type="button" id="slotapply" style="border:0;cursor:pointer" disabled>Put this slot on my request ↓</button></section>
+<section class="rv"><h2>The <span>work</span></h2><div class="gallery" data-zoom><figure><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?q=80&w=1000&auto=format&fit=crop" alt="Barbershop photo 1" loading="lazy"><figcaption>Stock demo photo</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1593702288056-7927b442d0fa?q=80&w=1000&auto=format&fit=crop" alt="Barbershop photo 2" loading="lazy"><figcaption>Stock demo photo</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=1000&auto=format&fit=crop" alt="Barbershop photo 3" loading="lazy"><figcaption>Stock demo photo</figcaption></figure></div>
+<p class="credit">Demo photos: public listing/stock, swapped for owner photos at launch.</p></section>
+<section class="shop rv"><div class="bigaddr">712 W 7th St<br><span>Sioux City, IA</span></div>
+<div><p class="note">Solo chair — every request goes to <strong>Clyde Shinall</strong>, master barber.</p>
+<p class="note"><strong>Hours:</strong> not posted in the listings we checked, so no hours are guessed here. Put your preferred date in the form or call <a href="tel:+17122554298" style="color:#f07d1a"><strong>(712) 255-4298</strong></a>.</p></div></section>
+<section class="bookwrap" id="book"><h2>Request <span>the chair</span></h2><form class="book" aria-label="Booking request form"><label>Your name<input name="name" required autocomplete="name" placeholder="Full name"></label><label>Phone<input name="phone" required type="tel" autocomplete="tel" placeholder="(515) 000-0000"></label><label>Service<select name="service" required><option>Cut — confirm today's price</option><option>Cut + beard — confirm today's price</option><option>Not sure — ask in notes</option></select></label><label>Barber<select name="barber" required><option>Clyde Shinall</option></select></label><label>Preferred date<input name="date" required type="date"></label><label class="wide">Notes<textarea name="notes" rows="3" placeholder="Style, timing, anything the shop should know"></textarea></label><button class="submit" type="submit">Request the chair →</button><p class="fine">Or call <a href="tel:+17122554298">(712) 255-4298</a>. This demo form shows your confirmation on screen; it does not send yet.</p></form><div class="confirm" hidden tabindex="-1" role="status"></div></section>
+<footer>Clyde's 712 Barbershop · Sioux City · Demo preview — details checked Dec 2026, confirm price/hours with Clyde.</footer></main>
+<nav class="sticky"><a class="a" href="#book">Book the chair</a><a class="b" href="tel:+17122554298">Call Clyde</a></nav>
 <script>
-const slots=[["09:00","Cut","Demo row"],["10:30","Cut + beard","Demo row"],["12:00","Cut","Demo row"],["14:00","Cut + beard","Demo row"],["15:30","Cut","Demo row"],["17:00","Last chair","Demo row"]];
-const rows=document.getElementById('rows');
-slots.forEach(s=>{const b=document.createElement('button');b.type='button';b.className='row';b.setAttribute('aria-pressed','false');b.innerHTML=`<time>${s[0]}</time><span class="dest">${s[1]}</span><span class="status">${s[2]}</span><span aria-hidden="true">→</span>`;b.onclick=()=>{rows.querySelectorAll('.row').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');document.getElementById('slotInput').value=s[0]+' · '+s[1];document.getElementById('slotMsg').textContent='On your request: '+s[0]+' · '+s[1]+' (demo time — Clyde confirms).'};rows.appendChild(b)});
-document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);const c=document.getElementById('confirm');c.innerHTML=`<p class="kicker">Board updated · Request ready</p><h3 style="font-size:28px;margin:6px 0">Thanks, ${f.get('name')}.</h3><p>${f.get('service')} with Clyde Shinall${f.get('date')?' · '+f.get('date'):''}${f.get('slot')?' · '+f.get('slot'):''}. Demo only — nothing was sent. Call (712) 255-4298 to lock it in.</p>`;c.classList.add('show');c.focus()});
-</script></body></html>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.querySelectorAll('form.book').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(f),o=f.parentElement.querySelector('.confirm'),esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+o.innerHTML='<strong>Request ready, '+esc(d.get('name'))+'.</strong><br>'+esc(d.get('service'))+' with '+esc(d.get('barber'))+' \u00b7 '+esc(d.get('date'))+(d.get('notes')?'<br>Notes: '+esc(d.get('notes')):'')+'<br><span>Demo preview \u2014 call the shop to lock this in.</span>';o.hidden=false;o.focus();}));
+const lb=document.createElement('div');lb.className='lb';lb.innerHTML='<button aria-label="Close photo">\u00d7</button><img alt="" aria-hidden="true">';document.body.append(lb);
+lb.onclick=()=>lb.classList.remove('open');
+document.querySelectorAll('[data-zoom] img').forEach(im=>im.addEventListener('click',()=>{lb.querySelector('img').src=im.src;lb.classList.add('open')}));
+function setForm(sel,val){const el=document.querySelector(sel);if(!el)return;[...el.options||[]].forEach(o=>{if(o.text===val)el.selectedIndex=[...el.options].indexOf(o)});}
+function addNote(t){const n=document.querySelector('textarea[name=notes]');if(n&&!n.value.includes(t))n.value=(n.value?n.value+' ':'')+t;}
+</script><script>
+const fill=document.getElementById('roadfill'),shield=document.getElementById('shield');
+let mx=0,my=0,px=0,py=0,prog=0,tprog=0;
+addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+addEventListener('scroll',()=>{const h=document.documentElement;tprog=h.scrollTop/(h.scrollHeight-h.clientHeight)},{passive:true});
+(function loop(){px+=(mx-px)*.06;py+=(my-py)*.06;prog+=(tprog-prog)*.08;
+shield.style.transform=`rotateY(${px*22}deg) rotateX(${-py*16}deg)`;
+fill.style.height=(prog*100)+'vh';requestAnimationFrame(loop)})();
+const daysEl=document.getElementById('days'),slotsEl=document.getElementById('slots');
+let selDay=null,selSlot=null;const today=new Date();today.setHours(0,0,0,0);
+const fmt=d=>d.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'});
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+function seedRand(s){let x=s;return()=>{x=(x*9301+49297)%233280;return x/233280}}
+function renderSlots(d){selDay=d;selSlot=null;slotsEl.innerHTML='';
+const rnd=seedRand(d.getFullYear()*372+d.getMonth()*31+d.getDate());
+const times=['8:30 AM','9:15 AM','10:00 AM','10:45 AM','11:30 AM','12:15 PM','1:00 PM','1:45 PM','2:30 PM','3:15 PM','4:00 PM','4:45 PM'];
+times.forEach(t=>{const b=document.createElement('button');b.type='button';b.textContent=t;
+if(rnd()<.38){b.className='taken';b.disabled=true;b.textContent=t+' ';}
+else b.onclick=()=>{slotsEl.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');selSlot=t;
+document.getElementById('chosen').innerHTML='Your slot: <b>'+fmt(selDay)+' · '+t+'</b> with Clyde.';
+document.getElementById('slotapply').disabled=false;};
+slotsEl.append(b);});
+document.getElementById('chosen').textContent='Open times for '+fmt(d)+' — tap one.';
+document.getElementById('slotapply').disabled=true;}
+for(let i=0;i<7;i++){const d=new Date(today);d.setDate(today.getDate()+i);
+const b=document.createElement('button');b.type='button';b.textContent=(i===0?'Today':fmt(d));
+b.onclick=()=>{daysEl.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');renderSlots(d);};
+daysEl.append(b);if(i===0)b.click();}
+document.getElementById('slotapply').onclick=()=>{if(!selDay||!selSlot)return;
+const dateInput=document.querySelector('input[name=date]');if(dateInput)dateInput.value=iso(selDay);
+addNote('Preferred slot: '+fmt(selDay)+' at '+selSlot+' (demo timetable — please confirm).');
+document.getElementById('book').scrollIntoView({behavior:'smooth'});};
+</script>
+<script>/* batchB-premium */
+(function(){
+ var hero=document.querySelector('.hero');
+ if(hero&&matchMedia('(pointer:fine)').matches){
+  var s=document.createElement('div');s.className='spotlight';s.setAttribute('aria-hidden','true');hero.appendChild(s);
+  var raf=0;hero.addEventListener('pointermove',function(e){if(raf)return;raf=requestAnimationFrame(function(){
+   var r=hero.getBoundingClientRect();
+   s.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');
+   s.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%');raf=0;});});
+ }
+ var book=document.querySelector('#book');
+ if(book&&'IntersectionObserver' in window){
+  new IntersectionObserver(function(es){es.forEach(function(e){
+   document.body.classList.toggle('book-in',e.isIntersecting);});},{threshold:.12}).observe(book);
+ }
+ var d=document.querySelector('form.book input[type=date]');
+ if(d){var n=new Date();d.min=n.toISOString().slice(0,10);}
+ var nm=document.querySelector('form.book input[type=text],form.book input:not([type])');
+ if(nm){nm.autocomplete='name';}
+ var tel=document.querySelector('form.book input[type=tel]');
+ if(tel){tel.autocomplete='tel';tel.inputMode='tel';}
+ document.querySelectorAll('form.book').forEach(function(f){
+  f.addEventListener('submit',function(){
+   setTimeout(function(){var c=f.parentElement.querySelector('.confirm');
+    if(c&&c.textContent.trim()){c.setAttribute('tabindex','-1');c.scrollIntoView({behavior:'smooth',block:'center'});}},60);
+  });
+ });
+})();
+</script>
+
+
+
+<script id="uiarc-js">
+(()=>{const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const bar=document.createElement('div');bar.id='arc-progress';document.body.append(bar);
+const toast=document.createElement('div');toast.id='arc-toast';toast.setAttribute('role','status');document.body.append(toast);
+let tt;window.arcToast=m=>{toast.textContent=m;toast.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('show'),3400)};
+addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100||0)+'%'},{passive:true});
+document.querySelectorAll('.card,figure,.photo,.ticket,.board,.note').forEach(el=>{el.classList.add('arc-spot');el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();el.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');el.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%')})});
+if(!rm&&'IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach((e,i)=>{if(e.isIntersecting){e.target.style.transitionDelay=(Math.min(i,4)*70)+'ms';e.target.classList.add('arc-in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('section,.card,figure').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight*.85){el.classList.add('arc-rv');io.observe(el)}})}
+document.querySelectorAll('form').forEach(f=>f.addEventListener('submit',()=>setTimeout(()=>arcToast('Request received. The shop will confirm your spot.'),60)));
+document.querySelectorAll('button').forEach(b=>{if(/copy/i.test(b.textContent))b.addEventListener('click',()=>arcToast('Copied'))});
+document.querySelectorAll('.chips button,.chip').forEach(b=>b.addEventListener('click',()=>{b.parentElement.querySelectorAll('button,.chip').forEach(x=>x.classList.remove('arc-chip-on'));b.classList.add('arc-chip-on')}));
+})();
+</script>
+</body></html>
