@@ -1,163 +1,277 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Adrenaline Studios Tattoo — Des Moines</title><meta name="description" content="Portraits, fine line, freehand and custom color tattooing in Des Moines. Open daily 10 AM–10 PM.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23fff' font-family='Georgia'%3EA%3C/text%3E%3C/svg%3E">
+<title>Adrenaline Studios Tattoo — Des Moines</title>
+<meta name="description" content="Portraits, fine line, freehand and custom color tattooing at 2305 Easton Blvd, Des Moines. Open daily 10 AM–10 PM. Pick a flash design or book a consult.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Archivo+Black&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@500;700;900&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;-webkit-font-smoothing:antialiased}
-a{color:inherit}img,svg,canvas{display:block;max-width:100%}
-.skip{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:10px 16px;z-index:99}
-.skip:focus{left:8px;top:8px}
-:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:4px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:14px 26px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font:inherit;transition:transform .35s cubic-bezier(.22,1,.36,1),background .25s,color .25s}
-.btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(0) scale(.98)}
-form label{display:block;font-weight:650;margin:0 0 14px;font-size:.95rem}
-form input,form select,form textarea{width:100%;margin-top:6px;padding:14px 15px;font:inherit;min-height:52px}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.error{font-weight:700}.confirm{margin-top:18px;padding:20px}.confirm p{margin:8px 0 14px;line-height:1.55}
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.22,1,.36,1),transform .8s cubic-bezier(.22,1,.36,1)}
-.reveal.in{opacity:1;transform:none}
-.sticky-cta{display:none}
-@media(max-width:640px){.row{grid-template-columns:1fr}
- .sticky-cta{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;gap:10px}
- .sticky-cta a{flex:1;text-align:center;padding:15px 10px;font-weight:800;text-decoration:none;min-height:52px}
- body{padding-bottom:84px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
-
-:root{--bg:#0a0a0b;--ink:#f4f4f0;--volt:#d8ff3d;--red:#ff3b30;--focus:#d8ff3d;--mut:#b9b9b2}
-body{background:var(--bg);color:var(--ink);font-family:Archivo,system-ui,sans-serif;overflow-x:hidden}
-header{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 5vw;background:rgba(10,10,11,.92);backdrop-filter:blur(10px);border-bottom:3px solid var(--volt)}
-.logo{font-family:'Archivo Black',Archivo,sans-serif;letter-spacing:.02em;font-size:1.05rem}.logo span{color:var(--volt)}
-nav{display:flex;gap:22px;font-weight:700;font-size:.9rem}nav a{text-decoration:none}nav a:hover{color:var(--volt)}
-.head-call{background:var(--volt);color:#0a0a0b;padding:11px 18px;font-weight:900;text-decoration:none;transform:skewX(-8deg)}
-.hero{position:relative;padding:56px 5vw 44px;overflow:hidden;background:radial-gradient(900px 480px at 85% 0%,rgba(216,255,61,.16),transparent 60%),linear-gradient(160deg,#111 0%,#0a0a0b 55%)}
-.hero::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 90px,rgba(255,255,255,.025) 90px 91px);pointer-events:none}
-.kicker{color:var(--volt);font-weight:900;letter-spacing:.28em;text-transform:uppercase;font-size:.78rem;margin:0 0 14px}
-h1{font-family:'Archivo Black',sans-serif;font-size:clamp(3.2rem,11vw,8.5rem);line-height:.88;margin:0;text-transform:uppercase;letter-spacing:-.01em}
-h1 .outline{display:block;color:transparent;-webkit-text-stroke:2.5px var(--ink)}
-h1 .volt{color:var(--volt)}
-.hero-sub{max-width:560px;font-size:1.13rem;line-height:1.6;color:var(--mut);margin:24px 0}
-.proof{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px;padding:0;list-style:none}
-.proof li{border:1.5px solid #3a3a3a;padding:10px 15px;font-weight:800;background:rgba(255,255,255,.04)}
-.proof b{color:var(--volt)}
-.cta-row{display:flex;flex-wrap:wrap;gap:14px;position:relative;z-index:2}
-.btn-main{background:var(--volt);color:#0a0a0b;transform:skewX(-8deg);font-size:1.02rem}.btn-main:hover{background:#fff}
-.btn-ghost{border:2px solid var(--ink);color:var(--ink);background:transparent}
-#pulse{position:absolute;right:-2%;bottom:6%;width:min(58vw,760px);height:190px;opacity:.9;pointer-events:none}
-.marquee{background:var(--volt);color:#0a0a0b;font-family:'Archivo Black',sans-serif;text-transform:uppercase;padding:13px 0;overflow:hidden;white-space:nowrap;transform:rotate(-1.2deg) scale(1.02)}
-.marquee div{display:inline-block;animation:scroll 26s linear infinite}@keyframes scroll{to{transform:translateX(-50%)}}
-section{padding:72px 5vw}
-h2{font-family:'Archivo Black',sans-serif;font-size:clamp(2rem,5.5vw,3.6rem);line-height:1;text-transform:uppercase;margin:0 0 18px}
-.styles{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:34px}
-.style{border:1.5px solid #333;padding:26px;background:linear-gradient(165deg,#171718,#0d0d0e);transition:transform .4s cubic-bezier(.22,1,.36,1),border-color .3s}
-.style:hover{transform:translateY(-6px) skewX(-2deg);border-color:var(--volt)}
-.style .num{color:var(--red);font-family:'Archivo Black';font-size:1.4rem}
-.style h3{margin:12px 0 8px;font-size:1.35rem;text-transform:uppercase}.style p{color:var(--mut);line-height:1.55;margin:0}
-.artists{background:#101010;border-block:3px solid var(--volt)}
-.artist-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:32px}
-.artist{padding:26px;background:#0a0a0b;border:1.5px solid #2c2c2c}
-.artist h3{margin:0 0 6px;font-size:1.25rem;word-break:break-word}.artist p{color:var(--mut);margin:0 0 18px;line-height:1.5}
-.artist button{background:none;border:2px solid var(--volt);color:var(--volt);padding:11px 18px;font:inherit;font-weight:800;cursor:pointer;min-height:48px}
-.artist button:hover{background:var(--volt);color:#000}
-.visit{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:start}
-.visit p{color:var(--mut);line-height:1.65;font-size:1.05rem}.big-line{font-size:clamp(1.5rem,3.4vw,2.3rem);font-weight:900;line-height:1.25;color:var(--ink)}
-.book{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;background:linear-gradient(150deg,#151515,#0a0a0b);border-top:3px solid var(--volt)}
-.book-copy p{color:var(--mut);line-height:1.65}
-form input,form select,form textarea{background:#171718;border:1.5px solid #3d3d3d;color:var(--ink);border-radius:0}
-form .btn-main{width:100%;transform:none}
-.error{color:#ff8a80}.confirm{border:2px solid var(--volt);background:rgba(216,255,61,.08)}
-.btn-alt{background:var(--ink);color:#000}
-footer{padding:34px 5vw 100px;color:#8f8f88;font-size:.88rem;line-height:1.6;border-top:1px solid #262626}
-.sticky-cta a:first-child{background:var(--volt);color:#000}.sticky-cta a:last-child{background:#222;color:#fff;border:1.5px solid #444}
-@media(max-width:820px){nav{display:none}.visit,.book{grid-template-columns:1fr}#pulse{width:100%;opacity:.45}.hero{padding-top:38px}.proof li{flex:1 1 44%;text-align:center;padding:10px 6px;font-size:.94rem}}
-</style></head><body><a class="skip" href="#book">Skip to booking</a>
-<header><div class="logo">ADRENALINE<span>/</span>STUDIOS</div>
-<nav aria-label="Main"><a href="#styles">Styles</a><a href="#artists">Artists</a><a href="#visit">Visit</a></nav>
-<a class="head-call" href="tel:+14027698069">Call the shop</a></header>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0a0a0b;color:#f4f4f0;font-family:'Archivo',sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}img{display:block;max-width:100%}:focus-visible{outline:3px solid #d8ff3d;outline-offset:3px}
+.skip{position:absolute;left:-999px;background:#d8ff3d;color:#0a0a0b;padding:12px 18px;z-index:99;font-weight:900}.skip:focus{left:12px;top:12px}
+#ink{position:fixed;inset:0;pointer-events:none;z-index:2;opacity:.55}
+header{position:sticky;top:0;z-index:50;background:#0a0a0bf0;backdrop-filter:blur(8px);display:flex;justify-content:space-between;align-items:center;padding:14px 4vw;border-bottom:2px solid #d8ff3d}
+header .brand{font-family:'Archivo Black',sans-serif;letter-spacing:.04em}
+header .brand i{color:#d8ff3d;font-style:normal}
+header nav{display:flex;gap:22px;font-weight:800;font-size:.84rem;text-transform:uppercase;letter-spacing:.12em;align-items:center}
+header nav a{text-decoration:none}header nav a:hover{color:#d8ff3d}
+header .call{background:#d8ff3d;color:#0a0a0b!important;padding:12px 18px;transform:skewX(-10deg)}
+@media(max-width:780px){header nav a:not(.call){display:none}}
+main{position:relative;z-index:3}
+/* hero: splatter poster, type slammed over the real wall */
+.hero{position:relative;padding:6vh 4vw 0;overflow:hidden}
+.hero .wall{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%;opacity:.5;filter:saturate(1.15)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0a0a0b66,#0a0a0b 88%)}
+.hero>*{position:relative;z-index:2}
+.hero .kicker{font-family:'IBM Plex Mono',monospace;letter-spacing:.3em;text-transform:uppercase;font-size:.76rem;color:#d8ff3d}
+.hero h1{font-family:'Archivo Black',sans-serif;text-transform:uppercase;font-size:clamp(3.8rem,14.5vw,13rem);line-height:.82;margin:.08em 0 0;transform:skewX(-6deg)}
+.hero h1 .volt{color:#d8ff3d}
+.hero h1 .outline{color:transparent;-webkit-text-stroke:3px #f4f4f0}
+.hero-row{display:flex;flex-wrap:wrap;gap:26px;align-items:flex-end;justify-content:space-between;padding:34px 0 48px}
+.hero-row p{max-width:520px;font-size:1.2rem;line-height:1.6;color:#e8e8e0;margin:0}
+.consult{display:inline-block;background:#d8ff3d;color:#0a0a0b;text-decoration:none;font-weight:900;padding:19px 32px;transform:skewX(-10deg);font-size:1.05rem}
+.consult:hover{background:#f4f4f0}
+.facts{display:flex;flex-wrap:wrap;gap:12px 34px;font-family:'IBM Plex Mono',monospace;font-size:.84rem;color:#b9b9b2;padding:0 4vw 8px}
+.facts b{color:#d8ff3d}
+/* diagonal photo strip */
+.strip{display:flex;gap:16px;overflow-x:auto;padding:28px 4vw 12px;scroll-snap-type:x mandatory;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip figure{margin:0;flex:0 0 min(74vw,440px);scroll-snap-align:start;clip-path:polygon(0 0,100% 0,96% 100%,0 100%)}
+.strip img{width:100%;height:300px;object-fit:cover}
+.strip figcaption,.gal figcaption{font-family:'IBM Plex Mono',monospace;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:#8f8f88;padding-top:10px}
+.credit{padding:6px 4vw 0;font-size:.84rem;color:#8f8f88}
+section{padding:76px 4vw 8px;max-width:1380px;margin:auto}
+.kicker{font-family:'IBM Plex Mono',monospace;letter-spacing:.3em;text-transform:uppercase;font-size:.76rem;color:#d8ff3d}
+h2{font-family:'Archivo Black',sans-serif;text-transform:uppercase;font-size:clamp(2.6rem,8vw,6rem);line-height:.9;margin:12px 0 16px;transform:skewX(-4deg)}
+h2 .volt{color:#d8ff3d}
+.lede{font-size:1.14rem;line-height:1.65;color:#c9c9c2;max-width:680px}
+/* flash wall */
+.flashwall{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:32px;perspective:900px}
+.flash{position:relative;border:2px solid #2c2c2c;background:#151515;color:#f4f4f0;padding:26px 16px 20px;cursor:pointer;font:inherit;text-align:center;transition:transform .5s cubic-bezier(.22,1,.36,1),border-color .3s;clip-path:polygon(0 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%)}
+.flash:hover{transform:rotateY(-9deg) rotateX(4deg) translateY(-6px);border-color:#d8ff3d}
+.flash[aria-pressed="true"]{background:#d8ff3d;color:#0a0a0b;border-color:#d8ff3d;transform:translateY(-6px) rotate(-1.2deg)}
+.flash .glyph{font-size:3.2rem;line-height:1;display:block}
+.flash b{display:block;font-family:'Archivo Black',sans-serif;text-transform:uppercase;margin-top:14px;font-size:.98rem}
+.flash span{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;opacity:.75}
+.flashpick{margin-top:24px;border:2px dashed #d8ff3d;padding:24px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+@media(max-width:680px){.flashpick{grid-template-columns:1fr}}
+.flashpick p{margin:0;line-height:1.65;color:#e8e8e0}
+.flashpick p b{color:#d8ff3d}
+.sizepick{display:flex;gap:10px;flex-wrap:wrap}
+.sizepick button{font:inherit;font-weight:900;background:transparent;color:#f4f4f0;border:2px solid #3a3a3a;padding:13px 18px;cursor:pointer;min-height:50px;transform:skewX(-8deg)}
+.sizepick button[aria-pressed="true"]{background:#f4f4f0;color:#0a0a0b;border-color:#f4f4f0}
+/* styles: slashed rows */
+.styles{margin-top:24px}
+.styles div{display:grid;grid-template-columns:90px 1fr 1.2fr;gap:22px;align-items:baseline;padding:26px 6px;border-bottom:1px solid #2c2c2c}
+.styles .n{font-family:'Archivo Black',sans-serif;color:#d8ff3d;font-size:1.6rem}
+.styles h3{font-family:'Archivo Black',sans-serif;text-transform:uppercase;font-size:clamp(1.5rem,4vw,2.4rem);margin:0}
+.styles p{margin:0;color:#b9b9b2;line-height:1.6}
+@media(max-width:720px){.styles div{grid-template-columns:54px 1fr}.styles p{grid-column:2}}
+/* artists: roster slashes */
+.roster{margin-top:20px}
+.roster button{display:flex;width:100%;justify-content:space-between;align-items:baseline;gap:18px;background:none;border:0;border-bottom:1px solid #2c2c2c;color:#f4f4f0;padding:20px 4px;cursor:pointer;text-align:left;font:inherit}
+.roster b{font-family:'Archivo Black',sans-serif;text-transform:uppercase;font-size:clamp(1.6rem,5.5vw,3.4rem);line-height:1;transition:transform .45s cubic-bezier(.22,1,.36,1),color .3s}
+.roster span{font-family:'IBM Plex Mono',monospace;color:#8f8f88;font-size:.8rem;text-align:right}
+.roster button:hover b,.roster button[aria-pressed="true"] b{color:#d8ff3d;transform:translateX(12px) skewX(-6deg)}
+/* gallery: torn collage */
+.gal{display:grid;grid-template-columns:repeat(12,1fr);gap:16px;margin-top:28px}
+.gal figure{margin:0}.gal img{width:100%;height:100%;min-height:260px;object-fit:cover}
+.gal .a{grid-column:1/8;clip-path:polygon(0 0,100% 0,97% 100%,0 100%)}
+.gal .b{grid-column:8/13;margin-top:56px;clip-path:polygon(3% 0,100% 0,100% 100%,0 100%)}
+.gal .c{grid-column:2/7}.gal .d{grid-column:7/13}
+@media(max-width:720px){.gal figure{grid-column:1/13!important;margin-top:0!important}}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:26px}
+@media(max-width:760px){.visit{grid-template-columns:1fr}}
+.visit .big{font-family:'Archivo Black',sans-serif;font-size:clamp(2rem,5.5vw,3.6rem);text-transform:uppercase;line-height:.95}
+.visit p{color:#c9c9c2;line-height:1.7}
+/* booking */
+.book{margin:80px 4vw 0;max-width:1280px;margin-inline:auto;background:#d8ff3d;color:#0a0a0b;padding:clamp(28px,5vw,56px);clip-path:polygon(0 0,100% 0,100% calc(100% - 34px),calc(100% - 34px) 100%,0 100%)}
+.book h2{color:#0a0a0b}.book .sub{line-height:1.65;max-width:640px;font-weight:600}
+form{display:grid;grid-template-columns:1fr 1fr;gap:20px 26px;margin-top:28px}
+.field.full{grid-column:1/3}@media(max-width:680px){form{grid-template-columns:1fr}.field.full{grid-column:auto}}
+label{display:block;font-weight:900;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:8px}
+input,select,textarea{width:100%;font:inherit;font-weight:600;padding:16px;min-height:56px;background:#f4f4f0;border:2px solid #0a0a0b;color:#0a0a0b;border-radius:0}
+.submit{grid-column:1/3;background:#0a0a0b;color:#d8ff3d;border:0;padding:21px;font:inherit;font-weight:900;font-size:1.08rem;cursor:pointer;min-height:62px;text-transform:uppercase;letter-spacing:.06em}
+@media(max-width:680px){.submit{grid-column:auto}}
+.submit:hover{background:#262626}
+#formError{grid-column:1/3;font-weight:900;color:#8f0f08}
+.confirm{grid-column:1/3;background:#0a0a0b;color:#f4f4f0;padding:24px;display:none}
+.confirm.show{display:block}
+.confirm a{display:inline-block;margin-top:14px;background:#d8ff3d;color:#0a0a0b;font-weight:900;padding:16px 26px;text-decoration:none;transform:skewX(-8deg)}
+footer{position:relative;z-index:3;padding:54px 4vw 110px;color:#8f8f88;line-height:1.7;font-size:.92rem;max-width:1380px;margin:auto}
+.stickybar{position:fixed;left:12px;right:12px;bottom:12px;z-index:55;display:none;gap:10px}
+.stickybar a{flex:1;text-align:center;text-decoration:none;font-weight:900;padding:16px 8px;background:#f4f4f0;color:#0a0a0b}
+.stickybar a+a{background:#d8ff3d}
+@media(max-width:720px){.stickybar{display:flex}.hero h1{font-size:13.6vw;letter-spacing:-.02em}header .brand{font-size:.92rem}header .call{padding:10px 12px}}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.22,1,.36,1)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}#ink{display:none}}
+</style></head><body>
+<a class="skip" href="#book">Skip to booking</a>
+<canvas id="ink" aria-hidden="true"></canvas>
+<header><span class="brand">ADRENALINE<i>/</i>STUDIOS</span>
+<nav aria-label="Sections"><a href="#flash">Flash</a><a href="#styles">Styles</a><a href="#artists">Artists</a><a href="#visit">Visit</a><a class="call" href="tel:+14027698069">Call the shop</a></nav></header>
 <main>
 <div class="hero">
- <p class="kicker">Des Moines · Open daily 10 AM – 10 PM</p>
- <h1>Adrenaline<span class="outline">Studios</span><span class="volt">Tattoo</span></h1>
- <p class="hero-sub">Portraits, fine line, freehand and full custom color — drawn for your body, not pulled off a wall. Walk in with an idea, leave with a plan.</p>
- <ul class="proof"><li>★ <b>5.0</b> · 173 reviews</li><li><b>4,818</b> on Instagram</li><li>Open <b>7 days</b> · 10–10</li><li>Tattoo <b>+ piercing</b></li></ul>
- <div class="cta-row"><a class="btn btn-main" href="#book">Book a consult →</a><a class="btn btn-ghost" href="#artists">Meet the artists</a></div>
- <canvas id="pulse" aria-hidden="true"></canvas>
+<img class="wall" src="https://cdn6.localdatacdn.com/images/9391831/preview.jpg" alt="" aria-hidden="true" fetchpriority="high">
+<p class="kicker">Des Moines · Open daily 10 AM – 10 PM</p>
+<h1>Adrenaline<br><span class="outline">Studios</span><br><span class="volt">Tattoo</span></h1>
+<div class="hero-row">
+<p>Portraits, fine line, freehand and full custom color — drawn for your body, not pulled off a wall. Walk in with an idea, leave with a plan.</p>
+<a class="consult" href="#book">Book a consult →</a>
 </div>
-<div class="marquee" aria-hidden="true"><div>Portraits ✦ Fine line ✦ Freehand ✦ Custom color ✦ Piercing ✦ Portraits ✦ Fine line ✦ Freehand ✦ Custom color ✦ Piercing ✦&nbsp;</div></div>
-<section id="styles" class="reveal"><p class="kicker">What we do</p><h2>Built around<br>your idea</h2>
- <div class="styles">
-  <article class="style"><div class="num">01</div><h3>Portraits</h3><p>Likeness work that has to read from across the room — planned around contrast and placement first.</p></article>
-  <article class="style"><div class="num">02</div><h3>Fine line</h3><p>Delicate, clean linework sized so it still reads years from now, not just on day one.</p></article>
-  <article class="style"><div class="num">03</div><h3>Freehand</h3><p>Drawn straight onto skin so the piece moves with your anatomy instead of fighting it.</p></article>
-  <article class="style"><div class="num">04</div><h3>Custom color</h3><p>Full-color custom work, built from your references into something nobody else is wearing.</p></article>
- </div></section>
-<section id="artists" class="artists reveal"><p class="kicker">The crew</p><h2>Pick your artist</h2>
- <div class="artist-grid">
-  <article class="artist"><h3>Jeremiah Kerby</h3><p>Owner / lead artist · @jkerbyart360</p><button data-artist="Jeremiah Kerby (owner / lead artist)">Book with Jeremiah</button></article>
-  <article class="artist"><h3>@tattoobenjibeats</h3><p>Tattoo artist — see recent work on Instagram.</p><button data-artist="@tattoobenjibeats">Book with this artist</button></article>
-  <article class="artist"><h3>@stewy_tats</h3><p>Tattoo artist — see recent work on Instagram.</p><button data-artist="@stewy_tats">Book with this artist</button></article>
-  <article class="artist"><h3>@liv.stabs</h3><p>Piercer — ask about piercing availability in your request.</p><button data-artist="@liv.stabs (piercing)">Ask about piercing</button></article>
-  <article class="artist"><h3>@toxin636</h3><p>Apprentice artist.</p><button data-artist="@toxin636 (apprentice)">Book with this artist</button></article>
-  <article class="artist"><h3>Not sure yet?</h3><p>Send the idea. We&rsquo;ll match it to the right chair.</p><button data-artist="First available / help me choose">Match me</button></article>
- </div></section>
-<section id="visit" class="visit reveal"><div><p class="kicker">Visit</p><h2>2305 Easton Blvd</h2>
- <p class="big-line">Des Moines, IA 50317<br>Open daily, 10 AM – 10 PM</p></div>
- <div><p>Questions before you commit? Call <a href="tel:+14027698069"><strong>(402) 769-8069</strong></a> or follow the shop at <a href="https://www.instagram.com/adrstudiostat2/" rel="noopener"><strong>@adrstudiostat2</strong></a> for fresh work.</p>
- <p>Minimum and final price depend on size, placement and detail — confirmed with your artist before your appointment, never guessed at the counter.</p></div></section>
+</div>
+<div class="facts"><span><b>★ 5.0</b> · 173 reviews</span><span><b>4,818</b> on Instagram</span><span>Open <b>7 days · 10–10</b></span><span>Tattoo <b>+ piercing</b></span></div>
 
-<section id="book" class="book" aria-labelledby="book-h">
- <div class="book-copy"><p class="kicker">Booking request</p><h2 id="book-h">Tell us the piece.<br>We&rsquo;ll talk placement, size &amp; timing.</h2>
- <p>Send the idea, placement and rough size. That&rsquo;s enough for the right artist to reply with next steps and a real quote.</p><p class="book-note">No deposit is taken on this page. The shop confirms artist, price and time with you directly before anything is locked in.</p></div>
- <form id="bookForm" novalidate>
-  <div class="row"><label>Your name *<input id="in-name" name="name" autocomplete="name" required placeholder="Full name"></label>
-  <label>Phone *<input id="in-phone" name="phone" type="tel" autocomplete="tel" required placeholder="(515) 555-0100"></label></div>
-  <label>Artist<select id="in-artist" name="artist"><option>First available / help me choose</option><option>Jeremiah Kerby (owner / lead artist)</option><option>@tattoobenjibeats</option><option>@stewy_tats</option><option>@liv.stabs (piercing)</option><option>@toxin636 (apprentice)</option></select></label>
-  <label>Tattoo idea *<textarea id="in-idea" name="idea" rows="3" required placeholder="What are you picturing? Reference details help."></textarea></label>
-  <div class="row"><label>Placement<input id="in-placement" name="placement" placeholder="Forearm, calf, back…"></label>
-  <label>Approx. size<input id="in-size" name="size" placeholder="e.g. 4 × 6 in"></label></div>
-  <label>Preferred date<input id="in-date" name="date" type="date"></label>
-  <p id="formError" class="error" role="alert" hidden></p>
-  <button class="btn btn-main" type="submit">Request my appointment</button>
-  <div id="confirmBox" class="confirm" tabindex="-1" aria-live="polite" hidden>
-    <strong>Request ready ✓</strong><p id="confirmText"></p>
-    <a id="smsLink" class="btn btn-alt" href="#">Text this request to the shop</a>
-    <p class="confirm-note">Tap above to send it from your phone — that&rsquo;s the step that reaches Adrenaline Studios.</p>
-  </div>
- </form>
+<div class="strip" aria-label="Photo strip">
+<figure><img src="https://media.tattooed.co/shops/32011/photos/adrenaline-studios-tattoo-shop-6a7340280da11.webp" alt="The Adrenaline Studios crew and clients inside the shop" loading="lazy"><figcaption>The crew · public listing photo</figcaption></figure>
+<figure><img src="https://cdn.happeningnext.com/events8/banners/f29b38fe5cbb351b5748b55c0bff9daf8e75d9f018add8bca93271bb00cd75d7-rimg-w960-h960-dc735d34-gmir?v=1719353108" alt="Jeremiah Kerby tattooing a client's arm at Adrenaline Studios" loading="lazy"><figcaption>Jeremiah at work · listing photo</figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1568515045052-f9a854d70bfd?auto=format&fit=crop&w=1000&q=80" alt="Tattoo machine on skin, demo photo" loading="lazy"><figcaption>Needle time · demo photo</figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?auto=format&fit=crop&w=1000&q=80" alt="Finished arm tattoo, demo photo" loading="lazy"><figcaption>Healed work · demo photo</figcaption></figure>
+</div>
+<p class="credit">Wall, crew and artist photos are Adrenaline's from public listings. Demo photos are placeholders, swapped for the shop's own at launch.</p>
+
+<section class="rv" id="flash">
+<p class="kicker">The flash wall</p>
+<h2>Pick a design.<br><span class="volt">Make it yours.</span></h2>
+<p class="lede">Flash days are part of the shop's DNA. Tap a design off the wall, choose a size, and it rides along on your booking request — your artist confirms price and placement before anything is locked.</p>
+<div class="flashwall" id="flashWall">
+<button type="button" class="flash" data-design="Lightning bolt" aria-pressed="false"><span class="glyph">⚡</span><b>Lightning bolt</b><span>Bold · quick</span></button>
+<button type="button" class="flash" data-design="Skull" aria-pressed="false"><span class="glyph">💀</span><b>Skull</b><span>Classic · blackwork</span></button>
+<button type="button" class="flash" data-design="Rose" aria-pressed="false"><span class="glyph">🌹</span><b>Rose</b><span>Color or grey</span></button>
+<button type="button" class="flash" data-design="Snake" aria-pressed="false"><span class="glyph">🐍</span><b>Snake</b><span>Wraps placement</span></button>
+<button type="button" class="flash" data-design="Dagger &amp; heart" aria-pressed="false"><span class="glyph">🗡</span><b>Dagger &amp; heart</b><span>Traditional</span></button>
+<button type="button" class="flash" data-design="Script / lettering" aria-pressed="false"><span class="glyph">Aa</span><b>Script</b><span>Your words</span></button>
+<button type="button" class="flash" data-design="Butterfly" aria-pressed="false"><span class="glyph">🦋</span><b>Butterfly</b><span>Fine line</span></button>
+<button type="button" class="flash" data-design="Custom — my own idea" aria-pressed="false"><span class="glyph">✦</span><b>Custom</b><span>Bring references</span></button>
+</div>
+<div class="flashpick">
+<p id="flashRead" aria-live="polite">Nothing off the wall yet. Tap a design — or go custom and describe it in the form.</p>
+<div class="sizepick" role="group" aria-label="Approximate size">
+<button type="button" data-size="Palm-size (~3 in)" aria-pressed="false">Palm</button>
+<button type="button" data-size="Hand-size (~5 in)" aria-pressed="false">Hand</button>
+<button type="button" data-size="Bigger / half-sleeve start" aria-pressed="false">Bigger</button>
+</div>
+</div>
 </section>
-<script>const SHOP='Adrenaline Studios';const SHOP_PHONE='+14027698069';
-const f=document.getElementById('bookForm');
-f.addEventListener('submit',e=>{e.preventDefault();
- const v=id=>document.getElementById(id).value.trim();
- const name=v('in-name'),phone=v('in-phone'),artist=v('in-artist'),idea=v('in-idea'),place=v('in-placement'),size=v('in-size'),date=v('in-date');
- const err=document.getElementById('formError');
- if(!name||phone.replace(/\D/g,'').length<7||!idea){err.textContent='Add your name, a valid phone, and your tattoo idea so the shop can reply.';err.hidden=false;return;}
- err.hidden=true;
- const lines=[`Hi ${SHOP}, I'm ${name}.`,`Artist: ${artist}`,`Idea: ${idea}`,place?`Placement: ${place}`:'',size?`Size: ${size}`:'',date?`Preferred date: ${date}`:'',`Reply to: ${phone}`].filter(Boolean);
- const msg=lines.join('\n');
- document.getElementById('confirmText').textContent=`${name} — ${artist}. ${idea}${place?' · '+place:''}${size?' · '+size:''}${date?' · '+date:''}. We'll reply to ${phone}.`;
- const sms=document.getElementById('smsLink'); sms.href='sms:'+SHOP_PHONE+'?&body='+encodeURIComponent(msg);
- const box=document.getElementById('confirmBox'); box.hidden=false; box.classList.add('show');
- box.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});
- box.focus({preventScroll:true});
-});
-document.querySelectorAll('[data-artist]').forEach(b=>b.addEventListener('click',()=>{
- const s=document.getElementById('in-artist'); s.value=b.dataset.artist;
- document.getElementById('book').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
-}));
-</script>
+
+<section class="rv" id="styles">
+<p class="kicker">What we do</p>
+<h2>Built around<br>your <span class="volt">idea</span></h2>
+<div class="styles">
+<div><span class="n">01</span><h3>Portraits</h3><p>Likeness work that has to read from across the room — planned around contrast and placement first.</p></div>
+<div><span class="n">02</span><h3>Fine line</h3><p>Delicate, clean linework sized so it still reads years from now, not just on day one.</p></div>
+<div><span class="n">03</span><h3>Freehand</h3><p>Drawn straight onto skin so the piece moves with your anatomy instead of fighting it.</p></div>
+<div><span class="n">04</span><h3>Custom color</h3><p>Full-color custom work, built from your references into something nobody else is wearing.</p></div>
+</div>
+</section>
+
+<section class="rv" id="artists">
+<p class="kicker">The crew</p>
+<h2>Pick your<br><span class="volt">artist</span></h2>
+<div class="roster" id="roster">
+<button type="button" data-artist="Jeremiah Kerby (owner / lead artist)" aria-pressed="false"><b>Jeremiah Kerby</b><span>Owner / lead · @jkerbyart360 →</span></button>
+<button type="button" data-artist="@tattoobenjibeats" aria-pressed="false"><b>Benji Beats</b><span>@tattoobenjibeats →</span></button>
+<button type="button" data-artist="@stewy_tats" aria-pressed="false"><b>Stewy</b><span>@stewy_tats →</span></button>
+<button type="button" data-artist="@liv.stabs (piercing)" aria-pressed="false"><b>Liv Stabs</b><span>Piercer · @liv.stabs →</span></button>
+<button type="button" data-artist="@toxin636 (apprentice)" aria-pressed="false"><b>Toxin</b><span>Apprentice · @toxin636 →</span></button>
+<button type="button" data-artist="First available / help me choose" aria-pressed="false"><b>Match me</b><span>Send the idea, we pick the chair →</span></button>
+</div>
+</section>
+
+<section class="rv" id="gallery">
+<p class="kicker">Fresh work</p>
+<h2>Inside<br>the <span class="volt">studio</span></h2>
+<div class="gal">
+<figure class="a"><img src="https://media.tattooed.co/shops/32011/photos/adrenaline-studios-tattoo-shop-6a7340280da11.webp" alt="Artists and clients filling Adrenaline Studios" loading="lazy"><figcaption>Full house · public listing photo</figcaption></figure>
+<figure class="b"><img src="https://cdn.stayhappening.com/events7/banners/c489227c0dc9dfe3e5cf5c4da44244eb74f702404f7b570b8c12d3258bb7c552-rimg-w1200-h901-dc302e2d-gmir?v=1761418539" alt="The Adrenaline Studios team in front of the shop wall" loading="lazy"><figcaption>The team · listing photo</figcaption></figure>
+<figure class="c"><img src="https://images.unsplash.com/photo-1568515045052-f9a854d70bfd?auto=format&fit=crop&w=1000&q=80" alt="Gloved hands running a tattoo machine, demo photo" loading="lazy"><figcaption>Line work · demo photo</figcaption></figure>
+<figure class="d"><img src="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?auto=format&fit=crop&w=1000&q=80" alt="Large finished back piece, demo photo" loading="lazy"><figcaption>Big pieces · demo photo</figcaption></figure>
+</div>
+</section>
+
+<section class="rv" id="visit">
+<p class="kicker">Visit</p>
+<div class="visit">
+<div class="big">2305 Easton Blvd<br>Des Moines, IA 50317</div>
+<div><p><b>Open daily, 10 AM – 10 PM.</b> Questions before you commit? Call <a href="tel:+14027698069"><b>(402) 769-8069</b></a> or follow <b>@adrstudiostat2</b> for fresh work.</p>
+<p>Minimum and final price depend on size, placement and detail — confirmed with your artist before your appointment, never guessed at the counter.</p></div>
+</div>
+</section>
+
+<section class="book rv" id="book" aria-labelledby="book-h">
+<h2 id="book-h">Tell us the piece.</h2>
+<p class="sub">Send the idea, placement and rough size. That's enough for the right artist to reply with next steps and a real quote. No deposit is taken on this page — the shop confirms artist, price and time with you directly.</p>
+<form id="bookForm">
+<div class="field"><label for="in-name">Your name *</label><input id="in-name" autocomplete="name" required placeholder="Full name"></div>
+<div class="field"><label for="in-phone">Phone *</label><input id="in-phone" type="tel" autocomplete="tel" required placeholder="Your phone number"></div>
+<div class="field"><label for="in-artist">Artist</label><select id="in-artist"><option>First available / help me choose</option><option>Jeremiah Kerby (owner / lead artist)</option><option>@tattoobenjibeats</option><option>@stewy_tats</option><option>@liv.stabs (piercing)</option><option>@toxin636 (apprentice)</option></select></div>
+<div class="field"><label for="in-placement">Placement</label><input id="in-placement" placeholder="e.g. left forearm"></div>
+<div class="field full"><label for="in-idea">Tattoo idea *</label><textarea id="in-idea" rows="4" required placeholder="Design, style, references — or the flash you tapped above"></textarea></div>
+<div class="field"><label for="in-size">Approx. size</label><input id="in-size" placeholder="e.g. palm-size"></div>
+<div class="field"><label for="in-date">Preferred date</label><input id="in-date" type="date"></div>
+<p id="formError" role="alert" hidden></p>
+<button class="submit" type="submit">Request my appointment</button>
+<div class="confirm" id="confirmBox" tabindex="-1"><b>Request ready ✓</b><p id="confirmText"></p><a id="smsLink" href="#">Text this request to the shop</a><p style="color:#b9b9b2">Tap above to send it from your phone — that's the step that reaches Adrenaline Studios.</p></div>
+</form>
+</section>
 </main>
-<footer>Adrenaline Studios Tattoo · 2305 Easton Blvd, Des Moines, IA 50317 · (402) 769-8069 · Daily 10 AM–10 PM<br>
-Rating shown from directory listings citing Google reviews (Dec 2026) — counts move; the standard doesn&rsquo;t.</footer>
-<div class="sticky-cta"><a href="#book">Book a consult</a><a href="tel:+14027698069">Call shop</a></div>
+<footer>Adrenaline Studios Tattoo · 2305 Easton Blvd, Des Moines, IA 50317 · <a href="tel:+14027698069">(402) 769-8069</a><br>
+<small>Concept preview — flash designs are illustrative, pricing confirmed with your artist. Listing photos via public directories; demo photos swapped at launch.</small></footer>
+<div class="stickybar"><a href="#book">Book a consult</a><a href="tel:+14027698069">Call shop</a></div>
 <script>
-(function(){const c=document.getElementById('pulse'),x=c.getContext('2d');const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
-function size(){c.width=c.offsetWidth*2;c.height=c.offsetHeight*2}size();addEventListener('resize',size);
-let t=0;function draw(){const w=c.width,h=c.height;x.clearRect(0,0,w,h);
- x.strokeStyle='rgba(216,255,61,.16)';x.lineWidth=10;x.beginPath();
- for(let i=0;i<=w;i+=6){const p=i/w;const spike=Math.exp(-Math.pow((p-((t*.14)%1.3-.15))*9,2));const y=h*.62-Math.sin(p*22+t*2)*8-spike*h*.48;i?x.lineTo(i,y):x.moveTo(i,y)}x.stroke();
- x.strokeStyle='#d8ff3d';x.lineWidth=3.5;x.stroke();
- x.fillStyle='rgba(255,59,48,.85)';for(let i=0;i<26;i++){const px=(i*197+t*40)%w,py=(i*89)%h;x.beginPath();x.arc(px,py,2+(i%3),0,7);x.fill()}
- t+=.016;if(!reduced)requestAnimationFrame(draw)}draw();})();
-</script><script>const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));</script></body></html>
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+/* ink trail — buttery rAF splatter that follows the pointer */
+const cv=document.getElementById('ink'),ctx=cv.getContext('2d');let drops=[],raf=null,mx=-99,my=-99;
+function sizeCv(){cv.width=innerWidth;cv.height=innerHeight}sizeCv();addEventListener('resize',sizeCv);
+addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;
+ if(reduced)return;
+ for(let i=0;i<2;i++)drops.push({x:mx+(Math.random()-.5)*22,y:my+(Math.random()-.5)*22,r:Math.random()*3.4+.6,a:.5});
+ if(drops.length>140)drops.splice(0,drops.length-140);
+ if(!raf)raf=requestAnimationFrame(drawInk);
+},{passive:true});
+function drawInk(){ctx.clearRect(0,0,cv.width,cv.height);
+ drops=drops.filter(d=>d.a>.012);
+ drops.forEach(d=>{d.a*=.94;d.y+=.35;ctx.beginPath();ctx.arc(d.x,d.y,d.r,0,7);ctx.fillStyle='rgba(216,255,61,'+d.a+')';ctx.fill()});
+ raf=drops.length?requestAnimationFrame(drawInk):null;
+ if(!drops.length)ctx.clearRect(0,0,cv.width,cv.height);
+}
+/* flash sheet picker */
+let design='',size='';
+const read=document.getElementById('flashRead');
+function syncFlash(){
+ if(!design)return;
+ document.getElementById('in-idea').value='Flash pick: '+design+(size?' — '+size:'')+'. ';
+ if(size)document.getElementById('in-size').value=size;
+ read.innerHTML='Off the wall: <b>'+design+'</b>'+(size?' · <b>'+size+'</b>':' — now pick a size')+'. It is on your request below; add placement and send.';
+}
+document.querySelectorAll('.flash').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('.flash').forEach(x=>x.setAttribute('aria-pressed','false'));
+ b.setAttribute('aria-pressed','true');design=b.dataset.design;syncFlash();
+});
+document.querySelectorAll('.sizepick button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('.sizepick button').forEach(x=>x.setAttribute('aria-pressed','false'));
+ b.setAttribute('aria-pressed','true');size=b.dataset.size;
+ if(design)syncFlash();else read.textContent='Size noted: '+size+'. Now tap a design off the wall.';
+});
+document.querySelectorAll('#roster button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('#roster button').forEach(x=>x.setAttribute('aria-pressed','false'));
+ b.setAttribute('aria-pressed','true');document.getElementById('in-artist').value=b.dataset.artist;
+ document.getElementById('book').scrollIntoView({behavior:reduced?'auto':'smooth'});
+});
+const SHOP='Adrenaline Studios',SHOP_PHONE='+14027698069';
+document.getElementById('bookForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const v=id=>document.getElementById(id).value.trim();
+ const name=v('in-name'),phone=v('in-phone'),artist=v('in-artist'),idea=v('in-idea'),place=v('in-placement'),sz=v('in-size'),date=v('in-date');
+ const err=document.getElementById('formError');
+ if(!name||phone.replace(/\D/g,'').length<7||!idea){err.textContent='Add your name, a valid phone, and your tattoo idea so the shop can reply.';err.hidden=false;return}
+ err.hidden=true;
+ const lines=['Hi '+SHOP+", I'm "+name+'.','Artist: '+artist,'Idea: '+idea,place?'Placement: '+place:'',sz?'Size: '+sz:'',date?'Preferred date: '+date:'','Reply to: '+phone].filter(Boolean);
+ document.getElementById('confirmText').textContent=name+' — '+artist+'. '+idea+(place?' · '+place:'')+(sz?' · '+sz:'')+(date?' · '+date:'')+". We'll reply to "+phone+'.';
+ document.getElementById('smsLink').href='sms:'+SHOP_PHONE+'?&body='+encodeURIComponent(lines.join('\n'));
+ const box=document.getElementById('confirmBox');box.classList.add('show');
+ box.scrollIntoView({behavior:reduced?'auto':'smooth',block:'center'});box.focus({preventScroll:true});
+});
+</script></body></html>

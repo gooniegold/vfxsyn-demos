@@ -1,100 +1,257 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Cruzito's Barber Shop — Sioux City</title><meta name="description" content="Haircuts and free Sunday sensory-friendly Inclusive Cuts at 3436 Jones St, Sioux City. Reserve by phone.">
+<title>Cruzito's Barber Shop — Sioux City</title>
+<meta name="description" content="Haircuts and free Sunday sensory-friendly Inclusive Cuts at 3436 Jones St, Sioux City. Everybody leaves fresh. Reserve by phone.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,600&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
-<script>document.documentElement.classList.add("js")</script><style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;-webkit-font-smoothing:antialiased}
-a{color:inherit}img,svg{max-width:100%}:focus-visible{outline:3px solid currentColor;outline-offset:3px}
-.skip{position:absolute;left:-999px;top:0;background:#111;color:#fff;padding:12px 18px;z-index:99}.skip:focus{left:12px;top:12px}
-.js .rv{opacity:0;transform:translateY(22px);transition:opacity .55s cubic-bezier(.22,1,.36,1),transform .8s cubic-bezier(.22,1,.36,1)}
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,600&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#fdf6ec;color:#2e2118;font-family:'Nunito',sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden;transition:background .8s,color .8s}
+a{color:inherit}img{display:block;max-width:100%}:focus-visible{outline:3px solid #c2512f;outline-offset:3px;border-radius:8px}
+.skip{position:absolute;left:-999px;background:#c2512f;color:#fff;padding:12px 18px;z-index:99;font-weight:900}.skip:focus{left:12px;top:12px}
+/* calm mode: the whole page exhales */
+body.calm{background:#eef4f1;color:#233830}
+body.calm .pop{animation:none!important}
+body.calm .hero h1 em{color:#177e70}
+body.calm header{background:#eef4f1ee}
+header{position:sticky;top:0;z-index:50;background:#fdf6ecf2;backdrop-filter:blur(8px);display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;transition:background .8s}
+header .brand{font-family:'Fraunces',serif;font-weight:900;font-size:1.45rem}
+header .brand i{color:#c2512f;font-style:normal}
+header nav{display:flex;gap:22px;font-weight:800;font-size:.9rem;align-items:center}
+header nav a{text-decoration:none}header nav a:hover{color:#c2512f}
+header .call{background:#c2512f;color:#fff!important;padding:12px 20px;border-radius:999px}
+@media(max-width:760px){header nav a:not(.call){display:none}}
+/* hero: arch photo, storybook type */
+.hero{padding:5vh 5vw 0;display:grid;grid-template-columns:1.05fr .95fr;gap:5vw;align-items:center;max-width:1320px;margin:auto}
+.hero .kicker{font-weight:900;letter-spacing:.26em;text-transform:uppercase;font-size:.74rem;color:#177e70}
+.hero h1{font-family:'Fraunces',serif;font-weight:900;font-size:clamp(3.6rem,9.5vw,8.2rem);line-height:.92;margin:14px 0}
+.hero h1 em{font-style:italic;font-weight:600;color:#c2512f;transition:color .8s}
+.hero p{font-size:1.2rem;line-height:1.65;color:#5a4636;max-width:500px}
+.hero .facts{display:flex;flex-wrap:wrap;gap:10px 26px;font-weight:900;margin:22px 0}
+.hero .facts span:before{content:"✂ ";color:#e8833a}
+.reserve{display:inline-block;background:#2e2118;color:#fdf6ec;text-decoration:none;font-weight:900;padding:18px 32px;border-radius:999px;font-size:1.05rem}
+.reserve:hover{background:#c2512f}
+.arch{position:relative;overflow:hidden;border-radius:999px 999px 28px 28px}
+.arch img{width:100%;height:min(72svh,640px);object-fit:cover;object-position:center 12%;border-radius:999px 999px 28px 28px;border:6px solid #2e2118;transform:scale(1.22);transform-origin:center 18%}
+.arch .badge{position:absolute;left:-18px;bottom:34px;background:#f4b942;border:3px solid #2e2118;border-radius:20px;padding:14px 18px;font-weight:900;transform:rotate(-4deg);box-shadow:6px 6px 0 #2e2118;line-height:1.35}
+.pop{animation:floaty 5s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:rotate(-4deg) translateY(0)}50%{transform:rotate(-2deg) translateY(-9px)}}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.arch img{height:52svh}.arch .badge{left:10px}}
+/* wavy divider */
+.wave{display:block;width:100%;height:56px;margin-top:56px}
+/* photo strip: polaroid rail */
+.strip{display:flex;gap:20px;overflow-x:auto;padding:30px 5vw 14px;scroll-snap-type:x mandatory;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip figure{margin:0;flex:0 0 min(70vw,360px);scroll-snap-align:start;background:#fff;padding:12px 12px 8px;border-radius:14px;box-shadow:0 14px 34px #2e211826;transform:rotate(-1.4deg)}
+.strip figure:nth-child(even){transform:rotate(1.6deg)}
+body.calm .strip figure{transform:none}
+.strip img,.strip .crop{width:100%;height:240px;object-fit:cover;border-radius:8px;background-size:200% 200%}
+.strip figcaption,.gal figcaption{font-weight:800;font-size:.82rem;color:#5a4636;padding:10px 4px 4px}
+.credit{padding:6px 5vw 0;font-size:.85rem;color:#8a7458;font-weight:700}
+section{padding:70px 5vw 8px;max-width:1240px;margin:auto}
+.kicker{font-weight:900;letter-spacing:.26em;text-transform:uppercase;font-size:.74rem;color:#177e70}
+h2{font-family:'Fraunces',serif;font-weight:900;font-size:clamp(2.6rem,7vw,5rem);line-height:.96;margin:12px 0 16px}
+h2 em{font-style:italic;font-weight:600;color:#c2512f}
+body.calm h2 em{color:#177e70}
+.lede{font-size:1.16rem;line-height:1.7;color:#5a4636;max-width:680px}
+/* inclusive: the heart, first */
+.inclusive{background:#177e70;color:#fdf6ec;border-radius:36px;padding:clamp(28px,5vw,56px);margin-top:26px;position:relative;overflow:hidden;transition:background .8s}
+body.calm .inclusive{background:#2f6f63}
+.inclusive h2{color:#fdf6ec}.inclusive h2 em{color:#f4b942}
+.inclusive .lede{color:#d7efe9}
+.inclusive .kicker{color:#f4b942}
+/* sensory toggle + quiet picker */
+.calmswitch{display:flex;flex-wrap:wrap;gap:18px;align-items:center;margin:28px 0 8px;background:#fdf6ec;color:#2e2118;border-radius:24px;padding:20px 24px}
+.calmswitch p{margin:0;font-weight:800;line-height:1.5;flex:1;min-width:220px}
+.switch{position:relative;width:92px;height:52px;flex:0 0 auto;border-radius:999px;border:3px solid #2e2118;background:#e8d5b5;cursor:pointer;padding:0}
+.switch i{position:absolute;top:4px;left:5px;width:38px;height:38px;border-radius:50%;background:#c2512f;transition:transform .55s cubic-bezier(.22,1,.36,1),background .4s;display:grid;place-items:center;color:#fff;font-style:normal;font-size:1rem}
+.switch[aria-checked="true"]{background:#d7efe9}
+.switch[aria-checked="true"] i{transform:translateX(40px);background:#177e70}
+.quiet{display:none;margin-top:24px}
+.quiet.on{display:block}
+.quiet h3{font-family:'Fraunces',serif;font-size:1.7rem;margin:0 0 6px}
+.quiet p{color:#d7efe9;line-height:1.65;max-width:620px}
+.slots{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}
+.slots button{font:inherit;font-weight:900;background:transparent;color:#fdf6ec;border:2px solid #fdf6ec99;border-radius:999px;padding:14px 22px;cursor:pointer;min-height:52px}
+.slots button[aria-pressed="true"]{background:#f4b942;color:#2e2118;border-color:#f4b942}
+.needs{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:18px 0}
+.needs label{display:flex;gap:12px;align-items:center;background:#fdf6ec1c;border:1px solid #fdf6ec55;border-radius:16px;padding:16px;font-weight:800;cursor:pointer;line-height:1.4}
+.needs input{width:24px;height:24px;accent-color:#f4b942;flex:0 0 auto}
+.quietread{background:#fdf6ec;color:#2e2118;border-radius:18px;padding:18px 22px;font-weight:800;line-height:1.6}
+/* services: menu board rows */
+.board{margin-top:26px}
+.board a{display:grid;grid-template-columns:56px 1fr auto;gap:18px;align-items:center;padding:24px 10px;border-bottom:2px dashed #e8d5b5;text-decoration:none}
+.board a:hover{background:#fff;border-radius:18px}
+.board .ic{font-size:1.9rem;text-align:center}
+.board h3{margin:0;font-family:'Fraunces',serif;font-size:1.65rem}
+.board p{margin:4px 0 0;color:#5a4636;line-height:1.55}
+.board .go{font-weight:900;color:#c2512f;white-space:nowrap}
+@media(max-width:560px){.board a{grid-template-columns:44px 1fr}.board .go{display:none}}
+/* gallery: scrapbook */
+.gal{display:grid;grid-template-columns:repeat(12,1fr);gap:20px;margin-top:28px}
+.gal figure{margin:0;background:#fff;padding:12px;border-radius:16px;box-shadow:0 14px 34px #2e21181f}
+.gal img,.gal .crop{width:100%;height:100%;min-height:240px;object-fit:cover;border-radius:10px;background-size:200% 200%}
+.gal .a{grid-column:1/8;transform:rotate(-1deg)}.gal .b{grid-column:8/13;transform:rotate(1.4deg);margin-top:44px}
+.gal .c{grid-column:2/7;transform:rotate(1deg)}.gal .d{grid-column:7/13;transform:rotate(-1.2deg)}
+body.calm .gal figure{transform:none}
+@media(max-width:720px){.gal figure{grid-column:1/13!important;margin-top:0!important}}
+/* booking: warm ticket */
+.book{margin:76px 5vw 0;max-width:1160px;margin-inline:auto;background:#2e2118;color:#fdf6ec;border-radius:36px;padding:clamp(28px,5vw,56px)}
+.book h2{color:#fdf6ec}.book h2 em{color:#f4b942}
+.book .sub{color:#e8d5b5;line-height:1.7;max-width:620px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:20px 26px;margin-top:28px}
+.field.full{grid-column:1/3}@media(max-width:680px){form{grid-template-columns:1fr}.field.full{grid-column:auto}}
+label{display:block;font-weight:900;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px;color:#f4b942}
+input,select,textarea{width:100%;font:inherit;font-weight:700;padding:16px 18px;min-height:56px;background:#fdf6ec;border:0;border-radius:16px;color:#2e2118}
+.submit{grid-column:1/3;background:#c2512f;color:#fff;border:0;padding:20px;font:inherit;font-weight:900;font-size:1.08rem;cursor:pointer;min-height:62px;border-radius:999px}
+@media(max-width:680px){.submit{grid-column:auto}}
+.submit:hover{background:#e8833a}
+#formStatus{grid-column:1/3;font-weight:900;color:#f4b942}
+footer{padding:52px 5vw 110px;color:#8a7458;line-height:1.7;font-size:.94rem;font-weight:700;max-width:1240px;margin:auto}
+.stickybar{position:fixed;left:12px;right:12px;bottom:12px;z-index:55;display:none;gap:10px}
+.stickybar a{flex:1;text-align:center;text-decoration:none;font-weight:900;padding:16px 8px;border-radius:999px;background:#2e2118;color:#fdf6ec}
+.stickybar a+a{background:#c2512f;color:#fff}
+@media(max-width:720px){.stickybar{display:flex}}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.22,1,.36,1)}
 .rv.in{opacity:1;transform:none}
-input,select,textarea{width:100%;font:inherit;padding:14px 15px;min-height:52px}
-label{display:block;font-weight:700;margin:0 0 7px} .field{margin-bottom:16px}
-button{font:inherit;cursor:pointer;min-height:54px}
-.stickybar{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:none;gap:10px}
-.stickybar a{flex:1;text-align:center;text-decoration:none;font-weight:800;padding:15px 10px;min-height:52px}
-@media(max-width:760px){.stickybar{display:flex}body{padding-bottom:82px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
-
-body{background:#fdf6ec;color:#2e2118;font-family:'Nunito',sans-serif}
-header{position:sticky;top:0;z-index:40;background:#fdf6ecf0;backdrop-filter:blur(10px);display:flex;justify-content:space-between;align-items:center;padding:15px 5vw;border-bottom:2px solid #f0dfc4}
-header b{font-family:'Fraunces',serif;font-size:1.25rem}header nav{display:flex;gap:20px;font-weight:800;font-size:.9rem}
-header a{text-decoration:none}.callbtn{background:#c2512f;color:#fff!important;padding:11px 18px;border-radius:999px}
-@media(max-width:720px){header nav a:not(.callbtn){display:none}}
-.hero{padding:70px 5vw 30px;max-width:1180px;margin:auto;display:grid;grid-template-columns:1.25fr .75fr;gap:44px;align-items:center}
-@media(max-width:860px){.hero{grid-template-columns:1fr}}
-.eyebrow{color:#177e70;letter-spacing:.28em;text-transform:uppercase;font-size:.74rem;font-weight:900}
-h1{font-family:'Fraunces',serif;font-size:clamp(3.2rem,9vw,6.8rem);line-height:.98;margin:14px 0;font-weight:600}
-h1 em{color:#c2512f}
-.lede{font-size:1.2rem;line-height:1.65;color:#5a4636;max-width:560px}
-.cta{display:inline-block;margin-top:26px;background:#c2512f;color:#fff;text-decoration:none;font-weight:900;padding:17px 32px;border-radius:999px;box-shadow:0 14px 30px #c2512f44}
-.sun{background:radial-gradient(circle at 50% 42%,#f4b942 0 26%,#e8833a 27% 44%,#177e70 45% 62%,#fdf6ec 63%);border-radius:50%;aspect-ratio:1;display:grid;place-items:center;text-align:center;padding:18%}
-.sun b{font-family:'Fraunces',serif;font-size:1.6rem;color:#2e2118;background:#fdf6ecd9;border-radius:999px;padding:10px 20px}
-.proof{display:flex;flex-wrap:wrap;gap:12px;padding:24px 5vw;max-width:1180px;margin:auto}
-.proof span{background:#fff;border:2px solid #f0dfc4;border-radius:999px;padding:10px 18px;font-weight:900}
-.feature{max-width:1180px;margin:26px auto;padding:0 5vw}
-.feature div{background:#177e70;color:#fdf6ec;border-radius:26px;padding:clamp(28px,5vw,52px)}
-.feature h2{font-family:'Fraunces',serif;font-size:clamp(2rem,5vw,3.2rem);margin:0 0 12px}
-.feature p{line-height:1.7;font-size:1.1rem;max-width:700px;margin:0}
-section.wrap{max-width:1180px;margin:auto;padding:48px 5vw 8px}
-h2.sec{font-family:'Fraunces',serif;font-size:clamp(2.1rem,5vw,3.4rem);margin:0 0 10px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:26px}
-.card{background:#fff;border:2px solid #f0dfc4;border-radius:22px;padding:28px}
-.card .dot{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-size:1.3rem}
-.card h3{font-family:'Fraunces',serif;font-size:1.4rem;margin:16px 0 8px}.card p{color:#5a4636;line-height:1.6;margin:0}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:46px;max-width:1180px;margin:auto;padding:56px 5vw 84px}
-@media(max-width:860px){.split{grid-template-columns:1fr}}
-.form{background:#fff;border:2px solid #f0dfc4;border-radius:26px;padding:30px;box-shadow:0 24px 50px #2e211814}
-.form input,.form select,.form textarea{border:2px solid #e8d5b5;border-radius:14px;background:#fdf6ec}
-.form button{width:100%;background:#177e70;color:#fff;border:0;font-weight:900;border-radius:999px}
-a{color:#c2512f}footer{background:#2e2118;color:#e8d5b5;padding:42px 5vw;line-height:1.7}footer a{color:#f4b942}
-.stickybar a{background:#c2512f;color:#fff;border-radius:999px}.stickybar a:last-child{background:#177e70}
-
-</style></head><body><a class="skip" href="#main">Skip to content</a>
-<header><b>Cruzito's</b><nav><a href="#inclusive">Inclusive Cuts</a><a href="#services">Services</a><a href="#book">Book</a><a class="callbtn" href="tel:+17128999111">Call the shop</a></nav></header>
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><span class="brand">Cruzito's<i>.</i></span>
+<nav aria-label="Sections"><a href="#inclusive">Inclusive Cuts</a><a href="#services">Services</a><a href="#gallery">Photos</a><a href="#book">Reserve</a><a class="call" href="tel:+17128999111">Call the shop</a></nav></header>
 <main id="main">
-<section class="hero"><div ><p class="eyebrow">Barber Shop · Sioux City, Iowa</p>
+<div class="hero">
+<div>
+<p class="kicker">Barber Shop · Sioux City, Iowa</p>
 <h1>Everybody<br>leaves <em>fresh.</em></h1>
-<p class="lede">Cruzito's Barber Shop on Jones St — reserve by phone or send a request below. Holiday spots fill fast, so grab yours early.</p>
-<a class="cta" href="#book">Reserve my spot</a></div>
-<div class="sun rv" aria-hidden="true"><b>3436 Jones St</b></div></section>
-<div class="proof rv"><span>★ 5.0 rated</span><span>132+ reviews</span><span>Sioux City local</span><span>Reserve by phone</span></div>
+<p>Cruzito's Barber Shop on Jones St — reserve by phone or send a request below. Holiday spots fill fast, so grab yours early.</p>
+<div class="facts"><span>3436 Jones St</span><span>★ 5.0 · 132+ reviews</span><span>Sioux City local</span></div>
+<a class="reserve" href="#book">Reserve my spot</a>
+</div>
+<div class="arch">
+<img src="https://www.barbershops.net/storage/barber-shop-photos/267320be-3da0-4fc1-952c-a10955688aa4.jpg" alt="Inside Cruzito's Barber Shop — chairs, mirrors and memorabilia on Jones Street" fetchpriority="high" style="object-position:center 18%">
+<div class="badge pop">Free Inclusive Cuts<br>every Sunday ♥</div>
+</div>
+</div>
 
-<section id="inclusive" class="feature rv"><div><h2>Inclusive Cuts Sundays</h2>
-<p>Cruzito's runs free Sunday sensory-friendly cuts for folks who need a calmer chair — quieter shop, patient pace, no rush. Message the shop on Facebook or call <a href="tel:+17128999111" style="color:#f4b942">(712) 899-9111</a> to set one up.</p></div></section>
+<div class="strip" aria-label="Photo strip">
+<figure><div class="crop" role="img" aria-label="Cruzito's shop interior with barber chairs" style="background-image:url('https://cdn6.localdatacdn.com/images/6919240/m_cruzito_s_photo.jpg?q=69f5789e2371a');background-position:0 0"></div><figcaption>The shop · public listing photo</figcaption></figure>
+<figure><div class="crop" role="img" aria-label="A haircut in progress at Cruzito's" style="background-image:url('https://cdn6.localdatacdn.com/images/6919240/m_cruzito_s_photo.jpg?q=69f5789e2371a');background-position:100% 0"></div><figcaption>In the chair · public listing photo</figcaption></figure>
+<figure><div class="crop" role="img" aria-label="Santa getting a beard trim at Cruzito's" style="background-image:url('https://cdn6.localdatacdn.com/images/6919240/m_cruzito_s_photo.jpg?q=69f5789e2371a');background-position:0 100%"></div><figcaption>Even Santa trusts the chair · listing photo</figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1493256338651-d82f7acb2b38?auto=format&fit=crop&w=1000&q=80" alt="Barber tools laid out, demo photo" loading="lazy"><figcaption>The tools · demo photo</figcaption></figure>
+</div>
+<p class="credit">Shop photos are Cruzito's from public listings. Demo photos are placeholders, swapped for the shop's own at launch.</p>
 
-<section id="services" class="wrap"><h2 class="sec rv">What we do</h2><div class="cards">
-<div class="card rv"><div class="dot" style="background:#fbe3d3" aria-hidden="true">✂</div><h3>Haircuts</h3><p>Clean, sharp, and how you asked for it. Tell us the look when you reserve.</p></div>
-<div class="card rv"><div class="dot" style="background:#d7efe9" aria-hidden="true">♥</div><h3>Sensory-friendly cuts</h3><p>Free Sunday Inclusive Cuts in a calmer setting. Call to arrange.</p></div>
-<div class="card rv"><div class="dot" style="background:#fdeed3" aria-hidden="true">★</div><h3>Holiday appointments</h3><p>Spots around the holidays go first — reserve ahead by phone.</p></div>
-</div><p style="color:#5a4636">Haircut pricing: call <a href="tel:+17128999111">(712) 899-9111</a> and we'll tell you straight.</p></section>
+<section class="rv" id="inclusive">
+<div class="inclusive">
+<p class="kicker">All kids · All abilities · All welcome</p>
+<h2>Inclusive Cuts<br><em>Sundays</em></h2>
+<p class="lede">Cruzito's runs free Sunday sensory-friendly cuts for folks who need a calmer chair — quieter shop, patient pace, no rush. Message the shop on Facebook or call <a href="tel:+17128999111"><b>(712) 899-9111</b></a> to set one up.</p>
+<div class="calmswitch">
+<p>Need it calmer? Flip this and the whole page slows down — then pick a quiet Sunday slot and tell us what helps.</p>
+<button class="switch" id="calmSwitch" role="switch" aria-checked="false" aria-label="Sensory-friendly calm mode"><i id="switchIcon">✂</i></button>
+</div>
+<div class="quiet" id="quietPicker">
+<h3>Pick a quiet Sunday</h3>
+<p>Slots are a starting point — the shop confirms your Sunday and keeps the pace yours. Free for children with special needs, run on donations.</p>
+<div class="slots" role="group" aria-label="Quiet Sunday times">
+<button type="button" data-slot="Sunday 10:00 AM" aria-pressed="false">Sun 10:00 AM</button>
+<button type="button" data-slot="Sunday 11:00 AM" aria-pressed="false">Sun 11:00 AM</button>
+<button type="button" data-slot="Sunday 12:00 PM" aria-pressed="false">Sun 12:00 PM</button>
+<button type="button" data-slot="Sunday 1:00 PM" aria-pressed="false">Sun 1:00 PM</button>
+<button type="button" data-slot="Sunday — shop picks the quietest" aria-pressed="false">Quietest you have</button>
+</div>
+<h3>What helps?</h3>
+<div class="needs">
+<label><input type="checkbox" value="quieter shop / low music"> Quieter shop, low music</label>
+<label><input type="checkbox" value="extra time, no rush"> Extra time, no rush</label>
+<label><input type="checkbox" value="parent/caregiver close by"> Parent or caregiver close by</label>
+<label><input type="checkbox" value="breaks during the cut"> Breaks during the cut</label>
+<label><input type="checkbox" value="tablet / comfort item welcome"> Tablet or comfort item</label>
+<label><input type="checkbox" value="first visit — just look around first"> First visit, look around first</label>
+</div>
+<p class="quietread" id="quietRead" aria-live="polite">Calm mode is on. Pick a Sunday above and it lands on your request below — no phone tag needed.</p>
+</div>
+</div>
+</section>
 
-<section id="book" class="split"><div class="rv"><h2 class="sec">Reserve your spot</h2>
-<p style="line-height:1.75;color:#5a4636;font-size:1.08rem">Send a request and the shop confirms your time — or call <a href="tel:+17128999111">(712) 899-9111</a> and reserve on the spot.</p>
-<p style="line-height:1.8"><b>Visit:</b> 3436 Jones St, Sioux City, IA 51104<br><b>Call:</b> <a href="tel:+17128999111">(712) 899-9111</a><br><b>Facebook:</b> Cruzito's Barber Shop</p></div>
-<div class="rv"><form id="bookForm" class="form" data-dest="+17128999111" data-mode="sms">
+<section class="rv" id="services">
+<p class="kicker">What we do</p>
+<h2>Fresh cuts,<br><em>family pace.</em></h2>
+<div class="board">
+<a href="#book" data-service="Haircut"><span class="ic">✂</span><span><h3>Haircuts</h3><p>Clean, sharp, and how you asked for it. Tell us the look when you reserve.</p></span><span class="go">RESERVE →</span></a>
+<a href="#inclusive" id="svcInclusive"><span class="ic">♥</span><span><h3>Sensory-friendly cuts</h3><p>Free Sunday Inclusive Cuts in a calmer setting. Flip calm mode above.</p></span><span class="go">SEE SUNDAYS →</span></a>
+<a href="#book" data-service="Holiday appointment"><span class="ic">★</span><span><h3>Holiday appointments</h3><p>Spots around the holidays go first — reserve ahead by phone.</p></span><span class="go">RESERVE →</span></a>
+</div>
+<p class="credit" style="padding-left:0">Haircut pricing: call (712) 899-9111 and we'll tell you straight.</p>
+</section>
+
+<section class="rv" id="gallery">
+<p class="kicker">The scrapbook</p>
+<h2>Inside<br><em>Cruzito's.</em></h2>
+<div class="gal">
+<figure class="a"><img src="https://www.barbershops.net/storage/barber-shop-photos/267320be-3da0-4fc1-952c-a10955688aa4.jpg" alt="Cruzito's interior with four chairs and wall memorabilia" loading="lazy" style="object-position:center 15%"><figcaption>The room on Jones St · public listing photo</figcaption></figure>
+<figure class="b"><div class="crop" role="img" aria-label="Barber station and chair at Cruzito's" style="background-image:url('https://cdn6.localdatacdn.com/images/6919240/m_cruzito_s_photo.jpg?q=69f5789e2371a');background-position:100% 100%"></div><figcaption>Your station · public listing photo</figcaption></figure>
+<figure class="c"><div class="crop" role="img" aria-label="Santa in the chair at Cruzito's" style="background-image:url('https://cdn6.localdatacdn.com/images/6919240/m_cruzito_s_photo.jpg?q=69f5789e2371a');background-position:0 100%"></div><figcaption>Holiday regular · listing photo</figcaption></figure>
+<figure class="d"><img src="https://images.unsplash.com/photo-1493256338651-d82f7acb2b38?auto=format&fit=crop&w=1200&q=80" alt="Clippers and tools on a barber station, demo photo" loading="lazy"><figcaption>Tools of the trade · demo photo</figcaption></figure>
+</div>
+</section>
+
+<section class="book rv" id="book">
+<h2>Reserve<br>your <em>spot</em></h2>
+<p class="sub">Send a request and the shop confirms your time — or call <a href="tel:+17128999111"><b>(712) 899-9111</b></a> and reserve on the spot. 3436 Jones St, Sioux City, IA 51104 · Facebook: Cruzito's Barber Shop</p>
+<form id="bookForm" data-dest="+17128999111" data-mode="sms">
 <div class="field"><label for="name">Your name *</label><input id="name" name="Name" required autocomplete="name" placeholder="Full name"></div>
 <div class="field"><label for="phone">Phone</label><input id="phone" name="Phone" type="tel" autocomplete="tel" placeholder="Your phone number"></div>
 <div class="field"><label for="service">Service *</label><select id="service" name="Service" required><option value="">Choose one</option><option>Haircut</option><option>Inclusive Cuts (Sunday, sensory-friendly)</option><option>Holiday appointment</option></select></div>
-
-<div class="field"><label for="when">Preferred day / time</label><input id="when" name="Preferred time" placeholder="e.g. Saturday afternoon"></div>
-<div class="field"><label for="notes">Tell us about it</label><textarea id="notes" name="Notes" rows="4" placeholder="Idea, size, placement — or the cut you want"></textarea></div>
-<button type="submit">Send my request →</button><p id="formStatus" role="status" aria-live="polite"></p></form></div></section>
+<div class="field"><label for="when">Preferred day / time</label><input id="when" name="Preferred time" placeholder="e.g. Saturday morning"></div>
+<div class="field full"><label for="notes">Tell us about it</label><textarea id="notes" name="Notes" rows="4" placeholder="The cut you want — or what helps your kiddo feel calm in the chair"></textarea></div>
+<button class="submit" type="submit">Send my request →</button>
+<p id="formStatus" role="status" aria-live="polite"></p>
+</form>
+</section>
 </main>
-<footer>Cruzito's Barber Shop · 3436 Jones St, Sioux City, IA 51104 · <a href="tel:+17128999111">(712) 899-9111</a><br><small>Concept preview — hours and pricing to be confirmed by the shop.</small></footer>
+<footer>Cruzito's Barber Shop · 3436 Jones St, Sioux City, IA 51104 · <a href="tel:+17128999111">(712) 899-9111</a><br>
+<small>Concept preview — hours, Sunday slots and pricing to be confirmed by the shop. Listing photos via public directories; demo photos swapped at launch.</small></footer>
 <div class="stickybar"><a href="tel:+17128999111">Call shop</a><a href="#book">Reserve</a></div>
-
 <script>
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.05,rootMargin:'0px 0px -4% 0px'});
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+/* sensory-friendly calm mode + quiet-hours picker */
+const sw=document.getElementById('calmSwitch'),quiet=document.getElementById('quietPicker'),read=document.getElementById('quietRead');
+let slot='';
+function syncQuiet(){
+ const needs=[...document.querySelectorAll('.needs input:checked')].map(i=>i.value);
+ if(slot){
+  document.getElementById('service').value='Inclusive Cuts (Sunday, sensory-friendly)';
+  document.getElementById('when').value=slot;
+  document.getElementById('notes').value='Inclusive Cuts request — '+slot+(needs.length?'. What helps: '+needs.join('; ')+'.':'.');
+  read.textContent='Locked in on your request: '+slot+(needs.length?' · '+needs.join(' · '):'')+'. Add your name below and send — the shop confirms your Sunday.';
+ }else if(needs.length){
+  read.textContent='Noted: '+needs.join(' · ')+'. Now pick a Sunday time above.';
+ }
+}
+function setCalm(on){
+ document.body.classList.toggle('calm',on);
+ sw.setAttribute('aria-checked',String(on));
+ document.getElementById('switchIcon').textContent=on?'♥':'✂';
+ quiet.classList.toggle('on',on);
+ if(on){document.getElementById('service').value='Inclusive Cuts (Sunday, sensory-friendly)'}
+}
+sw.onclick=()=>setCalm(!document.body.classList.contains('calm'));
+document.querySelectorAll('.slots button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('.slots button').forEach(x=>x.setAttribute('aria-pressed','false'));
+ b.setAttribute('aria-pressed','true');slot=b.dataset.slot;syncQuiet();
+});
+document.querySelectorAll('.needs input').forEach(i=>i.addEventListener('change',syncQuiet));
+document.getElementById('svcInclusive').addEventListener('click',()=>setCalm(true));
+document.querySelectorAll('[data-service]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('service').value=a.dataset.service}));
 document.getElementById('bookForm').addEventListener('submit',function(ev){
  ev.preventDefault();const f=new FormData(this);
  const lines=[...f.entries()].filter(([k,v])=>String(v).trim()).map(([k,v])=>k+': '+v);
- const body=encodeURIComponent('Booking request\n'+lines.join('\n'));
- const dest=this.dataset.dest,mode=this.dataset.mode;
- const url=mode==='mail'?('mailto:'+dest+'?subject='+encodeURIComponent('Booking request')+'&body='+body):('sms:'+dest+'?&body='+body);
- document.getElementById('formStatus').textContent='Opening your '+(mode==='mail'?'email':'messages')+' app with the request filled in — just hit send.';
- window.location.href=url;
+ const body=encodeURIComponent("Booking request — Cruzito's\n"+lines.join('\n'));
+ document.getElementById('formStatus').textContent='Opening your messages app with the request filled in — just hit send.';
+ location.href='sms:'+this.dataset.dest+'?&body='+body;
 });
 </script></body></html>

@@ -1,99 +1,243 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MEN'S ROOM Hair & Beard Parlor — Cedar Rapids</title><meta name="description" content="Five barbers at 1501 1st Ave SE, Cedar Rapids. Pick your barber and book a chair.">
+<title>MEN'S ROOM Hair &amp; Beard Parlor — Cedar Rapids</title>
+<meta name="description" content="Five barbers, one room at 1501 1st Ave SE, Cedar Rapids. See the chair board, pick your barber, book a chair.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;700;800&display=swap" rel="stylesheet">
-<script>document.documentElement.classList.add("js")</script><style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;-webkit-font-smoothing:antialiased}
-a{color:inherit}img,svg{max-width:100%}:focus-visible{outline:3px solid currentColor;outline-offset:3px}
-.skip{position:absolute;left:-999px;top:0;background:#111;color:#fff;padding:12px 18px;z-index:99}.skip:focus{left:12px;top:12px}
-.js .rv{opacity:0;transform:translateY(22px);transition:opacity .55s cubic-bezier(.22,1,.36,1),transform .8s cubic-bezier(.22,1,.36,1)}
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;800&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f6f1e7;color:#141b2e;font-family:'Archivo',sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}img{display:block;max-width:100%}:focus-visible{outline:3px solid #c8102e;outline-offset:3px}
+.skip{position:absolute;left:-999px;background:#c8102e;color:#fff;padding:12px 18px;z-index:99;font-weight:800}.skip:focus{left:12px;top:12px}
+.black{font-family:'Archivo Black',sans-serif}.mono{font-family:'IBM Plex Mono',monospace}
+/* ticker masthead */
+.ticker{background:#141b2e;color:#f6f1e7;overflow:hidden;white-space:nowrap;border-bottom:4px solid #c8102e}
+.ticker div{display:inline-block;padding:9px 0;font-family:'IBM Plex Mono',monospace;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;animation:tick 26s linear infinite}
+@keyframes tick{to{transform:translateX(-50%)}}
+.masthead{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 4vw;border-bottom:2px solid #141b2e}
+.masthead .brand{font-family:'Archivo Black',sans-serif;letter-spacing:.06em}
+.masthead nav{display:flex;gap:24px;font-weight:800;font-size:.82rem;text-transform:uppercase;letter-spacing:.14em}
+.masthead nav a{text-decoration:none}.masthead nav a:hover{color:#c8102e}
+.masthead .call{background:#c8102e;color:#fff;text-decoration:none;font-weight:800;padding:13px 20px;transform:skewX(-8deg)}
+@media(max-width:760px){.masthead nav a:not(.call){display:none}}
+/* hero: front-page headline over the real room */
+.hero{padding:4vh 4vw 0}
+.hero .dateline{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-family:'IBM Plex Mono',monospace;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;border-bottom:1px solid #141b2e66;padding-bottom:12px}
+.hero h1{font-family:'Archivo Black',sans-serif;font-size:clamp(4rem,16.5vw,15rem);line-height:.84;margin:.06em 0 0;text-transform:uppercase}
+.hero h1 .room{color:transparent;-webkit-text-stroke:3px #141b2e}
+.hero h1 .dot{color:#c8102e;-webkit-text-stroke:0}
+.hero-grid{display:grid;grid-template-columns:1.6fr .9fr;gap:0;margin-top:26px;border:2px solid #141b2e}
+.hero-grid figure{margin:0;position:relative;overflow:hidden}
+.hero-grid figure img{width:100%;height:100%;min-height:420px;object-fit:cover;object-position:center 64%}
+.hero-grid figcaption{position:absolute;left:0;bottom:0;background:#141b2e;color:#f6f1e7;font-family:'IBM Plex Mono',monospace;font-size:.7rem;letter-spacing:.14em;padding:9px 14px;text-transform:uppercase}
+.hero-side{background:#1d3a8f;color:#f6f1e7;padding:30px;display:flex;flex-direction:column;gap:18px}
+.hero-side p{font-size:1.18rem;line-height:1.6;margin:0}
+.hero-side .stat{font-family:'Archivo Black',sans-serif;font-size:2.6rem;line-height:1}
+.hero-side .stat small{display:block;font-family:'IBM Plex Mono',monospace;font-size:.7rem;letter-spacing:.24em;margin-top:6px;color:#b9c0d4}
+.bookbtn{margin-top:auto;display:block;text-align:center;background:#f6f1e7;color:#141b2e;text-decoration:none;font-weight:800;padding:19px;font-size:1.05rem}
+.bookbtn:hover{background:#c8102e;color:#fff}
+@media(max-width:820px){.hero-grid{grid-template-columns:1fr}.hero-grid figure img{min-height:300px}}
+/* photo strip: contact sheet */
+.strip{display:flex;gap:0;overflow-x:auto;border:2px solid #141b2e;border-top:0;scroll-snap-type:x mandatory;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip figure{margin:0;flex:0 0 min(68vw,380px);scroll-snap-align:start;border-right:2px solid #141b2e}
+.strip img{width:100%;height:250px;object-fit:cover}
+.strip figcaption{font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;padding:9px 12px;background:#fff}
+.credit{padding:12px 4vw 0;font-size:.82rem;color:#3c4356}
+section{padding:72px 4vw 8px;max-width:1360px;margin:auto}
+.kicker{font-family:'IBM Plex Mono',monospace;letter-spacing:.3em;text-transform:uppercase;font-size:.76rem;color:#c8102e;font-weight:700}
+h2{font-family:'Archivo Black',sans-serif;text-transform:uppercase;font-size:clamp(2.5rem,7.5vw,5.4rem);line-height:.92;margin:12px 0 16px}
+.lede{font-size:1.14rem;line-height:1.65;color:#3c4356;max-width:660px}
+/* chair board: departure board */
+.board{margin-top:30px;background:#141b2e;color:#f6f1e7;border:2px solid #141b2e;box-shadow:12px 12px 0 #c8102e}
+.board-head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:18px 22px;border-bottom:1px solid #f6f1e744;font-family:'IBM Plex Mono',monospace;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase}
+.board-head .live{color:#ff5a70}
+.row{display:grid;grid-template-columns:64px 1.2fr 1fr auto;gap:16px;align-items:center;padding:20px 22px;border-bottom:1px solid #f6f1e722;cursor:pointer;background:none;border-left:0;border-right:0;border-top:0;width:100%;color:inherit;text-align:left;font:inherit}
+.row:last-child{border-bottom:0}
+.row .chair{font-family:'Archivo Black',sans-serif;font-size:1.9rem;color:#f6f1e766}
+.row .who{font-family:'Archivo Black',sans-serif;font-size:clamp(1.25rem,3.6vw,2rem);text-transform:uppercase;line-height:1}
+.row .next{font-family:'IBM Plex Mono',monospace;color:#b9c0d4;font-size:.86rem}
+.row .status{font-family:'IBM Plex Mono',monospace;font-weight:700;font-size:.78rem;letter-spacing:.16em;padding:10px 14px;border:1px solid currentColor;text-transform:uppercase;white-space:nowrap}
+.row[data-state="open"] .status{color:#7be495}.row[data-state="soon"] .status{color:#ffd166}.row[data-state="full"]{opacity:.55}.row[data-state="full"] .status{color:#ff5a70}
+.row:hover,.row[aria-pressed="true"]{background:#1d3a8f}
+.row[aria-pressed="true"] .chair{color:#ffd166}
+.flip{animation:flip .55s cubic-bezier(.22,1,.36,1)}
+@keyframes flip{0%{transform:perspective(700px) rotateX(72deg);opacity:.2}100%{transform:none;opacity:1}}
+.board-foot{padding:16px 22px;font-family:'IBM Plex Mono',monospace;font-size:.8rem;color:#b9c0d4;line-height:1.6}
+@media(max-width:640px){.row{grid-template-columns:44px 1fr auto}.row .next{display:none}}
+/* lineup table */
+.lineup{margin-top:26px;border-top:3px solid #141b2e}
+.lineup button{display:grid;grid-template-columns:70px 1fr auto;gap:18px;align-items:baseline;width:100%;background:none;border:0;border-bottom:1px solid #141b2e44;padding:18px 4px;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.lineup .n{font-family:'IBM Plex Mono',monospace;color:#c8102e;font-weight:700}
+.lineup b{font-family:'Archivo Black',sans-serif;font-size:clamp(1.7rem,5.5vw,3.4rem);text-transform:uppercase;line-height:1}
+.lineup span{font-family:'IBM Plex Mono',monospace;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#3c4356}
+.lineup button:hover b,.lineup button[aria-pressed="true"] b{color:#1d3a8f;transform:translateX(10px)}
+.lineup b{transition:transform .45s cubic-bezier(.22,1,.36,1),color .3s;display:inline-block}
+/* services as classifieds columns */
+.classifieds{display:grid;grid-template-columns:repeat(3,1fr);margin-top:28px;border:2px solid #141b2e}
+.classifieds a{padding:30px;text-decoration:none;border-right:2px solid #141b2e}
+.classifieds a:last-child{border-right:0}
+.classifieds a:hover{background:#141b2e;color:#f6f1e7}
+.classifieds h3{font-family:'Archivo Black',sans-serif;text-transform:uppercase;font-size:1.8rem;margin:0 0 10px}
+.classifieds p{line-height:1.6;margin:0}.classifieds .go{font-family:'IBM Plex Mono',monospace;color:#c8102e;font-weight:700}
+@media(max-width:820px){.classifieds{grid-template-columns:1fr}.classifieds a{border-right:0;border-bottom:2px solid #141b2e}.classifieds a:last-child{border-bottom:0}}
+/* gallery: newspaper photo spread */
+.spread{display:grid;grid-template-columns:repeat(12,1fr);gap:14px;margin-top:28px}
+.spread figure{margin:0}.spread img{width:100%;height:100%;min-height:230px;object-fit:cover;filter:contrast(1.04)}
+.spread figcaption{font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;padding-top:8px;color:#3c4356}
+.spread .a{grid-column:1/6}.spread .b{grid-column:6/13}.spread .c{grid-column:1/9}.spread .d{grid-column:9/13}
+@media(max-width:720px){.spread figure{grid-column:1/13!important}}
+/* booking: ticket stub */
+.book{margin:80px 4vw 0;max-width:1280px;margin-inline:auto;background:#141b2e;color:#f6f1e7;padding:clamp(28px,5vw,56px);position:relative}
+.book:before{content:"ADMIT ONE — CHAIR RESERVED ON CONFIRMATION";position:absolute;top:18px;right:22px;font-family:'IBM Plex Mono',monospace;font-size:.66rem;letter-spacing:.26em;color:#ffd166}
+.book h2{color:#f6f1e7}.book .sub{color:#b9c0d4;line-height:1.65;max-width:620px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:20px 28px;margin-top:28px}
+.field.full{grid-column:1/3}@media(max-width:680px){form{grid-template-columns:1fr}.field.full{grid-column:auto}}
+label{display:block;font-weight:800;font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:8px;color:#b9c0d4}
+input,select,textarea{width:100%;font:inherit;padding:15px;min-height:54px;background:#f6f1e7;border:0;color:#141b2e;border-radius:0}
+.submit{grid-column:1/3;background:#c8102e;color:#fff;border:0;padding:20px;font:inherit;font-weight:800;font-size:1.05rem;cursor:pointer;min-height:60px;text-transform:uppercase;letter-spacing:.08em}
+@media(max-width:680px){.submit{grid-column:auto}}
+.submit:hover{background:#f6f1e7;color:#141b2e}
+#formStatus{grid-column:1/3;font-weight:700;color:#ffd166}
+footer{padding:52px 4vw 110px;color:#3c4356;line-height:1.7;font-size:.92rem;max-width:1360px;margin:auto}
+.stickybar{position:fixed;left:12px;right:12px;bottom:12px;z-index:55;display:none;gap:10px}
+.stickybar a{flex:1;text-align:center;text-decoration:none;font-weight:800;padding:16px 8px;background:#141b2e;color:#f6f1e7}
+.stickybar a+a{background:#c8102e;color:#fff}
+@media(max-width:720px){.stickybar{display:flex}}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.22,1,.36,1)}
 .rv.in{opacity:1;transform:none}
-input,select,textarea{width:100%;font:inherit;padding:14px 15px;min-height:52px}
-label{display:block;font-weight:700;margin:0 0 7px} .field{margin-bottom:16px}
-button{font:inherit;cursor:pointer;min-height:54px}
-.stickybar{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:none;gap:10px}
-.stickybar a{flex:1;text-align:center;text-decoration:none;font-weight:800;padding:15px 10px;min-height:52px}
-@media(max-width:760px){.stickybar{display:flex}body{padding-bottom:82px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
-
-body{background:#f6f1e7;color:#141b2e;font-family:'Archivo',sans-serif}
-header{position:sticky;top:0;z-index:40;background:#141b2e;color:#f6f1e7;display:flex;justify-content:space-between;align-items:center;padding:15px 5vw}
-header b{font-family:'Archivo Black',sans-serif;letter-spacing:.06em}header nav{display:flex;gap:20px;font-size:.82rem;text-transform:uppercase;letter-spacing:.14em;font-weight:700}
-header a{text-decoration:none}.callbtn{background:#c8102e;color:#fff!important;padding:11px 18px;border-radius:6px}
-@media(max-width:720px){header nav a:not(.callbtn){display:none}}
-.stripes{height:14px;background:repeating-linear-gradient(45deg,#c8102e 0 22px,#f6f1e7 22px 44px,#1d3a8f 44px 66px)}
-.hero{padding:64px 5vw 40px;max-width:1260px;margin:auto}
-.eyebrow{color:#c8102e;letter-spacing:.32em;text-transform:uppercase;font-size:.74rem;font-weight:800}
-h1{font-family:'Archivo Black',sans-serif;font-size:clamp(3.4rem,12vw,10.5rem);line-height:.9;margin:14px 0;text-transform:uppercase}
-h1 span{color:#c8102e}
-.lede{max-width:620px;font-size:1.18rem;line-height:1.6;color:#3c4356}
-.cta{display:inline-block;margin-top:26px;background:#141b2e;color:#f6f1e7;text-decoration:none;font-weight:800;padding:17px 32px;border-radius:6px;box-shadow:6px 6px 0 #c8102e}
-.marquee{overflow:hidden;background:#141b2e;color:#f6f1e7;padding:14px 0;white-space:nowrap;font-family:'Archivo Black',sans-serif;text-transform:uppercase;letter-spacing:.08em}
-.marquee div{display:inline-block;animation:mq 26s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
-.proof{display:flex;flex-wrap:wrap;gap:14px;padding:30px 5vw;max-width:1260px;margin:auto}
-.proof span{border:2px solid #141b2e;border-radius:999px;padding:10px 18px;font-weight:800;background:#fff}
-section.wrap{max-width:1260px;margin:auto;padding:44px 5vw}
-h2{font-family:'Archivo Black',sans-serif;font-size:clamp(2rem,5.5vw,3.6rem);text-transform:uppercase;margin:0 0 10px}
-.lineup{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:28px}
-.player{background:#141b2e;color:#f6f1e7;border-radius:14px;padding:26px;position:relative;overflow:hidden}
-.player::after{content:attr(data-n);position:absolute;right:10px;top:2px;font-family:'Archivo Black',sans-serif;font-size:4.4rem;color:#ffffff14}
-.player h3{margin:34px 0 6px;font-size:1.35rem}.player p{color:#b9c0d4;line-height:1.55;margin:0}
-.player .pos{color:#ff5a70;font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;font-weight:800}
-.board{background:#fff;border:2px solid #141b2e;border-radius:16px;padding:clamp(24px,4vw,44px);box-shadow:8px 8px 0 #141b2e}
-.board div{display:flex;justify-content:space-between;gap:18px;padding:18px 0;border-bottom:1px dashed #141b2e33;font-size:1.08rem}
-.board div:last-child{border:0}.board b{color:#c8102e}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:46px}@media(max-width:860px){.split{grid-template-columns:1fr}}
-.form{background:#141b2e;color:#f6f1e7;border-radius:16px;padding:30px}
-.form input,.form select,.form textarea{border:0;border-radius:8px;background:#f6f1e7;color:#141b2e}
-.form button{width:100%;background:#c8102e;color:#fff;border:0;font-weight:800;border-radius:8px}
-a{color:#c8102e}footer{background:#141b2e;color:#b9c0d4;padding:42px 5vw;line-height:1.7}footer a{color:#f6f1e7}
-.stickybar a{background:#c8102e;color:#fff;border-radius:8px}.stickybar a:last-child{background:#141b2e}
-
-</style></head><body><a class="skip" href="#main">Skip to content</a>
-<header><b>MEN'S ROOM</b><nav><a href="#barbers">Barbers</a><a href="#services">Services</a><a href="#book">Book</a><a class="callbtn" href="tel:+13192007777">Call (319) 200-7777</a></nav></header>
-<div class="stripes" aria-hidden="true"></div>
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ticker" aria-hidden="true"><div>Haircuts ✂ Beard work ✂ 1501 1st Ave SE ✂ Cedar Rapids ✂ Walk in or book ahead ✂ Since 2014 ✂ Haircuts ✂ Beard work ✂ 1501 1st Ave SE ✂ Cedar Rapids ✂ Walk in or book ahead ✂ Since 2014 ✂&nbsp;</div></div>
+<header class="masthead"><span class="brand">MEN'S ROOM</span>
+<nav aria-label="Sections"><a href="#board">Chair board</a><a href="#barbers">Lineup</a><a href="#services">Services</a><a href="#gallery">Photos</a><a class="call" href="tel:+13192007777">Call (319) 200-7777</a></nav></header>
 <main id="main">
-<section class="hero"><p class="eyebrow">Hair &amp; Beard Parlor · Cedar Rapids</p>
-<h1>Men's<br><span>Room</span></h1>
-<p class="lede">Five barbers, one room on 1st Ave SE, and hundreds of Cedar Rapids regulars. Pick your barber and get in the chair.</p>
-<a class="cta" href="#book">Book a chair</a></section>
-<div class="marquee" aria-hidden="true"><div>Haircuts ✂ Beard work ✂ 1501 1st Ave SE ✂ Cedar Rapids ✂ Walk in or book ahead ✂ Haircuts ✂ Beard work ✂ 1501 1st Ave SE ✂ Cedar Rapids ✂ Walk in or book ahead ✂ </div></div>
-<div class="proof rv"><span>★ 4.6 rated</span><span>710+ reviews</span><span>5 barbers</span><span>1501 1st Ave SE</span></div>
+<div class="hero">
+<div class="dateline"><span>Cedar Rapids, Iowa</span><span>Hair &amp; Beard Parlor</span><span>Est. 2014</span></div>
+<h1>Men's<br><span class="room">Room</span><span class="dot">.</span></h1>
+<div class="hero-grid">
+<figure><img src="https://www.barbershops.net/storage/barber-shop-photos/0cca447c-e72c-4334-b647-6ae2e650e938.jpg" alt="Inside Men's Room Hair and Beard Parlor, barbers working a row of chairs" fetchpriority="high">
+<figcaption>The room at 1501 1st Ave SE · public listing photo</figcaption></figure>
+<div class="hero-side">
+<p>Five barbers, one room on 1st Ave SE, and hundreds of Cedar Rapids regulars. Pick your barber and get in the chair.</p>
+<div class="stat">★ 4.6<small>710+ reviews</small></div>
+<div class="stat">5<small>barbers on the board</small></div>
+<a class="bookbtn" href="#board">Check the chair board ↓</a>
+</div>
+</div>
+<div class="strip" aria-label="Photo strip">
+<figure><img src="https://s3-media1.fl.yelpcdn.com/bphoto/JOpTSkJhA4IBJim9LOaGFA/l.jpg" alt="Pool table and waiting area inside Men's Room" loading="lazy"><figcaption>Wait by the pool table · listing photo</figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1000&q=80" alt="Barbershop chairs against a brick wall, demo photo" loading="lazy"><figcaption>The chairs · demo photo</figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1000&q=80" alt="Clipper fade in progress, demo photo" loading="lazy"><figcaption>The fade · demo photo</figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1567894340315-735d7c361db0?auto=format&fit=crop&w=1000&q=80" alt="Barber finishing a cut, demo photo" loading="lazy"><figcaption>The finish · demo photo</figcaption></figure>
+</div>
+<p class="credit">Room and pool-table photos are Men's Room's from public listings. Demo photos are placeholders, swapped for the shop's own at launch.</p>
+</div>
 
-<section id="barbers" class="wrap"><h2 class="rv">The lineup</h2><div class="lineup"><div class="player rv" data-n="01"><span class="pos">Barber</span><h3>Jose</h3><p>Request Jose by name, or take the first open chair.</p></div><div class="player rv" data-n="02"><span class="pos">Barber</span><h3>Erik</h3><p>Request Erik by name, or take the first open chair.</p></div><div class="player rv" data-n="03"><span class="pos">Barber</span><h3>Captain Zac</h3><p>Request Zac by name, or take the first open chair.</p></div><div class="player rv" data-n="04"><span class="pos">Barber</span><h3>EJ Denney</h3><p>Request Denney by name, or take the first open chair.</p></div><div class="player rv" data-n="05"><span class="pos">Barber</span><h3>Jesse Vazquez</h3><p>Request Vazquez by name, or take the first open chair.</p></div></div></section>
+<section class="rv" id="board">
+<p class="kicker">The board</p>
+<h2>Who's got<br>a chair?</h2>
+<p class="lede">Today's board, departure-style. Tap a chair to claim that barber on your request — the shop confirms the actual time before you head over.</p>
+<div class="board" id="chairBoard">
+<div class="board-head"><span>Chair · Barber · Next opening</span><span class="live">● Demo board — shop confirms</span></div>
+<div id="boardRows"></div>
+<div class="board-foot" id="boardFoot">Tap an open or soon chair. Full chairs still take requests for later — pick a name in the lineup below.</div>
+</div>
+</section>
 
-<section id="services" class="wrap rv"><h2>Services</h2><div class="board">
-<div><span>Haircut</span><b>Book →</b></div>
-<div><span>Beard work</span><b>Book →</b></div>
-<div><span>Cut + beard</span><b>Book →</b></div>
-</div><p style="color:#3c4356">Pricing and today's hours: call <a href="tel:+13192007777">(319) 200-7777</a>. Some barbers also take bookings through their own pages — the form below reaches the shop.</p></section>
+<section class="rv" id="barbers">
+<p class="kicker">The lineup</p>
+<h2>Pick your<br>barber.</h2>
+<div class="lineup" id="lineup">
+<button type="button" data-name="Jose" aria-pressed="false"><span class="n">01</span><b>Jose</b><span>Request by name →</span></button>
+<button type="button" data-name="Erik" aria-pressed="false"><span class="n">02</span><b>Erik</b><span>Request by name →</span></button>
+<button type="button" data-name="Captain Zac" aria-pressed="false"><span class="n">03</span><b>Captain Zac</b><span>Request by name →</span></button>
+<button type="button" data-name="EJ Denney" aria-pressed="false"><span class="n">04</span><b>EJ Denney</b><span>Request by name →</span></button>
+<button type="button" data-name="Jesse Vazquez" aria-pressed="false"><span class="n">05</span><b>Jesse Vazquez</b><span>Request by name →</span></button>
+</div>
+</section>
 
-<section id="book" class="wrap split"><div class="rv"><h2>Get in<br>the chair</h2>
-<p style="line-height:1.75;color:#3c4356;font-size:1.08rem">Send a request with your barber and preferred time. The shop confirms before you head over.</p>
-<p style="line-height:1.8"><b>Visit:</b> 1501 1st Ave SE, Cedar Rapids, IA<br><b>Call:</b> <a href="tel:+13192007777">(319) 200-7777</a><br><b>Instagram:</b> <a href="https://instagram.com/mensroomhairandbeardparlor">@mensroomhairandbeardparlor</a></p></div>
-<div class="rv"><form id="bookForm" class="form" data-dest="+13192007777" data-mode="sms">
+<section class="rv" id="services">
+<p class="kicker">Services</p>
+<h2>Cut. Beard.<br>Both.</h2>
+<div class="classifieds">
+<a href="#book" data-service="Haircut"><h3>Haircut</h3><p>Traditional cuts, fades, kids welcome. <span class="go">BOOK →</span></p></a>
+<a href="#book" data-service="Beard work"><h3>Beard work</h3><p>Beard trims and razor work, done properly. <span class="go">BOOK →</span></p></a>
+<a href="#book" data-service="Cut + beard"><h3>Cut + beard</h3><p>The full combo in one chair. <span class="go">BOOK →</span></p></a>
+</div>
+<p class="credit" style="padding-left:0">Pricing and today's hours: call (319) 200-7777. Some barbers also take bookings through their own pages — the form below reaches the shop.</p>
+</section>
+
+<section class="rv" id="gallery">
+<p class="kicker">Photo spread</p>
+<h2>Inside<br>the room.</h2>
+<div class="spread">
+<figure class="a"><img src="https://s3-media1.fl.yelpcdn.com/bphoto/JOpTSkJhA4IBJim9LOaGFA/l.jpg" alt="Pool table, couch and barber chair inside Men's Room" loading="lazy"><figcaption>The waiting game · listing photo</figcaption></figure>
+<figure class="b"><img src="https://www.barbershops.net/storage/barber-shop-photos/0cca447c-e72c-4334-b647-6ae2e650e938.jpg" alt="Barbers working down the row of chairs at Men's Room" loading="lazy"><figcaption>Full house · public listing photo</figcaption></figure>
+<figure class="c"><img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1200&q=80" alt="Empty barber chairs, demo photo" loading="lazy"><figcaption>Next chair · demo photo</figcaption></figure>
+<figure class="d"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1000&q=80" alt="Fade detail with clippers, demo photo" loading="lazy"><figcaption>Detail work · demo photo</figcaption></figure>
+</div>
+</section>
+
+<section class="book rv" id="book">
+<h2>Get in<br>the chair</h2>
+<p class="sub">Send a request with your barber and preferred time. The shop confirms before you head over. 1501 1st Ave SE, Cedar Rapids · <a href="tel:+13192007777"><b>(319) 200-7777</b></a> · @mensroomhairandbeardparlor</p>
+<form id="bookForm" data-dest="+13192007777" data-mode="sms">
 <div class="field"><label for="name">Your name *</label><input id="name" name="Name" required autocomplete="name" placeholder="Full name"></div>
 <div class="field"><label for="phone">Phone</label><input id="phone" name="Phone" type="tel" autocomplete="tel" placeholder="Your phone number"></div>
 <div class="field"><label for="service">Service *</label><select id="service" name="Service" required><option value="">Choose one</option><option>Haircut</option><option>Beard work</option><option>Cut + beard</option></select></div>
 <div class="field"><label for="person">Preferred barber</label><select id="person" name="Preferred barber"><option>No preference</option><option>Jose</option><option>Erik</option><option>Captain Zac</option><option>EJ Denney</option><option>Jesse Vazquez</option></select></div>
-<div class="field"><label for="when">Preferred day / time</label><input id="when" name="Preferred time" placeholder="e.g. Saturday afternoon"></div>
-<div class="field"><label for="notes">Tell us about it</label><textarea id="notes" name="Notes" rows="4" placeholder="Idea, size, placement — or the cut you want"></textarea></div>
-<button type="submit">Send booking request →</button><p id="formStatus" role="status" aria-live="polite"></p></form></div></section>
+<div class="field full"><label for="when">Preferred day / time</label><input id="when" name="Preferred time" placeholder="e.g. Saturday morning"></div>
+<div class="field full"><label for="notes">Tell us about it</label><textarea id="notes" name="Notes" rows="4" placeholder="The cut you want, chair you tapped — anything that helps"></textarea></div>
+<button class="submit" type="submit">Send booking request →</button>
+<p id="formStatus" role="status" aria-live="polite"></p>
+</form>
+</section>
 </main>
-<footer>MEN'S ROOM Hair &amp; Beard Parlor · 1501 1st Ave SE, Cedar Rapids, IA · <a href="tel:+13192007777">(319) 200-7777</a><br><small>Concept preview — hours and pricing to be confirmed by the shop.</small></footer>
+<footer>MEN'S ROOM Hair &amp; Beard Parlor · 1501 1st Ave SE, Cedar Rapids, IA · <a href="tel:+13192007777">(319) 200-7777</a><br>
+<small>Concept preview — chair board is a demo, hours and pricing to be confirmed by the shop. Listing photos via public directories; demo photos swapped at launch.</small></footer>
 <div class="stickybar"><a href="tel:+13192007777">Call shop</a><a href="#book">Book a chair</a></div>
-
 <script>
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.05,rootMargin:'0px 0px -4% 0px'});
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+/* chair board — demo states rotate by time of day so it feels alive, shop confirms real openings */
+const barbers=[
+ {name:'Jose',states:['open','soon','full'],next:['Walk in now','~25 min','Booked out today']},
+ {name:'Erik',states:['soon','open','soon'],next:['~15 min','Walk in now','~30 min']},
+ {name:'Captain Zac',states:['full','soon','open'],next:['Booked out today','~20 min','Walk in now']},
+ {name:'EJ Denney',states:['open','full','soon'],next:['Walk in now','Booked out today','~10 min']},
+ {name:'Jesse Vazquez',states:['soon','soon','full'],next:['~35 min','~15 min','Booked out today']}
+];
+const slot=Math.floor(new Date().getHours()/3)%3;
+const rowsEl=document.getElementById('boardRows'),foot=document.getElementById('boardFoot');
+barbers.forEach((b,i)=>{
+ const st=b.states[slot],nx=b.next[slot];
+ const btn=document.createElement('button');btn.type='button';btn.className='row';btn.dataset.state=st;btn.setAttribute('aria-pressed','false');
+ btn.innerHTML='<span class="chair">0'+(i+1)+'</span><span class="who">'+b.name+'</span><span class="next">Next: '+nx+'</span><span class="status">'+(st==='open'?'● Open':st==='soon'?'◐ Soon':'○ Full')+'</span>';
+ btn.onclick=()=>{
+  rowsEl.querySelectorAll('.row').forEach(r=>r.setAttribute('aria-pressed','false'));
+  btn.setAttribute('aria-pressed','true');
+  if(!reduced){btn.classList.remove('flip');void btn.offsetWidth;btn.classList.add('flip')}
+  document.getElementById('person').value=b.name;
+  document.getElementById('when').value=st==='full'?'Later — first opening with '+b.name:'Today — '+nx.toLowerCase()+' with '+b.name;
+  document.getElementById('notes').value='Chair board pick: '+b.name+' ('+(st==='open'?'open now':st==='soon'?'opening '+nx:'full, waitlist')+').';
+  foot.textContent=b.name+' is on your request below. The shop confirms the real time — call (319) 200-7777 if you are already on 1st Ave.';
+  document.getElementById('book').scrollIntoView({behavior:reduced?'auto':'smooth'});
+ };
+ rowsEl.appendChild(btn);
+});
+document.querySelectorAll('#lineup button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('#lineup button').forEach(x=>x.setAttribute('aria-pressed','false'));
+ b.setAttribute('aria-pressed','true');document.getElementById('person').value=b.dataset.name;
+ document.getElementById('book').scrollIntoView({behavior:reduced?'auto':'smooth'});
+});
+document.querySelectorAll('[data-service]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('service').value=a.dataset.service}));
 document.getElementById('bookForm').addEventListener('submit',function(ev){
  ev.preventDefault();const f=new FormData(this);
  const lines=[...f.entries()].filter(([k,v])=>String(v).trim()).map(([k,v])=>k+': '+v);
- const body=encodeURIComponent('Booking request\n'+lines.join('\n'));
- const dest=this.dataset.dest,mode=this.dataset.mode;
- const url=mode==='mail'?('mailto:'+dest+'?subject='+encodeURIComponent('Booking request')+'&body='+body):('sms:'+dest+'?&body='+body);
- document.getElementById('formStatus').textContent='Opening your '+(mode==='mail'?'email':'messages')+' app with the request filled in — just hit send.';
- window.location.href=url;
+ const body=encodeURIComponent("Booking request — Men's Room\n"+lines.join('\n'));
+ document.getElementById('formStatus').textContent='Opening your messages app with the request filled in — just hit send.';
+ location.href='sms:'+this.dataset.dest+'?&body='+body;
 });
 </script></body></html>
