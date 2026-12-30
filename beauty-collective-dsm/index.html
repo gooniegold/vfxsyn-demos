@@ -1,80 +1,195 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Beauty Collective — Des Moines Nails, Facials & Lashes</title><meta name="description" content="Appointment-only beauty collective in Des Moines: builder gel, Gel-X, custom art, spa pedicures, facials, waxing, Korean lash lift."><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Jost:wght@400;600;800&display=swap" rel="stylesheet">
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Beauty Collective — Des Moines Nails, Facials & Lashes</title>
+<meta name="description" content="Structured gel, Gel-X, custom art, spa pedicures, facials, waxing and Korean lash lifts in Des Moines. Appointment only.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,900;1,600;1,900&family=Jost:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:var(--body);background:var(--bg);color:var(--ink);line-height:1.55;overflow-x:hidden}
-a{color:inherit}img{max-width:100%}:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4px}
-.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;color:#000;padding:10px;z-index:99}
-.wrap{width:min(1160px,92%);margin:auto}section{padding:76px 0}
-header{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 86%,transparent);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0}.brand{font-family:var(--disp);font-weight:800;letter-spacing:.02em;text-decoration:none;font-size:1.05rem}
-.links{display:flex;gap:22px;font-size:.92rem}.links a{text-decoration:none;opacity:.85}.links a:hover{opacity:1;text-decoration:underline}
-.cta{white-space:nowrap;display:inline-block;background:var(--acc);color:var(--onacc);border:0;padding:13px 22px;border-radius:999px;font-weight:800;text-decoration:none;cursor:pointer;font:inherit;transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s}
-.cta:hover{transform:translateY(-2px)} .cta:active{transform:scale(.98)} .big{width:100%;padding:17px;font-size:1.05rem}
-.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
-h1{font-family:var(--disp);line-height:.98;letter-spacing:-.02em}h2{font-family:var(--disp);font-size:clamp(2rem,5vw,3.4rem);line-height:1.05;letter-spacing:-.02em}
-.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:.72rem;font-weight:800;color:var(--acc2)}
-.lede{font-size:1.13rem;opacity:.88;max-width:34rem}.proof{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.proof span{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:.88rem;background:var(--card)}
-.proof b{color:var(--acc2)}
-.fan{position:relative;display:flex;justify-content:center;align-items:flex-end;gap:6px;min-height:300px}
-.tip{width:58px;height:230px;background:linear-gradient(100deg,color-mix(in srgb,var(--c) 55%,#fff) 0,var(--c) 34%,color-mix(in srgb,var(--c) 62%,#000) 100%);border-radius:50% 50% 46% 46%/38% 38% 12% 12%;position:relative;transform-origin:50% 100%;box-shadow:inset -10px 0 18px rgba(0,0,0,.28),inset 8px 0 14px rgba(255,255,255,.35),0 24px 34px rgba(0,0,0,.25);animation:sway 5s ease-in-out infinite alternate;animation-delay:var(--d)}
-.tip i{position:absolute;left:13px;top:22px;width:11px;height:118px;border-radius:99px;background:linear-gradient(rgba(255,255,255,.95),rgba(255,255,255,.05));filter:blur(1px)}
-.tip:nth-child(1){transform:rotate(-17deg);height:190px}.tip:nth-child(2){transform:rotate(-8deg);height:222px}.tip:nth-child(4){transform:rotate(8deg);height:222px}.tip:nth-child(5){transform:rotate(17deg);height:190px}
-@keyframes sway{from{margin-bottom:0}to{margin-bottom:9px}}
-.fanbase{position:absolute;bottom:-8px;width:150px;height:26px;border-radius:50%;background:radial-gradient(ellipse,rgba(0,0,0,.35),transparent 70%)}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:34px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);padding:24px;transition:transform .3s cubic-bezier(.22,1,.36,1)}
-.card:hover{transform:translateY(-5px)}.card h3{font-family:var(--disp);font-size:1.25rem;margin-bottom:8px}.card p{opacity:.85;font-size:.96rem}
-.swatch{height:54px;border-radius:14px;margin-bottom:16px;box-shadow:inset 8px 0 14px rgba(255,255,255,.45),inset -10px 0 16px rgba(0,0,0,.25)}
-.bookbox{display:grid;grid-template-columns:1fr 1.15fr;gap:44px;align-items:start}
-form{background:var(--card);border:1px solid var(--line);border-radius:calc(var(--rad) + 8px);padding:28px;box-shadow:0 30px 60px rgba(0,0,0,.14)}
-label{display:block;font-weight:700;font-size:.9rem;margin:14px 0 6px}input,select,textarea{width:100%;padding:14px;border:1.5px solid var(--line);border-radius:12px;font:inherit;background:var(--bg);color:var(--ink)}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.fine{font-size:.85rem;opacity:.75;margin:14px 0}.err{color:#d92d20;font-weight:700;margin-top:10px}
-.done{margin-top:16px;padding:18px;border-radius:14px;background:color-mix(in srgb,var(--acc) 16%,var(--card));border:1.5px solid var(--acc)}
-footer{padding:38px 0 110px;border-top:1px solid var(--line);font-size:.92rem;opacity:.9}
-.stickybar{display:none}
-.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,1,.36,1)}.rv.in{opacity:1;transform:none}
-@media(max-width:760px){.brand{font-size:.92rem}section{padding:54px 0}.links{display:none}.bookbox{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}
-.fan{min-height:240px}.tip{width:46px;height:185px}.tip:nth-child(1),.tip:nth-child(5){height:150px}.tip:nth-child(2),.tip:nth-child(4){height:176px}
-.stickybar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;gap:10px}.stickybar a{flex:1;text-align:center;box-shadow:0 16px 34px rgba(0,0,0,.3)}
-.stickybar .ghost{background:var(--card)}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}.rv{opacity:1;transform:none}}
-body{--bg:#17101f;--ink:#f7eef5;--card:#241631;--line:#46315c;--acc:#e8b4d8;--onacc:#2a1230;--acc2:#f0c987;--disp:"Playfair Display",serif;--body:"Jost",sans-serif;--rad:22px}
-.hero{padding:64px 0 30px}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center}
-h1{font-size:clamp(3.2rem,8vw,6.4rem)}h1 em{color:var(--acc);font-style:italic}
-.arch{background:radial-gradient(circle at 50% 18%,#5b2a63,#241631 68%);border:1px solid var(--line);border-radius:999px 999px 28px 28px;padding:54px 18px 34px}
-.marquee{overflow:hidden;border-block:1px solid var(--line);padding:13px 0;font-family:var(--disp);font-size:1.1rem;white-space:nowrap}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{background:#17101f;color:#f7eef5;font-family:Jost,sans-serif;overflow-x:hidden}
+a{color:inherit}img{display:block;max-width:100%;object-fit:cover}
+.mast{border-bottom:1px solid #46315c;padding:18px 5vw 14px;text-align:center;position:relative}
+.mast .issue{display:flex;justify-content:space-between;font-size:.68rem;letter-spacing:.28em;text-transform:uppercase;color:#e8b4d8}
+.mast h1{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(2.4rem,9vw,6.2rem);line-height:.95;letter-spacing:-.02em;margin:10px 0 4px}
+.mast h1 em{color:#f0c987}
+.mast nav{display:flex;gap:26px;justify-content:center;border-top:1px solid #46315c;margin-top:14px;padding-top:12px;font-size:.78rem;letter-spacing:.24em;text-transform:uppercase}
+.mast nav a{text-decoration:none}.mast nav a:hover{color:#f0c987}
+.hero{position:relative;padding:7vw 5vw 0;min-height:88svh}
+.hero .kicker{letter-spacing:.3em;text-transform:uppercase;font-size:.72rem;color:#f0c987}
+.hero h2{font-family:"Playfair Display",serif;font-size:clamp(3.4rem,13vw,10rem);line-height:.88;font-weight:900;position:relative;z-index:3;mix-blend-mode:normal}
+.hero h2 i{font-style:italic;color:#e8b4d8}
+.hero .ph1{position:absolute;right:4vw;top:9vw;width:min(42vw,520px);aspect-ratio:3/4;z-index:1;filter:saturate(1.05)}
+.hero .ph2{position:absolute;left:46vw;bottom:-4vw;width:min(26vw,300px);aspect-ratio:1;z-index:2;border:6px solid #17101f;transform:rotate(3deg)}
+.hero .lede{position:relative;z-index:3;max-width:34ch;font-size:1.12rem;line-height:1.55;margin-top:34px;background:#17101fd9;padding:14px 0}
+.cta{display:inline-block;background:#f0c987;color:#2a1230;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:16px 26px;text-decoration:none;margin-top:18px;border:0;cursor:pointer;font:inherit}
+.cta.ghost{background:transparent;color:#f7eef5;border:1px solid #e8b4d8;margin-left:10px}
+.proof{display:flex;flex-wrap:wrap;gap:8px 34px;padding:26px 5vw;border-block:1px solid #46315c;margin-top:9vw;font-size:.92rem}
+.proof b{font-family:"Playfair Display",serif;font-size:1.5rem;color:#f0c987}
+.marquee{overflow:hidden;white-space:nowrap;border-bottom:1px solid #46315c;padding:12px 0;font-family:"Playfair Display",serif;font-style:italic;font-size:1.3rem;color:#e8b4d8}
 .marquee div{display:inline-block;animation:mq 26s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
-.visit{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-@media(max-width:760px){.hero-grid{grid-template-columns:1fr}}</style></head><body><a class="skip" href="#book-sec">Skip to booking</a><header><div class="wrap nav"><a class="brand" href="#top">The Beauty Collective ✦ DSM</a><nav class="links" aria-label="Main"><a href="#services">Services</a><a href="#visit">Visit</a><a href="#book-sec">Booking</a></nav><a class="cta" href="#book-sec">Book now</a></div></header><main id="top"><section class="hero"><div class="wrap hero-grid"><div>
-<p class="eyebrow">Appointment only · East University Ave</p><h1>Beauty,<br><em>collectively</em><br>done right.</h1>
-<p class="lede" style="margin:22px 0">Structured gel, Gel-X, custom art, spa pedicures, waxing, facials and Korean lash lifts — one licensed team, one chair that's actually yours.</p>
-<a class="cta" href="#book-sec">Book your chair</a> <a class="cta ghost" href="https://www.instagram.com/_the.beauty.collective_">See the work on Instagram</a>
-<div class="proof"><span><b>4.8 ★</b> · 110 Google reviews</span><span><b>5.0 ★</b> · 18 GlossGenius reviews</span><span>Women / Latina-owned</span><span>Services listed $5–$165 on GlossGenius</span></div></div>
-<div class="arch"><div class="fan " aria-hidden="true"><span class="tip" style="--c:#7b2d5b;--d:0ms"><i></i></span><span class="tip" style="--c:#c65d8f;--d:70ms"><i></i></span><span class="tip" style="--c:#e8b4d8;--d:140ms"><i></i></span><span class="tip" style="--c:#f0c987;--d:210ms"><i></i></span><span class="tip" style="--c:#4a235a;--d:280ms"><i></i></span><span class="fanbase"></span></div></div></div></section>
+section{padding:9vw 5vw}.eyebrow{letter-spacing:.3em;text-transform:uppercase;font-size:.7rem;color:#f0c987}
+h3.big{font-family:"Playfair Display",serif;font-size:clamp(2.4rem,7vw,5rem);line-height:1;font-weight:900;margin:12px 0 30px}
+.index{border-top:1px solid #46315c}
+.index article{display:grid;grid-template-columns:64px 1fr 1.2fr;gap:18px;align-items:baseline;padding:22px 0;border-bottom:1px solid #46315c;transition:padding .35s,background .35s}
+.index article:hover{padding-left:14px;background:#241631}
+.index .no{font-family:"Playfair Display",serif;font-style:italic;color:#f0c987;font-size:1.4rem}
+.index h4{font-family:"Playfair Display",serif;font-size:clamp(1.4rem,3.4vw,2.2rem)}
+.index p{opacity:.82;line-height:1.5}
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;cursor:grab;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip figure{flex:0 0 min(72vw,380px);scroll-snap-align:start}
+.strip img{width:100%;aspect-ratio:3/4}
+.strip figure:nth-child(even){margin-top:44px}
+.strip figcaption{font-family:"Playfair Display",serif;font-style:italic;padding-top:10px;color:#e8b4d8}
+.credit{font-size:.78rem;opacity:.62;margin-top:10px;max-width:62ch;line-height:1.5}
+/* set builder + 3d bottle */
+.builder{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center;background:#241631;margin:0 -5vw;padding:8vw 5vw}
+.stage{perspective:900px;display:grid;place-items:center;min-height:430px;background:radial-gradient(circle at 50% 78%,#e8b4d833,transparent 55%)}
+.bottle{width:132px;height:310px;position:relative;transform-style:preserve-3d;cursor:grab;touch-action:none}
+.bottle:active{cursor:grabbing}
+.bottle .face{position:absolute;inset:84px 0 0;border:2px solid #f7eef566;border-radius:10px 10px 16px 16px;background:linear-gradient(100deg,#ffffff59 0 14%,transparent 34%,#00000038 88%),var(--polish,#c65d8f);backface-visibility:hidden}
+.bottle .f1{transform:translateZ(58px)}.bottle .f2{transform:rotateY(90deg) translateZ(58px);filter:brightness(.78)}
+.bottle .f3{transform:rotateY(180deg) translateZ(58px);filter:brightness(.6)}.bottle .f4{transform:rotateY(270deg) translateZ(58px);filter:brightness(.88)}
+.bottle .cap{position:absolute;left:34px;top:0;width:64px;height:96px;border-radius:6px 6px 2px 2px;background:repeating-linear-gradient(90deg,#0d0814 0 6px,#46315c 6px 9px,#0d0814 9px 15px);transform:translateZ(30px)}
+.bottle .label{position:absolute;left:14px;right:14px;top:158px;background:#f7eef5;color:#2a1230;text-align:center;padding:10px 4px;font-family:"Playfair Display",serif;font-weight:900;transform:translateZ(60px);font-size:.85rem;line-height:1.15}
+.shadow{width:190px;height:26px;background:#0009;border-radius:50%;filter:blur(10px);margin-top:8px}
+.hint{text-align:center;font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;opacity:.65}
+.opts{margin:20px 0}.opts>span{display:block;letter-spacing:.26em;text-transform:uppercase;font-size:.68rem;color:#f0c987;margin-bottom:8px}
+.opts button{background:none;border:0;border-bottom:2px solid transparent;color:#f7eef5;font:inherit;font-size:1.05rem;padding:6px 12px 6px 0;margin-right:10px;cursor:pointer;opacity:.62}
+.opts button[aria-pressed="true"]{opacity:1;border-color:#f0c987;color:#f0c987}
+.swatches button{width:38px;height:38px;border-radius:50%;padding:0;margin-right:8px;border:2px solid #ffffff44}
+.swatches button[aria-pressed="true"]{border-color:#fff;transform:scale(1.14)}
+.nails{display:flex;gap:8px;align-items:flex-end;margin:18px 0 4px}
+.nails i{display:block;width:34px;background:linear-gradient(160deg,#ffffff55,transparent 45%),var(--polish,#c65d8f);transition:height .45s cubic-bezier(.2,.9,.25,1.2),border-radius .45s}
+.price{font-family:"Playfair Display",serif;font-size:clamp(2.2rem,6vw,3.6rem);color:#f0c987}
+.visit{display:grid;grid-template-columns:1.2fr 1fr;gap:5vw;align-items:start}
+.visit img{aspect-ratio:4/5;width:100%}
+.visit address{font-family:"Playfair Display",serif;font-size:clamp(1.8rem,4.6vw,3rem);font-style:normal;line-height:1.25}
+.book{display:grid;grid-template-columns:1fr 1.3fr;gap:6vw;border-top:1px solid #46315c}
+form{display:grid;gap:18px}label{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:#e8b4d8;display:grid;gap:8px}
+input,select,textarea{background:transparent;border:0;border-bottom:1px solid #46315c;color:#f7eef5;padding:12px 2px;font:inherit;width:100%}
+select option{color:#111}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.fine,.err{font-size:.85rem;opacity:.75}.err{color:#ffb3c8}.done{border:1px solid #f0c987;padding:18px;line-height:1.55}
+footer{padding:34px 5vw;border-top:1px solid #46315c;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.85rem}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+@media(max-width:760px){.mast nav{flex-wrap:wrap;gap:10px 18px;font-size:.68rem}.mast .issue span:nth-child(2){display:none}.hero{min-height:0;padding-top:44px}.hero .ph1{position:relative;right:auto;top:auto;width:82vw;margin:26px 0 0 auto}.hero .ph2{display:none}.proof{margin-top:34px}.index article{grid-template-columns:42px 1fr}.index p{grid-column:2}.builder,.visit,.book{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}.mast nav{gap:16px}.cta.ghost{margin-left:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style></head><body>
+<header class="mast">
+<div class="issue"><span>Des Moines, Iowa</span><span>Appointment only</span><span>Est. on E. University</span></div>
+<h1>The Beauty <em>Collective</em></h1>
+<nav><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#builder">Set builder</a><a href="#visit">Visit</a><a href="#book-sec">Book</a></nav>
+</header>
+<main>
+<div class="hero">
+<p class="kicker">Nails · Facials · Lashes · Waxing</p>
+<h2>Beauty,<br><i>collectively</i><br>done right.</h2>
+<img class="ph1" data-parallax="0.06" src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=900&q=80" alt="Manicure in progress under a salon lamp">
+<img class="ph2" data-parallax="-0.04" src="https://images.unsplash.com/photo-1586973762963-9c610b87803d?auto=format&fit=crop&w=700&q=80" alt="Hands with dark red polished nails">
+<p class="lede">Structured gel, Gel-X, custom art, spa pedicures, waxing, facials and Korean lash lifts — one licensed team, one chair that's actually yours.</p>
+<a class="cta" href="#book-sec">Book your chair</a><a class="cta ghost" href="https://www.instagram.com/_the.beauty.collective_">Instagram ↗</a>
+</div>
+<div class="proof"><span><b>4.8★</b> 110 Google reviews</span><span><b>5.0★</b> 18 GlossGenius reviews</span><span>Women / Latina-owned</span><span>Services listed $5–$165 on GlossGenius</span></div>
 <div class="marquee" aria-hidden="true"><div>Builder gel ✦ Gel-X ✦ Custom art ✦ Spa pedicures ✦ Facials ✦ Korean lash lift ✦ Waxing ✦ Builder gel ✦ Gel-X ✦ Custom art ✦ Spa pedicures ✦ Facials ✦ Korean lash lift ✦ Waxing ✦&nbsp;</div></div>
-<section id="services"><div class="wrap"><p class="eyebrow">Services</p><h2>More than a nail appointment.</h2><p class="lede" style="margin-top:14px">Nails are the headline. Skin, lashes and waxing are in the same building, with the same standard.</p><div class="cards"><article class="card rv"><div class="swatch" style="background:linear-gradient(100deg,#c65d8fcc,#c65d8f)"></div><h3>Structured & builder gel</h3><p>Strength that grows with your natural nail — shaped, sealed, glossy for weeks.</p></article><article class="card rv"><div class="swatch" style="background:linear-gradient(100deg,#7b2d5bcc,#7b2d5b)"></div><h3>Acrylic & Gel-X</h3><p>Length with intention. Almond, coffin, square — built to your hand, not a template.</p></article><article class="card rv"><div class="swatch" style="background:linear-gradient(100deg,#e8b4d8cc,#e8b4d8)"></div><h3>Custom nail art</h3><p>Bring the inspo. Chrome, French, hand-painted detail, full sets that turn heads.</p></article><article class="card rv"><div class="swatch" style="background:linear-gradient(100deg,#f0c987cc,#f0c987)"></div><h3>Spa pedicures</h3><p>Soak, scrub, massage, polish. Leave walking lighter than you came in.</p></article><article class="card rv"><div class="swatch" style="background:linear-gradient(100deg,#9d6bc2cc,#9d6bc2)"></div><h3>Facials & waxing</h3><p>Skin reset and clean waxing, handled by licensed pros on the same team.</p></article><article class="card rv"><div class="swatch" style="background:linear-gradient(100deg,#4a235acc,#4a235a)"></div><h3>Korean lash lift</h3><p>Your lashes, lifted. No extensions, no mascara math in the morning.</p></article></div></div></section>
-<section id="visit"><div class="wrap"><p class="eyebrow">Visit</p><h2>Find the collective.</h2><div class="cards visit">
-<article class="card rv"><h3>📍 Des Moines</h3><p>2201 E University Ave<br>Des Moines, IA 50317</p></article>
-<article class="card rv"><h3>Appointment only</h3><p>Every chair is booked ahead — no walk-in guessing, no waiting-room roulette.</p></article>
-<article class="card rv"><h3>@_the.beauty.collective_</h3><p>Fresh sets and openings land on Instagram first. Follow along, then book here.</p></article></div></div></section>
-<section id="book-sec"><div class="wrap bookbox"><div class="rv"><p class="eyebrow">Booking</p><h2>Your chair is waiting.</h2><p class="lede" style="margin-top:16px">Tell us the service and the day. We'll text back to lock the exact time with the right artist.</p></div><form id="book" novalidate>
-<div class="grid2"><div><label for="nm">Your name *</label><input id="nm" name="name" autocomplete="name" required placeholder="Full name"></div>
-<div><label for="ph">Phone *</label><input id="ph" name="phone" type="tel" autocomplete="tel" required placeholder="(515) 555-0100"></div></div>
-<div class="grid2"><div><label for="sv">Service *</label><select id="sv" required><option value="">Choose a service</option><option>Structured / builder gel</option><option>Acrylic set</option><option>Gel-X set</option><option>Custom nail art</option><option>Spa pedicure</option><option>Facial</option><option>Waxing</option><option>Korean lash lift</option></select></div>
-<div><label for="dt">Preferred date *</label><input id="dt" type="date" required></div></div>
-<div><label for="nt">Notes</label><textarea id="nt" rows="3" placeholder="Length, shape, inspo, allergies — anything that helps"></textarea></div>
+
+<section id="services"><p class="eyebrow rv">The index</p><h3 class="big rv">More than a<br>nail appointment.</h3>
+<div class="index">
+<article class="rv"><span class="no">01</span><h4>Structured &amp; builder gel</h4><p>Strength that grows with your natural nail — shaped, sealed, glossy for weeks.</p></article>
+<article class="rv"><span class="no">02</span><h4>Acrylic &amp; Gel-X</h4><p>Length with intention. Almond, coffin, square — built to your hand, not a template.</p></article>
+<article class="rv"><span class="no">03</span><h4>Custom nail art</h4><p>Bring the inspo. Chrome, French, hand-painted detail, full sets that turn heads.</p></article>
+<article class="rv"><span class="no">04</span><h4>Spa pedicures</h4><p>Soak, scrub, massage, polish. Leave walking lighter than you came in.</p></article>
+<article class="rv"><span class="no">05</span><h4>Facials &amp; waxing</h4><p>Skin reset and clean waxing, handled by licensed pros on the same team.</p></article>
+<article class="rv"><span class="no">06</span><h4>Korean lash lift</h4><p>Your lashes, lifted. No extensions, no mascara math in the morning.</p></article>
+</div></section>
+
+<section id="gallery" style="padding-top:0"><p class="eyebrow rv">The spread</p><h3 class="big rv">Drag through<br>the work.</h3>
+<div class="strip" id="strip">
+<figure><img loading="lazy" src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=800&q=80" alt="Manicure in progress"><figcaption>Under the lamp</figcaption></figure>
+<figure><img loading="lazy" src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80" alt="Facial treatment"><figcaption>Skin, reset</figcaption></figure>
+<figure><img loading="lazy" src="https://images.unsplash.com/photo-1586973762963-9c610b87803d?auto=format&fit=crop&w=800&q=80" alt="Dark red manicure"><figcaption>Deep red, always</figcaption></figure>
+<figure><img loading="lazy" src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=800&q=80" alt="Makeup and lashes close up"><figcaption>Lashes, lifted</figcaption></figure>
+<figure><img loading="lazy" src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=800&q=80" alt="Salon interior with black walls"><figcaption>The room</figcaption></figure>
+</div>
+<p class="credit">Demo imagery: Unsplash stock for layout only — swapped for The Beauty Collective's own photos (their Instagram / Google listing) at launch. Stock is not presented as their work.</p>
+</section>
+
+<section id="builder" style="padding-top:0"><div class="builder">
+<div><div class="stage"><div><div class="bottle" id="bottle" role="img" aria-label="Rotating 3D polish bottle. Drag to spin.">
+<div class="face f1"></div><div class="face f2"></div><div class="face f3"></div><div class="face f4"></div><div class="cap"></div><div class="label">THE<br>BEAUTY<br>COLLECTIVE</div>
+</div><div class="shadow"></div></div></div><p class="hint">Drag the bottle · it spins</p></div>
+<div>
+<p class="eyebrow">Signature · Set builder</p><h3 class="big" style="margin-bottom:6px">Build your set.<br>See the range.</h3>
+<div class="nails" id="nails" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<div class="opts" data-group="shape"><span>Shape</span>
+<button aria-pressed="true" data-v="Almond" data-r="50% 50% 8px 8px">Almond</button><button aria-pressed="false" data-v="Coffin" data-r="18% 18% 4px 4px">Coffin</button><button aria-pressed="false" data-v="Square" data-r="4px">Square</button><button aria-pressed="false" data-v="Stiletto" data-r="50% 50% 6px 6px / 90% 90% 6px 6px">Stiletto</button></div>
+<div class="opts" data-group="length"><span>Length</span>
+<button aria-pressed="false" data-v="Short" data-add="0" data-h="46">Short</button><button aria-pressed="true" data-v="Medium" data-add="10" data-h="68">Medium +$10</button><button aria-pressed="false" data-v="Long" data-add="20" data-h="92">Long +$20</button><button aria-pressed="false" data-v="XL" data-add="35" data-h="118">XL +$35</button></div>
+<div class="opts" data-group="art"><span>Art</span>
+<button aria-pressed="true" data-v="Solid color" data-add="0">Solid</button><button aria-pressed="false" data-v="French" data-add="15">French +$15</button><button aria-pressed="false" data-v="Chrome" data-add="15">Chrome +$15</button><button aria-pressed="false" data-v="Hand-painted" data-add="30">Hand-painted +$30</button></div>
+<div class="opts swatches"><span>Polish</span>
+<button aria-label="Rose" aria-pressed="true" data-c="#c65d8f" style="background:#c65d8f"></button><button aria-label="Plum" aria-pressed="false" data-c="#4a235a" style="background:#4a235a"></button><button aria-label="Gold" aria-pressed="false" data-c="#c9973f" style="background:#c9973f"></button><button aria-label="Blush" aria-pressed="false" data-c="#e8b4d8" style="background:#e8b4d8"></button><button aria-label="Noir" aria-pressed="false" data-c="#17101f" style="background:#17101f"></button></div>
+<p class="price" id="price">$55–$70</p>
+<p id="summary">Medium almond · solid color. Estimate only — final price confirmed before we start, inside the $5–$165 menu range.</p>
+<button class="cta" id="useSet" type="button">Book this set →</button>
+</div></div></section>
+
+<section id="visit"><div class="visit">
+<img loading="lazy" src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=900&q=80" alt="Salon interior">
+<div><p class="eyebrow rv">Visit</p><h3 class="big rv">Find the<br>collective.</h3>
+<address>2201 E University Ave<br>Des Moines, IA 50317</address>
+<p style="margin:20px 0;line-height:1.6;opacity:.85">Appointment only. Every chair is booked ahead — no walk-in guessing, no waiting-room roulette.<br><br>Fresh sets and openings land on <a href="https://www.instagram.com/_the.beauty.collective_">@_the.beauty.collective_</a> first.</p>
+<a class="cta ghost" style="margin:0" href="https://www.google.com/maps/search/?api=1&query=The+Beauty+Collective+2201+E+University+Ave+Des+Moines+IA+50317">Directions ↗</a></div>
+</div></section>
+
+<section id="book-sec"><div class="book">
+<div><p class="eyebrow">Booking</p><h3 class="big">Your chair<br>is waiting.</h3><p style="opacity:.85;line-height:1.6">Tell us the service and the day. We'll text back to lock the exact time with the right artist.</p></div>
+<form id="book" novalidate>
+<div class="grid2"><label>Your name *<input id="nm" autocomplete="name" required placeholder="Full name"></label>
+<label>Phone *<input id="ph" type="tel" autocomplete="tel" required placeholder="(515) 555-0100"></label></div>
+<div class="grid2"><label>Service *<select id="sv" required><option value="">Choose a service</option><option>Structured / builder gel</option><option>Acrylic set</option><option>Gel-X set</option><option>Custom nail art</option><option>Spa pedicure</option><option>Facial</option><option>Waxing</option><option>Korean lash lift</option></select></label>
+<label>Preferred date *<input id="dt" type="date" required></label></div>
+<label>Notes<textarea id="nt" rows="3" placeholder="Length, shape, inspo, allergies"></textarea></label>
 <p class="fine">Appointment only. Final price depends on length, art and add-ons — confirmed before we start.</p>
-<button class="cta big" type="submit">Request this appointment →</button>
-<p id="err" class="err" role="alert"></p>
-<div id="done" class="done" role="status" aria-live="polite" hidden></div></form></div></section>
-</main><footer><div class="wrap">The Beauty Collective · 2201 E University Ave, Des Moines, IA 50317 · @_the.beauty.collective_</div></footer><div class="stickybar"><a class="cta ghost" href="https://www.instagram.com/_the.beauty.collective_">Instagram</a><a class="cta" href="#book-sec">Book now</a></div><script>
-const f=document.getElementById('book');const d=document.getElementById('dt');d.min=new Date().toISOString().split('T')[0];
-f.addEventListener('submit',e=>{e.preventDefault();const n=nm.value.trim(),p=ph.value.replace(/\D/g,''),s=sv.value;
-if(!n||p.length<10||!s||!d.value){err.textContent='Add your name, a 10-digit phone, a service, and a date — then send it again.';return}
-err.textContent='';const when=new Date(d.value+'T12:00').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
-done.hidden=false;done.innerHTML='<strong>Request received, '+n.split(' ')[0]+'.</strong><br>'+s+' · '+when+'.<br><span>We\'ll text '+ph.value+' to confirm the exact time. This demo form doesn\'t send yet — your spot is held only after that confirmation text.</span>';
-done.scrollIntoView({behavior:'smooth',block:'center'})});
+<button class="cta" type="submit" style="justify-self:start;margin:0">Request this appointment →</button>
+<p class="err" id="err" role="alert"></p><div class="done" id="done" hidden role="status"></div>
+</form></div></section>
+</main>
+<footer><span>The Beauty Collective · 2201 E University Ave, Des Moines, IA 50317</span><a href="https://www.instagram.com/_the.beauty.collective_">@_the.beauty.collective_</a></footer>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const io=new IntersectionObserver(es=>es.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});
-document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+$$('.rv').forEach(el=>io.observe(el));
+/* parallax */
+const px=$$('[data-parallax]');let tick=false;
+addEventListener('scroll',()=>{if(tick)return;tick=true;requestAnimationFrame(()=>{px.forEach(el=>el.style.translate=`0 ${scrollY*+el.dataset.parallax}px`);tick=false})},{passive:true});
+/* drag strip */
+const strip=$('#strip');let down=false,sx=0,sl=0;
+strip.addEventListener('pointerdown',e=>{down=true;sx=e.clientX;sl=strip.scrollLeft});addEventListener('pointermove',e=>{if(down)strip.scrollLeft=sl-(e.clientX-sx)});addEventListener('pointerup',()=>down=false);
+/* 3d bottle */
+const bottle=$('#bottle');let ry=-18,vel=.6,drag=false,lx=0;
+bottle.addEventListener('pointerdown',e=>{drag=true;lx=e.clientX;bottle.setPointerCapture(e.pointerId)});
+bottle.addEventListener('pointermove',e=>{if(!drag)return;vel=(e.clientX-lx)*.45;ry+=vel;lx=e.clientX});
+bottle.addEventListener('pointerup',()=>drag=false);
+(function spin(){if(!drag){ry+=vel;vel+=(0.55-vel)*.02}bottle.style.transform=`rotateX(-6deg) rotateY(${ry}deg)`;requestAnimationFrame(spin)})();
+/* builder */
+const state={shape:'Almond',length:'Medium',art:'Solid color',add:25};
+function calc(){let add=0;$$('.opts[data-group]').forEach(g=>{const b=g.querySelector('[aria-pressed="true"]');add+=+(b.dataset.add||0)});
+const lo=45+add;$('#price').textContent=`$${lo}–$${lo+15}`;
+$('#summary').textContent=`${state.length} ${state.shape.toLowerCase()} · ${state.art.toLowerCase()}. Estimate only — final price confirmed before we start, inside the $5–$165 menu range.`}
+$$('.opts[data-group]').forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));state[g.dataset.group]=b.dataset.v;
+if(g.dataset.group==='shape')$$('#nails i').forEach(n=>n.style.borderRadius=b.dataset.r);
+if(g.dataset.group==='length')$$('#nails i').forEach((n,i)=>n.style.height=(+b.dataset.h*[.78,1,1.08,.95,.66][i])+'px');
+calc()}));
+$('.swatches').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+$$('.swatches button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+document.documentElement.style.setProperty('--polish',b.dataset.c);bottle.style.setProperty('--polish',b.dataset.c);$('#nails').style.setProperty('--polish',b.dataset.c)});
+$$('#nails i').forEach((n,i)=>{n.style.height=(68*[.78,1,1.08,.95,.66][i])+'px';n.style.borderRadius='50% 50% 8px 8px'});
+calc();
+$('#useSet').onclick=()=>{$('#sv').value='Custom nail art';$('#nt').value=`Set builder: ${state.length} ${state.shape}, ${state.art}. Estimate ${$('#price').textContent}.`;
+document.querySelector('#book-sec').scrollIntoView({behavior:'smooth'})};
+/* booking */
+$('#book').addEventListener('submit',e=>{e.preventDefault();
+const nm=$('#nm').value.trim(),ph=$('#ph').value.trim(),sv=$('#sv').value,dt=$('#dt').value;
+if(!nm||ph.replace(/\D/g,'').length<7||!sv||!dt){$('#err').textContent='Add your name, a real phone, a service and a date.';return}
+$('#err').textContent='';const when=new Date(dt+'T12:00').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
+const d=$('#done');d.hidden=false;d.innerHTML=`<strong>Request received, ${nm.split(' ')[0]}.</strong><br>${sv} · ${when}.<br>We'll text ${ph} to confirm the exact time. This demo form doesn't send yet — your spot is held only after that confirmation text.`;
+d.scrollIntoView({behavior:'smooth',block:'center'})});
 </script></body></html>
