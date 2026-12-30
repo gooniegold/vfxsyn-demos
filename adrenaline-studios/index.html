@@ -1,0 +1,163 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adrenaline Studios Tattoo — Des Moines</title><meta name="description" content="Portraits, fine line, freehand and custom color tattooing in Des Moines. Open daily 10 AM–10 PM.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23fff' font-family='Georgia'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Archivo+Black&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;-webkit-font-smoothing:antialiased}
+a{color:inherit}img,svg,canvas{display:block;max-width:100%}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:10px 16px;z-index:99}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:14px 26px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font:inherit;transition:transform .35s cubic-bezier(.22,1,.36,1),background .25s,color .25s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(0) scale(.98)}
+form label{display:block;font-weight:650;margin:0 0 14px;font-size:.95rem}
+form input,form select,form textarea{width:100%;margin-top:6px;padding:14px 15px;font:inherit;min-height:52px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.error{font-weight:700}.confirm{margin-top:18px;padding:20px}.confirm p{margin:8px 0 14px;line-height:1.55}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.22,1,.36,1),transform .8s cubic-bezier(.22,1,.36,1)}
+.reveal.in{opacity:1;transform:none}
+.sticky-cta{display:none}
+@media(max-width:640px){.row{grid-template-columns:1fr}
+ .sticky-cta{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;gap:10px}
+ .sticky-cta a{flex:1;text-align:center;padding:15px 10px;font-weight:800;text-decoration:none;min-height:52px}
+ body{padding-bottom:84px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+:root{--bg:#0a0a0b;--ink:#f4f4f0;--volt:#d8ff3d;--red:#ff3b30;--focus:#d8ff3d;--mut:#b9b9b2}
+body{background:var(--bg);color:var(--ink);font-family:Archivo,system-ui,sans-serif;overflow-x:hidden}
+header{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 5vw;background:rgba(10,10,11,.92);backdrop-filter:blur(10px);border-bottom:3px solid var(--volt)}
+.logo{font-family:'Archivo Black',Archivo,sans-serif;letter-spacing:.02em;font-size:1.05rem}.logo span{color:var(--volt)}
+nav{display:flex;gap:22px;font-weight:700;font-size:.9rem}nav a{text-decoration:none}nav a:hover{color:var(--volt)}
+.head-call{background:var(--volt);color:#0a0a0b;padding:11px 18px;font-weight:900;text-decoration:none;transform:skewX(-8deg)}
+.hero{position:relative;padding:56px 5vw 44px;overflow:hidden;background:radial-gradient(900px 480px at 85% 0%,rgba(216,255,61,.16),transparent 60%),linear-gradient(160deg,#111 0%,#0a0a0b 55%)}
+.hero::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 90px,rgba(255,255,255,.025) 90px 91px);pointer-events:none}
+.kicker{color:var(--volt);font-weight:900;letter-spacing:.28em;text-transform:uppercase;font-size:.78rem;margin:0 0 14px}
+h1{font-family:'Archivo Black',sans-serif;font-size:clamp(3.2rem,11vw,8.5rem);line-height:.88;margin:0;text-transform:uppercase;letter-spacing:-.01em}
+h1 .outline{display:block;color:transparent;-webkit-text-stroke:2.5px var(--ink)}
+h1 .volt{color:var(--volt)}
+.hero-sub{max-width:560px;font-size:1.13rem;line-height:1.6;color:var(--mut);margin:24px 0}
+.proof{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px;padding:0;list-style:none}
+.proof li{border:1.5px solid #3a3a3a;padding:10px 15px;font-weight:800;background:rgba(255,255,255,.04)}
+.proof b{color:var(--volt)}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;position:relative;z-index:2}
+.btn-main{background:var(--volt);color:#0a0a0b;transform:skewX(-8deg);font-size:1.02rem}.btn-main:hover{background:#fff}
+.btn-ghost{border:2px solid var(--ink);color:var(--ink);background:transparent}
+#pulse{position:absolute;right:-2%;bottom:6%;width:min(58vw,760px);height:190px;opacity:.9;pointer-events:none}
+.marquee{background:var(--volt);color:#0a0a0b;font-family:'Archivo Black',sans-serif;text-transform:uppercase;padding:13px 0;overflow:hidden;white-space:nowrap;transform:rotate(-1.2deg) scale(1.02)}
+.marquee div{display:inline-block;animation:scroll 26s linear infinite}@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:72px 5vw}
+h2{font-family:'Archivo Black',sans-serif;font-size:clamp(2rem,5.5vw,3.6rem);line-height:1;text-transform:uppercase;margin:0 0 18px}
+.styles{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:34px}
+.style{border:1.5px solid #333;padding:26px;background:linear-gradient(165deg,#171718,#0d0d0e);transition:transform .4s cubic-bezier(.22,1,.36,1),border-color .3s}
+.style:hover{transform:translateY(-6px) skewX(-2deg);border-color:var(--volt)}
+.style .num{color:var(--red);font-family:'Archivo Black';font-size:1.4rem}
+.style h3{margin:12px 0 8px;font-size:1.35rem;text-transform:uppercase}.style p{color:var(--mut);line-height:1.55;margin:0}
+.artists{background:#101010;border-block:3px solid var(--volt)}
+.artist-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:32px}
+.artist{padding:26px;background:#0a0a0b;border:1.5px solid #2c2c2c}
+.artist h3{margin:0 0 6px;font-size:1.25rem;word-break:break-word}.artist p{color:var(--mut);margin:0 0 18px;line-height:1.5}
+.artist button{background:none;border:2px solid var(--volt);color:var(--volt);padding:11px 18px;font:inherit;font-weight:800;cursor:pointer;min-height:48px}
+.artist button:hover{background:var(--volt);color:#000}
+.visit{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:start}
+.visit p{color:var(--mut);line-height:1.65;font-size:1.05rem}.big-line{font-size:clamp(1.5rem,3.4vw,2.3rem);font-weight:900;line-height:1.25;color:var(--ink)}
+.book{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;background:linear-gradient(150deg,#151515,#0a0a0b);border-top:3px solid var(--volt)}
+.book-copy p{color:var(--mut);line-height:1.65}
+form input,form select,form textarea{background:#171718;border:1.5px solid #3d3d3d;color:var(--ink);border-radius:0}
+form .btn-main{width:100%;transform:none}
+.error{color:#ff8a80}.confirm{border:2px solid var(--volt);background:rgba(216,255,61,.08)}
+.btn-alt{background:var(--ink);color:#000}
+footer{padding:34px 5vw 100px;color:#8f8f88;font-size:.88rem;line-height:1.6;border-top:1px solid #262626}
+.sticky-cta a:first-child{background:var(--volt);color:#000}.sticky-cta a:last-child{background:#222;color:#fff;border:1.5px solid #444}
+@media(max-width:820px){nav{display:none}.visit,.book{grid-template-columns:1fr}#pulse{width:100%;opacity:.45}.hero{padding-top:38px}.proof li{flex:1 1 44%;text-align:center;padding:10px 6px;font-size:.94rem}}
+</style></head><body><a class="skip" href="#book">Skip to booking</a>
+<header><div class="logo">ADRENALINE<span>/</span>STUDIOS</div>
+<nav aria-label="Main"><a href="#styles">Styles</a><a href="#artists">Artists</a><a href="#visit">Visit</a></nav>
+<a class="head-call" href="tel:+14027698069">Call the shop</a></header>
+<main>
+<div class="hero">
+ <p class="kicker">Des Moines · Open daily 10 AM – 10 PM</p>
+ <h1>Adrenaline<span class="outline">Studios</span><span class="volt">Tattoo</span></h1>
+ <p class="hero-sub">Portraits, fine line, freehand and full custom color — drawn for your body, not pulled off a wall. Walk in with an idea, leave with a plan.</p>
+ <ul class="proof"><li>★ <b>5.0</b> · 173 reviews</li><li><b>4,818</b> on Instagram</li><li>Open <b>7 days</b> · 10–10</li><li>Tattoo <b>+ piercing</b></li></ul>
+ <div class="cta-row"><a class="btn btn-main" href="#book">Book a consult →</a><a class="btn btn-ghost" href="#artists">Meet the artists</a></div>
+ <canvas id="pulse" aria-hidden="true"></canvas>
+</div>
+<div class="marquee" aria-hidden="true"><div>Portraits ✦ Fine line ✦ Freehand ✦ Custom color ✦ Piercing ✦ Portraits ✦ Fine line ✦ Freehand ✦ Custom color ✦ Piercing ✦&nbsp;</div></div>
+<section id="styles" class="reveal"><p class="kicker">What we do</p><h2>Built around<br>your idea</h2>
+ <div class="styles">
+  <article class="style"><div class="num">01</div><h3>Portraits</h3><p>Likeness work that has to read from across the room — planned around contrast and placement first.</p></article>
+  <article class="style"><div class="num">02</div><h3>Fine line</h3><p>Delicate, clean linework sized so it still reads years from now, not just on day one.</p></article>
+  <article class="style"><div class="num">03</div><h3>Freehand</h3><p>Drawn straight onto skin so the piece moves with your anatomy instead of fighting it.</p></article>
+  <article class="style"><div class="num">04</div><h3>Custom color</h3><p>Full-color custom work, built from your references into something nobody else is wearing.</p></article>
+ </div></section>
+<section id="artists" class="artists reveal"><p class="kicker">The crew</p><h2>Pick your artist</h2>
+ <div class="artist-grid">
+  <article class="artist"><h3>Jeremiah Kerby</h3><p>Owner / lead artist · @jkerbyart360</p><button data-artist="Jeremiah Kerby (owner / lead artist)">Book with Jeremiah</button></article>
+  <article class="artist"><h3>@tattoobenjibeats</h3><p>Tattoo artist — see recent work on Instagram.</p><button data-artist="@tattoobenjibeats">Book with this artist</button></article>
+  <article class="artist"><h3>@stewy_tats</h3><p>Tattoo artist — see recent work on Instagram.</p><button data-artist="@stewy_tats">Book with this artist</button></article>
+  <article class="artist"><h3>@liv.stabs</h3><p>Piercer — ask about piercing availability in your request.</p><button data-artist="@liv.stabs (piercing)">Ask about piercing</button></article>
+  <article class="artist"><h3>@toxin636</h3><p>Apprentice artist.</p><button data-artist="@toxin636 (apprentice)">Book with this artist</button></article>
+  <article class="artist"><h3>Not sure yet?</h3><p>Send the idea. We&rsquo;ll match it to the right chair.</p><button data-artist="First available / help me choose">Match me</button></article>
+ </div></section>
+<section id="visit" class="visit reveal"><div><p class="kicker">Visit</p><h2>2305 Easton Blvd</h2>
+ <p class="big-line">Des Moines, IA 50317<br>Open daily, 10 AM – 10 PM</p></div>
+ <div><p>Questions before you commit? Call <a href="tel:+14027698069"><strong>(402) 769-8069</strong></a> or follow the shop at <a href="https://www.instagram.com/adrstudiostat2/" rel="noopener"><strong>@adrstudiostat2</strong></a> for fresh work.</p>
+ <p>Minimum and final price depend on size, placement and detail — confirmed with your artist before your appointment, never guessed at the counter.</p></div></section>
+
+<section id="book" class="book" aria-labelledby="book-h">
+ <div class="book-copy"><p class="kicker">Booking request</p><h2 id="book-h">Tell us the piece.<br>We&rsquo;ll talk placement, size &amp; timing.</h2>
+ <p>Send the idea, placement and rough size. That&rsquo;s enough for the right artist to reply with next steps and a real quote.</p><p class="book-note">No deposit is taken on this page. The shop confirms artist, price and time with you directly before anything is locked in.</p></div>
+ <form id="bookForm" novalidate>
+  <div class="row"><label>Your name *<input id="in-name" name="name" autocomplete="name" required placeholder="Full name"></label>
+  <label>Phone *<input id="in-phone" name="phone" type="tel" autocomplete="tel" required placeholder="(515) 555-0100"></label></div>
+  <label>Artist<select id="in-artist" name="artist"><option>First available / help me choose</option><option>Jeremiah Kerby (owner / lead artist)</option><option>@tattoobenjibeats</option><option>@stewy_tats</option><option>@liv.stabs (piercing)</option><option>@toxin636 (apprentice)</option></select></label>
+  <label>Tattoo idea *<textarea id="in-idea" name="idea" rows="3" required placeholder="What are you picturing? Reference details help."></textarea></label>
+  <div class="row"><label>Placement<input id="in-placement" name="placement" placeholder="Forearm, calf, back…"></label>
+  <label>Approx. size<input id="in-size" name="size" placeholder="e.g. 4 × 6 in"></label></div>
+  <label>Preferred date<input id="in-date" name="date" type="date"></label>
+  <p id="formError" class="error" role="alert" hidden></p>
+  <button class="btn btn-main" type="submit">Request my appointment</button>
+  <div id="confirmBox" class="confirm" tabindex="-1" aria-live="polite" hidden>
+    <strong>Request ready ✓</strong><p id="confirmText"></p>
+    <a id="smsLink" class="btn btn-alt" href="#">Text this request to the shop</a>
+    <p class="confirm-note">Tap above to send it from your phone — that&rsquo;s the step that reaches Adrenaline Studios.</p>
+  </div>
+ </form>
+</section>
+<script>const SHOP='Adrenaline Studios';const SHOP_PHONE='+14027698069';
+const f=document.getElementById('bookForm');
+f.addEventListener('submit',e=>{e.preventDefault();
+ const v=id=>document.getElementById(id).value.trim();
+ const name=v('in-name'),phone=v('in-phone'),artist=v('in-artist'),idea=v('in-idea'),place=v('in-placement'),size=v('in-size'),date=v('in-date');
+ const err=document.getElementById('formError');
+ if(!name||phone.replace(/\D/g,'').length<7||!idea){err.textContent='Add your name, a valid phone, and your tattoo idea so the shop can reply.';err.hidden=false;return;}
+ err.hidden=true;
+ const lines=[`Hi ${SHOP}, I'm ${name}.`,`Artist: ${artist}`,`Idea: ${idea}`,place?`Placement: ${place}`:'',size?`Size: ${size}`:'',date?`Preferred date: ${date}`:'',`Reply to: ${phone}`].filter(Boolean);
+ const msg=lines.join('\n');
+ document.getElementById('confirmText').textContent=`${name} — ${artist}. ${idea}${place?' · '+place:''}${size?' · '+size:''}${date?' · '+date:''}. We'll reply to ${phone}.`;
+ const sms=document.getElementById('smsLink'); sms.href='sms:'+SHOP_PHONE+'?&body='+encodeURIComponent(msg);
+ const box=document.getElementById('confirmBox'); box.hidden=false; box.classList.add('show');
+ box.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});
+ box.focus({preventScroll:true});
+});
+document.querySelectorAll('[data-artist]').forEach(b=>b.addEventListener('click',()=>{
+ const s=document.getElementById('in-artist'); s.value=b.dataset.artist;
+ document.getElementById('book').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+}));
+</script>
+</main>
+<footer>Adrenaline Studios Tattoo · 2305 Easton Blvd, Des Moines, IA 50317 · (402) 769-8069 · Daily 10 AM–10 PM<br>
+Rating shown from directory listings citing Google reviews (Dec 2026) — counts move; the standard doesn&rsquo;t.</footer>
+<div class="sticky-cta"><a href="#book">Book a consult</a><a href="tel:+14027698069">Call shop</a></div>
+<script>
+(function(){const c=document.getElementById('pulse'),x=c.getContext('2d');const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function size(){c.width=c.offsetWidth*2;c.height=c.offsetHeight*2}size();addEventListener('resize',size);
+let t=0;function draw(){const w=c.width,h=c.height;x.clearRect(0,0,w,h);
+ x.strokeStyle='rgba(216,255,61,.16)';x.lineWidth=10;x.beginPath();
+ for(let i=0;i<=w;i+=6){const p=i/w;const spike=Math.exp(-Math.pow((p-((t*.14)%1.3-.15))*9,2));const y=h*.62-Math.sin(p*22+t*2)*8-spike*h*.48;i?x.lineTo(i,y):x.moveTo(i,y)}x.stroke();
+ x.strokeStyle='#d8ff3d';x.lineWidth=3.5;x.stroke();
+ x.fillStyle='rgba(255,59,48,.85)';for(let i=0;i<26;i++){const px=(i*197+t*40)%w,py=(i*89)%h;x.beginPath();x.arc(px,py,2+(i%3),0,7);x.fill()}
+ t+=.016;if(!reduced)requestAnimationFrame(draw)}draw();})();
+</script><script>const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));</script></body></html>
