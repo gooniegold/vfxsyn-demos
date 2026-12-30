@@ -1,160 +1,87 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Asylum Tattoo & Piercing — Ames, IA</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"><style>
-*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{overflow-x:hidden}
-a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
-.marquee{overflow:hidden;white-space:nowrap}.marquee div{display:inline-block;animation:m 26s linear infinite}
-@keyframes m{to{transform:translateX(-50%)}}
-.rv{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
-.rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.marquee div{animation:none}html{scroll-behavior:auto}}
-section,.book{scroll-margin-top:92px}form{display:grid;gap:12px}label{font-size:14px;font-weight:700}
-input,select,textarea{width:100%;padding:15px 16px;font:inherit;border-radius:4px}
-textarea{min-height:110px;resize:vertical}:focus-visible{outline:3px solid currentColor;outline-offset:2px}
-.sticky{position:fixed;left:14px;right:14px;bottom:14px;z-index:40;display:none;gap:10px}
-.sticky a{flex:1;text-align:center;padding:16px 10px;font-weight:800;border-radius:999px}
-@media(max-width:820px){.sticky{display:flex}body{padding-bottom:84px}}
-#confirm{margin-top:18px;padding:20px;border:2px dashed currentColor;animation:pop .55s cubic-bezier(.2,.9,.3,1.4)}
-@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
-.btn:active,button:active{transform:scale(.97)}
-.quiet{display:inline-block;margin-left:20px;font-weight:700;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
-.hero>div>*{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
-.hero>div>*:nth-child(2){animation-delay:.08s}.hero>div>*:nth-child(3){animation-delay:.16s}
-.hero>div>*:nth-child(4){animation-delay:.24s}.hero>div>*:nth-child(5){animation-delay:.32s}
-@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
-@media(prefers-reduced-motion:reduce){.hero>div>*,#confirm{animation:none}}
-#confirm pre{white-space:pre-wrap;font:inherit;margin:10px 0 16px}
-.gal button{border:0;padding:0;cursor:pointer;position:relative;overflow:hidden;background:#222;text-align:left}
-.gal img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1),filter .5s}
-.gal button:hover img,.gal button.on img{transform:scale(1.07)}
-.gal span{position:absolute;left:12px;bottom:12px;padding:7px 12px;font-weight:800;font-size:13px}
-
-body{background:#0d1026;color:#eef0ff;font-family:"Space Grotesk",sans-serif}
-nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:16px 4vw;background:linear-gradient(#0d1026e8,transparent)}
-.logo{font-family:"Space Mono",monospace;font-weight:700;letter-spacing:.08em}.logo span{color:#8fa2ff}
-.links{display:flex;gap:26px;font-family:"Space Mono",monospace;font-size:12px;text-transform:uppercase;letter-spacing:.14em}
-.btn{display:inline-block;padding:15px 26px;background:#2b44e7;color:#fff;font-weight:700;border-radius:2px;box-shadow:6px 6px 0 #8fa2ff;transition:.3s}
-.btn:hover{transform:translate(-2px,-2px);box-shadow:9px 9px 0 #8fa2ff}.btn.ghost{background:transparent;border:2px solid #eef0ff66;box-shadow:none;color:#eef0ff}
-.hero{min-height:100svh;position:relative;display:flex;align-items:flex-end;padding:110px 4vw 56px;isolation:isolate}
-.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(1.3) saturate(1.08);z-index:-2}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0d1026d9,#0d102655 58%,transparent),linear-gradient(0deg,#0d1026,transparent 52%);z-index:-1}
-.kicker{font-family:"Space Mono",monospace;font-size:15px;color:#c3cbff}
-h1{font-size:clamp(72px,12vw,184px);line-height:.86;letter-spacing:-.03em;margin:14px 0;text-transform:uppercase}
-h1 span{display:block;color:transparent;-webkit-text-stroke:2px #eef0ff}
-.hero p{font-size:19px;line-height:1.6;max-width:560px;color:#d5daff}
-.status{display:grid;grid-template-columns:repeat(3,auto);gap:0;margin:30px 0;border:2px solid #eef0ff44;width:fit-content;max-width:100%}
-.status div{padding:14px 20px;border-right:2px solid #eef0ff44;font-family:"Space Mono",monospace;font-size:13px}
-.status div:last-child{border:0}.status b{color:#8fa2ff;display:block;font-size:12px;margin-bottom:5px}
-.marquee{background:#2b44e7;color:#fff;padding:13px 0;font-family:"Space Mono",monospace;font-weight:700;font-size:19px;text-transform:uppercase}
-section{padding:96px 4vw}h2{font-size:clamp(46px,6.8vw,96px);line-height:.92;letter-spacing:-.02em;text-transform:uppercase}
-h2 em{font-style:normal;color:#8fa2ff}.lead{font-size:18px;line-height:1.65;color:#c6ccf5;max-width:640px;margin-top:18px}
-.roster{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px}
-.roster button{position:relative;height:330px;border:0;padding:0;cursor:pointer;overflow:hidden;background:#1a1f45;text-align:left}
-.roster img{width:100%;height:100%;object-fit:cover;filter:brightness(1.18) saturate(.92);transition:transform .8s cubic-bezier(.2,.8,.2,1)}
-.roster button:hover img{transform:scale(1.07)}
-.roster span{position:absolute;left:0;right:0;bottom:0;padding:34px 18px 16px;background:linear-gradient(transparent,#0d1026f2);color:#fff;font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:23px}
-.roster small{display:block;font-family:"Space Mono",monospace;font-weight:400;font-size:11px;letter-spacing:.02em;color:#aab8ff;margin-top:4px}
-.roster button[aria-pressed=true]{outline:4px solid #2b44e7;outline-offset:-4px}
-.builder{display:grid;grid-template-columns:1.2fr .8fr;gap:5vw;margin-top:42px;align-items:start}
-.step{margin-bottom:26px}.step h3{font-family:"Space Mono",monospace;font-size:13px;letter-spacing:.02em;color:#aab8ff;margin-bottom:12px}
-.step div{display:flex;gap:10px;flex-wrap:wrap}
-.step button{padding:13px 18px;background:transparent;border:2px solid #eef0ff44;color:#eef0ff;font:inherit;font-weight:600;cursor:pointer;border-radius:2px}
-.step button[aria-pressed=true]{background:#2b44e7;border-color:#2b44e7;color:#fff}
-.term{background:#07091a;border:2px solid #2b44e7;padding:28px;font-family:"Space Mono",monospace;position:sticky;top:100px}
-.term b{color:#8fa2ff}.term pre{white-space:pre-wrap;font:inherit;line-height:1.7;margin:14px 0 20px}
-.bar{height:8px;background:#eef0ff22;margin-bottom:20px}.bar i{display:block;height:100%;background:#2b44e7;width:25%;transition:width .5s cubic-bezier(.2,.8,.2,1)}
-.book{background:#eef0ff;color:#12163a;margin:0 2vw 80px;padding:70px 5vw;display:grid;grid-template-columns:1fr 1fr;gap:5vw}
-.book .lead{color:#3c4170}.book input,.book select,.book textarea{border:2px solid #12163a33;background:#fff;border-radius:2px}
-footer{padding:34px 4vw 56px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;color:#8b93c9;font-size:14px}
-.sticky a{background:#2b44e7;color:#fff;box-shadow:0 18px 44px #000a;border-radius:2px}.sticky a:last-child{background:#eef0ff;color:#12163a}
-@media(max-width:820px){.links{display:none}h1{font-size:17vw}.hero{padding:104px 20px 100px}.hero:after{background:linear-gradient(90deg,#0d1026ee,#0d1026aa 72%,#0d102666),linear-gradient(0deg,#0d1026,transparent 55%)}.status{grid-template-columns:1fr;width:100%}.status div{padding:10px 16px}.status div{border-right:0;border-bottom:2px solid #eef0ff44}.status div:last-child{border:0}section{padding:70px 20px}.roster{grid-template-columns:1fr 1fr}.roster button{height:240px}.builder,.book{grid-template-columns:1fr}.term{position:static}}
-@media(max-width:460px){.roster{grid-template-columns:1fr}}
-</style></head>
-<body>
-<nav><a class="logo">ASYLUM<span>_AMES</span></a><div class="links"><a href="#roster">Roster</a><a href="#build">Build request</a><a href="#book">Book</a></div><a class="btn" href="tel:+15152689000">Call shop</a></nav>
-<header class="hero"><img src="https://images.unsplash.com/photo-1562962230-16e4623d36e6?w=1200&q=80&auto=format&fit=crop" alt="Tattoo work at Asylum"><div>
-<div class="kicker">111 Welch Ave, Campustown — Ames, Iowa</div>
-<h1>Asylum<span>Tattoo</span></h1>
-<p>Tattoo &amp; piercing in Campustown. Six artists, one door on Welch Ave — and a booking form that actually reaches the shop.</p>
-<div class="status"><div><b>Right now</b>Walk-ins welcome 7 days</div><div><b>How to book</b>Email / form / call — not Instagram DMs</div><div><b>Word on the street</b>4.5+ · 162+ reviews · 6 artists</div></div>
-<a class="btn" href="#book">Email the shop</a> <a class="quiet" href="#roster">Pick an artist</a>
-</div></header>
-<div class="marquee"><div>No bookings on Instagram — Call, email, or use the form — Walk-ins welcome 7 days — No bookings on Instagram — Call, email, or use the form — Walk-ins welcome 7 days —&nbsp;</div></div>
-<section class="rv" id="roster"><div class="kicker">The roster</div><h2>Pick a name.<br><em>Or get matched.</em></h2>
-<p class="lead">Tap an artist to load them into your request. Portfolios live on @asylumtattooames — portfolio only, no bookings there. Preview photography is stock, swapped for the shop's own work at launch.</p>
-<div class="roster"><button data-artist="Nicole Hammen" aria-pressed="false"><img src="https://images.unsplash.com/photo-1568515045052-f9a854d70bfd?w=1200&q=80&auto=format&fit=crop" alt="Tattoo work preview"><span>Nicole Hammen<small>Artist — tap to request</small></span></button><button data-artist="Lissette" aria-pressed="false"><img src="https://images.unsplash.com/photo-1598371839696-5c5bb00bdc28?w=1200&q=80&auto=format&fit=crop" alt="Tattoo work preview"><span>Lissette<small>Artist — tap to request</small></span></button><button data-artist="Kelsey" aria-pressed="false"><img src="https://images.unsplash.com/photo-1565058379802-bbe93b2f703a?w=1200&q=80&auto=format&fit=crop" alt="Tattoo work preview"><span>Kelsey<small>Artist — tap to request</small></span></button><button data-artist="Ren “Serenity” Richards" aria-pressed="false"><img src="https://images.unsplash.com/photo-1542727365-19732a80dcfd?w=1200&q=80&auto=format&fit=crop" alt="Tattoo work preview"><span>Ren “Serenity” Richards<small>Artist — tap to request</small></span></button><button data-artist="Joseph Core" aria-pressed="false"><img src="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?w=1200&q=80&auto=format&fit=crop" alt="Tattoo work preview"><span>Joseph Core<small>Artist — tap to request</small></span></button><button data-artist="Clint Sletten" aria-pressed="false"><img src="https://images.unsplash.com/photo-1562962230-16e4623d36e6?w=1200&q=80&auto=format&fit=crop" alt="Tattoo work preview"><span>Clint Sletten<small>Artist — tap to request</small></span></button></div></section>
-<section class="rv" id="build"><div class="kicker">Deposit and consult builder</div><h2>Build it right,<br><em>email it once.</em></h2>
-<p class="lead">Answer four things and the builder writes a clean consult request — service, artist, size, deposit readiness — straight into the email form. No deposit is taken on this page; the shop confirms amount and timing by reply.</p>
-<div class="builder"><div>
-<div class="step" data-k="service"><h3>01 / What are we doing?</h3><div><button data-v="Custom tattoo">Custom tattoo</button><button data-v="Body piercing">Body piercing</button><button data-v="Consultation">Just a consult</button></div></div>
-<div class="step" data-k="size"><h3>02 / Rough size</h3><div><button data-v="Small — under 3 in">Small · under 3 in</button><button data-v="Medium — 3 to 6 in">Medium · 3–6 in</button><button data-v="Large — 6 in or more">Large · 6 in+</button><button data-v="Not sure yet">Not sure</button></div></div>
-<div class="step" data-k="when"><h3>03 / Timing</h3><div><button data-v="Walk-in this week">Walk-in this week</button><button data-v="Booked appointment">Booked appointment</button><button data-v="Flexible">Flexible</button></div></div>
-<div class="step" data-k="deposit"><h3>04 / Deposit-ready?</h3><div><button data-v="Deposit-ready — send me the details">Yes, send details</button><button data-v="Need pricing first">Pricing first</button></div></div>
-</div><div class="term spot"><b>YOUR REQUEST</b><div class="bar" style="margin-top:16px"><i id="prog"></i></div>
-<pre id="summary"></pre>
-<button class="btn" id="applyBtn" style="border:0;cursor:pointer;font:inherit">Load into the email form</button>
-<p style="margin-top:16px;line-height:1.6">Pricing is quoted per piece, confirmed before your appointment. Piercing at the shop on Welch Ave — call ahead to check availability for the day.</p></div></div></section>
-<div class="book rv" id="book"><div><div class="kicker">Book it right</div><h2>Email<br><em>the shop.</em></h2>
-<p class="lead">The form emails the shop directly at theasylumtattoo@gmail.com. Prefer to talk? Call <a href="tel:+15152689000"><b>(515) 268-9000</b></a>.</p>
-<p class="lead">Visit: 111 Welch Ave, Ames, IA 50014<br>Instagram: @asylumtattooames (portfolio only — no bookings)</p></div>
-<div><form id="bookForm" data-shop="Asylum Tattoo" data-mode="mail" data-dest="theasylumtattoo@gmail.com">
-<label>Your name<input name="Name" required autocomplete="name"></label>
-<label>Phone<input name="Phone" type="tel" autocomplete="tel"></label>
-<label>Service<select name="Service" id="service" required><option value="">Choose one</option><option>Custom tattoo</option><option>Body piercing</option><option>Consultation</option></select></label>
-<label>Preferred artist<select name="Artist" id="artist"><option>No preference</option><option>Nicole Hammen</option><option>Lissette</option><option>Kelsey</option><option>Ren “Serenity” Richards</option><option>Joseph Core</option><option>Clint Sletten</option></select></label>
-<label>Preferred day / time<select name="Timing" id="when"><option value="">Choose one</option><option>Walk-in this week</option><option>Booked appointment</option><option>Flexible</option></select></label>
-<label>Tell us about it<textarea name="Idea" id="notes" placeholder="Idea, placement, references"></textarea></label>
-<button class="btn" style="border:0;cursor:pointer;font:inherit">Prepare email request</button></form>
-<div id="confirm" hidden tabindex="-1"><b>Request ready.</b><pre id="confirmText"></pre><a class="btn" id="sendLink" href="#">Email my request</a>
-<p style="margin-top:10px;font-size:14px">That tap opens your email app addressed to the shop — just hit send.</p></div></div></div>
-<footer><span>Asylum Tattoo &amp; Piercing · 111 Welch Ave, Ames, IA 50014 · (515) 268-9000</span><span>Concept preview — hours and pricing confirmed by the shop.</span></footer>
-<div class="sticky"><a href="tel:+15152689000">Call shop</a><a href="#book">Book now</a></div>
+<title>Asylum Tattoo &amp; Piercing — Ames, IA</title><meta name="description" content="Tattoo and piercing in Campustown, Ames. Six artists. Email, form or call to book — no Instagram bookings.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html,body{overflow-x:clip}body{margin:0;background:#05070f;color:#e8ecff;font-family:"IBM Plex Mono",monospace;font-size:15px;line-height:1.55}
+a{color:inherit}:focus-visible{outline:3px solid #7d95ff;outline-offset:2px}
+.side{position:fixed;inset:0 auto 0 0;width:264px;background:#000;border-right:1px solid #24306e;padding:28px 24px;display:flex;flex-direction:column;gap:28px;z-index:5}
+.logo{font-size:34px;font-weight:700;letter-spacing:-.04em;line-height:.95}.logo em{color:#2b4bff;font-style:normal}
+.side p{color:#93a2d8;font-size:12px;margin:0}.side nav{display:grid}
+.side nav a{min-height:52px;display:flex;align-items:center;justify-content:space-between;border-top:1px solid #1b2450;text-decoration:none;font-size:13px;letter-spacing:.12em;text-transform:uppercase;transition:padding .18s,color .18s}
+.side nav a:hover{color:#8aa2ff;padding-left:8px}
+.side .foot{margin-top:auto;font-size:12px;color:#93a2d8;display:grid;gap:10px}
+.call{min-height:52px;display:flex;align-items:center;justify-content:center;background:#2b4bff;color:#fff;text-decoration:none;font-weight:700;letter-spacing:.08em}
+.call:hover{background:#4a67ff}
+main{margin-left:264px;padding:0 clamp(20px,4vw,56px) 90px;max-width:1180px}
+.status{display:flex;flex-wrap:wrap;gap:0;border-bottom:1px solid #24306e;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.status span{padding:16px 20px 16px 0;margin-right:20px;color:#aebcf5}.status b{color:#fff}
+h1{font-size:clamp(38px,5.2vw,72px);line-height:.98;letter-spacing:-.045em;margin:44px 0 14px;font-weight:700}h1 em{color:#2b4bff;font-style:normal}
+.lead{max-width:56ch;color:#b9c4f2;margin:0 0 36px}
+.sec{margin-top:64px}.k{font-size:12px;letter-spacing:.22em;color:#7d95ff;text-transform:uppercase}
+h2{font-size:clamp(28px,3.4vw,44px);letter-spacing:-.03em;margin:8px 0 10px;line-height:1.05}
+.note{color:#93a2d8;max-width:62ch;font-size:13px}
+.roster{border-top:1px solid #2b4bff;margin-top:26px}
+.row{width:100%;min-height:88px;display:grid;grid-template-columns:52px 72px 1fr auto auto;align-items:center;gap:18px;background:transparent;border:0;border-bottom:1px solid #1b2450;color:inherit;font:inherit;text-align:left;padding:10px 8px;cursor:pointer;transition:background .18s,padding .18s}
+.row:hover,.row.sel{background:#0a1238;padding-left:18px}.row.sel{box-shadow:inset 4px 0 #2b4bff}
+.no{color:#5f74d6}.thumb{width:72px;height:64px;background:#16227a;overflow:hidden}.thumb img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.1);mix-blend-mode:luminosity;opacity:.9}
+.nm{font-size:clamp(18px,2.4vw,28px);font-weight:700;letter-spacing:-.02em}.role{font-size:11px;letter-spacing:.2em;color:#93a2d8}.req{font-size:12px;color:#8aa2ff}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 26px}
+.chip{min-height:52px;padding:12px 18px;background:transparent;border:1px solid #33439a;color:#dbe2ff;font:inherit;cursor:pointer;transition:.18s}
+.chip:hover{border-color:#8aa2ff}.chip[aria-pressed="true"]{background:#2b4bff;border-color:#2b4bff;color:#fff}
+.lbl{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#93a2d8}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}label{display:grid;gap:8px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#aebcf5}
+.full{grid-column:1/-1}input,select,textarea{min-height:56px;background:#000;border:1px solid #33439a;color:#fff;font:inherit;padding:14px;width:100%;border-radius:0}
+textarea{min-height:120px}input:focus,select:focus,textarea:focus{border-color:#8aa2ff;outline:none}
+.btn{min-height:60px;background:#2b4bff;color:#fff;border:0;font:inherit;font-weight:700;letter-spacing:.08em;cursor:pointer;padding:16px 24px}.btn:hover{background:#4a67ff}
+.ghost{background:transparent;border:1px solid #33439a;color:#dbe2ff}
+.confirm{display:none;border:1px solid #2b4bff;background:#0a1238;padding:26px;margin-top:24px}.confirm.on{display:block}
+.confirm pre{white-space:pre-wrap;font:inherit;color:#dbe2ff}
+footer{margin-top:70px;border-top:1px solid #24306e;padding-top:22px;color:#7d8cc9;font-size:12px}
+@media(max-width:820px){.side{position:sticky;top:0;width:auto;flex-direction:row;flex-wrap:wrap;align-items:center;padding:16px 18px;gap:14px;border-right:0;border-bottom:1px solid #24306e}
+.logo{font-size:24px}.side p,.side .foot .addr{display:none}.side nav{display:flex;flex:1}.side nav a{border:0;padding:0 12px;min-height:48px}.side nav a span{display:none}
+.side .foot{margin:0}.call{padding:0 16px;min-height:48px}main{margin:0;padding:0 18px 70px}
+.row{grid-template-columns:36px 56px 1fr;min-height:80px;gap:12px}.role,.req{display:none}.thumb{width:56px;height:56px}form{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<aside class="side"><div><div class="logo">ASYLUM<em>_</em><br>AMES</div><p style="margin-top:12px">TATTOO &amp; PIERCING<br>111 WELCH AVE, CAMPUSTOWN<br>AMES, IOWA</p></div>
+<nav><a href="#roster">Roster <span>01</span></a><a href="#build">Build request <span>02</span></a><a href="#book">Email book <span>03</span></a></nav>
+<div class="foot"><span class="addr">NO BOOKINGS ON INSTAGRAM.<br>@asylumtattooames = portfolio only.</span><a class="call" href="tel:+15152689000">CALL (515) 268-9000</a></div></aside>
+<main>
+<div class="status"><span><b>WALK-INS</b> WELCOME 7 DAYS</span><span><b>BOOK BY</b> EMAIL / FORM / CALL</span><span><b>4.5+</b> · 162+ REVIEWS</span><span><b>6</b> ARTISTS</span></div>
+<h1>Pick a name.<br><em>Then email the shop.</em></h1>
+<p class="lead">Tattoo &amp; piercing in Campustown — six artists, one door on Welch Ave. No Instagram DM bookings: the request below goes to the shop by email, where it actually gets answered.</p>
+<section class="sec" id="roster" style="margin-top:10px"><div class="k">01 / The roster</div><h2>Terminal roster</h2>
+<p class="note">Tap an artist to load them into your request. Portfolios live on @asylumtattooames — portfolio only, no bookings there. Row photography is preview stock, swapped for the shop's own work at launch.</p>
+<div class="roster"><button type="button" class="row" data-artist="Nicole Hammen"><span class="no">01</span><span class="thumb"><img onerror="this.style.opacity=0" alt="" loading="lazy" src="https://images.unsplash.com/photo-1562962230-16e4623d36e6?w=400&q=80&auto=format&fit=crop"></span><span class="nm">Nicole Hammen</span><span class="role">ARTIST</span><span class="req">REQUEST -&gt;</span></button><button type="button" class="row" data-artist="Lissette"><span class="no">02</span><span class="thumb"><img onerror="this.style.opacity=0" alt="" loading="lazy" src="https://images.unsplash.com/photo-1568515045052-f9a854d70bfd?w=400&q=80&auto=format&fit=crop"></span><span class="nm">Lissette</span><span class="role">ARTIST</span><span class="req">REQUEST -&gt;</span></button><button type="button" class="row" data-artist="Kelsey"><span class="no">03</span><span class="thumb"><img onerror="this.style.opacity=0" alt="" loading="lazy" src="https://images.unsplash.com/photo-1598371839696-5c5bb00bdc28?w=400&q=80&auto=format&fit=crop"></span><span class="nm">Kelsey</span><span class="role">ARTIST</span><span class="req">REQUEST -&gt;</span></button><button type="button" class="row" data-artist="Ren “Serenity” Richards"><span class="no">04</span><span class="thumb"><img onerror="this.style.opacity=0" alt="" loading="lazy" src="https://images.unsplash.com/photo-1565058379802-bbe93b2f703a?w=400&q=80&auto=format&fit=crop"></span><span class="nm">Ren “Serenity” Richards</span><span class="role">ARTIST</span><span class="req">REQUEST -&gt;</span></button><button type="button" class="row" data-artist="Joseph Core"><span class="no">05</span><span class="thumb"><img onerror="this.style.opacity=0" alt="" loading="lazy" src="https://images.unsplash.com/photo-1542727365-19732a80dcfd?w=400&q=80&auto=format&fit=crop"></span><span class="nm">Joseph Core</span><span class="role">ARTIST</span><span class="req">REQUEST -&gt;</span></button><button type="button" class="row" data-artist="Clint Sletten"><span class="no">06</span><span class="thumb"><img onerror="this.style.opacity=0" alt="" loading="lazy" src="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?w=400&q=80&auto=format&fit=crop"></span><span class="nm">Clint Sletten</span><span class="role">ARTIST</span><span class="req">REQUEST -&gt;</span></button></div></section>
+<section class="sec" id="build"><div class="k">02 / Build the request</div><h2>Answer four things.</h2>
+<p class="note">The builder writes a clean consult request into the email form. No deposit is taken on this page; the shop confirms amount and timing by reply. Pricing is quoted per piece, confirmed before your appointment.</p>
+<div id="builder"></div>
+<button type="button" class="btn ghost" id="load">LOAD INTO EMAIL FORM</button></section>
+<section class="sec" id="book"><div class="k">03 / Book it right</div><h2>Email the shop.</h2>
+<p class="note">Form prepares an email to theasylumtattoo@gmail.com. Prefer to talk? <a href="tel:+15152689000">Call (515) 268-9000</a>. Visit: 111 Welch Ave, Ames, IA 50014. Piercing at the shop — call ahead to check availability for the day.</p>
+<form id="f">
+<label>Your name<input name="name" required autocomplete="name"></label>
+<label>Phone<input name="phone" required type="tel" autocomplete="tel"></label>
+<label>Service<select name="service" required><option value="">Choose one</option><option>Custom tattoo</option><option>Body piercing</option><option>Consultation</option></select></label>
+<label>Preferred artist<select name="artist" id="artist"><option>No preference</option><option>Nicole Hammen</option><option>Lissette</option><option>Kelsey</option><option>Ren “Serenity” Richards</option><option>Joseph Core</option><option>Clint Sletten</option></select></label>
+<label class="full">Preferred timing<select name="timing"><option>Walk-in this week</option><option>Booked appointment</option><option>Flexible</option></select></label>
+<label class="full">Tell us about it<textarea name="notes" placeholder="Idea, placement, rough size"></textarea></label>
+<button class="btn full" type="submit">PREPARE EMAIL REQUEST</button></form>
+<div class="confirm" id="confirm" role="status"><div class="k">Request ready</div><pre id="summary"></pre>
+<a class="btn" id="mailto" href="#" style="display:flex;align-items:center;justify-content:center;text-decoration:none">EMAIL MY REQUEST</a>
+<p class="note">That tap opens your email app addressed to the shop — just hit send. Nothing is booked until the shop replies.</p></div>
+</section>
+<footer>ASYLUM TATTOO &amp; PIERCING · 111 WELCH AVE, AMES, IA 50014 · (515) 268-9000<br>Concept preview — hours and pricing confirmed by the shop. Preview photography is stock.</footer>
+</main>
 <script>
-const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
-document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-document.querySelectorAll('.spot').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',(e.clientX-r.left)+'px');c.style.setProperty('--y',(e.clientY-r.top)+'px')}));
-const hb=document.querySelector('.hero>img,.arch img');if(hb&&!matchMedia('(prefers-reduced-motion: reduce)').matches)addEventListener('scroll',()=>{if(scrollY<innerHeight)hb.style.transform='scale(1.06) translateY('+(scrollY*.12)+'px)'},{passive:true});
-document.querySelectorAll('[data-pick]').forEach(b=>b.addEventListener('click',()=>{
- document.querySelectorAll('[data-pick]').forEach(x=>x.classList.toggle('on',x===b));
- const n=document.getElementById('notes');const tag=b.dataset.pick+' — ';
- if(n&&!n.value.includes(b.dataset.pick))n.value=tag+n.value;
- const p=document.getElementById('pickNote');if(p)p.textContent=b.dataset.pick+' loaded into your request below.';
-}));
-document.querySelectorAll('.row[data-artist],.chair[data-artist]').forEach(b=>b.addEventListener('click',()=>{
- const s=document.getElementById('artist');if(s){[...s.options].forEach(o=>{if(o.text.includes(b.dataset.artist)||o.value===b.dataset.artist)s.value=o.value});}
- document.getElementById('book').scrollIntoView({behavior:'smooth'});
-}));
-const form=document.getElementById('bookForm');
-form.addEventListener('submit',e=>{e.preventDefault();
- const f=new FormData(form);const lines=[...f.entries()].filter(([k,v])=>String(v).trim()).map(([k,v])=>k+': '+v);
- const msg='Booking request — '+form.dataset.shop+'\n'+lines.join('\n');
- const box=document.getElementById('confirm');box.hidden=false;
- document.getElementById('confirmText').textContent=msg;
- const dest=form.dataset.dest;
- document.getElementById('sendLink').href=form.dataset.mode==='mail'
-  ?'mailto:'+dest+'?subject='+encodeURIComponent('Booking request — '+form.dataset.shop)+'&body='+encodeURIComponent(msg)
-  :'sms:'+dest+'?&body='+encodeURIComponent(msg);
- box.scrollIntoView({behavior:'smooth',block:'center'});box.focus({preventScroll:true});
-});
-
-const state={artist:'No preference'};
-function render(){const parts=['artist: '+state.artist];
-['service','size','when','deposit'].forEach(k=>{if(state[k])parts.push(k+': '+state[k])});
-document.getElementById('summary').textContent='> '+parts.join('\n> ');
-const done=['service','size','when','deposit'].filter(k=>state[k]).length;
-document.getElementById('prog').style.width=(25+done*18.75)+'%';}
-document.querySelectorAll('.roster button').forEach(b=>b.addEventListener('click',()=>{
-document.querySelectorAll('.roster button').forEach(x=>x.setAttribute('aria-pressed',x===b));
-state.artist=b.dataset.artist;const s=document.getElementById('artist');
-[...s.options].forEach(o=>{if(o.text.includes(state.artist))s.value=o.value});render();}));
-document.querySelectorAll('.step').forEach(s=>s.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
-[...s.querySelectorAll('button')].forEach(x=>x.setAttribute('aria-pressed',x===b));state[s.dataset.k]=b.dataset.v;render();}));
-document.getElementById('applyBtn').addEventListener('click',()=>{
-if(state.service)document.getElementById('service').value=state.service;
-if(state.when){const w=document.getElementById('when');[...w.options].forEach(o=>{if(o.text===state.when)w.value=o.value});}
-const bits=[];if(state.size)bits.push('Size: '+state.size);if(state.deposit)bits.push(state.deposit);
-const n=document.getElementById('notes');const add=bits.join('. ');
-if(add&&!n.value.includes(add))n.value=(add+'. '+n.value).trim();
-document.getElementById('book').scrollIntoView({behavior:'smooth'});});
-render();
+const groups=[["What are we doing?",["Custom tattoo","Body piercing","Just a consult"]],["Rough size",["Small · under 3 in","Medium · 3–6 in","Large · 6 in+","Not sure"]],["Timing",["Walk-in this week","Booked appointment","Flexible"]],["Deposit-ready?",["Yes, send details","Pricing first"]]];
+const picked={};const B=document.getElementById('builder');
+groups.forEach(([t,opts],gi)=>{const d=document.createElement('div');d.innerHTML='<div class="lbl">0'+(gi+1)+' / '+t+'</div>';const c=document.createElement('div');c.className='chips';
+opts.forEach(o=>{const b=document.createElement('button');b.type='button';b.className='chip';b.textContent=o;b.setAttribute('aria-pressed','false');
+b.onclick=()=>{c.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');picked[t]=o};c.appendChild(b)});d.appendChild(c);B.appendChild(d)});
+document.querySelectorAll('.row').forEach(r=>r.onclick=()=>{document.querySelectorAll('.row').forEach(x=>x.classList.remove('sel'));r.classList.add('sel');document.getElementById('artist').value=r.dataset.artist;document.getElementById('build').scrollIntoView({behavior:'smooth'})});
+document.getElementById('load').onclick=()=>{const n=document.querySelector('[name=notes]');n.value=Object.entries(picked).map(([k,v])=>k+' '+v).join('\n')+(n.value?'\n'+n.value:'');document.getElementById('book').scrollIntoView({behavior:'smooth'})};
+document.getElementById('f').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);const body=['Name: '+d.get('name'),'Phone: '+d.get('phone'),'Service: '+d.get('service'),'Artist: '+d.get('artist'),'Timing: '+d.get('timing'),'','Details:',d.get('notes')||'—'].join('\n');
+document.getElementById('summary').textContent=body;document.getElementById('mailto').href='mailto:theasylumtattoo@gmail.com?subject='+encodeURIComponent('Booking request — '+d.get('service'))+'&body='+encodeURIComponent(body);
+const c=document.getElementById('confirm');c.classList.add('on');c.scrollIntoView({behavior:'smooth',block:'center'})};
 </script></body></html>

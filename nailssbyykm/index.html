@@ -1,241 +1,195 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>nailssbyykm — Karen M, Des Moines Nail Tech</title>
 <meta name="description" content="Home-based Des Moines nail tech. $15 deposit locks your spot. Hablamos español.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{background:#fff0f6;color:#1a0a14;font-family:"Space Grotesk",sans-serif;overflow-x:hidden;padding-bottom:86px}
-a{color:inherit}img{display:block;object-fit:cover;max-width:100%}
-.ticker{background:#1a0a14;color:#ffe600;overflow:hidden;white-space:nowrap;padding:9px 0;font-family:"Space Mono",monospace;font-size:.82rem}
-.ticker div{display:inline-block;animation:mq 18s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
-.hero{position:relative;padding:52px 5vw 70px;background:radial-gradient(circle at 88% 12%,#ff8fbf66,transparent 34%),repeating-linear-gradient(-45deg,transparent 0 26px,#ff2e8810 26px 27px)}
-.stamp{display:inline-block;border:3px solid #ff2e88;color:#c2185b;font-family:"Space Mono",monospace;font-weight:700;padding:6px 12px;transform:rotate(-3deg);text-transform:uppercase;font-size:.78rem;background:#fff}
-.hero h1{font-family:"Archivo Black",sans-serif;font-size:clamp(3.2rem,14vw,9.5rem);line-height:.9;text-transform:uppercase;margin:22px 0;position:relative;z-index:2}
-.hero h1 .pink{color:#ff2e88;-webkit-text-stroke:2px #1a0a14}
-.hero h1 .out{color:transparent;-webkit-text-stroke:2.5px #1a0a14}
-.polaroid{position:absolute;right:4vw;top:110px;width:min(34vw,360px);background:#fff;padding:12px 12px 44px;transform:rotate(5deg);box-shadow:10px 12px 0 #1a0a14;z-index:1}
-.polaroid img{width:100%;aspect-ratio:4/5}
-.polaroid figcaption{font-family:"Space Mono",monospace;font-size:.8rem;margin-top:10px}
-.tape{position:absolute;top:-14px;left:34%;width:110px;height:28px;background:#ffe600cc;transform:rotate(-4deg)}
-.hero .lede{max-width:36ch;font-size:1.14rem;line-height:1.55;position:relative;z-index:2;background:#fff0f6;padding:8px 0}
-.btn{display:inline-block;background:#ff2e88;color:#fff;font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:16px 24px;text-decoration:none;border:3px solid #1a0a14;box-shadow:6px 6px 0 #1a0a14;cursor:pointer;font:inherit;transition:transform .15s,box-shadow .15s}
-.btn:active{transform:translate(4px,4px);box-shadow:2px 2px 0 #1a0a14}
-.btn.alt{background:#fff;color:#1a0a14;margin-left:12px}
-.stats{display:flex;flex-wrap:wrap;border-block:3px solid #1a0a14;background:#fff}
-.stats div{flex:1 1 150px;padding:20px 5vw;border-right:3px solid #1a0a14}
-.stats b{font-family:"Archivo Black",sans-serif;font-size:2rem;display:block}
-section{padding:76px 5vw}
-h2{font-family:"Archivo Black",sans-serif;font-size:clamp(2.4rem,8vw,5rem);line-height:.95;text-transform:uppercase}
-h2 .pink{color:#ff2e88}.tag{font-family:"Space Mono",monospace;text-transform:uppercase;letter-spacing:.14em;font-size:.76rem;color:#c2185b}
-/* receipt policies */
-.receipt{background:#fff;max-width:680px;margin:34px auto 0;padding:38px 34px;font-family:"Space Mono",monospace;box-shadow:10px 10px 0 #ff2e88;position:relative;
--webkit-mask:linear-gradient(#000 0 0) top/100% calc(100% - 12px) no-repeat,radial-gradient(circle at 10px 100%,transparent 9px,#000 9.5px) bottom/20px 12px repeat-x;
-mask:linear-gradient(#000 0 0) top/100% calc(100% - 12px) no-repeat,radial-gradient(circle at 10px 100%,transparent 9px,#000 9.5px) bottom/20px 12px repeat-x}
-.receipt h3{text-align:center;font-size:1.2rem;letter-spacing:.2em}
-.receipt .row{display:flex;justify-content:space-between;gap:18px;border-bottom:1px dashed #1a0a1455;padding:16px 0;line-height:1.5}
-.receipt .row b{white-space:nowrap}.receipt .total{font-size:1.25rem;font-weight:700;border-bottom:0}
-.barcode{height:52px;margin:22px 0 8px;background:repeating-linear-gradient(90deg,#1a0a14 0 3px,transparent 3px 6px,#1a0a14 6px 7px,transparent 7px 12px,#1a0a14 12px 16px,transparent 16px 19px)}
-/* calculator */
-.calc{background:#1a0a14;color:#fff0f6;margin:0 -5vw;padding:70px 5vw}
-.calc h2{color:#fff}.calc .tag{color:#ffe600}
-.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:6vw;margin-top:36px;align-items:start}
-.calc label{display:grid;gap:10px;font-family:"Space Mono",monospace;font-size:.8rem;text-transform:uppercase;letter-spacing:.12em;margin-bottom:26px}
-.calc input[type=date]{background:#fff;border:3px solid #ff2e88;padding:14px;font:inherit;color:#1a0a14;width:100%}
-.calc input[type=range]{width:100%;accent-color:#ff2e88;height:34px}
-.growth{height:120px;border:3px solid #fff0f6;position:relative;overflow:hidden;background:#2a1220}
-.growth i{position:absolute;bottom:0;left:8%;right:8%;background:linear-gradient(#ff8fbf,#ff2e88);transition:height .4s cubic-bezier(.2,.9,.3,1.2)}
-.growth span{position:absolute;top:8px;left:10px;font-family:"Space Mono",monospace;font-size:.72rem}
-.answer{border:3px dashed #ffe600;padding:26px;line-height:1.6}
-.answer .big{font-family:"Archivo Black",sans-serif;font-size:clamp(1.9rem,5vw,3rem);line-height:1.05;color:#ffe600;text-transform:uppercase}
-.answer button{margin-top:18px}
-/* scrapbook gallery */
-.scrap{display:grid;grid-template-columns:repeat(12,1fr);gap:14px;margin-top:40px}
-.scrap figure{background:#fff;padding:10px 10px 36px;box-shadow:7px 7px 0 #1a0a14;position:relative}
-.scrap img{width:100%;height:100%;aspect-ratio:4/5}
-.scrap figcaption{font-family:"Space Mono",monospace;font-size:.76rem;margin-top:9px}
-.scrap figure:nth-child(1){grid-column:1/8;transform:rotate(-2deg)}
-.scrap figure:nth-child(2){grid-column:8/13;transform:rotate(2.5deg);margin-top:56px}
-.scrap figure:nth-child(3){grid-column:2/7;transform:rotate(1.6deg)}
-.scrap figure:nth-child(4){grid-column:7/12;transform:rotate(-2.4deg);margin-top:-30px}
-.scrap figure:nth-child(5){grid-column:4/10;transform:rotate(1deg)}
-.credit{font-size:.8rem;opacity:.65;margin-top:26px;max-width:60ch;line-height:1.5}
-/* services as price-list flyer */
-.flyer{border:3px solid #1a0a14;background:#fff;margin-top:36px}
-.flyer article{display:flex;justify-content:space-between;gap:24px;padding:24px;border-bottom:3px solid #1a0a14;align-items:baseline}
-.flyer article:last-child{border:0}.flyer h3{font-family:"Archivo Black",sans-serif;text-transform:uppercase;font-size:clamp(1.2rem,3.6vw,1.9rem)}
-.flyer p{max-width:44ch;line-height:1.5}.flyer .n{font-family:"Space Mono",monospace;color:#ff2e88;font-weight:700}
-/* booking */
-.book{display:grid;grid-template-columns:1fr 1.25fr;gap:6vw}
-form{display:grid;gap:16px;background:#fff;border:3px solid #1a0a14;box-shadow:10px 10px 0 #1a0a14;padding:28px}
-form label{display:grid;gap:7px;font-family:"Space Mono",monospace;font-size:.76rem;text-transform:uppercase;letter-spacing:.1em}
-input,select,textarea{border:2px solid #1a0a14;padding:13px;font:inherit;width:100%;background:#fff0f6;color:#1a0a14}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.fine,.err{font-size:.86rem}.err{color:#c2185b;font-weight:700}
-.done{border:3px dashed #ff2e88;padding:16px;line-height:1.55}
-footer{padding:30px 5vw;background:#1a0a14;color:#fff0f6;font-family:"Space Mono",monospace;font-size:.84rem}
-.bottombar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;background:#1a0a14;border-top:3px solid #ff2e88}
-.bottombar a{flex:1;text-align:center;padding:17px 8px;color:#fff;text-decoration:none;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
-.bottombar a:last-child{background:#ff2e88}
-.rv{opacity:0;transform:translateY(26px) rotate(-.6deg);transition:opacity .6s,transform .6s cubic-bezier(.2,.9,.3,1.15)}.rv.in{opacity:1;transform:none}
-@media(max-width:760px){.polaroid{position:relative;right:auto;top:auto;width:min(78vw,340px);margin:30px 0 6px auto}.calc-grid,.book{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}.flyer article{flex-direction:column;gap:8px}.btn.alt{margin:12px 0 0}.scrap figure{grid-column:1/13!important;margin-top:0!important}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
-</style><style>
-/* batch D fix layer: overflow, focus, honest credits, booking handoff */
-html,body{overflow-x:clip;max-width:100%}
-img,video{max-width:100%}
-input,select,textarea,button{max-width:100%;box-sizing:border-box}
-h1,h2,h3{overflow-wrap:break-word}
-:focus-visible{outline:3px solid currentColor;outline-offset:3px}
-.credit{font-size:.82rem!important;line-height:1.55!important;opacity:.92!important;max-width:72ch}
-.done .handoff{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
-.done .handoff a,.done .handoff button{display:inline-block;padding:11px 16px;border:2px solid currentColor;background:transparent;color:inherit;font:inherit;font-weight:700;cursor:pointer;text-decoration:none;border-radius:999px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+:root{--pink:#ff2e88;--bg:#ffd3e6;--ink:#1d0a16;--paper:#fffdf8;--yellow:#ffe600;--ease:cubic-bezier(.23,1,.32,1)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;overflow-x:clip}
+body{background:var(--bg);background-image:radial-gradient(#ff2e8833 1.5px,transparent 1.6px);background-size:22px 22px;color:var(--ink);font-family:"Space Mono",ui-monospace,monospace;overflow-x:clip;line-height:1.55;padding:0 14px 96px}
+img{color:transparent;display:block;width:100%;height:100%;object-fit:cover;background:#f3a8c8}
+a,button{transition:opacity .18s,transform .18s var(--ease),background .18s}a:active,button:active{transform:scale(.98)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.receipt{max-width:min(600px,calc(100vw - 28px));margin:26px auto 0;background:var(--paper);padding:clamp(24px,5vw,44px);box-shadow:0 24px 60px #7a104044;position:relative}
+.receipt:before,.receipt:after{content:"";position:absolute;left:0;right:0;height:14px;background:radial-gradient(circle at 10px 0,transparent 9px,var(--paper) 9.5px);background-size:20px 14px}
+.receipt:before{top:-13px;transform:rotate(180deg)}.receipt:after{bottom:-13px}
+.center{text-align:center}.dash{border-top:2px dashed #1d0a1666;margin:26px 0}
+.store{font-size:.8rem;letter-spacing:.18em;text-transform:uppercase}
+h1{font-family:"Archivo Black",sans-serif;text-transform:uppercase;font-size:clamp(2.1rem,8.2vw,4.2rem);overflow-wrap:break-word;line-height:.95;margin:14px 0}
+h1 .pink{color:var(--pink)} h1 .out{color:transparent;-webkit-text-stroke:2px var(--ink)}
+.lede{font-size:.98rem;max-width:44ch;margin:auto}
+.heroimg{aspect-ratio:4/3;margin:26px 0 8px;border:2px solid var(--ink)}
+.cap{font-size:.78rem;text-align:center}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px dashed #1d0a1666;border-bottom:2px dashed #1d0a1666;margin:24px 0}
+.stats div{padding:14px 6px;text-align:center;font-size:.72rem;text-transform:uppercase;letter-spacing:.06em}
+.stats b{display:block;font-family:"Archivo Black",sans-serif;font-size:1.05rem;letter-spacing:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:14px 24px;background:var(--ink);color:#fff;text-decoration:none;font:inherit;font-weight:700;text-transform:uppercase;font-size:.86rem;border:2px solid var(--ink);cursor:pointer;width:100%}
+.btn:hover{background:var(--pink);border-color:var(--pink)} .btn.alt{background:transparent;color:var(--ink);margin-top:10px}.btn.alt:hover{background:var(--yellow)}
+h2{font-family:"Archivo Black",sans-serif;text-transform:uppercase;font-size:clamp(1.7rem,6vw,2.5rem);line-height:1.05;text-align:center}
+h2 .pink{color:var(--pink)} .tag{text-align:center;font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:10px}
+.row{display:flex;justify-content:space-between;gap:18px;border-bottom:1.5px dashed #1d0a1655;padding:16px 0;align-items:baseline}
+.row b{text-align:right;white-space:nowrap}.row.total{font-size:1.25rem;font-weight:700;border-bottom:0}
+.row.total b{background:var(--yellow);padding:2px 10px}
+.barcode{height:52px;margin:20px 0 8px;background:repeating-linear-gradient(90deg,var(--ink) 0 3px,transparent 3px 6px,var(--ink) 6px 7px,transparent 7px 12px,var(--ink) 12px 16px,transparent 16px 19px)}
+.math{font-size:.95rem}.math .row{padding:13px 0}
+label{display:grid;gap:8px;font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;margin:18px 0}
+input,select,textarea{font:inherit;font-size:1rem;text-transform:none;letter-spacing:0;width:100%;min-height:52px;padding:12px;border:2px solid var(--ink);background:#fff0f6;color:var(--ink);border-radius:0}
+input[type=range]{padding:0;accent-color:var(--pink);border:0;background:transparent;min-height:48px}
+.answer{border:2.5px dashed var(--pink);padding:22px;text-align:center;margin-top:20px}
+.answer .big{font-family:"Archivo Black",sans-serif;font-size:clamp(1.7rem,6vw,2.6rem);line-height:1.1;text-transform:uppercase;color:var(--pink)}
+.answer p{margin:12px 0;font-size:.9rem}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}
+.gal figure{border:2px solid var(--ink);background:#fff;padding:8px 8px 10px}
+.gal figure:nth-child(odd){transform:rotate(-1.4deg)}.gal figure:nth-child(even){transform:rotate(1.4deg)}
+.gal img{aspect-ratio:4/5}.gal figcaption{font-size:.74rem;margin-top:8px;text-align:center}
+.credit{font-size:.8rem;margin-top:20px;line-height:1.6}
+.svc{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:20px 0;border-bottom:1.5px dashed #1d0a1655}
+.svc .n{font-weight:700;color:var(--pink)} .svc h3{font-family:"Archivo Black",sans-serif;text-transform:uppercase;font-size:1.15rem;margin-bottom:6px}
+.svc p{font-size:.92rem}
+.steps{list-style:none;counter-reset:s}.steps li{counter-increment:s;padding:14px 0;border-bottom:1.5px dashed #1d0a1655;display:grid;grid-template-columns:40px 1fr;gap:10px}
+.steps li:before{content:counter(s)".";font-weight:700;color:var(--pink)}
+form{display:grid;gap:4px}.fine,.err{font-size:.85rem;margin:12px 0}.err{color:#b3005a;font-weight:700;min-height:1.3em}
+.done{border:2.5px dashed var(--pink);padding:20px;line-height:1.6;margin-top:16px}
+.done .handoff{display:grid;gap:10px;margin-top:14px}
+.done .handoff a,.done .handoff button{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 18px;border:2px solid var(--ink);background:var(--yellow);color:var(--ink);font:inherit;font-weight:700;cursor:pointer;text-decoration:none;text-transform:uppercase;font-size:.82rem}
+.foot{text-align:center;font-size:.82rem;margin-top:8px}.foot a{color:var(--pink);font-weight:700}
+.bottombar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;background:var(--ink)}
+.bottombar a{flex:1;min-height:56px;display:flex;align-items:center;justify-content:center;color:#fff;text-decoration:none;font-weight:700;text-transform:uppercase;font-size:.8rem;letter-spacing:.06em;padding:8px}
+.bottombar a:last-child{background:var(--pink)}
+@media(max-width:480px){.stats{grid-template-columns:1fr 1fr}.gal{grid-template-columns:1fr 1fr;gap:10px}.row{gap:12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.gal figure{transform:none}}
+</style></head><body>
+<main class="receipt">
+ <header class="center">
+  <p class="store">*** nailssbyykm ***<br>Karen M · Des Moines · home-based</p>
+  <h1>Your nails,<br><span class="out">but make it</span><br><span class="pink">Karen.</span></h1>
+  <p class="lede">Home-based in Des Moines. 706 posts on Instagram and counting. No follow, no appointment. Read the policies, send the deposit, pull up.</p>
+  <figure class="heroimg"><img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=800&q=80" alt="Pink manicure being painted (demo photo)"></figure>
+  <p class="cap">fresh set energy only — demo photo, Karen&rsquo;s own work swaps in at launch</p>
+  <div class="stats"><div><b>1,013</b>followers</div><div><b>706</b>posts</div><div><b>Barbicide</b>certified setup</div><div><b>DSM</b>home-based</div></div>
+  <a class="btn" href="#book-sec">Request a set from Karen</a>
+  <a class="btn alt" href="https://www.instagram.com/nailssbyykm">@nailssbyykm on Instagram</a>
+ </header>
 
-@media(max-width:760px){body{padding-bottom:76px}.bottombar{left:0;right:0;max-width:100vw}.bottombar a{min-height:52px;display:flex;align-items:center;justify-content:center}h1{font-size:clamp(2.7rem,14vw,4.2rem)!important}.receipt .row{gap:14px}.receipt .row b{text-align:right}}
-</style><style>body{overflow-x:clip}</style>
-<style>
-/* ByCrawford layer: halo / load / micro / motion intention */
-:root{--ease-out:cubic-bezier(.23,1,.32,1)}
-a,button{transition:transform .18s var(--ease-out),opacity .18s ease,background-color .18s ease,color .18s ease,border-color .18s ease}
-a:active,button:active{transform:scale(.97)}
-@media(hover:hover) and (pointer:fine){a:hover,button:hover{opacity:.88}}
-input,select,textarea{transition:border-color .18s ease,box-shadow .18s ease}
-input:focus,select:focus,textarea:focus{outline:none;box-shadow:0 0 0 3px currentColor}
-.done{animation:doneIn .32s var(--ease-out)}
-@keyframes doneIn{from{opacity:0;transform:translateY(8px) scale(.99)}to{opacity:1;transform:none}}
-.nextstep{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;margin:18px 0 0;font-size:.92rem;line-height:1.5;opacity:.92;max-width:62ch}
-.nextstep b{white-space:nowrap}
-.brandmark{display:inline-flex;vertical-align:middle;margin-right:10px}
-.brandmark svg{display:block}
-@media(prefers-reduced-motion:reduce){.done{animation:none}a,button{transition:none}}
-</style><style>section[id],div[id]{scroll-margin-top:96px}</style></head><body>
-<div class="ticker" aria-hidden="true"><div>$15 DEPOSIT LOCKS YOUR SPOT · HABLAMOS ESPAÑOL · NO FOLLOW = NO APPOINTMENT · HOME-BASED DES MOINES · $15 DEPOSIT LOCKS YOUR SPOT · HABLAMOS ESPAÑOL · NO FOLLOW = NO APPOINTMENT · HOME-BASED DES MOINES ·&nbsp;</div></div>
-<header class="hero">
-<span class="brandmark" aria-hidden="true"><svg width="30" height="38" viewBox="0 0 30 38" fill="none"><rect x="11" y="2" width="8" height="10" rx="1.5" stroke="#111" stroke-width="2.4"/><path d="M7 16c0-2 2-4 8-4s8 2 8 4v16a4 4 0 0 1-4 4H11a4 4 0 0 1-4-4V16Z" stroke="#e91e7f" stroke-width="2.4"/><path d="M10 26h10" stroke="#111" stroke-width="2.4"/></svg></span><span class="stamp">Karen M · Des Moines</span>
-<h1>Your nails,<br><span class="out">but make it</span><br><span class="pink">Karen.</span></h1>
-<figure class="polaroid"><span class="tape"></span><img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=800&q=80" alt="Pink manicure being painted"><figcaption>fresh set energy only</figcaption></figure>
-<p class="lede">Home-based in Des Moines. 706 posts on Instagram and counting. No follow, no appointment. Read the policies, send the deposit, pull up.</p>
-<p style="margin-top:26px;position:relative;z-index:2"><a class="btn" href="#book-sec">Request a set from Karen</a><a class="btn alt" href="https://www.instagram.com/nailssbyykm">@nailssbyykm ↗</a></p>
-</header>
-<div class="stats"><div><b>1,013</b>followers</div><div><b>706</b>posts</div><div><b>Barbicide</b>certified setup</div><div><b>DSM</b>home-based</div></div>
+ <div class="dash"></div>
+ <section id="policies" aria-label="Policies">
+  <p class="tag">Before you book — read this first</p>
+  <h2>The policies.<br><span class="pink">No surprises.</span></h2>
+  <div style="margin-top:18px">
+   <div class="row"><span>Deposit to hold your spot (non-refundable)</span><b>$15.00</b></div>
+   <div class="row"><span>No deposit</span><b>NO SPOT</b></div>
+   <div class="row"><span>Follow @nailssbyykm + read policy highlights first</span><b>REQUIRED</b></div>
+   <div class="row"><span>Exact address</span><b>WITH CONFIRMATION</b></div>
+   <div class="row"><span>Barbicide certified</span><b>yes</b></div>
+   <div class="row"><span>English / Español</span><b>BOTH</b></div>
+   <div class="row total"><span>DUE TO LOCK IN</span><b>$15</b></div>
+  </div>
+  <div class="barcode" aria-hidden="true"></div>
+  <p class="center" style="font-size:.82rem">THANK YOU · GRACIAS · SEE YOU IN THE CHAIR</p>
+ </section>
 
-<section id="visit"><p class="tag rv">Before you book</p><h2 class="rv">The policies.<br><span class="pink">No surprises.</span></h2>
-<div class="receipt rv"><h3>*** NAILSSBYYKM ***</h3>
-<div class="row"><span>Deposit to hold your spot (non-refundable)</span><b>$15.00</b></div>
-<div class="row"><span>No deposit</span><b>NO SPOT</b></div>
-<div class="row"><span>Follow @nailssbyykm + read policy highlights first</span><b>REQUIRED</b></div>
-<div class="row"><span>Exact address</span><b>WITH CONFIRMATION</b></div>
-<div class="row"><span>Barbicide certified</span><b>yes</b></div>
-<div class="row"><span>English / Español</span><b>BOTH</b></div>
-<div class="row total"><span>DUE TO LOCK IN</span><b>$15</b></div>
-<div class="barcode" aria-hidden="true"></div><p style="text-align:center">THANK YOU · GRACIAS · SEE YOU IN THE CHAIR</p></div>
-</section>
+ <div class="dash"></div>
+ <section id="calc" aria-label="Fill calculator">
+  <p class="tag">Receipt math — plan your fill</p>
+  <h2>When&rsquo;s your<br><span class="pink">fill due?</span></h2>
+  <label>Day you got / get your set<input type="date" id="setDate"></label>
+  <label>How fast do your nails grow? <span id="growLabel">Normal — fill at 3 weeks</span>
+  <input type="range" id="grow" min="2" max="4" step="1" value="3" aria-label="Weeks until fill"></label>
+  <div class="math" aria-live="polite">
+   <div class="row"><span>Set date</span><b id="mSet">—</b></div>
+   <div class="row"><span>+ growth window</span><b id="mWeeks">3 weeks</b></div>
+   <div class="row total"><span>= FILL BY</span><b id="mFill">pick a date</b></div>
+  </div>
+  <div class="answer">
+   <p class="tag">Your fill-by date</p>
+   <p class="big" id="fillDate">Pick a date</p>
+   <p>That is a planning estimate, not a promise from Karen. A $15 non-refundable deposit holds any appointment once she confirms it.</p>
+   <button class="btn" id="copyReminder" type="button">Copy my reminder text</button>
+   <p id="copied" aria-live="polite"></p>
+  </div>
+ </section>
 
-<section id="calc" style="padding-top:0"><div class="calc">
-<p class="tag rv">Signature · Deposit + fill calculator</p><h2 class="rv">When's your<br>fill due?</h2>
-<div class="calc-grid">
-<div>
-<label>Day you got / get your set<input type="date" id="setDate"></label>
-<label>How fast do your nails grow? <span id="growLabel">Normal — fill at 3 weeks</span>
-<input type="range" id="grow" min="2" max="4" step="1" value="3" aria-label="Weeks until fill"></label>
-<div class="growth" aria-hidden="true"><span>GROW-OUT METER</span><i id="growBar" style="height:62%"></i></div>
-</div>
-<div class="answer" aria-live="polite">
-<p class="tag" style="color:#ff8fbf">Your fill-by date</p>
-<p class="big" id="fillDate">Pick a date ↑</p>
-<p id="fillNote" style="margin-top:12px">That is a planning estimate, not a promise from Karen. A $15 non-refundable deposit holds any appointment once she confirms it.</p>
-<button class="btn" id="copyReminder" type="button">Copy my reminder text</button>
-<p id="copied" style="margin-top:12px;font-family:'Space Mono',monospace;font-size:.82rem"></p>
-</div></div></div></section>
+ <div class="dash"></div>
+ <section id="gallery" aria-label="Gallery">
+  <p class="tag">The scrapbook</p><h2>The vibe,<br><span class="pink">in pictures.</span></h2>
+  <div class="gal">
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=800&q=80" alt="Pink polish manicure (demo photo)"><figcaption>pink era</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1604902396830-aca29e19b067?auto=format&fit=crop&w=800&q=80" alt="Press-on nail tips on pink background (demo photo)"><figcaption>pick your shape</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=800&q=80" alt="Red nails with love lettering (demo photo)"><figcaption>red flag? red set.</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1638668518908-7014917e4507?auto=format&fit=crop&w=800&q=80" alt="Hands with polished nails against a wall (demo photo)"><figcaption>both hands, no hiding</figcaption></figure>
+   <figure><img loading="lazy" src="https://images.unsplash.com/photo-1544816135-b44f18b3c5d6?auto=format&fit=crop&w=800&q=80" alt="Bottle of pink nail polish (demo photo)"><figcaption>the bottle stays ready</figcaption></figure>
+  </div>
+  <p class="credit">Demo imagery: Unsplash stock for layout only — swapped for Karen&rsquo;s own 706-post Instagram work at launch. Stock is not presented as her sets.</p>
+ </section>
 
-<section id="gallery"><p class="tag rv">The scrapbook</p><h2 class="rv">The vibe,<br><span class="pink">in pictures.</span></h2>
-<div class="scrap">
-<figure class="rv"><img loading="lazy" src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=800&q=80" alt="Pink polish manicure"><figcaption>pink era</figcaption></figure>
-<figure class="rv"><img loading="lazy" src="https://images.unsplash.com/photo-1604902396830-aca29e19b067?auto=format&fit=crop&w=800&q=80" alt="Press-on nail tips on pink background"><figcaption>pick your shape</figcaption></figure>
-<figure class="rv"><img loading="lazy" src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=800&q=80" alt="Red nails with love lettering"><figcaption>red flag? red set.</figcaption></figure>
-<figure class="rv"><img loading="lazy" src="https://images.unsplash.com/photo-1638668518908-7014917e4507?auto=format&fit=crop&w=800&q=80" alt="Hands with polished nails against a wall"><figcaption>both hands, no hiding</figcaption></figure>
-<figure class="rv"><img loading="lazy" src="https://images.unsplash.com/photo-1544816135-b44f18b3c5d6?auto=format&fit=crop&w=800&q=80" alt="Bottle of pink nail polish"><figcaption>the bottle stays ready</figcaption></figure>
-</div>
-<p class="credit">Demo imagery: Unsplash stock for layout only — swapped for Karen's own 706-post Instagram work at launch. Stock is not presented as her sets.</p>
-</section>
+ <div class="dash"></div>
+ <section id="services" aria-label="Services">
+  <p class="tag">Services — request types</p><h2>Tell her<br><span class="pink">the look.</span></h2>
+  <p style="margin:16px 0;font-size:.92rem">These are request types, not a fixed menu. Tell Karen the length, shape and inspo in your notes and she will confirm what is doable and the price before your deposit.</p>
+  <div class="svc"><span class="n">01</span><div><h3>New set</h3><p>Full custom set, your length and shape. Describe the look in the notes.</p></div></div>
+  <div class="svc"><span class="n">02</span><div><h3>Fill / rebalance</h3><p>Keep the set alive. Grown-out doesn&rsquo;t have to mean done.</p></div></div>
+  <div class="svc"><span class="n">03</span><div><h3>Nail art add-on</h3><p>Ask for chrome, French, gems or hand-painted detail in your notes.</p></div></div>
+  <div class="svc"><span class="n">04</span><div><h3>Soak-off / removal</h3><p>Ask about soak-off or removal when you message her.</p></div></div>
+  <p class="tag" style="margin-top:26px;text-align:left">How booking works</p>
+  <ol class="steps"><li>Pick a service</li><li>Pick a day</li><li>Copy it into an Instagram DM to Karen. She confirms, then the $15 deposit holds your spot.</li></ol>
+ </section>
 
-<section id="services" style="padding-top:0"><p class="tag rv">Services</p><h2 class="rv">Tell her<br><span class="pink">the look.</span></h2>
-<p class="rv" style="max-width:56ch;margin-top:18px;line-height:1.6">These are request types, not a fixed menu. Tell Karen the length, shape and inspo in your notes and she will confirm what is doable and the price before your deposit.</p>
-<div class="flyer">
-<article class="rv"><span class="n">01</span><h3>New set</h3><p>Full custom set, your length and shape. Describe the look in the notes.</p></article>
-<article class="rv"><span class="n">02</span><h3>Fill / rebalance</h3><p>Keep the set alive. Grown-out doesn't have to mean done.</p></article>
-<article class="rv"><span class="n">03</span><h3>Nail art add-on</h3><p>Ask for chrome, French, gems or hand-painted detail in your notes.</p></article>
-<article class="rv"><span class="n">04</span><h3>Soak-off / removal</h3><p>Ask about soak-off or removal when you message her.</p></article>
-</div></section>
+ <div class="dash"></div>
+ <section id="book-sec" aria-label="Booking">
+  <p class="tag">Booking</p><h2>Get on<br><span class="pink">Karen&rsquo;s book.</span></h2>
+  <p style="margin:16px 0;font-size:.92rem">Drop your info and the day you want. She&rsquo;ll confirm by text/DM — then the $15 deposit makes it official.</p>
+  <form id="book" novalidate>
+   <label>Your name *<input id="nm" autocomplete="name" required></label>
+   <label>Phone *<input id="ph" type="tel" autocomplete="tel" required></label>
+   <label>Service *<select id="sv" required><option value="">Choose a service</option><option>New set</option><option>Fill / rebalance</option><option>Nail art add-on</option><option>Soak-off / removal</option><option>Other — describe in notes</option></select></label>
+   <label>Preferred date *<input id="dt" type="date" required></label>
+   <label>Notes<textarea id="nt" rows="3" placeholder="Length, shape, inspo"></textarea></label>
+   <p class="fine">A $15 non-refundable deposit holds your spot after confirmation. No follow on Instagram = no appointment.</p>
+   <p class="err" id="err" aria-live="polite"></p>
+   <button class="btn" type="submit">Request this appointment</button>
+   <div class="done" id="done" hidden aria-live="polite"></div>
+  </form>
+ </section>
 
-<div style="padding:0 5vw"><p class="nextstep"><b>How booking works</b><span>1. Pick a service</span><span>2. Pick a day</span><span>3. Copy it into an Instagram DM to Karen. She confirms, then the $15 deposit holds your spot.</span></p></div>
-<section id="book-sec" style="padding-top:0"><div class="book">
-<div><p class="tag rv">Booking</p><h2 class="rv">Get on<br>Karen's<br><span class="pink">book.</span></h2>
-<p class="rv" style="margin-top:20px;line-height:1.6;max-width:38ch">Drop your info and the day you want. She'll confirm by text/DM — then the $15 deposit makes it official.</p></div>
-<form id="book" novalidate>
-<div class="grid2"><label>Your name *<input id="nm" autocomplete="name" required placeholder="Full name"></label>
-<label>Phone *<input id="ph" type="tel" autocomplete="tel" required placeholder="(515) 555-0100"></label></div>
-<div class="grid2"><label>Service *<select id="sv" required><option value="">Choose a service</option><option>New set</option><option>Fill / rebalance</option><option>Nail art add-on</option><option>Soak-off / removal</option><option>Other — describe in notes</option></select></label>
-<label>Preferred date *<input id="dt" type="date" required></label></div>
-<label>Notes<textarea id="nt" rows="3" placeholder="Length, shape, inspo, allergies — anything that helps"></textarea></label>
-<p class="fine">A $15 non-refundable deposit holds your spot after confirmation. No follow on Instagram = no appointment.</p>
-<button class="btn" type="submit" style="justify-self:start">Request this appointment →</button>
-<p class="err" id="err" role="alert"></p><div class="done" id="done" hidden role="status"></div>
-</form></div></section>
-<footer>Karen M · @nailssbyykm · Home-based in Des Moines · Hablamos español</footer>
-<nav class="bottombar"><a href="https://www.instagram.com/nailssbyykm">Instagram</a><a href="#calc">Fill calc</a><a href="#book-sec">Book now</a></nav>
+ <div class="dash"></div>
+ <p class="foot">Karen M · <a href="https://www.instagram.com/nailssbyykm">@nailssbyykm</a> · Home-based in Des Moines · Hablamos español</p>
+ <div class="barcode" aria-hidden="true"></div>
+ <p class="center" style="font-size:.8rem">*** CUSTOMER COPY ***</p>
+</main>
+<nav class="bottombar" aria-label="Quick links"><a href="https://www.instagram.com/nailssbyykm">Instagram</a><a href="#calc">Fill calc</a><a href="#book-sec">Book now</a></nav>
 <script>
-const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const io=new IntersectionObserver(es=>es.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.1});
-$$('.rv').forEach(el=>io.observe(el));
-const labels={2:'Fast grower — fill at 2 weeks',3:'Normal — fill at 3 weeks',4:'Slow grower — fill at 4 weeks'};
+const $=s=>document.querySelector(s);
+const labels={2:'Fast — fill at 2 weeks',3:'Normal — fill at 3 weeks',4:'Slow — fill at 4 weeks'};
 let fillText='';
-function calc(){const v=$('#setDate').value,w=+$('#grow').value;
-$('#growLabel').textContent=labels[w];$('#growBar').style.height=({2:92,3:62,4:38}[w])+'%';
-if(!v)return;const d=new Date(v+'T12:00');d.setDate(d.getDate()+w*7);
-const nice=d.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
-const days=Math.ceil((d-new Date().setHours(12,0,0,0))/864e5);
-$('#fillDate').textContent=nice;
-$('#fillNote').textContent=(days>0?`That's in ${days} day${days===1?'':'s'}. `:'That date already passed — book the fill now. ')+'A $15 non-refundable deposit holds it once Karen confirms.';
-fillText=`Reminder: my fill with @nailssbyykm is due ${nice}. Send the $15 deposit to lock it in `;}
-$('#setDate').addEventListener('change',calc);$('#grow').addEventListener('input',calc);
-$('#copyReminder').onclick=async()=>{if(!fillText){$('#copied').textContent='Pick your set date first';return}
-try{await navigator.clipboard.writeText(fillText);$('#copied').textContent='Copied. Paste it in your notes or reminders.'}
-catch{$('#copied').textContent=fillText}};
+function calc(){
+ const v=$('#setDate').value,w=+$('#grow').value;
+ $('#growLabel').textContent=labels[w];$('#mWeeks').textContent=w+' weeks';
+ if(!v){$('#fillDate').textContent='Pick a date';$('#mSet').textContent='—';$('#mFill').textContent='pick a date';fillText='';return}
+ const set=new Date(v+'T12:00'),fill=new Date(set);fill.setDate(fill.getDate()+w*7);
+ const fmt=d=>d.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
+ $('#mSet').textContent=set.toLocaleDateString('en-US',{month:'short',day:'numeric'});
+ $('#mFill').textContent=fill.toLocaleDateString('en-US',{month:'short',day:'numeric'});
+ $('#fillDate').textContent=fmt(fill);
+ fillText=`Reminder: book my fill with @nailssbyykm by ${fmt(fill)} (${w} weeks after my set). $15 deposit holds the spot once Karen confirms.`;
+}
+$('#setDate').addEventListener('change',calc);$('#grow').addEventListener('input',calc);calc();
+$('#copyReminder').onclick=()=>{
+ if(!fillText){$('#copied').textContent='Pick your set date first.';return}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(fillText).then(()=>$('#copied').textContent='Copied — paste it in your notes.',()=>$('#copied').textContent=fillText)}
+ else $('#copied').textContent=fillText};
 $('#book').addEventListener('submit',e=>{e.preventDefault();
-const nm=$('#nm').value.trim(),ph=$('#ph').value.trim(),sv=$('#sv').value,dt=$('#dt').value;
-if(!nm||ph.replace(/\D/g,'').length<7||!sv||!dt){$('#err').textContent='Name, real phone, service, date — all four, bestie.';return}
-$('#err').textContent='';const when=new Date(dt+'T12:00').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
-const d=$('#done');d.hidden=false;d.innerHTML=`<strong>Request received, ${nm.split(' ')[0]}.</strong><br>${sv} · ${when}.<br>Karen confirms by text/DM at ${ph} — then the $15 deposit makes it official. This demo form doesn't send yet.`;
-d.scrollIntoView({behavior:'smooth',block:'center'})});
-</script>
-<script>
-/* Booking handoff: this page has no backend, so build a copyable request and
-   point the client at the business's real channel instead of faking a send. */
-(function(){
-  var form=document.getElementById('book'); if(!form) return;
-  form.addEventListener('submit',function(){
-    var nm=document.getElementById('nm').value.trim(),
-        ph=document.getElementById('ph').value.trim(),
-        sv=document.getElementById('sv').value,
-        dt=document.getElementById('dt').value,
-        nt=(document.getElementById('nt')||{}).value||'';
-    if(!nm||ph.replace(/\D/g,'').length<7||!sv||!dt) return;
-    var when=new Date(dt+'T12:00').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
-    var text='Hi Karen, I would like to request an appointment.\nName: '+nm+'\nPhone: '+ph+'\nService: '+sv+'\nPreferred date: '+when+(nt.trim()?'\nNotes: '+nt.trim():'');
-    var d=document.getElementById('done'); d.hidden=false; d.textContent='';
-    var strong=document.createElement('strong'); strong.textContent='Your request is ready, '+nm.split(' ')[0]+'.';
-    d.appendChild(strong); d.appendChild(document.createElement('br'));
-    d.appendChild(document.createTextNode(sv+' · '+when+'. This page does not send it for you — copy the request and send it through Instagram DM, or use the link below. Your spot is held only once the business confirms.'));
-    var row=document.createElement('div'); row.className='handoff';
-    var copy=document.createElement('button'); copy.type='button'; copy.textContent='Copy my request';
-    copy.addEventListener('click',function(){
-      if(navigator.clipboard&&navigator.clipboard.writeText){
-        navigator.clipboard.writeText(text).then(function(){copy.textContent='Copied — paste it in your message';},function(){copy.textContent=text;});
-      } else { copy.textContent=text; }
-    });
-    var link=document.createElement('a'); link.href='https://www.instagram.com/nailssbyykm'; link.textContent='Open Instagram DM';
-    if(link.href.indexOf('http')===0){link.target='_blank';link.rel='noopener';}
-    row.appendChild(copy); row.appendChild(link); d.appendChild(row);
-  });
-})();
-</script>
-</body></html>
+const nm=$('#nm').value.trim(),ph=$('#ph').value.trim(),sv=$('#sv').value,dt=$('#dt').value,nt=$('#nt').value.trim();
+if(!nm||ph.replace(/\D/g,'').length<7||!sv||!dt){$('#err').textContent='Add your name, a real phone, a service and a date.';return}
+$('#err').textContent='';
+const when=new Date(dt+'T12:00').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
+const text=`Hi Karen, I would like to request an appointment.\nName: ${nm}\nPhone: ${ph}\nService: ${sv}\nPreferred date: ${when}`+(nt?`\nNotes: ${nt}`:'');
+const d=$('#done');d.hidden=false;d.textContent='';
+const strong=document.createElement('strong');strong.textContent=`Your request is ready, ${nm.split(' ')[0]}.`;d.appendChild(strong);
+d.appendChild(document.createElement('br'));
+d.appendChild(document.createTextNode(`${sv} · ${when}. This page does not send it for you — copy the request and DM it to Karen on Instagram. Your spot is held only once she confirms and the $15 deposit is in.`));
+const row=document.createElement('div');row.className='handoff';
+const copy=document.createElement('button');copy.type='button';copy.textContent='Copy my request';
+copy.addEventListener('click',()=>{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(()=>copy.textContent='Copied — paste it in the DM',()=>copy.textContent=text)}else copy.textContent=text});
+const link=document.createElement('a');link.href='https://www.instagram.com/nailssbyykm';link.textContent='Open Instagram DM';link.target='_blank';link.rel='noopener';
+row.append(copy,link);d.appendChild(row);d.scrollIntoView({behavior:'smooth',block:'center'})});
+</script></body></html>

@@ -1,202 +1,95 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Eastside Barbershop — Des Moines</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Rye&family=Libre+Franklin:wght@400;700;900&display=swap" rel="stylesheet"><style>*{box-sizing:border-box}html{scroll-behavior:smooth}.lb{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:99;display:none;place-items:center;padding:20px}.lb.open{display:grid}.lb img{max-width:100%;max-height:88vh;border-radius:6px;cursor:zoom-out}.lb button{position:absolute;top:14px;right:18px;background:none;border:0;color:#fff;font-size:38px;cursor:pointer}img{max-width:100%}[data-zoom] img{cursor:zoom-in}
-body{margin:0;background:#f7ecd9;color:#2a1a12;font-family:'Libre Franklin',sans-serif;overflow-x:hidden}
-body:before{content:"";position:fixed;inset:10px;border:3px double #7a2418;pointer-events:none;z-index:1}.top{position:relative;z-index:2}
-.top{display:flex;justify-content:space-between;padding:26px 7vw 0;text-transform:uppercase;letter-spacing:.25em;font-size:12px;font-weight:900}
-.top a{color:#7a2418}
-.hero{text-align:center;padding:2vh 6vw 6vh;position:relative}
-.signwrap{perspective:900px;display:flex;justify-content:center}
-.sign{transform-origin:top center;animation:swing 5.5s ease-in-out infinite;background:#2a1a12;color:#f7ecd9;border:4px solid #e8b34b;padding:16px 34px;box-shadow:0 24px 44px rgba(42,26,18,.35)}
-.sign:before,.sign:after{content:"";position:absolute;top:-46px;width:3px;height:46px;background:#2a1a12}
-.sign{position:relative}.sign:before{left:22%}.sign:after{right:22%}
-@keyframes swing{0%,100%{transform:rotateX(9deg) rotateZ(-1.6deg)}50%{transform:rotateX(-9deg) rotateZ(1.6deg)}}
-.sign b{font-family:Rye,serif;font-weight:400;font-size:clamp(1.1rem,3.4vw,1.7rem);letter-spacing:.08em}
-.sign small{display:block;letter-spacing:.4em;text-transform:uppercase;color:#e8b34b;margin-top:4px}
-h1{font-family:Rye,serif;font-weight:400;font-size:clamp(3.4rem,12.5vw,10.5rem);line-height:.92;margin:.25em 0 .1em;color:#7a2418;text-shadow:4px 4px 0 #e8b34b}
-.lede{font-size:clamp(1.05rem,2.4vw,1.35rem);max-width:42ch;margin:auto;line-height:1.55}
-.proof{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;font-weight:900;text-transform:uppercase;font-size:13px;letter-spacing:.1em;margin:24px 0}
-.cta{display:inline-block;background:#7a2418;color:#f7ecd9;padding:17px 36px;text-decoration:none;font-weight:900;text-transform:uppercase;letter-spacing:.18em;box-shadow:6px 6px 0 #2a1a12;transition:.3s}
-.cta:hover{transform:translate(-2px,-2px);box-shadow:9px 9px 0 #2a1a12}
-.strip{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;padding:0 6vw}
-.strip figure{margin:0;background:#fffaf0;padding:8px 8px 26px;border:1px solid #c9a86a;box-shadow:0 14px 28px rgba(42,26,18,.18)}
-.strip figure:nth-child(odd){transform:rotate(-1.6deg)}.strip figure:nth-child(even){transform:rotate(1.6deg) translateY(14px)}
-.strip img{width:100%;height:220px;object-fit:cover;display:block;filter:sepia(.22)}
-.strip figcaption,.credit{font-size:10px;text-transform:uppercase;letter-spacing:.18em;color:#7a2418;padding-top:8px;text-align:center;font-weight:700}
-.credit{padding:26px 6vw 0}
-section{padding:9vh 6vw}
-h2{font-family:Rye,serif;font-weight:400;font-size:clamp(2.5rem,7vw,5rem);color:#7a2418;margin:0 0 22px;line-height:1}
-.board{background:#2a1a12;color:#f7ecd9;padding:44px;box-shadow:12px 12px 0 #e8b34b}
-.board table{width:100%;border-collapse:collapse;font-size:clamp(1rem,2.6vw,1.3rem)}
-.board th{text-align:left;text-transform:uppercase;letter-spacing:.25em;font-size:11px;color:#e8b34b;padding:12px 8px;border-bottom:2px solid #e8b34b}
-.board td{padding:18px 8px;border-bottom:1px dashed #f7ecd955}
-.board td:first-child{font-weight:900;font-size:1.15em}
-.q{margin:30px 0}.q h3{font-family:Rye,serif;font-weight:400;font-size:clamp(1.5rem,4vw,2.2rem);margin:0 0 14px}
-.chips{display:flex;gap:12px;flex-wrap:wrap}
-.chips button{font:inherit;font-weight:900;background:#fffaf0;border:3px solid #2a1a12;padding:14px 20px;cursor:pointer;box-shadow:4px 4px 0 #2a1a12;transition:.25s}
-.chips button.on{background:#e8b34b;transform:translate(2px,2px);box-shadow:2px 2px 0 #2a1a12}
-.verdict{position:relative;border:4px solid #7a2418;background:#fffaf0;padding:34px;margin-top:36px;overflow:hidden}
-.verdict h3{font-family:Rye,serif;font-weight:400;font-size:clamp(2.2rem,6vw,4rem);margin:0;color:#7a2418}
-.stamp{position:absolute;right:18px;top:18px;border:4px solid #7a2418;color:#7a2418;font-weight:900;text-transform:uppercase;letter-spacing:.2em;padding:8px 14px;transform:rotate(9deg) scale(2.4);opacity:0}
-.stamp.hit{animation:stampin .45s cubic-bezier(.2,1.8,.4,1) forwards}
-@keyframes stampin{to{transform:rotate(9deg) scale(1);opacity:.92}}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.gallery figure{margin:0;border:6px solid #2a1a12;outline:2px solid #e8b34b;outline-offset:-12px;position:relative;overflow:hidden}
-.gallery img{width:100%;height:320px;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
-.gallery figure:hover img{transform:scale(1.07)}
-.gallery figcaption{position:absolute;left:0;right:0;bottom:0;background:rgba(42,26,18,.88);color:#f7ecd9;padding:10px 14px;font-size:11px;text-transform:uppercase;letter-spacing:.18em;font-weight:700}
-.ticket{display:grid;grid-template-columns:1fr auto;gap:30px;border:3px dashed #7a2418;padding:38px;background:#fffaf0;align-items:center}
-.ticket .stub{writing-mode:vertical-rl;font-family:Rye,serif;font-size:2rem;color:#7a2418;border-left:3px dashed #7a2418;padding-left:24px}
-.bookwrap{background:#7a2418;color:#f7ecd9}
-.bookwrap h2{color:#f7ecd9}
-form.book{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:920px}
-form label{display:flex;flex-direction:column;gap:7px;font-size:11px;font-weight:900;letter-spacing:.22em;text-transform:uppercase}
-form input,form select,form textarea{border:3px solid #2a1a12;background:#f7ecd9;color:#2a1a12;padding:14px;font:inherit;font-size:17px;letter-spacing:0;text-transform:none}
-.wide,.submit,.fine{grid-column:1/-1}
-.submit{background:#e8b34b;color:#2a1a12;border:3px solid #2a1a12;padding:18px;font:inherit;font-weight:900;text-transform:uppercase;letter-spacing:.18em;cursor:pointer;box-shadow:6px 6px 0 #2a1a12}
-.fine{font-size:14px}.fine a{color:#e8b34b}.confirm{margin-top:18px;border:3px solid #e8b34b;padding:18px;line-height:1.6;max-width:920px}
-footer{padding:26px 6vw 110px;font-size:12px;text-transform:uppercase;letter-spacing:.15em}
-.sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1.4fr 1fr}
-.sticky a{padding:18px;text-align:center;font-weight:900;text-transform:uppercase;text-decoration:none;letter-spacing:.12em}
-.sticky .a{background:#7a2418;color:#f7ecd9}.sticky .b{background:#2a1a12;color:#e8b34b}
-.rv{opacity:0;transform:translateY(36px);transition:all .85s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
-@media(max-width:820px){.strip{grid-template-columns:repeat(3,1fr)}.strip figure:nth-child(4),.strip figure:nth-child(5){display:none}.gallery{grid-template-columns:1fr 1fr}.gallery img{height:220px}form.book{grid-template-columns:1fr}.board{padding:24px 16px}.ticket{grid-template-columns:1fr}.ticket .stub{writing-mode:horizontal-tb;border-left:0;border-top:3px dashed #7a2418;padding:16px 0 0}}
-/*overflowfix*/html,body{overflow-x:hidden}.hero,.board{min-width:0}h1{max-width:100%}
-/* batchB-premium: halo spotlight, marquee, micro-interactions, action clarity */
-::selection{background:#e8b34b;color:#111}
-html{scroll-behavior:smooth}
-body{overflow-x:clip}
-.spotlight{position:absolute;inset:0;z-index:6;pointer-events:none;opacity:0;transition:opacity .5s ease;
- background:radial-gradient(560px circle at var(--mx,72%) var(--my,28%),rgba(232,179,75,.30),transparent 62%);mix-blend-mode:soft-light}
-.hero:hover .spotlight{opacity:1}
-@keyframes heroRise{from{opacity:0;transform:translateY(38px)}to{opacity:1;transform:none}}
-.hero h1{animation:heroRise .95s cubic-bezier(.16,.84,.24,1) both}
-.hero .lede{animation:heroRise .95s .14s cubic-bezier(.16,.84,.24,1) both}
-.hero .proof{animation:heroRise .95s .26s cubic-bezier(.16,.84,.24,1) both}
-.hero .cta{animation:heroRise .95s .38s cubic-bezier(.16,.84,.24,1) both}
-.mq{overflow:hidden;white-space:nowrap;padding:14px 0;position:relative;z-index:2}
-.mq-track{display:flex;width:max-content;animation:mqMove 30s linear infinite;will-change:transform}
-.mq:hover .mq-track{animation-play-state:paused}
-.mq-track span{padding-right:.6em}
-@keyframes mqMove{to{transform:translateX(-50%)}}
-.marquee:hover>*{animation-play-state:paused}
-.chips button{border-radius:2px!important;min-height:48px}
-.chips button:active,.cta:active,.submit:active{transform:scale(.975)}
-a,button,input,select,textarea{outline:none}
-a:focus-visible,button:focus-visible{outline:3px solid #e8b34b;outline-offset:3px}
-form.book input,form.book select,form.book textarea{font-size:16px;min-height:52px;transition:border-color .25s,box-shadow .25s}
-form.book input:focus,form.book select:focus,form.book textarea:focus{box-shadow:0 0 0 3px rgba(232,179,75,.30);border-color:#e8b34b}
-.submit{min-height:60px;transition:filter .25s,transform .15s}
-.submit:hover{filter:brightness(1.08)}
-.strip figure{overflow:hidden}
-.strip img{transition:transform .8s cubic-bezier(.16,.84,.24,1),filter .5s}
-.strip figure:hover img{transform:scale(1.06)}
-.rv{transition-duration:1s}
-.sticky{transition:transform .45s cubic-bezier(.16,.84,.24,1);padding-bottom:env(safe-area-inset-bottom)}
-.sticky a{min-height:56px;display:flex;align-items:center;justify-content:center}
-body.book-in .sticky{transform:translateY(115%)}
-.confirm{scroll-margin-top:90px}
-#book{scroll-margin-top:24px}
-@media(max-width:640px){body{padding-bottom:64px} .mq{padding:11px 0}}
-@media(prefers-reduced-motion:reduce){
- html{scroll-behavior:auto} .mq-track,.marquee>*{animation:none!important}
- .hero h1,.hero .lede,.hero .proof,.hero .cta{animation:none!important}
- .rv{opacity:1!important;transform:none!important;transition:none!important}
- .spotlight{display:none} .strip img{transition:none}
-}
-/* batchB-critic2 */
-@media(max-width:480px){.hero{padding-left:5vw;padding-right:5vw}}
-</style></head><body><div class="top"><span>E University Ave</span><a href="tel:+15154942025">(515) 494-2025</a></div>
-<header class="hero"><div class="signwrap"><div class="sign"><b>EST. ON THE EAST SIDE</b><small>Walk-ins · Booksy · Five chairs</small></div></div>
-<h1>Eastside<br>Barbershop</h1><p class="lede">Five barbers, one east-side shop. Pick your barber below and request the chair — no hunting through separate booking pages.</p>
-<div class="proof"><span> 4.6 Google · 194 reviews</span><span> 4.9 Booksy · ~1,206 reviews</span><span>Tue–Sat · 9–6</span></div>
-<a class="cta" href="#picker">Pick your barber ↓</a></header>
-<div class="mq" aria-hidden="true" style="background:#7a2418;color:#f7ecd9;font-weight:900;text-transform:uppercase;font-size:clamp(15px,2.2vw,22px);letter-spacing:.1em"><div class="mq-track"><span>Five chairs  Ben  Charlie  Cristal  ChrisPkutz  Tru  Tue–Sat 9–6  E University Ave  Five chairs  Ben  Charlie  Cristal  ChrisPkutz  Tru  Tue–Sat 9–6  E University Ave  </span><span>Five chairs  Ben  Charlie  Cristal  ChrisPkutz  Tru  Tue–Sat 9–6  E University Ave  Five chairs  Ben  Charlie  Cristal  ChrisPkutz  Tru  Tue–Sat 9–6  E University Ave  </span></div></div>
-<div class="strip" data-zoom><figure><img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1104970/inspiration/af47a271306c45789a30e34dd043b1-charlie-the-barber-eastside-ba-inspiration-c9a39a591e0e4068b959adadb53bb2-booksy.jpeg?size=360x360" alt="Barbershop photo 1" loading="lazy"><figcaption>Charlie's work</figcaption></figure><figure><img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1104970/inspiration/f5e2959f3ddb47b5bb45487790c9d2-charlie-the-barber-eastside-ba-inspiration-83548c7a322e442a9323b710a25e26-booksy.jpeg?size=360x360" alt="Barbershop photo 2" loading="lazy"><figcaption>Charlie's work</figcaption></figure><figure><img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1104970/inspiration/fb2a5e841d7f457897c8c86e37bb71-charlie-the-barber-eastside-ba-inspiration-f9e491a283394a7ca231e8a409ffbd-booksy.jpeg?size=360x360" alt="Barbershop photo 3" loading="lazy"><figcaption>Charlie's work</figcaption></figure><figure><img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1104970/inspiration/b22fa3a7a49244df9e22ef39c02586-charlie-the-barber-eastside-ba-inspiration-f967738d00dd47fb9761ac643ffdf5-booksy.jpeg?size=360x360" alt="Barbershop photo 4" loading="lazy"><figcaption>Charlie's work</figcaption></figure><figure><img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1104970/inspiration/12bd1f7b208d41b18aa5250f5f67b1-charlie-the-barber-eastside-ba-inspiration-1e71a2a9464a4f45835e651595611b-booksy.jpeg?size=360x360" alt="Barbershop photo 5" loading="lazy"><figcaption>Charlie's work</figcaption></figure></div>
-<p class="credit">Demo photos: public listing/stock, swapped for owner photos at launch. Shown: Charlie Vang's public Booksy photos.</p>
-<section class="rv"><h2>The roster</h2><div class="board"><table><thead><tr><th>Barber</th><th>Booksy</th><th>Price</th></tr></thead><tbody>
-<tr><td>Ben Kodken</td><td> 4.8 · 598</td><td>$45 flat</td></tr>
-<tr><td>Charlie Vang</td><td> 5.0 · 246–270</td><td>$25–55 by service</td></tr>
-<tr><td>Cristal Villanueva</td><td> 4.9 · 250–265</td><td>Ask in form</td></tr>
-<tr><td>ChrisPkutz</td><td> 4.8 · 73</td><td>Ask in form</td></tr>
-<tr><td>Tru</td><td>On the roster</td><td>Ask in form</td></tr></tbody></table>
-<p>Review counts move — ranges shown where listings differed. Prices only where verified; the rest confirmed by the shop.</p></div></section>
-<section id="picker" class="rv"><h2>Who's your barber?</h2><p class="lede" style="margin:0">Three taps. We match you to a chair and load the booking form.</p>
-<div class="q"><h3>1 · What are we doing?</h3><div class="chips" data-q="style">
-<button type="button" data-v="fade">Fade / taper</button><button type="button" data-v="classic">Classic cut</button><button type="button" data-v="beard">Cut + beard</button><button type="button" data-v="design">Design / detail</button></div></div>
-<div class="q"><h3>2 · Pick a priority</h3><div class="chips" data-q="prio">
-<button type="button" data-v="reviews">Most reviews</button><button type="button" data-v="rating">Top rating</button><button type="button" data-v="flat">Flat price, no maths</button><button type="button" data-v="range">Price range is fine</button></div></div>
-<div class="q"><h3>3 · First time here?</h3><div class="chips" data-q="first">
-<button type="button" data-v="yes">First visit</button><button type="button" data-v="no">I know my barber</button></div></div>
-<div class="verdict" id="verdict"><div class="stamp" id="stamp">Matched</div><h3 id="vname">Answer above ↑</h3><p id="vwhy">Your match lands here — rating, price, and the form loaded with their name.</p>
-<button class="cta" type="button" id="vbook" style="border:0;cursor:pointer" disabled>Book this chair ↓</button></div></section>
-<section class="rv"><h2>Style gallery</h2><div class="gallery" data-zoom><figure><img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1104970/biz_photo/973b9deebc464d9e857097d5f16cd3-charlie-the-barber-eastside-ba-biz-photo-280cee5f392e4db2b7891d60dacbd0-booksy.jpeg?size=640x427" alt="Barbershop photo 1" loading="lazy"><figcaption>From Charlie's Booksy listing</figcaption></figure><figure><img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1104970/inspiration/fb2a5e841d7f457897c8c86e37bb71-charlie-the-barber-eastside-ba-inspiration-f9e491a283394a7ca231e8a409ffbd-booksy.jpeg?size=360x360" alt="Barbershop photo 2" loading="lazy"><figcaption>Beard + fade</figcaption></figure><figure><img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1104970/inspiration/12bd1f7b208d41b18aa5250f5f67b1-charlie-the-barber-eastside-ba-inspiration-1e71a2a9464a4f45835e651595611b-booksy.jpeg?size=360x360" alt="Barbershop photo 3" loading="lazy"><figcaption>Design detail</figcaption></figure></div>
-<p class="credit">Demo photos: public listing/stock, swapped for owner photos at launch.</p></section>
-<section class="rv"><div class="ticket"><div><h2>Find us</h2>
-<p><strong>2355 E University Ave #108<br>Des Moines, IA 50317</strong></p>
-<p><strong>Hours:</strong> Tuesday–Saturday 9 AM–6 PM. Sunday hours conflict between listings — call to confirm before a Sunday trip.</p>
-<p>Call <a href="tel:+15154942025"><strong>(515) 494-2025</strong></a><br>Email <a href="mailto:eastsidebarber108@gmail.com">eastsidebarber108@gmail.com</a></p></div>
-<div class="stub">ADMIT ONE CHAIR</div></div></section>
-<section class="bookwrap" id="book"><h2>Request a chair</h2><form class="book" aria-label="Booking request form"><label>Your name<input name="name" required autocomplete="name" placeholder="Full name"></label><label>Phone<input name="phone" required type="tel" autocomplete="tel" placeholder="(515) 000-0000"></label><label>Service<select name="service" required><option>Cut — Ben $45 flat</option><option>Cut — Charlie $25–55 by service</option><option>Cut — price confirmed by shop</option><option>Not sure — ask in notes</option></select></label><label>Barber<select name="barber" required><option>Ben Kodken</option><option>Charlie Vang</option><option>Cristal Villanueva</option><option>ChrisPkutz</option><option>Tru</option><option>First available</option></select></label><label>Preferred date<input name="date" required type="date"></label><label class="wide">Notes<textarea name="notes" rows="3" placeholder="Style, timing, anything the shop should know"></textarea></label><button class="submit" type="submit">Request this chair →</button><p class="fine">Or call <a href="tel:+15154942025">(515) 494-2025</a>. This demo form shows your confirmation on screen; it does not send yet.</p></form><div class="confirm" hidden tabindex="-1" role="status"></div></section>
-<footer>Eastside Barbershop · Des Moines · Demo preview — details checked Dec 2026.</footer>
-<nav class="sticky"><a class="a" href="#book">Book a chair</a><a class="b" href="tel:+15154942025">Call shop</a></nav>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eastside Barbershop — Des Moines</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rye&family=Libre+Franklin:wght@400;600;800;900&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{background:#e9dcc0;color:#211a12;font-family:"Libre Franklin",system-ui,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:inherit}img{display:block;width:100%;height:100%;object-fit:cover}
+:root{--cream:#f7eed6;--paper:#fffaf0;--red:#b42318;--ink:#211a12;--tan:#d8c49a}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px clamp(16px,4vw,44px);font:700 12px "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;border-bottom:3px double var(--ink)}
+.top a{min-height:48px;display:inline-flex;align-items:center;padding:0 14px;border:2px solid var(--ink);border-radius:999px;text-decoration:none;background:var(--paper)}
+.wrap{max-width:1180px;margin:auto;padding:clamp(18px,4vw,48px) clamp(14px,4vw,40px) 70px}
+.ticket{background:var(--paper);border:2px solid var(--ink);border-radius:18px;box-shadow:8px 8px 0 rgba(33,26,18,.9);overflow:hidden}
+.stub-head{display:grid;grid-template-columns:1fr auto;gap:18px;padding:clamp(22px,4vw,44px);border-bottom:2px dashed var(--tan);position:relative}
+.kicker{font:700 12px "IBM Plex Mono",monospace;letter-spacing:.22em;text-transform:uppercase;color:var(--red)}
+h1{font-family:Rye,serif;font-weight:400;font-size:clamp(44px,8vw,96px);line-height:.95;margin:10px 0}
+.lede{max-width:620px;font-size:clamp(17px,2vw,21px)}
+.admit{align-self:start;text-align:center;border:2px solid var(--red);color:var(--red);border-radius:12px;padding:14px 16px;transform:rotate(3deg);font:700 12px "IBM Plex Mono",monospace;letter-spacing:.16em;text-transform:uppercase}
+.admit b{display:block;font-size:30px}
+.trust{display:flex;flex-wrap:wrap;gap:10px;padding:18px clamp(22px,4vw,44px);border-bottom:2px dashed var(--tan);font:700 13px "IBM Plex Mono",monospace}
+.trust span{border:1.5px solid var(--ink);border-radius:999px;padding:9px 13px;background:var(--cream)}
+.quiz{padding:clamp(22px,4vw,44px)}h2{font-size:clamp(30px,4.5vw,52px);line-height:1.02;letter-spacing:-.02em}
+.sub{color:#5c4c35;max-width:640px;margin:10px 0 24px}
+.q{margin:22px 0}.q p{font:700 12px "IBM Plex Mono",monospace;letter-spacing:.18em;text-transform:uppercase;margin-bottom:10px}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opts button{min-height:52px;padding:12px 18px;border:2px solid var(--ink);border-radius:999px;background:#fff;font:800 15px inherit;cursor:pointer}
+.opts button[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.match{margin-top:26px;border:2px dashed var(--red);border-radius:14px;padding:20px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;background:#fff3e2}
+.match b{font-size:24px}.match p{color:#5c4c35}
+.cta{min-height:56px;display:inline-flex;align-items:center;padding:14px 24px;background:var(--ink);color:var(--cream);border-radius:999px;text-decoration:none;font-weight:900;border:0;cursor:pointer;font-size:16px}
+.cta:hover{background:var(--red)}section{margin-top:clamp(44px,7vw,80px)}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.roster{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
+.stub{background:var(--paper);border:2px solid var(--ink);border-radius:14px;overflow:hidden}
+.stub .ph{height:170px;background:#d9b48f}.stub .in{padding:16px}.stub h3{font-size:21px}.stub .meta{font:700 13px "IBM Plex Mono",monospace;color:#6b5636;margin:6px 0 12px}
+.perf{border-top:2px dashed var(--tan);padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.perf b{color:var(--red)}.perf button{min-height:48px;padding:10px 14px;border-radius:999px;border:2px solid var(--ink);background:var(--cream);font:800 14px inherit;cursor:pointer}
+.note{font-size:13px;color:#6b5636;margin-top:12px}
+.gallery{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:14px}.gallery figure{height:300px;border:2px solid var(--ink);border-radius:14px;overflow:hidden;background:#d9b48f;position:relative}
+.gallery figcaption{position:absolute;left:10px;bottom:10px;background:var(--paper);border:1.5px solid var(--ink);border-radius:999px;padding:6px 11px;font:700 12px "IBM Plex Mono",monospace}
+.find{display:grid;grid-template-columns:1fr 1fr;gap:16px}.card{background:var(--paper);border:2px solid var(--ink);border-radius:14px;padding:24px}
+.card h3{font-size:24px;margin-bottom:8px}.card a{font-weight:900}
+form.ticket{padding:clamp(22px,4vw,44px)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+label{font:700 12px "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;display:block}
+input,select{width:100%;min-height:54px;margin-top:7px;padding:13px 14px;border:2px solid var(--ink);border-radius:10px;background:#fff;font:600 16px "Libre Franklin",sans-serif;color:var(--ink)}
+.confirm{display:none;margin-top:20px;border:2px dashed var(--red);background:#fff3e2;border-radius:14px;padding:20px}.confirm.show{display:block}
+footer{padding:28px clamp(16px,4vw,44px);border-top:3px double var(--ink);font:600 13px "IBM Plex Mono",monospace;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:700px){.stub-head{grid-template-columns:1fr}.admit{justify-self:start}.gallery{grid-template-columns:1fr}.gallery figure{height:240px}.find,.grid{grid-template-columns:1fr}.top span{display:none}.top{justify-content:flex-end}}
+</style></head><body>
+<header class="top"><span>2355 E University Ave #108</span><span>Eastside · Des Moines</span><a href="tel:+15154942025">(515) 494-2025</a></header>
+<main class="wrap"><div class="ticket">
+<div class="stub-head"><div><p class="kicker">Est. on the east side · Walk-ins · Booksy</p><h1>Eastside<br>Barbershop</h1><p class="lede">Five barbers, one east-side shop. Pick your barber first — no hunting through separate booking pages.</p></div><div class="admit">Admit<b>ONE</b>chair</div></div>
+<div class="trust"><span>4.6 Google · 194 reviews</span><span>4.9 Booksy · ~1,206 reviews</span><span>Tue–Sat · 9–6</span><span>Five chairs</span></div>
+<div class="quiz"><p class="kicker">Start here · Barber picker</p><h2>Who's your barber?</h2><p class="sub">Three taps. We match you to a chair and load the booking form with their name. Demo logic only — the shop confirms the real slot.</p>
+<div class="q"><p>1 · What are we doing?</p><div class="opts" data-q="service"><button aria-pressed="false">Fade / taper</button><button aria-pressed="false">Classic cut</button><button aria-pressed="false">Cut + beard</button><button aria-pressed="false">Design / detail</button></div></div>
+<div class="q"><p>2 · Pick a priority</p><div class="opts" data-q="priority"><button aria-pressed="false">Most reviews</button><button aria-pressed="false">Top rating</button><button aria-pressed="false">Flat price, no maths</button><button aria-pressed="false">Price range is fine</button></div></div>
+<div class="q"><p>3 · First time here?</p><div class="opts" data-q="visit"><button aria-pressed="false">First visit</button><button aria-pressed="false">I know my barber</button></div></div>
+<div class="match"><div><p class="kicker">Your match</p><b id="matchName">Answer above</b><p id="matchMeta">Rating, price, and the form loaded with their name.</p></div><a class="cta" href="#book">Book this chair</a></div></div></div>
+
+<section><div class="sec-head"><div><p class="kicker">The roster</p><h2>Five stubs. Pick one.</h2></div><p class="note">Review counts move — ranges shown where listings differed.</p></div>
+<div class="roster" id="roster"></div><p class="note">Photos: Charlie Vang's public Booksy photos, shown as demo photos and swapped for owner photos at launch. Prices only where verified; the rest confirmed by the shop.</p></section>
+
+<section><div class="sec-head"><div><p class="kicker">Style gallery</p><h2>From Charlie's Booksy listing</h2></div></div>
+<div class="gallery">
+<figure><img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1104970/biz_photo/973b9deebc464d9e857097d5f16cd3-charlie-the-barber-eastside-ba-biz-photo-280cee5f392e4db2b7891d60dacbd0-booksy.jpeg?size=640x427" alt="Charlie's work at Eastside Barbershop"><figcaption>Charlie's work</figcaption></figure>
+<figure><img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1104970/inspiration/fb2a5e841d7f457897c8c86e37bb71-charlie-the-barber-eastside-ba-inspiration-83548c7a322e442a9323b710a25e26-booksy.jpeg?size=360x360" alt="Beard and fade work"><figcaption>Beard + fade</figcaption></figure>
+<figure><img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1104970/inspiration/12bd1f7b208d41b18aa5250f5f67b1-charlie-the-barber-eastside-ba-inspiration-1e71a2a9464a4f45835e651595611b-booksy.jpeg?size=360x360" alt="Design detail work"><figcaption>Design detail</figcaption></figure></div>
+<p class="note">Demo photos: public listing/stock, swapped for owner photos at launch.</p></section>
+
+<section class="find"><div class="card"><p class="kicker">Find us</p><h3>2355 E University Ave #108</h3><p>Des Moines, IA 50317<br>Tuesday–Saturday 9 AM–6 PM. Sunday hours conflict between listings — call to confirm before a Sunday trip.</p></div>
+<div class="card"><p class="kicker">Talk to the shop</p><h3><a href="tel:+15154942025">(515) 494-2025</a></h3><p><a href="mailto:eastsidebarber108@gmail.com">eastsidebarber108@gmail.com</a></p></div></section>
+
+<section id="book"><form class="ticket" id="form"><p class="kicker">Admit one chair</p><h2>Request a chair</h2>
+<div class="grid"><label>Your name<input name="name" required autocomplete="name"></label><label>Phone<input name="phone" required type="tel" autocomplete="tel"></label>
+<label>Service<select name="service"><option>Cut — Ben $45 flat</option><option>Cut — Charlie $25–55 by service</option><option>Cut — price confirmed by shop</option><option>Not sure — ask in notes</option></select></label>
+<label>Barber<select name="barber" id="barberSel"><option>Ben Kodken</option><option>Charlie Vang</option><option>Cristal Villanueva</option><option>ChrisPkutz</option><option>Tru</option><option>First available</option></select></label>
+<label>Preferred date<input name="date" type="date"></label><label>Notes<input name="notes" placeholder="Fade, beard, design"></label></div>
+<p style="margin-top:20px"><button class="cta" type="submit">Request this chair</button></p>
+<p class="note">Or call <a href="tel:+15154942025">(515) 494-2025</a>. This demo form shows your confirmation on screen; it does not send yet.</p>
+<div class="confirm" id="confirm" tabindex="-1"></div></form></section></main>
+<footer><span>Eastside Barbershop · Des Moines</span><span>Demo preview — details checked Dec 2026</span></footer>
 <script>
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
-document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-document.querySelectorAll('form.book').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(f),o=f.parentElement.querySelector('.confirm'),esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-o.innerHTML='<strong>Request ready, '+esc(d.get('name'))+'.</strong><br>'+esc(d.get('service'))+' with '+esc(d.get('barber'))+' \u00b7 '+esc(d.get('date'))+(d.get('notes')?'<br>Notes: '+esc(d.get('notes')):'')+'<br><span>Demo preview \u2014 call the shop to lock this in.</span>';o.hidden=false;o.focus();}));
-const lb=document.createElement('div');lb.className='lb';lb.innerHTML='<button aria-label="Close photo">\u00d7</button><img alt="" aria-hidden="true">';document.body.append(lb);
-lb.onclick=()=>lb.classList.remove('open');
-document.querySelectorAll('[data-zoom] img').forEach(im=>im.addEventListener('click',()=>{lb.querySelector('img').src=im.src;lb.classList.add('open')}));
-function setForm(sel,val){const el=document.querySelector(sel);if(!el)return;[...el.options||[]].forEach(o=>{if(o.text===val)el.selectedIndex=[...el.options].indexOf(o)});}
-function addNote(t){const n=document.querySelector('textarea[name=notes]');if(n&&!n.value.includes(t))n.value=(n.value?n.value+' ':'')+t;}
-</script><script>
-const pick={};let matched=null;
-const BARBERS={ben:{name:'Ben Kodken',why:' 4.8 across 598 Booksy reviews and a $45 flat price — the most-booked chair in the shop, no price maths.',svc:'Cut — Ben $45 flat'},
-charlie:{name:'Charlie Vang',why:' 5.0 on Booksy, $25–55 by service — the gallery above is his work, fades and designs included.',svc:'Cut — Charlie $25–55 by service'},
-cristal:{name:'Cristal Villanueva',why:' 4.9 across 250–265 Booksy reviews. Price confirmed by the shop in your request.',svc:'Cut — price confirmed by shop'},
-chris:{name:'ChrisPkutz',why:' 4.8 on Booksy and building a book — a strong pick if the big chairs are full. Price confirmed by the shop.',svc:'Cut — price confirmed by shop'}};
-function decide(){if(Object.keys(pick).length<3)return;
-let key='charlie';
-if(pick.prio==='reviews'||pick.prio==='flat')key='ben';
-else if(pick.style==='design'||pick.prio==='rating')key='charlie';
-else if(pick.first==='yes'&&pick.style==='classic')key='cristal';
-else if(pick.style==='beard')key='ben';
-matched=BARBERS[key];
-document.getElementById('vname').textContent=matched.name;
-document.getElementById('vwhy').textContent=matched.why;
-const st=document.getElementById('stamp');st.classList.remove('hit');void st.offsetWidth;st.classList.add('hit');
-document.getElementById('vbook').disabled=false;}
-document.querySelectorAll('.chips[data-q]').forEach(group=>group.querySelectorAll('button').forEach(b=>b.onclick=()=>{
-group.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');pick[group.dataset.q]=b.dataset.v;decide();}));
-document.getElementById('vbook').onclick=()=>{if(!matched)return;setForm('select[name=barber]',matched.name);setForm('select[name=service]',matched.svc);
-addNote('Barber picker matched me with '+matched.name+' ('+pick.style+', '+pick.prio+').');document.getElementById('book').scrollIntoView({behavior:'smooth'});};
-</script>
-<script>/* batchB-premium */
-(function(){
- var hero=document.querySelector('.hero');
- if(hero&&matchMedia('(pointer:fine)').matches){
-  var s=document.createElement('div');s.className='spotlight';s.setAttribute('aria-hidden','true');hero.appendChild(s);
-  var raf=0;hero.addEventListener('pointermove',function(e){if(raf)return;raf=requestAnimationFrame(function(){
-   var r=hero.getBoundingClientRect();
-   s.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');
-   s.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%');raf=0;});});
- }
- var book=document.querySelector('#book');
- if(book&&'IntersectionObserver' in window){
-  new IntersectionObserver(function(es){es.forEach(function(e){
-   document.body.classList.toggle('book-in',e.isIntersecting);});},{threshold:.12}).observe(book);
- }
- var d=document.querySelector('form.book input[type=date]');
- if(d){var n=new Date();d.min=n.toISOString().slice(0,10);}
- var nm=document.querySelector('form.book input[type=text],form.book input:not([type])');
- if(nm){nm.autocomplete='name';}
- var tel=document.querySelector('form.book input[type=tel]');
- if(tel){tel.autocomplete='tel';tel.inputMode='tel';}
- document.querySelectorAll('form.book').forEach(function(f){
-  f.addEventListener('submit',function(){
-   setTimeout(function(){var c=f.parentElement.querySelector('.confirm');
-    if(c&&c.textContent.trim()){c.setAttribute('tabindex','-1');c.scrollIntoView({behavior:'smooth',block:'center'});}},60);
-  });
- });
-})();
-</script>
-</body></html>
+const B="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1104970/inspiration/";
+const barbers=[
+{name:"Ben Kodken",meta:"Booksy 4.8 · 598 reviews",price:"$45 flat",img:B+"af47a271306c45789a30e34dd043b1-charlie-the-barber-eastside-ba-inspiration-c9a39a591e0e4068b959adadb53bb2-booksy.jpeg?size=360x360"},
+{name:"Charlie Vang",meta:"Booksy 5.0 · 246–270 reviews",price:"$25–55 by service",img:B+"f5e2959f3ddb47b5bb45487790c9d2-charlie-the-barber-eastside-ba-inspiration-83548c7a322e442a9323b710a25e26-booksy.jpeg?size=360x360"},
+{name:"Cristal Villanueva",meta:"Booksy 4.9 · 250–265 reviews",price:"Ask in form",img:B+"fb2a5e841d7f457897c8c86e37bb71-charlie-the-barber-eastside-ba-inspiration-f9e491a283394a7ca231e8a409ffbd-booksy.jpeg?size=360x360"},
+{name:"ChrisPkutz",meta:"Booksy 4.8 · 73 reviews",price:"Ask in form",img:B+"b22fa3a7a49244df9e22ef39c02586-charlie-the-barber-eastside-ba-inspiration-f967738d00dd47fb9761ac643ffdf5-booksy.jpeg?size=360x360"},
+{name:"Tru",meta:"On the roster",price:"Ask in form",img:B+"12bd1f7b208d41b18aa5250f5f67b1-charlie-the-barber-eastside-ba-inspiration-1e71a2a9464a4f45835e651595611b-booksy.jpeg?size=360x360"}];
+const roster=document.getElementById('roster');
+barbers.forEach(b=>{const d=document.createElement('article');d.className='stub';d.innerHTML=`<div class="ph"><img src="${b.img}" alt="Demo photo from Charlie's Booksy listing"></div><div class="in"><h3>${b.name}</h3><p class="meta">${b.meta}</p></div><div class="perf"><b>${b.price}</b><button type="button">Pick ${b.name.split(' ')[0]}</button></div>`;d.querySelector('button').onclick=()=>setMatch(b);roster.appendChild(d)});
+function setMatch(b){document.getElementById('matchName').textContent=b.name;document.getElementById('matchMeta').textContent=b.meta+' · '+b.price;document.getElementById('barberSel').value=b.name}
+const picks={};
+document.querySelectorAll('.opts').forEach(g=>{g.addEventListener('click',e=>{if(e.target.tagName!=='BUTTON')return;g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));e.target.setAttribute('aria-pressed','true');picks[g.dataset.q]=e.target.textContent;if(picks.priority){setMatch((picks.priority==='Top rating'||picks.priority==='Price range is fine')?barbers[1]:barbers[0]);if(picks.service)document.getElementById('matchMeta').textContent+=' · '+picks.service}})});
+document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);const c=document.getElementById('confirm');c.innerHTML=`<p class="kicker">Stub torn · Request ready</p><h3 style="font-size:26px;margin:6px 0">Thanks, ${f.get('name')}.</h3><p>${f.get('service')} with ${f.get('barber')}${f.get('date')?' · preferred '+f.get('date'):''}. Demo only — nothing was sent. Call (515) 494-2025 to lock it in.</p>`;c.classList.add('show');c.focus()});
+</script></body></html>
