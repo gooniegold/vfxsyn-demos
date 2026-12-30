@@ -60,11 +60,58 @@ footer{padding:26px 6vw 110px;font-size:12px;text-transform:uppercase;letter-spa
 .sticky .a{background:#ffd166;color:#10201c}.sticky .b{background:#0d3b34;color:#f3efe4}
 .rv{opacity:0;transform:translateY(36px);transition:all .85s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
 @media(max-width:760px){.sliders,.studio,form.book{grid-template-columns:1fr}.masonry{columns:2}.rrow{grid-template-columns:44px 1fr}.rrow .p{grid-column:2}.top{font-size:13px;gap:12px;padding:9px 16px}}
-/*overflowfix*/html,body{overflow-x:hidden}.hero .in,.board,.sec{min-width:0}h1{max-width:100%}</style></head><body><nav class="top"><b>Blessed Cutz</b><a href="#queue">Walk-in wait</a><a href="tel:+15154024841">(515) 402-4841</a></nav>
+/*overflowfix*/html,body{overflow-x:hidden}.hero .in,.board,.sec{min-width:0}h1{max-width:100%}
+/* batchB-premium: halo spotlight, marquee, micro-interactions, action clarity */
+::selection{background:#ffd166;color:#111}
+html{scroll-behavior:smooth}
+body{overflow-x:clip}
+.spotlight{position:absolute;inset:0;z-index:6;pointer-events:none;opacity:0;transition:opacity .5s ease;
+ background:radial-gradient(560px circle at var(--mx,72%) var(--my,28%),rgba(255,209,102,.30),transparent 62%);mix-blend-mode:soft-light}
+.hero:hover .spotlight{opacity:1}
+@keyframes heroRise{from{opacity:0;transform:translateY(38px)}to{opacity:1;transform:none}}
+.hero h1{animation:heroRise .95s cubic-bezier(.16,.84,.24,1) both}
+.hero .lede{animation:heroRise .95s .14s cubic-bezier(.16,.84,.24,1) both}
+.hero .proof{animation:heroRise .95s .26s cubic-bezier(.16,.84,.24,1) both}
+.hero .cta{animation:heroRise .95s .38s cubic-bezier(.16,.84,.24,1) both}
+.mq{overflow:hidden;white-space:nowrap;padding:14px 0;position:relative;z-index:2}
+.mq-track{display:flex;width:max-content;animation:mqMove 30s linear infinite;will-change:transform}
+.mq:hover .mq-track{animation-play-state:paused}
+.mq-track span{padding-right:.6em}
+@keyframes mqMove{to{transform:translateX(-50%)}}
+.marquee:hover>*{animation-play-state:paused}
+.chips button{border-radius:2px!important;min-height:48px}
+.chips button:active,.cta:active,.submit:active{transform:scale(.975)}
+a,button,input,select,textarea{outline:none}
+a:focus-visible,button:focus-visible{outline:3px solid #ffd166;outline-offset:3px}
+form.book input,form.book select,form.book textarea{font-size:16px;min-height:52px;transition:border-color .25s,box-shadow .25s}
+form.book input:focus,form.book select:focus,form.book textarea:focus{box-shadow:0 0 0 3px rgba(255,209,102,.30);border-color:#ffd166}
+.submit{min-height:60px;transition:filter .25s,transform .15s}
+.submit:hover{filter:brightness(1.08)}
+.strip figure{overflow:hidden}
+.strip img{transition:transform .8s cubic-bezier(.16,.84,.24,1),filter .5s}
+.strip figure:hover img{transform:scale(1.06)}
+.rv{transition-duration:1s}
+.sticky{transition:transform .45s cubic-bezier(.16,.84,.24,1);padding-bottom:env(safe-area-inset-bottom)}
+.sticky a{min-height:56px;display:flex;align-items:center;justify-content:center}
+body.book-in .sticky{transform:translateY(115%)}
+.confirm{scroll-margin-top:90px}
+#book{scroll-margin-top:24px}
+@media(max-width:640px){body{padding-bottom:64px} .mq{padding:11px 0}}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto} .mq-track,.marquee>*{animation:none!important}
+ .hero h1,.hero .lede,.hero .proof,.hero .cta{animation:none!important}
+ .rv{opacity:1!important;transform:none!important;transition:none!important}
+ .spotlight{display:none} .strip img{transition:none}
+}
+.top{border-radius:0!important;clip-path:polygon(0 0,100% 0,97% 100%,3% 100%);padding:12px 30px}
+/* batchB-critic2 */
+@media(max-width:480px){.top{gap:12px;padding:11px 24px;font-size:13px;max-width:96vw}}
+</style></head><body><nav class="top"><b>Blessed Cutz</b><a href="#queue">Walk-in wait</a><a href="tel:+15154024841">(515) 402-4841</a></nav>
 <header class="hero"><img class="bg" id="herobg" src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?q=80&w=1000&auto=format&fit=crop" alt="Barbershop interior (stock demo photo)"><div class="in">
 <h1>Blessed<span>Cutz</span></h1><p class="lede">Modern multi-chair barber studio on S Ankeny Blvd. Walk in with a plan — check the wait before you leave the house.</p>
-<div class="proof"><span>★ 5.0 Google · 163 reviews</span><span>Tue–Sat · 10 AM–7 PM</span><span>@blessedcutz26</span></div>
+<div class="proof"><span> 5.0 Google · 163 reviews</span><span>Tue–Sat · 10 AM–7 PM</span><span>@blessedcutz26</span></div>
 <a class="cta" href="#queue">Check the walk-in wait ↓</a></div></header>
+<div class="mq" aria-hidden="true" style="background:#ffd166;color:#10201c;font-weight:900;text-transform:uppercase;font-size:clamp(16px,2.4vw,24px);letter-spacing:.06em"><div class="mq-track"><span>Walk-ins welcome ◆ Tue–Sat 10 AM–7 PM ◆ 314 S Ankeny Blvd ◆ 5.0 Google · 163 reviews ◆ Walk-ins welcome ◆ Tue–Sat 10 AM–7 PM ◆ 314 S Ankeny Blvd ◆ 5.0 Google · 163 reviews ◆ </span><span>Walk-ins welcome ◆ Tue–Sat 10 AM–7 PM ◆ 314 S Ankeny Blvd ◆ 5.0 Google · 163 reviews ◆ Walk-ins welcome ◆ Tue–Sat 10 AM–7 PM ◆ 314 S Ankeny Blvd ◆ 5.0 Google · 163 reviews ◆ </span></div></div>
 <div class="hexes" aria-hidden="true"><i style="left:0.0%;top:8px;animation-delay:0.0s"></i><i style="left:7.4%;top:26px;animation-delay:0.28s"></i><i style="left:14.8%;top:44px;animation-delay:0.56s"></i><i style="left:22.200000000000003%;top:8px;animation-delay:0.8400000000000001s"></i><i style="left:29.6%;top:26px;animation-delay:1.12s"></i><i style="left:37.0%;top:44px;animation-delay:1.4000000000000001s"></i><i style="left:44.400000000000006%;top:8px;animation-delay:1.6800000000000002s"></i><i style="left:51.800000000000004%;top:26px;animation-delay:1.9600000000000002s"></i><i style="left:59.2%;top:44px;animation-delay:2.24s"></i><i style="left:66.60000000000001%;top:8px;animation-delay:2.5200000000000005s"></i><i style="left:74.0%;top:26px;animation-delay:2.8000000000000003s"></i><i style="left:81.4%;top:44px;animation-delay:3.08s"></i><i style="left:88.80000000000001%;top:8px;animation-delay:3.3600000000000003s"></i><i style="left:96.2%;top:26px;animation-delay:3.6400000000000006s"></i><i style="left:103.60000000000001%;top:44px;animation-delay:3.9200000000000004s"></i></div>
 <section class="board" id="queue"><h2>Walk-in <span>board</span></h2>
 <p class="note">Live-feel wait estimator — slide it to match the shop floor. Demo board: the shop confirms the real queue when you call or arrive.</p>
@@ -92,7 +139,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 document.querySelectorAll('form.book').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(f),o=f.parentElement.querySelector('.confirm'),esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 o.innerHTML='<strong>Request ready, '+esc(d.get('name'))+'.</strong><br>'+esc(d.get('service'))+' with '+esc(d.get('barber'))+' \u00b7 '+esc(d.get('date'))+(d.get('notes')?'<br>Notes: '+esc(d.get('notes')):'')+'<br><span>Demo preview \u2014 call the shop to lock this in.</span>';o.hidden=false;o.focus();}));
-const lb=document.createElement('div');lb.className='lb';lb.innerHTML='<button aria-label="Close photo">\u00d7</button><img alt="Enlarged gallery photo">';document.body.append(lb);
+const lb=document.createElement('div');lb.className='lb';lb.innerHTML='<button aria-label="Close photo">\u00d7</button><img alt="" aria-hidden="true">';document.body.append(lb);
 lb.onclick=()=>lb.classList.remove('open');
 document.querySelectorAll('[data-zoom] img').forEach(im=>im.addEventListener('click',()=>{lb.querySelector('img').src=im.src;lb.classList.add('open')}));
 function setForm(sel,val){const el=document.querySelector(sel);if(!el)return;[...el.options||[]].forEach(o=>{if(o.text===val)el.selectedIndex=[...el.options].indexOf(o)});}
@@ -113,4 +160,34 @@ const num='BC-'+String(100+Math.floor(Math.random()*900));
 t.hidden=false;t.innerHTML='<b>'+num+'</b><br>You are #'+(ahead+1)+' in line · est. '+w+' min.<br><span class="note">Demo ticket — call (515) 402-4841 to hold your real spot, or drop it on the booking request below.</span><br><button class="join" type="button" id="toform" style="margin-top:14px">Add to booking request ↓</button>';
 document.getElementById('toform').onclick=()=>{addNote('Walk-in queue '+num+': #'+(ahead+1)+' in line, est. '+w+' min wait.');document.getElementById('book').scrollIntoView({behavior:'smooth'});};};
 waitCalc();
-</script></body></html>
+</script>
+<script>/* batchB-premium */
+(function(){
+ var hero=document.querySelector('.hero');
+ if(hero&&matchMedia('(pointer:fine)').matches){
+  var s=document.createElement('div');s.className='spotlight';s.setAttribute('aria-hidden','true');hero.appendChild(s);
+  var raf=0;hero.addEventListener('pointermove',function(e){if(raf)return;raf=requestAnimationFrame(function(){
+   var r=hero.getBoundingClientRect();
+   s.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');
+   s.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%');raf=0;});});
+ }
+ var book=document.querySelector('#book');
+ if(book&&'IntersectionObserver' in window){
+  new IntersectionObserver(function(es){es.forEach(function(e){
+   document.body.classList.toggle('book-in',e.isIntersecting);});},{threshold:.12}).observe(book);
+ }
+ var d=document.querySelector('form.book input[type=date]');
+ if(d){var n=new Date();d.min=n.toISOString().slice(0,10);}
+ var nm=document.querySelector('form.book input[type=text],form.book input:not([type])');
+ if(nm){nm.autocomplete='name';}
+ var tel=document.querySelector('form.book input[type=tel]');
+ if(tel){tel.autocomplete='tel';tel.inputMode='tel';}
+ document.querySelectorAll('form.book').forEach(function(f){
+  f.addEventListener('submit',function(){
+   setTimeout(function(){var c=f.parentElement.querySelector('.confirm');
+    if(c&&c.textContent.trim()){c.setAttribute('tabindex','-1');c.scrollIntoView({behavior:'smooth',block:'center'});}},60);
+  });
+ });
+})();
+</script>
+</body></html>

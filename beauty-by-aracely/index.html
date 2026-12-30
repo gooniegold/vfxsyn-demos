@@ -29,32 +29,6 @@ main,footer{margin-left:92px}
 section{padding:11vh 6vw}
 h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(2.8rem,7vw,5.4rem);line-height:1.02;margin:18px 0 22px}
 h2 em{color:#6d28a8}.lede{max-width:58ch;line-height:1.75;opacity:.82}
-/* gift card designer */
-.gift{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center;margin-top:20px}
-.cardstage{perspective:1100px}
-.gcard{aspect-ratio:1.586;position:relative;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.2,.8,.25,1);cursor:pointer}
-.gcard.flipped{transform:rotateY(180deg)}
-.gface{position:absolute;inset:0;backface-visibility:hidden;padding:30px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;box-shadow:0 34px 60px -28px #2b1b3d88}
-.gface.back{transform:rotateY(180deg)}
-.gface .brand{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.7rem}
-.gface .amt{font-family:"Cormorant Garamond",serif;font-size:3.4rem}
-.gface .msg{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.25rem;opacity:.95}
-.design-1{background:linear-gradient(130deg,#3d1a5e,#6d28a8 55%,#a86fd6)}
-.design-2{background:linear-gradient(130deg,#e8b4d8,#c98bb8 55%,#8b3fbf)}
-.design-3{background:linear-gradient(130deg,#1d1029,#3d1a5e 60%,#6d28a8)}
-.hint{text-align:center;margin-top:16px;font-size:.76rem;letter-spacing:.24em;text-transform:uppercase;opacity:.6}
-.controls{display:grid;gap:26px}
-.controls>div>span{display:block;letter-spacing:.28em;text-transform:uppercase;font-size:.68rem;color:#8b3fbf;margin-bottom:12px}
-.controls button{background:none;border:1px solid #cdb8e8;padding:12px 18px;font:inherit;cursor:pointer;margin:0 8px 8px 0;color:#2b1b3d;transition:all .25s}
-.controls button[aria-pressed="true"]{background:#6d28a8;color:#fff;border-color:#6d28a8}
-.controls input{width:100%;border:0;border-bottom:1px solid #cdb8e8;background:transparent;padding:12px 2px;font:inherit;color:#2b1b3d}
-/* loyalty */
-.loyalty{margin-top:9vh;border-top:1px solid #ddd0ee;padding-top:7vh;display:grid;grid-template-columns:1fr 1.2fr;gap:6vw;align-items:center}
-.punch{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;max-width:440px}
-.punch button{aspect-ratio:1;border-radius:50%;border:1.5px dashed #a86fd6;background:#fff;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.5rem;color:#cdb8e8;cursor:pointer;transition:all .35s cubic-bezier(.2,.9,.3,1.4)}
-.punch button.stamped{background:#6d28a8;border-style:solid;color:#fff;transform:scale(1.08) rotate(-8deg)}
-.punch button.free{background:#e8b4d8;color:#3d1a5e;font-size:.95rem;font-family:Manrope;font-weight:800;letter-spacing:.06em}
-#loyaltyNote{line-height:1.7;opacity:.85}
 /* gallery quiet */
 .gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:18px;margin-top:44px}
 .gallery figure{overflow:hidden}
@@ -90,88 +64,107 @@ footer{padding:36px 6vw;border-top:1px solid #ddd0ee;display:flex;justify-conten
 .rail .book{writing-mode:horizontal-tb;transform:none;padding:10px 14px}
 main,footer{margin-left:0}main{padding-top:62px}
 .hero{grid-template-columns:1fr;min-height:0}.hero-copy{padding:9vh 6vw 5vh}.hero-img img{min-height:380px}
-.gift,.loyalty,.visit,.book{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}
+.visit,.book{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}
 .gallery figure{grid-column:1/13!important;margin-top:0!important}
 .prose article{grid-template-columns:1fr;gap:8px}
 .rail nav a:nth-child(2){display:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
-</style></head><body>
+</style><style>
+/* batch D fix layer: overflow, focus, honest credits, booking handoff */
+html,body{overflow-x:clip;max-width:100%}
+img,video{max-width:100%}
+input,select,textarea,button{max-width:100%;box-sizing:border-box}
+h1,h2,h3{overflow-wrap:break-word}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.credit{font-size:.82rem!important;line-height:1.55!important;opacity:.92!important;max-width:72ch}
+.done .handoff{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.done .handoff a,.done .handoff button{display:inline-block;padding:11px 16px;border:2px solid currentColor;background:transparent;color:inherit;font:inherit;font-weight:700;cursor:pointer;text-decoration:none;border-radius:999px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+@media(max-width:760px){.hero{padding-top:28px!important}.hero h1{font-size:clamp(2.8rem,13vw,4rem)!important}.hero-img{margin-top:26px}.hero-img img{height:52vh;object-fit:cover;width:100%}.stats{flex-wrap:wrap;gap:10px 18px}header.rail nav{gap:14px}header.rail nav a{white-space:nowrap}}
+</style><style>.hero-img{overflow:hidden}@media(max-width:480px){header.rail{gap:10px}header.rail nav{gap:11px;font-size:.78rem}header.rail .book{padding:9px 13px}}</style>
+<style>
+/* ByCrawford layer: halo / load / micro / motion intention */
+:root{--ease-out:cubic-bezier(.23,1,.32,1)}
+a,button{transition:transform .18s var(--ease-out),opacity .18s ease,background-color .18s ease,color .18s ease,border-color .18s ease}
+a:active,button:active{transform:scale(.97)}
+@media(hover:hover) and (pointer:fine){a:hover,button:hover{opacity:.88}}
+input,select,textarea{transition:border-color .18s ease,box-shadow .18s ease}
+input:focus,select:focus,textarea:focus{outline:none;box-shadow:0 0 0 3px currentColor}
+.done{animation:doneIn .32s var(--ease-out)}
+@keyframes doneIn{from{opacity:0;transform:translateY(8px) scale(.99)}to{opacity:1;transform:none}}
+.nextstep{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;margin:18px 0 0;font-size:.92rem;line-height:1.5;opacity:.92;max-width:62ch}
+.nextstep b{white-space:nowrap}
+.brandmark{display:inline-flex;vertical-align:middle;margin-right:10px}
+.brandmark svg{display:block}
+@media(prefers-reduced-motion:reduce){.done{animation:none}a,button{transition:none}}
+</style><style>@media(max-width:560px){header.rail{padding:0 12px;gap:8px}header.rail nav{gap:10px}header.rail nav a{letter-spacing:.1em;font-size:.68rem}header.rail nav a:nth-child(4){display:none}header.rail .book{padding:9px 12px;letter-spacing:.14em}}</style><style>section[id],div[id]{scroll-margin-top:96px}</style><style>.hero .eyebrow{display:inline-block;vertical-align:middle}@media(max-width:760px){.hero-copy{padding-top:84px!important;padding-bottom:26px!important}.hero h1{font-size:clamp(2.5rem,11.5vw,3.4rem)!important}.hero-img{margin-top:8px}.hero-img img{height:44vh}}</style></head><body>
 <header class="rail"><a class="mono" href="#top" aria-label="Beauty by Aracely home">A.</a>
-<nav><a href="#gift">Gift</a><a href="#gallery">Gallery</a><a href="#services">Services</a><a href="#visit">Visit</a></nav>
+<nav><a href="#specialist">Specialist</a><a href="#gallery">Gallery</a><a href="#services">Services</a><a href="#visit">Visit</a></nav>
 <a class="book" href="#book-sec">Book</a></header>
 <main id="top">
 <div class="hero">
 <div class="hero-copy">
-<p class="eyebrow">Private studio · Urbandale · Licensed cosmetologist</p>
+<span class="brandmark" aria-hidden="true"><svg width="32" height="36" viewBox="0 0 32 36" fill="none"><path d="M5 34 16 4l11 30" stroke="#7b2d8b" stroke-width="2.4" stroke-linecap="round"/><path d="M10.5 24h11" stroke="#e8b4d8" stroke-width="2.4" stroke-linecap="round"/></svg></span><p class="eyebrow">Urbandale · Latina-owned</p>
 <h1>Quiet studio.<br><em>Loud nails.</em></h1>
-<p>One client at a time in Aracely's private Urbandale studio — no salon chaos, no rushing your set. Just 1,684 posts worth of practice, pointed at your hands.</p>
-<p><a class="linkbtn" href="#book-sec">Book your appointment</a><br><a class="linkbtn" href="tel:+15153504634" style="border-color:#e8b4d8">Call (515) 350-4634</a></p>
+<p>Aracely is a cosmetologist and acrylic nail specialist in Urbandale, with 1,684 Instagram posts of work to look through before you book.</p>
+<p><a class="linkbtn" href="#book-sec">Request an appointment</a><br><a class="linkbtn" href="tel:+15153504634" style="border-color:#e8b4d8">Call (515) 350-4634</a></p>
 </div>
-<figure class="hero-img"><img id="heroImg" src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?auto=format&fit=crop&w=1000&q=80" alt="Lavender and white manicure against a soft sweater"><figcaption>one chair, one client, no rush</figcaption></figure>
+<figure class="hero-img"><img id="heroImg" src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?auto=format&fit=crop&w=1000&q=80" alt="Lavender and white manicure against a soft sweater"><figcaption>Demo photo — her own work is on @beautybyaracelyy</figcaption></figure>
 </div>
-<div class="stats"><span><b>5.0★</b> 36 GlossGenius reviews</span><span><b>5,211</b> Instagram followers</span><span><b>1,684</b> sets posted</span><span>Services listed $5–$80</span></div>
+<div class="stats"><span><b>5,211</b> Instagram followers</span><span><b>1,684</b> Instagram posts</span><span>Acrylic nail specialist</span><span>Urbandale, IA</span></div>
 
-<section id="gift"><p class="eyebrow rv">Signature · Gift &amp; loyalty</p>
-<h2 class="rv">Give the<br><em>quiet hour.</em></h2>
-<p class="lede rv">Design a gift card right here — pick the look, the amount, write the note, tap the card to flip it. Then bring the idea to booking and Aracely confirms the details with you.</p>
-<div class="gift">
-<div class="cardstage rv"><div class="gcard design-1" id="gcard" role="button" tabindex="0" aria-label="Gift card preview. Activate to flip.">
-<div class="gface"><span class="brand">Beauty by Aracely</span><span class="amt" id="cardAmt">$50</span><span class="msg" id="cardMsg">for your quiet hour ♡</span></div>
-<div class="gface back"><span class="brand">Beauty by Aracely</span><span class="msg">2313 Rocklyn Dr, Unit 7<br>Urbandale, IA 50322<br>(515) 350-4634</span><span class="msg" id="cardFor">to: someone loved</span></div>
-</div><p class="hint">Tap the card · it flips</p></div>
-<div class="controls rv">
-<div><span>Design</span>
-<button aria-pressed="true" data-design="design-1">Violet</button><button aria-pressed="false" data-design="design-2">Blush</button><button aria-pressed="false" data-design="design-3">Noir</button></div>
-<div><span>Amount</span>
-<button aria-pressed="false" data-amt="$25">$25</button><button aria-pressed="true" data-amt="$50">$50</button><button aria-pressed="false" data-amt="$80">$80 — full set</button><button aria-pressed="false" data-amt="$100">$100</button></div>
-<div><span>Your note</span><input id="msgInput" maxlength="48" value="for your quiet hour ♡" aria-label="Gift card message"></div>
-<div><span>For</span><input id="forInput" maxlength="32" placeholder="their name" aria-label="Gift card recipient"></div>
-<a class="linkbtn" href="#book-sec" id="giftCta" style="margin:0">Request this gift card →</a>
-</div></div>
-
-<div class="loyalty">
-<div class="rv"><p class="eyebrow">The regulars' card</p><h2 style="font-size:clamp(2.2rem,5vw,3.6rem)">Eight visits.<br><em>The ninth is hers.</em></h2>
-<p id="loyaltyNote">Tap the stamps to see how it fills. Every visit earns one — the ninth appointment is on Aracely.</p></div>
-<div class="punch rv" id="punch" aria-label="Loyalty punch card demo"></div>
-</div></section>
+<section id="specialist"><p class="eyebrow rv">The specialist</p>
+<h2 class="rv">Acrylics first.<br><em>Brows, too.</em></h2>
+<p class="lede rv">Aracely describes herself as a cosmetologist and Latina-owned acrylic nail specialist. Her listed services include builder gel manicures, hard gel fills, and brow mapping, staining and waxing.</p>
+<div class="prose">
+<article class="rv"><h3>Acrylic nails</h3><p>Her specialty. Bring the inspo photo and describe the shape and length in your request.</p></article>
+<article class="rv"><h3>Builder and hard gel</h3><p>Builder gel manicures and hard gel fills are on her listed menu.</p></article>
+<article class="rv"><h3>Brow services</h3><p>Brow mapping, brow stain and brow wax are listed alongside the nail services.</p></article>
+</div>
+<p class="lede rv" style="margin-top:28px">Appointments are required, and she asks clients to read the booking policy before booking. Current services, prices and openings live on her GlossGenius page.</p>
+<p><a class="linkbtn" href="https://beautybyaracely.glossgenius.com/">Open her GlossGenius booking page</a></p>
+</section>
 
 <section id="gallery" style="padding-top:0"><p class="eyebrow rv">Gallery</p><h2 class="rv">Slow looking,<br><em>close up.</em></h2>
 <div class="gallery">
 <figure class="g1 rv"><img loading="lazy" src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?auto=format&fit=crop&w=1000&q=80" alt="Lavender manicure"><figcaption>lavender, softly</figcaption></figure>
 <figure class="g2 rv"><img loading="lazy" src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=800&q=80" alt="Nude manicure on soft fabric"><figcaption>the clean nude</figcaption></figure>
 <figure class="g3 rv"><img loading="lazy" src="https://images.unsplash.com/photo-1528743141695-51cd1e7c7b3e?auto=format&fit=crop&w=800&q=80" alt="Hands with dark polished nails among leaves"><figcaption>dark, against green</figcaption></figure>
-<figure class="g4 rv"><img loading="lazy" src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1000&q=80" alt="Bright salon interior with pink chairs"><figcaption>the calm kind of salon</figcaption></figure>
-<figure class="g5 rv"><img loading="lazy" src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=900&q=80" alt="Facial treatment"><figcaption>beauty services, too</figcaption></figure>
+<figure class="g4 rv"><img loading="lazy" src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1000&q=80" alt="Bright salon interior with pink chairs"><figcaption>salon interior (demo photo)</figcaption></figure>
+<figure class="g5 rv"><img loading="lazy" src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=900&q=80" alt="Facial treatment"><figcaption>brow and beauty services</figcaption></figure>
 </div>
 <p class="credit">Demo imagery: Unsplash stock for layout only — swapped for Aracely's own Instagram work (@beautybyaracelyy, 1,684 posts) at launch. Stock is not presented as her sets.</p>
 </section>
 
 <section id="services" style="padding-top:0"><p class="eyebrow rv">Services</p><h2 class="rv">Book the look,<br><em>skip the chaos.</em></h2>
-<p class="lede rv">Full menu and live availability live on her booking page — start the request here and Aracely confirms the exact service and price with you directly.</p>
+<p class="lede rv">Start the request here, then send it through GlossGenius or Instagram. Aracely confirms the exact service, time and price with you directly.</p>
 <div class="prose">
-<article class="rv"><h3>Nail appointment</h3><p>Your set, your shape, your pace. Describe the look in the notes.</p></article>
-<article class="rv"><h3>Fill &amp; maintenance</h3><p>Keep a good set going without starting over.</p></article>
-<article class="rv"><h3>Beauty services</h3><p>More than nails on the menu — ask in your notes and she'll confirm.</p></article>
+<article class="rv"><h3>Acrylic appointment</h3><p>Her specialty. Describe the look, shape and length in the notes.</p></article>
+<article class="rv"><h3>Builder / hard gel</h3><p>Builder gel manicures and hard gel fills are listed services.</p></article>
+<article class="rv"><h3>Brow services</h3><p>Brow mapping, stain and wax are on the listed menu.</p></article>
 </div></section>
 
 <section id="visit" style="padding-top:0"><div class="visit">
 <div><p class="eyebrow rv">Visit</p><h2 class="rv">The studio,<br><em>in Urbandale.</em></h2>
 <address>2313 Rocklyn Dr, Unit 7<br>Urbandale, IA 50322</address>
-<p style="margin-top:22px;line-height:1.7;opacity:.82">Read the booking policy first — it keeps her one-chair studio running on time for everybody. <a href="https://www.instagram.com/beautybyaracelyy">@beautybyaracelyy</a></p></div>
+<p style="margin-top:22px;line-height:1.7;opacity:.82">Appointments are required. Read her booking policy before you book, then confirm on GlossGenius. <a href="https://www.instagram.com/beautybyaracelyy">@beautybyaracelyy</a></p></div>
 <div class="hours rv">
-<p><b>Mon–Fri</b> · 9:00 AM – 8:30 PM</p>
+<p><b>Mon–Fri</b> · from 9:00 AM</p>
 <p><b>Saturday</b> · 5:30 AM – 3:00 PM</p>
 <p><b>Sunday</b> · Closed</p>
+<p style="opacity:.8">Weekday closing times differ between listings, so check GlossGenius for the current calendar.</p>
 <p style="margin-top:18px"><a class="linkbtn" href="https://www.google.com/maps/search/?api=1&query=Beauty+By+Aracely+2313+Rocklyn+Dr+Urbandale+IA+50322">Directions ↗</a></p>
 </div></div></section>
 
+<div style="padding:0 5vw"><p class="nextstep"><b>How booking works</b><span>1. Pick a service</span><span>2. Pick a day</span><span>3. Send it through GlossGenius after reading her booking policy. She confirms time and price.</span></p></div>
 <section id="book-sec"><div class="book">
 <div><p class="eyebrow">Booking</p><h2>Reserve your<br><em>quiet hour.</em></h2>
-<p class="lede">Pick a day, tell her the look. She'll text to confirm the time — read the policy before booking, por favor.</p></div>
+<p class="lede">Pick a day and tell her the look. Read the booking policy first, then send the request through GlossGenius or Instagram for confirmation.</p></div>
 <form id="book" novalidate>
 <div class="grid2"><label>Your name *<input id="nm" autocomplete="name" required placeholder="Full name"></label>
 <label>Phone *<input id="ph" type="tel" autocomplete="tel" required placeholder="(515) 555-0100"></label></div>
-<div class="grid2"><label>Service *<select id="sv" required><option value="">Choose a service</option><option>Nail appointment</option><option>Fill &amp; maintenance</option><option>Beauty service — describe in notes</option><option>Other — describe in notes</option></select></label>
+<div class="grid2"><label>Service *<select id="sv" required><option value="">Choose a service</option><option>Acrylic appointment</option><option>Builder gel manicure</option><option>Hard gel fill</option><option>Brow mapping / stain / wax</option><option>Other — describe in notes</option></select></label>
 <label>Preferred date *<input id="dt" type="date" required></label></div>
 <label>Notes<textarea id="nt" rows="3" placeholder="The look, the shape, anything she should know"></textarea></label>
 <p class="fine">Please read the booking policy before requesting. Final price confirmed with Aracely before your appointment.</p>
@@ -187,28 +180,6 @@ $$('.rv').forEach(el=>io.observe(el));
 /* slow hero parallax */
 const hi=$('#heroImg');let tick=false;
 addEventListener('scroll',()=>{if(tick)return;tick=true;requestAnimationFrame(()=>{hi.style.transform=`scale(1.12) translateY(${Math.min(scrollY*.08,70)}px)`;tick=false})},{passive:true});
-/* gift card */
-const card=$('#gcard');
-const flip=()=>card.classList.toggle('flipped');
-card.addEventListener('click',flip);
-card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}});
-$$('[data-design]').forEach(b=>b.onclick=()=>{$$('[data-design]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
-card.className='gcard '+b.dataset.design+(card.classList.contains('flipped')?' flipped':'')});
-$$('[data-amt]').forEach(b=>b.onclick=()=>{$$('[data-amt]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));$('#cardAmt').textContent=b.dataset.amt});
-$('#msgInput').addEventListener('input',e=>$('#cardMsg').textContent=e.target.value||'for your quiet hour ♡');
-$('#forInput').addEventListener('input',e=>$('#cardFor').textContent='to: '+(e.target.value||'someone loved'));
-$('#giftCta').addEventListener('click',()=>{$('#sv').value='Other — describe in notes';
-$('#nt').value=`Gift card request: ${$('#cardAmt').textContent}, note "${$('#cardMsg').textContent}" ${$('#cardFor').textContent}.`});
-/* loyalty punch */
-const punch=$('#punch');let stamps=0;
-for(let i=0;i<9;i++){const b=document.createElement('button');b.type='button';
-b.textContent=i===8?'FREE':'A.';if(i===8)b.className='free';
-b.setAttribute('aria-label',i===8?'Free ninth visit':'Visit '+(i+1));
-b.onclick=()=>{const on=b.classList.toggle('stamped');stamps+=on?1:-1;
-$('#loyaltyNote').textContent=stamps>=9?'Full card — the ninth visit is on Aracely. (Demo stamps; her real card lives at the studio.)':
-stamps===0?'Tap the stamps to see how it fills. Every visit earns one — the ninth appointment is on Aracely.':
-`${stamps} stamp${stamps===1?'':'s'} in — ${9-stamps} to go until the free one.`};
-punch.appendChild(b)}
 /* booking */
 $('#book').addEventListener('submit',e=>{e.preventDefault();
 const nm=$('#nm').value.trim(),ph=$('#ph').value.trim(),sv=$('#sv').value,dt=$('#dt').value;
@@ -216,4 +187,36 @@ if(!nm||ph.replace(/\D/g,'').length<7||!sv||!dt){$('#err').textContent='Add your
 $('#err').textContent='';const when=new Date(dt+'T12:00').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
 const d=$('#done');d.hidden=false;d.innerHTML=`<strong>Request received, ${nm.split(' ')[0]}.</strong><br>${sv} · ${when}.<br>Aracely will text ${ph} to confirm. This demo form doesn't send yet — your quiet hour is held only after that text.`;
 d.scrollIntoView({behavior:'smooth',block:'center'})});
-</script></body></html>
+</script>
+<script>
+/* Booking handoff: this page has no backend, so build a copyable request and
+   point the client at the business's real channel instead of faking a send. */
+(function(){
+  var form=document.getElementById('book'); if(!form) return;
+  form.addEventListener('submit',function(){
+    var nm=document.getElementById('nm').value.trim(),
+        ph=document.getElementById('ph').value.trim(),
+        sv=document.getElementById('sv').value,
+        dt=document.getElementById('dt').value,
+        nt=(document.getElementById('nt')||{}).value||'';
+    if(!nm||ph.replace(/\D/g,'').length<7||!sv||!dt) return;
+    var when=new Date(dt+'T12:00').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
+    var text='Hi Aracely, I would like to request an appointment.\nName: '+nm+'\nPhone: '+ph+'\nService: '+sv+'\nPreferred date: '+when+(nt.trim()?'\nNotes: '+nt.trim():'');
+    var d=document.getElementById('done'); d.hidden=false; d.textContent='';
+    var strong=document.createElement('strong'); strong.textContent='Your request is ready, '+nm.split(' ')[0]+'.';
+    d.appendChild(strong); d.appendChild(document.createElement('br'));
+    d.appendChild(document.createTextNode(sv+' · '+when+'. This page does not send it for you — copy the request and send it through GlossGenius, or use the link below. Your spot is held only once the business confirms.'));
+    var row=document.createElement('div'); row.className='handoff';
+    var copy=document.createElement('button'); copy.type='button'; copy.textContent='Copy my request';
+    copy.addEventListener('click',function(){
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){copy.textContent='Copied — paste it in your message';},function(){copy.textContent=text;});
+      } else { copy.textContent=text; }
+    });
+    var link=document.createElement('a'); link.href='https://beautybyaracely.glossgenius.com/'; link.textContent='Open GlossGenius';
+    if(link.href.indexOf('http')===0){link.target='_blank';link.rel='noopener';}
+    row.appendChild(copy); row.appendChild(link); d.appendChild(row);
+  });
+})();
+</script>
+</body></html>

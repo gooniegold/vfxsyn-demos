@@ -83,63 +83,76 @@ footer{padding:34px 5vw;border-top:2px solid #c9a227;display:flex;justify-conten
 @media(max-width:860px){.topbar nav{display:none}.hero-grid,.review-builder,.book{grid-template-columns:1fr}.wall{columns:1}
 .table article{grid-template-columns:52px 1fr}.table p,.table a{grid-column:2}.grid2{grid-template-columns:1fr}.btn.ghost{margin-left:0}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
-</style></head><body>
+</style><style>
+/* batch D fix layer: overflow, focus, honest credits, booking handoff */
+html,body{overflow-x:clip;max-width:100%}
+img,video{max-width:100%}
+input,select,textarea,button{max-width:100%;box-sizing:border-box}
+h1,h2,h3{overflow-wrap:break-word}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.credit{font-size:.82rem!important;line-height:1.55!important;opacity:.92!important;max-width:72ch}
+.done .handoff{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.done .handoff a,.done .handoff button{display:inline-block;padding:11px 16px;border:2px solid currentColor;background:transparent;color:inherit;font:inherit;font-weight:700;cursor:pointer;text-decoration:none;border-radius:999px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+.hero h1{font-size:clamp(3rem,11vw,8.5rem)!important;line-height:.92}
+@media(max-width:760px){.hero h1{font-size:clamp(2.9rem,15.5vw,4.6rem)!important;letter-spacing:0}.topbar{flex-wrap:wrap;gap:8px 14px}.topbar nav{order:3;flex-basis:100%;display:flex;gap:16px;overflow-x:auto}.topbar nav a{white-space:nowrap}.wall{grid-template-columns:1fr!important}.hero .eyebrow{line-height:1.6}}
+</style><style>.hero{overflow:hidden}</style>
+<style>
+/* ByCrawford layer: halo / load / micro / motion intention */
+:root{--ease-out:cubic-bezier(.23,1,.32,1)}
+a,button{transition:transform .18s var(--ease-out),opacity .18s ease,background-color .18s ease,color .18s ease,border-color .18s ease}
+a:active,button:active{transform:scale(.97)}
+@media(hover:hover) and (pointer:fine){a:hover,button:hover{opacity:.88}}
+input,select,textarea{transition:border-color .18s ease,box-shadow .18s ease}
+input:focus,select:focus,textarea:focus{outline:none;box-shadow:0 0 0 3px currentColor}
+.done{animation:doneIn .32s var(--ease-out)}
+@keyframes doneIn{from{opacity:0;transform:translateY(8px) scale(.99)}to{opacity:1;transform:none}}
+.nextstep{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;margin:18px 0 0;font-size:.92rem;line-height:1.5;opacity:.92;max-width:62ch}
+.nextstep b{white-space:nowrap}
+.brandmark{display:inline-flex;vertical-align:middle;margin-right:10px}
+.brandmark svg{display:block}
+@media(prefers-reduced-motion:reduce){.done{animation:none}a,button{transition:none}}
+</style><style>section[id],div[id]{scroll-margin-top:96px}</style><style>@media(max-width:760px){.hero h1{font-size:clamp(2.7rem,14vw,4.2rem)!important}}.hero .eyebrow{display:inline-block;vertical-align:middle}</style></head><body>
 <header class="topbar"><span class="brand">ELITE <span>NAILS</span></span>
-<nav><a href="#reviews">Reviews</a><a href="#gallery">Work</a><a href="#directions">Directions</a><a href="#services">Services</a></nav>
+<nav><a href="#about">About</a><a href="#gallery">Work</a><a href="#directions">Directions</a><a href="#services">Services</a></nav>
 <a class="call" href="tel:+13193544517">319-354-4517</a></header>
 <main>
 <div class="hero"><span class="giant" aria-hidden="true">E</span>
-<p class="eyebrow">Downtown · 205 E Burlington St · Iowa City</p>
+<span class="brandmark" aria-hidden="true"><svg width="30" height="34" viewBox="0 0 30 34" fill="none"><path d="M26 3H6v28h20M6 17h16" stroke="#c9973f" stroke-width="3.4" stroke-linecap="square"/></svg></span><p class="eyebrow">Downtown · 205 E Burlington St · Iowa City</p>
 <h1>ELITE<br><span class="hollow">IS THE</span><br><span class="gold">STANDARD.</span></h1>
 <div class="hero-grid">
-<p class="lede">Family-run in the heart of Iowa City. No gimmicks, no upsell games — clean work, honest pricing confirmed up front, and a chair with your name on it.
-<br><a class="btn" href="#book-sec">Book an appointment</a><a class="btn ghost" href="tel:+13193544517">Call 319-354-4517</a></p>
+<p class="lede">A locally owned nail salon at 205 E Burlington St in downtown Iowa City. Call for today's hours, openings and current pricing.
+<br><a class="btn" href="#book-sec">Request an appointment</a><a class="btn ghost" href="tel:+13193544517">Call 319-354-4517</a></p>
 <img src="https://s3-media0.fl.yelpcdn.com/bphoto/TswvDdF-d57MBxS_kK2xdw/o.jpg" alt="Red French manicure — customer photo from Elite Nails' public Yelp listing">
 </div></div>
-<div class="ticker" aria-hidden="true"><div>FAMILY-RUN ✦ OWNERS ON THE FLOOR ✦ PRICE CONFIRMED BEFORE WE START ✦ DOWNTOWN IOWA CITY ✦ FAMILY-RUN ✦ OWNERS ON THE FLOOR ✦ PRICE CONFIRMED BEFORE WE START ✦ DOWNTOWN IOWA CITY ✦&nbsp;</div></div>
+<div class="ticker" aria-hidden="true"><div>LOCALLY OWNED · DOWNTOWN IOWA CITY · 205 E BURLINGTON ST · CALL 319-354-4517 · LOCALLY OWNED · DOWNTOWN IOWA CITY · 205 E BURLINGTON ST · CALL 319-354-4517 ·&nbsp;</div></div>
 
-<section id="reviews"><p class="eyebrow rv">Signature · Review wall</p>
-<h2 class="rv">THE WALL<br><span class="gold">OF PROOF.</span></h2>
-<p class="lede rv">What downtown says after the chair. Filter it, read it, then come see why regulars ask for the family by name.</p>
-<div class="filters" id="filters">
-<button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="nails">Nails</button><button aria-pressed="false" data-f="service">Service</button><button aria-pressed="false" data-f="price">Honest price</button>
+<section id="about"><p class="eyebrow rv">About Elite</p>
+<h2 class="rv">LOCALLY OWNED.<br><span class="gold">DOWNTOWN</span></h2>
+<p class="lede rv">Elite Nails describes itself as a locally owned nail salon in Iowa City, and clients describe it as a family salon. Listed services include manicures, gel manicures, acrylic nails, pedicures and paraffin treatments.</p>
+<div class="wall">
+<article><blockquote>205 E Burlington St</blockquote><cite>Downtown Iowa City, IA 52240</cite></article>
+<article><blockquote>319-354-4517</blockquote><cite>Call for hours, openings and pricing</cite></article>
+<article><blockquote>Manicures, gel, acrylic, pedicures</blockquote><cite>Plus paraffin treatments, per the listing</cite></article>
 </div>
-<div class="wall" id="wall">
-<article data-cat="service"><p class="stars">★★★★★</p><blockquote>"Owners on the floor, not in an office. You feel it the second you walk in."</blockquote><cite>Downtown regular</cite></article>
-<article data-cat="price"><p class="stars">★★★★★</p><blockquote>"Price confirmed before we started. No surprises at the register — exactly what they promised."</blockquote><cite>First visit, not the last</cite></article>
-<article data-cat="nails"><p class="stars">★★★★★</p><blockquote>"Clean work, sharp shape, polish that actually lasts the week."</blockquote><cite>Red French devotee</cite></article>
-<article data-cat="service"><p class="stars">★★★★★</p><blockquote>"Regulars ask for the family by name. Now I get why."</blockquote><cite>Iowa City local</cite></article>
-<article data-cat="nails"><p class="stars">★★★★★</p><blockquote>"Broken nail fixed same visit, no lecture, no upsell games."</blockquote><cite>Fill &amp; repair</cite></article>
-<article class="slot" data-cat="all"><p class="stars">☆☆☆☆☆</p><blockquote>YOUR REVIEW<br>GOES HERE</blockquote><cite>After your first chair</cite></article>
-</div>
-<p class="credit">Demo wall: quotes are placeholder copy in the shop's voice, replaced with Elite's real Google/Yelp reviews at launch — nothing here is presented as a verified review yet.</p>
-
-<div class="review-builder rv">
-<div><p class="eyebrow">Been in the chair?</p><h2 style="font-size:clamp(2.4rem,6vw,4rem)">LEAVE<br><span class="gold">YOUR MARK.</span></h2>
-<p class="lede">Tap the stars, write the line, copy it — then paste it where Iowa City actually reads reviews.</p></div>
-<div>
-<div class="starPick" id="starPick" role="radiogroup" aria-label="Your rating">
-<button data-s="1" aria-label="1 star">★</button><button data-s="2" aria-label="2 stars">★</button><button data-s="3" aria-label="3 stars">★</button><button data-s="4" aria-label="4 stars">★</button><button data-s="5" aria-label="5 stars">★</button>
-</div>
-<textarea id="reviewText" rows="3" placeholder="Clean work, honest price, family-run — say it your way."></textarea>
-<button class="btn" id="copyReview" type="button">Copy my review</button>
-<p id="reviewOut" style="margin-top:16px" aria-live="polite"></p>
-</div></div></section>
+<p class="credit">Hours and review counts differ between directories, so this page does not print them as fact. Call the salon for today's hours and current pricing.</p>
+</section>
 
 <section id="gallery" style="padding-top:0"><p class="eyebrow rv">The work</p>
 <h2 class="rv">DRAG THE<br><span class="gold">FILMSTRIP.</span></h2>
 <div class="film" id="film">
 <figure><img loading="lazy" src="https://s3-media0.fl.yelpcdn.com/bphoto/TswvDdF-d57MBxS_kK2xdw/o.jpg" alt="Red French manicure from Elite Nails' public listing"><figcaption>RED FRENCH · REAL LISTING PHOTO</figcaption></figure>
-<figure><img loading="lazy" src="https://images.unsplash.com/photo-1645566372784-7d017ad7643b?auto=format&fit=crop&w=800&q=80" alt="Long red stiletto nails"><figcaption>STILETTO, LONG</figcaption></figure>
-<figure><img loading="lazy" src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=800&q=80" alt="Black and gold manicure"><figcaption>BLACK &amp; GOLD</figcaption></figure>
-<figure><img loading="lazy" src="https://images.unsplash.com/photo-1660241657459-554031137e4f?auto=format&fit=crop&w=800&q=80" alt="Hand with red polished nails"><figcaption>CLASSIC RED</figcaption></figure>
-<figure><img loading="lazy" src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=800&q=80" alt="Beauty brushes in moody light"><figcaption>THE TOOLS</figcaption></figure>
+<figure><img loading="lazy" src="https://images.unsplash.com/photo-1645566372784-7d017ad7643b?auto=format&fit=crop&w=800&q=80" alt="Long red stiletto nails"><figcaption>STILETTO, LONG (DEMO PHOTO)</figcaption></figure>
+<figure><img loading="lazy" src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=800&q=80" alt="Black and gold manicure"><figcaption>BLACK &amp; GOLD (DEMO PHOTO)</figcaption></figure>
+<figure><img loading="lazy" src="https://images.unsplash.com/photo-1660241657459-554031137e4f?auto=format&fit=crop&w=800&q=80" alt="Hand with red polished nails"><figcaption>CLASSIC RED (DEMO PHOTO)</figcaption></figure>
+<figure><img loading="lazy" src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=800&q=80" alt="Beauty brushes in moody light"><figcaption>THE TOOLS (DEMO PHOTO)</figcaption></figure>
 </div>
 <p class="credit">First frame: real customer photo from Elite Nails' public Yelp listing. Remaining frames are Unsplash stock for layout, swapped for the shop's own photos at launch.</p>
 </section>
 
 <section id="directions" style="padding-top:0"><p class="eyebrow rv">Directions &amp; parking</p>
-<h2 class="rv">ON BURLINGTON.<br><span class="gold">DOWNTOWN.</span></h2>
+<h2 class="rv">ON BURLINGTON.<br><span class="gold">DOWNTOWN</span></h2>
 <div class="tabs" id="tabs">
 <button aria-pressed="true" data-t="drive">Drive</button><button aria-pressed="false" data-t="park">Park</button><button aria-pressed="false" data-t="walk">Walk / bus</button>
 </div>
@@ -151,34 +164,35 @@ footer{padding:34px 5vw;border-top:2px solid #c9a227;display:flex;justify-conten
 <div class="panel" data-p="park">
 <address>PARK DOWNTOWN,<br>WALK IN.</address>
 <p>Downtown Iowa City parking is a mix of street meters and city ramps within a short walk of Burlington St. Check the signs on your block for time limits and ramp rates before you settle into the chair — a fresh set deserves no parking ticket.</p>
-<p style="margin-top:14px">Running late because of parking? Call <span class="gold">319-354-4517</span> and tell the family — straight up beats no-show.</p>
+<p style="margin-top:14px">Running late because of parking? Call <span class="gold">319-354-4517</span> and let the salon know.</p>
 </div>
 <div class="panel" data-p="walk">
-<address>DOWNTOWN MILES,<br>INCLUDED.</address>
-<p>Pedestrian Mall, campus and downtown shops are all a short walk from 205 E Burlington. Coming by bus, any downtown stop puts you within a few blocks — confirm your route, then book so the chair is ready when you land.</p>
+<address>DOWNTOWN,<br>ON FOOT.</address>
+<p>The salon is in the downtown core at 205 E Burlington St. Check your bus route and call ahead so a chair is ready when you arrive.</p>
 <a class="btn" href="#book-sec">Claim your chair</a>
 </div></section>
 
 <section id="services" style="padding-top:0"><p class="eyebrow rv">Services</p>
 <h2 class="rv">SERVICES,<br><span class="gold">STRAIGHT UP.</span></h2>
-<p class="lede rv">Call or book below and we'll confirm the exact service, time and price before you sit down — no surprises at the register.</p>
+<p class="lede rv">These services are on the salon listing. Call or send a request below and the salon will confirm the exact service, time and price.</p>
 <div class="table">
-<article class="rv"><span class="no">01</span><h3>NAIL APPOINTMENT</h3><p>Tell us what you're after in the notes — shape, length, finish.</p><a href="#book-sec">Book →</a></article>
-<article class="rv"><span class="no">02</span><h3>MANICURE</h3><p>Clean, shaped, polished. The classic, done properly.</p><a href="#book-sec">Book →</a></article>
-<article class="rv"><span class="no">03</span><h3>PEDICURE</h3><p>Reset your feet. Downtown miles included.</p><a href="#book-sec">Book →</a></article>
-<article class="rv"><span class="no">04</span><h3>FILL &amp; REPAIR</h3><p>Broken or grown out? Bring it in, we'll make it right.</p><a href="#book-sec">Book →</a></article>
+<article class="rv"><span class="no">01</span><h3>ACRYLIC NAILS</h3><p>Tell us the shape, length and finish you are after in the notes.</p><a href="#book-sec">Book</a></article>
+<article class="rv"><span class="no">02</span><h3>MANICURE / GEL</h3><p>Classic manicures and gel manicures are listed services.</p><a href="#book-sec">Book</a></article>
+<article class="rv"><span class="no">03</span><h3>PEDICURE</h3><p>Pedicures are on the salon listing. Call for current pricing.</p><a href="#book-sec">Book</a></article>
+<article class="rv"><span class="no">04</span><h3>PARAFFIN TREATMENT</h3><p>Paraffin treatments are listed. Ask about adding one when you call.</p><a href="#book-sec">Book</a></article>
 </div></section>
 
+<div style="padding:0 5vw"><p class="nextstep"><b>How booking works</b><span>1. Pick a service</span><span>2. Pick a day</span><span>3. Call 319-354-4517 to confirm time, price and today’s hours.</span></p></div>
 <section id="book-sec"><div class="book">
 <div><p class="eyebrow">Booking</p><h2>CLAIM<br><span class="gold">YOUR CHAIR.</span></h2>
-<p class="lede">Send the day and service. We'll call or text back to confirm the exact time and price.</p></div>
+<p class="lede">Send the day and service, then call 319-354-4517 to confirm the exact time and price.</p></div>
 <form id="book" novalidate>
 <div class="grid2"><label>Your name *<input id="nm" autocomplete="name" required placeholder="Full name"></label>
 <label>Phone *<input id="ph" type="tel" autocomplete="tel" required placeholder="(319) 555-0100"></label></div>
-<div class="grid2"><label>Service *<select id="sv" required><option value="">Choose a service</option><option>Nail appointment</option><option>Manicure</option><option>Pedicure</option><option>Fill &amp; repair</option><option>Other — describe in notes</option></select></label>
+<div class="grid2"><label>Service *<select id="sv" required><option value="">Choose a service</option><option>Acrylic nails</option><option>Manicure</option><option>Gel manicure</option><option>Pedicure</option><option>Paraffin treatment</option><option>Other — describe in notes</option></select></label>
 <label>Preferred date *<input id="dt" type="date" required></label></div>
 <label>Notes<textarea id="nt" rows="3" placeholder="Shape, length, finish — anything that helps"></textarea></label>
-<p class="fine">Price and time confirmed by phone before your appointment.</p>
+<p class="fine">Call 319-354-4517 to confirm price, time and today's hours.</p>
 <button class="btn" type="submit" style="justify-self:start;margin:0">Request this appointment →</button>
 <p class="err" id="err" role="alert"></p><div class="done" id="done" hidden role="status"></div>
 </form></div></section>
@@ -188,19 +202,6 @@ footer{padding:34px 5vw;border-top:2px solid #c9a227;display:flex;justify-conten
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const io=new IntersectionObserver(es=>es.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.1});
 $$('.rv').forEach(el=>io.observe(el));
-/* review filter */
-$('#filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
-$$('#filters button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
-$$('#wall article').forEach(a=>a.style.display=(b.dataset.f==='all'||a.dataset.cat===b.dataset.f||a.dataset.cat==='all')?'':'none')});
-/* star builder */
-let stars=0;
-$('#starPick').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;stars=+b.dataset.s;
-$$('#starPick button').forEach(x=>x.classList.toggle('on',+x.dataset.s<=stars))});
-$('#copyReview').onclick=async()=>{const txt=$('#reviewText').value.trim();
-if(!stars){$('#reviewOut').textContent='Tap the stars first — how was the chair?';return}
-const full=`${'★'.repeat(stars)}${'☆'.repeat(5-stars)} ${txt||'Clean work, honest price, family-run. Elite is the standard.'} — Elite Nails, 205 E Burlington St, Iowa City`;
-try{await navigator.clipboard.writeText(full);$('#reviewOut').textContent='Copied ✓ paste it on Google or Yelp. Thank you for backing a family shop.'}
-catch{$('#reviewOut').textContent=full}};
 /* filmstrip drag */
 const film=$('#film');let down=false,sx=0,sl=0;
 film.addEventListener('pointerdown',e=>{down=true;sx=e.clientX;sl=film.scrollLeft});
@@ -217,4 +218,36 @@ if(!nm||ph.replace(/\D/g,'').length<7||!sv||!dt){$('#err').textContent='Name, re
 $('#err').textContent='';const when=new Date(dt+'T12:00').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
 const d=$('#done');d.hidden=false;d.innerHTML=`<strong>Request received, ${nm.split(' ')[0]}.</strong><br>${sv} · ${when}.<br>We'll call or text ${ph} to confirm time and price. This demo form doesn't send yet — your chair is held only after that confirmation.`;
 d.scrollIntoView({behavior:'smooth',block:'center'})});
-</script></body></html>
+</script>
+<script>
+/* Booking handoff: this page has no backend, so build a copyable request and
+   point the client at the business's real channel instead of faking a send. */
+(function(){
+  var form=document.getElementById('book'); if(!form) return;
+  form.addEventListener('submit',function(){
+    var nm=document.getElementById('nm').value.trim(),
+        ph=document.getElementById('ph').value.trim(),
+        sv=document.getElementById('sv').value,
+        dt=document.getElementById('dt').value,
+        nt=(document.getElementById('nt')||{}).value||'';
+    if(!nm||ph.replace(/\D/g,'').length<7||!sv||!dt) return;
+    var when=new Date(dt+'T12:00').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
+    var text='Hi Elite Nails, I would like to request an appointment.\nName: '+nm+'\nPhone: '+ph+'\nService: '+sv+'\nPreferred date: '+when+(nt.trim()?'\nNotes: '+nt.trim():'');
+    var d=document.getElementById('done'); d.hidden=false; d.textContent='';
+    var strong=document.createElement('strong'); strong.textContent='Your request is ready, '+nm.split(' ')[0]+'.';
+    d.appendChild(strong); d.appendChild(document.createElement('br'));
+    d.appendChild(document.createTextNode(sv+' · '+when+'. This page does not send it for you — copy the request and send it through the salon by phone, or use the link below. Your spot is held only once the business confirms.'));
+    var row=document.createElement('div'); row.className='handoff';
+    var copy=document.createElement('button'); copy.type='button'; copy.textContent='Copy my request';
+    copy.addEventListener('click',function(){
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){copy.textContent='Copied — paste it in your message';},function(){copy.textContent=text;});
+      } else { copy.textContent=text; }
+    });
+    var link=document.createElement('a'); link.href='tel:+13193544517'; link.textContent='Open the salon by phone';
+    if(link.href.indexOf('http')===0){link.target='_blank';link.rel='noopener';}
+    row.appendChild(copy); row.appendChild(link); d.appendChild(row);
+  });
+})();
+</script>
+</body></html>

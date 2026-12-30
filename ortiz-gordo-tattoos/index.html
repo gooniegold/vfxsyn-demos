@@ -50,23 +50,51 @@ footer{position:relative;z-index:2;padding:36px 5vw 110px;border-top:1px solid #
 @media(max-width:760px){.top{font-size:.66rem;letter-spacing:.14em;padding:18px 4vw}.top .call{padding:9px 12px}.side{display:none}.wall{grid-template-columns:repeat(3,1fr);gap:3px}.split,.book{grid-template-columns:1fr}.frow{grid-template-columns:1fr}
 .split article:first-child{border-right:0}
 .sticky{display:flex;position:fixed;left:12px;right:12px;bottom:12px;gap:10px;z-index:60}.sticky a{flex:1;text-align:center;padding:16px;font-weight:700;text-decoration:none;background:#eceae6;color:#101010;text-transform:uppercase;letter-spacing:.1em}.sticky a:first-child{background:#262626;color:#eceae6;border:1px solid #ffffff44}}
+
+.review{grid-column:1/3;border:1px dashed currentColor;padding:20px;line-height:1.6}
+.review[hidden]{display:none}.review pre{white-space:pre-wrap;font:inherit;margin:10px 0}
+.review .acts{display:flex;flex-wrap:wrap;gap:10px}.review .acts a,.review .acts button{flex:1;min-width:170px;text-align:center;padding:15px 12px;font:inherit;font-weight:800;text-decoration:none;cursor:pointer;border:0}
+@media(max-width:680px){.review{grid-column:auto}}
+section[id]{scroll-margin-top:84px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+img{background:#222}
+
+.review{background:#181818}.review .acts a{background:#eceae6;color:#101010}.review .acts button{background:#262626;color:#eceae6;border:1px solid #ffffff44}
+.previewtag{display:inline-block;border:1px solid #b8b4ac;padding:8px 12px;letter-spacing:.14em;text-transform:uppercase;font-size:.7rem;color:#d8d4cc;margin-top:18px}
+.tile span{opacity:1}
+@media(max-width:760px){.top .daily{display:none}.stats div{padding-right:20px;margin-right:14px}.stats b{font-size:1.7rem}.sticky{bottom:calc(12px + env(safe-area-inset-bottom))}}
+
+/* micro-interactions: press feedback only, hover gated, motion with a job */
+a,button{transition:transform .16s cubic-bezier(.22,1,.36,1),background-color .16s,color .16s,border-color .16s}
+a:active,button:active{transform:scale(.98)}
+@media(hover:none){a:hover,button:hover{transform:none}}
+.steps{font-weight:800;letter-spacing:.02em;opacity:.92}
+
+.hero-acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero-acts a{padding:16px 24px;text-decoration:none;font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:.85rem}
+.hero-acts .primary{background:#eceae6;color:#101010}
+.hero-acts .secondary{border:1px solid #eceae6aa;color:#eceae6}
+@media(max-width:760px){.hero-in{padding-bottom:118px}.hero{min-height:auto;padding-top:110px}}
+@media(max-width:760px){.hero{padding-top:150px}.kick{font-size:.62rem;line-height:1.7}}
+@media(max-width:760px){.hero-in{padding-top:150px}}
 </style></head><body>
 <canvas id="ink" aria-hidden="true"></canvas><div class="side">Black &amp; gray · Realism · Lettering · Clive, Iowa</div>
 <main>
 <section class="hero" style="padding:0"><img class="bg" id="heroBg" src="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?w=1200&q=80&auto=format&fit=crop" alt="Preview stock photo of a large black and gray back tattoo">
-<header class="top"><span>Gordo Tattoos</span><span><a href="#wall">Daily work</a>&nbsp;&nbsp;<a href="#book">Book</a>&nbsp;&nbsp;<a class="call" href="tel:+15157077790">Call</a></span></header>
+<header class="top"><span>Gordo Tattoos</span><span><a class="daily" href="#wall">Work wall</a>&nbsp;&nbsp;<a href="#book">Book</a>&nbsp;&nbsp;<a class="call" href="tel:+15157077790">Call</a></span></header>
 <div class="hero-in"><p class="kick">Clive, Iowa · Reymundo “Gordo” Ortiz</p>
 <h1>Black<span class="out">&amp; Gray</span></h1>
-<p class="lede">Realism and lettering from an artist eight years deep — new pieces posted daily, every one of them earned. No shop rotation, no hand-offs: the artist you message is the artist who tattoos you.</p>
-<div class="stats"><div><b>4.5 ★</b><span>77 ratings</span></div><div><b>~8 yrs</b><span>tattooing</span></div><div><b>748</b><span>pieces posted</span></div><div><b>1,074</b><span>following</span></div></div></div></section>
+<p class="lede">Black and gray realism and lettering by self-taught artist Reymundo &ldquo;Gordo&rdquo; Ortiz at Gordo Tattoos LLC in Clive. Send the idea, placement and size, and Gordo replies with what the piece takes.</p>
+<div class="hero-acts"><a class="primary" href="#book">Request a piece</a><a class="secondary" href="tel:+15157077790">Call (515) 707-7790</a></div>
+<div class="stats"><div><b>4.5</b><span>77 Google ratings</span></div><div><b>Clive</b><span>2175 NW 86th St</span></div><div><b>Mon–Sat</b><span>Sun closed</span></div><div><b>Deposit</b><span>secures a booking</span></div></div><span class="previewtag">Preview photography, not Gordo's work</span></div></section>
 
-<section class="manifesto rv"><p>“The work speaks daily — <em>748 pieces and counting.</em>”</p>
+<section class="manifesto rv"><p>Bring the idea. <em>Trust the process.</em></p>
 <p style="font-family:Barlow;text-transform:none;font-size:1rem;color:#a49f96;letter-spacing:.14em">@GORDOTATTOOS · CLIVE, IOWA</p></section>
 
-<section id="wall" class="rv" style="padding-top:10px"><p class="kick">Recent work wall</p><h2>The feed,<br>on the wall</h2>
-<p style="color:#c9c4ba;line-height:1.7;max-width:58ch">Filter by discipline, tap any tile to see it big. Preview tiles are stock placeholders — at launch this wall pulls Gordo's actual daily posts.</p>
+<section id="wall" class="rv" style="padding-top:10px"><p class="kick">Work wall</p><h2>Black, gray,<br>lettering.</h2>
+<p style="color:#c9c4ba;line-height:1.7;max-width:58ch">These tiles are preview stock, not Gordo's tattoos. They hold the layout until his own healed and fresh work replaces them at launch. For his current work, check @gordotattoos.</p>
 <div class="filters" id="filters"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="realism" aria-pressed="false">Realism</button><button type="button" data-f="lettering" aria-pressed="false">Lettering</button><button type="button" data-f="process" aria-pressed="false">In session</button></div>
-<div class="wall" id="wallGrid"><button type="button" class="tile" data-cat="realism" data-cap="Large-scale black & gray"><img loading="lazy" src="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?w=1200&q=80&auto=format&fit=crop" alt="Preview stock tattoo photo — Large-scale black & gray"><span>Large-scale black & gray</span></button><button type="button" class="tile" data-cat="process" data-cap="In session"><img loading="lazy" src="https://images.unsplash.com/photo-1568515045052-f9a854d70bfd?w=1200&q=80&auto=format&fit=crop" alt="Preview stock tattoo photo — In session"><span>In session</span></button><button type="button" class="tile" data-cat="realism" data-cap="Floral, value-built"><img loading="lazy" src="https://images.unsplash.com/photo-1562962230-16e4623d36e6?w=1200&q=80&auto=format&fit=crop" alt="Preview stock tattoo photo — Floral, value-built"><span>Floral, value-built</span></button><button type="button" class="tile" data-cat="lettering" data-cap="Fine line / script scale"><img loading="lazy" src="https://images.unsplash.com/photo-1542727365-19732a80dcfd?w=1200&q=80&auto=format&fit=crop" alt="Preview stock tattoo photo — Fine line / script scale"><span>Fine line / script scale</span></button><button type="button" class="tile" data-cat="process" data-cap="Detail pass"><img loading="lazy" src="https://images.unsplash.com/photo-1565058379802-bbe93b2f703a?w=1200&q=80&auto=format&fit=crop" alt="Preview stock tattoo photo — Detail pass"><span>Detail pass</span></button><button type="button" class="tile" data-cat="realism" data-cap="Floral upper arm"><img loading="lazy" src="https://images.unsplash.com/photo-1598371839696-5c5bb00bdc28?w=1200&q=80&auto=format&fit=crop" alt="Preview stock tattoo photo — Floral upper arm"><span>Floral upper arm</span></button><button type="button" class="tile" data-cat="lettering" data-cap="Blackwork ground"><img loading="lazy" src="https://images.unsplash.com/photo-1550684376-efcbd6e3f031?w=900&q=80&auto=format&fit=crop" alt="Preview stock tattoo photo — Blackwork ground"><span>Blackwork ground</span></button><button type="button" class="tile" data-cat="lettering" data-cap="Script placement study"><img loading="lazy" src="https://images.unsplash.com/photo-1562962230-16e4623d36e6?w=1200&q=80&auto=format&fit=crop" alt="Preview stock tattoo photo — Script placement study"><span>Script placement study</span></button><button type="button" class="tile" data-cat="process" data-cap="Back piece, healed values"><img loading="lazy" src="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?w=1200&q=80&auto=format&fit=crop" alt="Preview stock tattoo photo — Back piece, healed values"><span>Back piece, healed values</span></button></div></section>
+<div class="wall" id="wallGrid"><button type="button" class="tile" data-cat="realism" data-cap="Large-scale black & gray"><img loading="lazy" src="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?w=1200&q=80&auto=format&fit=crop" alt="Preview stock tattoo photo — Large-scale black & gray"><span>Preview: Large-scale black & gray</span></button><button type="button" class="tile" data-cat="process" data-cap="In session"><img loading="lazy" src="https://images.unsplash.com/photo-1568515045052-f9a854d70bfd?w=1200&q=80&auto=format&fit=crop" alt="Preview stock tattoo photo — In session"><span>Preview: In session</span></button><button type="button" class="tile" data-cat="realism" data-cap="Floral, value-built"><img loading="lazy" src="https://images.unsplash.com/photo-1562962230-16e4623d36e6?w=1200&q=80&auto=format&fit=crop" alt="Preview stock tattoo photo — Floral, value-built"><span>Preview: Floral, value-built</span></button><button type="button" class="tile" data-cat="lettering" data-cap="Fine line / script scale"><img loading="lazy" src="https://images.unsplash.com/photo-1542727365-19732a80dcfd?w=1200&q=80&auto=format&fit=crop" alt="Preview stock tattoo photo — Fine line / script scale"><span>Preview: Fine line / script scale</span></button><button type="button" class="tile" data-cat="process" data-cap="Detail pass"><img loading="lazy" src="https://images.unsplash.com/photo-1565058379802-bbe93b2f703a?w=1200&q=80&auto=format&fit=crop" alt="Preview stock tattoo photo — Detail pass"><span>Preview: Detail pass</span></button><button type="button" class="tile" data-cat="realism" data-cap="Floral upper arm"><img loading="lazy" src="https://images.unsplash.com/photo-1598371839696-5c5bb00bdc28?w=1200&q=80&auto=format&fit=crop" alt="Preview stock tattoo photo — Floral upper arm"><span>Preview: Floral upper arm</span></button><button type="button" class="tile" data-cat="lettering" data-cap="Blackwork ground"><img loading="lazy" src="https://images.unsplash.com/photo-1550684376-efcbd6e3f031?w=900&q=80&auto=format&fit=crop" alt="Preview stock tattoo photo — Blackwork ground"><span>Preview: Blackwork ground</span></button><button type="button" class="tile" data-cat="lettering" data-cap="Script placement study"><img loading="lazy" src="https://images.unsplash.com/photo-1562962230-16e4623d36e6?w=1200&q=80&auto=format&fit=crop" alt="Preview stock tattoo photo — Script placement study"><span>Preview: Script placement study</span></button><button type="button" class="tile" data-cat="process" data-cap="Back piece, healed values"><img loading="lazy" src="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?w=1200&q=80&auto=format&fit=crop" alt="Preview stock tattoo photo — Back piece, healed values"><span>Preview: Back piece, healed values</span></button></div></section>
 
 <section class="split rv"><article><div class="no">01</div><h3>Black &amp; gray realism</h3>
 <p>Portraits and realistic work built on smooth gradients and honest contrast, planned so the values still separate as the piece settles into skin.</p></article>
@@ -74,8 +102,8 @@ footer{position:relative;z-index:2;padding:36px 5vw 110px;border-top:1px solid #
 <p>Script and lettering with flow — sized, spaced and curved to the placement, so the words read clean from day one. Include your exact wording in the request.</p></article></section>
 
 <section class="book" id="book"><div><p class="kick">Booking request</p><h2>Tell us<br>the piece.</h2>
-<p>Idea, placement, rough size, preferred date. Gordo replies personally with what it takes — no guessing, no pressure. No deposit is taken on this page.</p>
-<p><b>2175 NW 86th St, Clive, IA 50325</b><br>(515) 707-7790 · @gordotattoos<br>Note the current Clive address — older listings still show previous Des Moines locations.</p></div>
+<p class="steps">1. Describe the piece &nbsp; 2. Review the request &nbsp; 3. Text it, with reference photos in the same thread</p><p>Idea, placement, rough size, preferred date. A deposit is required to secure a booking; Gordo confirms the amount and the appointment with you directly. No deposit is taken on this page, and this form alone does not hold a date.</p><p>Have reference photos? Send them in the same text thread after your request, so Gordo sees the idea and the references together.</p>
+<p><b>2175 NW 86th St, Clive, IA 50325</b><br><a href="tel:+15157077790">(515) 707-7790</a> · @gordotattoos<br>Hours from the shop listing: Mon–Thu 10 AM–7 PM, Fri 10 AM–9 PM, Sat 9 AM–7 PM, Sunday closed. Artist schedules vary, so confirm before you drive over. Older listings still show previous Des Moines locations; Clive is current.</p></div>
 <div><form id="bookForm" novalidate>
  <div class="frow"><label>Your name *<input id="in-name" required autocomplete="name" placeholder="Full name"></label>
  <label>Phone *<input id="in-phone" type="tel" required autocomplete="tel" placeholder="(515) 555-0100"></label></div>
@@ -86,17 +114,18 @@ footer{position:relative;z-index:2;padding:36px 5vw 110px;border-top:1px solid #
  <label>Preferred date<input id="in-date" type="date"></label>
  <p id="formError" role="alert" hidden></p>
  <button class="submit" type="submit">Request my appointment</button>
- <div id="confirmBox" hidden tabindex="-1"><strong>Request ready ✓</strong><p id="confirmText"></p>
- <a id="smsLink" href="#">Text this request to the shop</a>
- <p>Tap above to send it from your phone — that's the step that reaches Ortiz Gordo Tattoos.</p></div></form>
+ <div id="confirmBox" hidden tabindex="-1"><strong>Review your request</strong><p id="confirmText"></p>
+ <p><a id="smsLink" href="#">Text this request to the shop</a> &nbsp; <button type="button" id="copyReq">Copy request</button></p>
+ <p id="copyStatus" role="status" aria-live="polite">Nothing is sent yet. Texting opens your messages app with this filled in; copying works on a computer.</p></div></form>
  <script>document.getElementById('bookForm').addEventListener('submit',function(e){e.preventDefault();
  const v=id=>document.getElementById(id).value.trim();const err=document.getElementById('formError');
  if(!v('in-name')||!v('in-phone')||!v('in-idea')){err.hidden=false;err.textContent='Name, phone and your idea are the three we need.';return}
  err.hidden=true;const msg='Booking request — Ortiz Gordo Tattoos\nName: '+v('in-name')+'\nPhone: '+v('in-phone')+'\nArtist: '+v('in-artist')+'\nIdea: '+v('in-idea')+(v('in-placement')?'\nPlacement: '+v('in-placement'):'')+(v('in-size')?'\nSize: '+v('in-size'):'')+(v('in-date')?'\nPreferred date: '+v('in-date'):'');
  document.getElementById('confirmText').textContent=msg;document.getElementById('smsLink').href='sms:+15157077790?&body='+encodeURIComponent(msg);
- const c=document.getElementById('confirmBox');c.hidden=false;c.focus();});</script></div></section>
-</main><footer>Ortiz Gordo Tattoos · 2175 NW 86th St, Clive, IA 50325 · (515) 707-7790 · Rating and post counts from directory/Instagram listings (Dec 2026).<br>Preview photography is Unsplash stock — not this shop's work. It gets swapped for the shop's own photos at launch. Concept preview — pricing to be confirmed by the shop.</footer>
-<dialog id="light"><img id="lightImg" alt=""><div><span id="lightCap"></span><button type="button" id="lightClose">Close</button></div></dialog>
+ const c=document.getElementById('confirmBox');c.hidden=false;c.focus();});
+document.getElementById('copyReq').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('confirmText').textContent);document.getElementById('copyStatus').textContent='Copied. Paste it into a text or message to the shop.'}catch(e){document.getElementById('copyStatus').textContent='Copy was blocked by the browser. Select the request text above and copy it manually.'}});</script></div></section>
+</main><footer>Ortiz Gordo Tattoos · 2175 NW 86th St, Clive, IA 50325 · (515) 707-7790 · Address, hours and rating from public listings, Dec 2026.<br>Preview photography is Unsplash stock — not this shop's work. It gets swapped for the shop's own photos at launch. Concept preview. Pricing and deposit amount are confirmed by Gordo before a booking is secured.</footer>
+<dialog id="light"><img id="lightImg" src="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?w=1200&q=80&auto=format&fit=crop" alt="Preview stock tattoo photo, enlarged"><div><span id="lightCap"></span><button type="button" id="lightClose">Close</button></div></dialog>
 <div class="sticky"><a href="tel:+15157077790">Call Gordo</a><a href="#book">Request a piece</a></div>
 <script>const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});document.querySelectorAll('.rv').forEach(el=>io.observe(el));</script><script>
 document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
@@ -107,11 +136,12 @@ document.getElementById('wallGrid').addEventListener('click',e=>{const t=e.targe
 document.getElementById('lightImg').src=t.querySelector('img').src;document.getElementById('lightCap').textContent=t.dataset.cap+' — preview tile';dlg.showModal();});
 document.getElementById('lightClose').addEventListener('click',()=>dlg.close());
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
-// ink smoke canvas
+// ink smoke canvas, paused for reduced motion and hidden tabs
+const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const cv=document.getElementById('ink'),ctx=cv.getContext('2d');let W,H,ps=[];
 function size(){W=cv.width=innerWidth;H=cv.height=innerHeight}size();addEventListener('resize',size);
 for(let i=0;i<42;i++)ps.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:30+Math.random()*90,s:.12+Math.random()*.3,o:.02+Math.random()*.05});
-(function loop(){ctx.clearRect(0,0,W,H);ps.forEach(p=>{p.y-=p.s;p.x+=Math.sin(p.y*.01)*.25;if(p.y<-p.r){p.y=H+p.r;p.x=Math.random()*W}
+(function loop(){if(reducedMotion||document.hidden){requestAnimationFrame(loop);return}ctx.clearRect(0,0,W,H);ps.forEach(p=>{p.y-=p.s;p.x+=Math.sin(p.y*.01)*.25;if(p.y<-p.r){p.y=H+p.r;p.x=Math.random()*W}
 const g=ctx.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r);g.addColorStop(0,'rgba(200,195,185,'+p.o+')');g.addColorStop(1,'rgba(200,195,185,0)');
 ctx.fillStyle=g;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,7);ctx.fill();});requestAnimationFrame(loop);})();
 addEventListener('scroll',()=>{const y=scrollY;if(y<1000)document.getElementById('heroBg').style.transform='translateY('+(y*.14)+'px)'},{passive:true});

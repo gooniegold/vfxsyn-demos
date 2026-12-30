@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MEN'S ROOM Hair &amp; Beard Parlor — Cedar Rapids</title>
-<meta name="description" content="Five barbers, one room at 1501 1st Ave SE, Cedar Rapids. See the chair board, pick your barber, book a chair.">
+<meta name="description" content="Traditional haircuts and beard trims at 1501 1st Ave SE, Cedar Rapids. Walk-ins and appointments, Tuesday to Saturday. Pick your barber and request a chair.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;800&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -106,23 +106,49 @@ footer{padding:52px 4vw 110px;color:#3c4356;line-height:1.7;font-size:.92rem;max
 .rv{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.22,1,.36,1)}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+
+.review{grid-column:1/3;border:1px dashed currentColor;padding:20px;line-height:1.6}
+.review[hidden]{display:none}.review pre{white-space:pre-wrap;font:inherit;margin:10px 0}
+.review .acts{display:flex;flex-wrap:wrap;gap:10px}.review .acts a,.review .acts button{flex:1;min-width:170px;text-align:center;padding:15px 12px;font:inherit;font-weight:800;text-decoration:none;cursor:pointer;border:0}
+@media(max-width:680px){.review{grid-column:auto}}
+section[id]{scroll-margin-top:84px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+img{background:#222}
+
+.review{background:#141b2e;color:#f6f1e7}.review .acts a{background:#c8102e;color:#fff}.review .acts button{background:#f6f1e7;color:#141b2e}
+.hero-grid figure img{object-position:center 66%}
+.spread figure.b img{object-position:center 66%}
+.board .row .status{color:#ffd166}.board a.row{text-decoration:none}
+.hoursline{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;font-weight:700}
+@media(max-width:720px){.stickybar{bottom:calc(12px + env(safe-area-inset-bottom))}.masthead nav a:not(.call){display:none}}
+
+/* micro-interactions: press feedback only, hover gated, motion with a job */
+a,button{transition:transform .16s cubic-bezier(.22,1,.36,1),background-color .16s,color .16s,border-color .16s}
+a:active,button:active{transform:scale(.98)}
+@media(hover:none){a:hover,button:hover{transform:none}}
+.steps{font-weight:800;letter-spacing:.02em;opacity:.92}
+.hero-grid figure img{transform:scale(1.42);transform-origin:center 74%}
+.spread figure{overflow:hidden}.spread figure.b img{transform:scale(1.42);transform-origin:center 74%}
+.hero-grid figure{height:560px}.hero-grid figure img{height:100%;min-height:0;transform:none;object-position:center 72%}
+.spread figure.b{height:100%}.spread figure.b img{transform:none;object-position:center 72%}
+@media(max-width:820px){.hero-grid figure{height:360px}}
 </style></head><body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="ticker" aria-hidden="true"><div>Haircuts ✂ Beard work ✂ 1501 1st Ave SE ✂ Cedar Rapids ✂ Walk in or book ahead ✂ Since 2014 ✂ Haircuts ✂ Beard work ✂ 1501 1st Ave SE ✂ Cedar Rapids ✂ Walk in or book ahead ✂ Since 2014 ✂&nbsp;</div></div>
+<div class="ticker" aria-hidden="true"><div>Haircuts / Beard work / 1501 1st Ave SE / Cedar Rapids / Walk-ins and appointments / Tue to Sat / Haircuts / Beard work / 1501 1st Ave SE / Cedar Rapids / Walk-ins and appointments / Tue to Sat /&nbsp;</div></div>
 <header class="masthead"><span class="brand">MEN'S ROOM</span>
-<nav aria-label="Sections"><a href="#board">Chair board</a><a href="#barbers">Lineup</a><a href="#services">Services</a><a href="#gallery">Photos</a><a class="call" href="tel:+13192007777">Call (319) 200-7777</a></nav></header>
+<nav aria-label="Sections"><a href="#board">Barbers</a><a href="#services">Services</a><a href="#gallery">Photos</a><a class="call" href="tel:+13192007777">Call (319) 200-7777</a></nav></header>
 <main id="main">
 <div class="hero">
-<div class="dateline"><span>Cedar Rapids, Iowa</span><span>Hair &amp; Beard Parlor</span><span>Est. 2014</span></div>
+<div class="dateline"><span>Cedar Rapids, Iowa</span><span>Hair &amp; Beard Parlor</span><span>Tue–Sat</span></div>
 <h1>Men's<br><span class="room">Room</span><span class="dot">.</span></h1>
 <div class="hero-grid">
 <figure><img src="https://www.barbershops.net/storage/barber-shop-photos/0cca447c-e72c-4334-b647-6ae2e650e938.jpg" alt="Inside Men's Room Hair and Beard Parlor, barbers working a row of chairs" fetchpriority="high">
 <figcaption>The room at 1501 1st Ave SE · public listing photo</figcaption></figure>
 <div class="hero-side">
-<p>Five barbers, one room on 1st Ave SE, and hundreds of Cedar Rapids regulars. Pick your barber and get in the chair.</p>
-<div class="stat">★ 4.6<small>710+ reviews</small></div>
-<div class="stat">5<small>barbers on the board</small></div>
-<a class="bookbtn" href="#board">Check the chair board ↓</a>
+<p>A full lineup of barbers in one room on 1st Ave SE, serving walk-ins and appointments. Traditional haircuts, beard trims, and a pool table while you wait.</p>
+<div class="stat">4.6<small>800+ Google reviews</small></div>
+<div class="stat">Tue–Sat<small>Sat opens 8:00 AM</small></div>
+<a class="bookbtn" href="#board">Pick your barber</a><div class="hoursline"><span>Tue–Fri 10 AM–6 PM</span><span>Sat 8 AM–2 PM</span><span>Closed Sun–Mon</span></div>
 </div>
 </div>
 <div class="strip" aria-label="Photo strip">
@@ -135,25 +161,13 @@ footer{padding:52px 4vw 110px;color:#3c4356;line-height:1.7;font-size:.92rem;max
 </div>
 
 <section class="rv" id="board">
-<p class="kicker">The board</p>
-<h2>Who's got<br>a chair?</h2>
-<p class="lede">Today's board, departure-style. Tap a chair to claim that barber on your request — the shop confirms the actual time before you head over.</p>
+<p class="kicker">The request board</p>
+<h2>Who do you<br>want cutting?</h2>
+<p class="lede">Tap a name and it lands on your request below. This board does not show live openings; the shop confirms the actual time before you head over.</p>
 <div class="board" id="chairBoard">
-<div class="board-head"><span>Chair · Barber · Next opening</span><span class="live">● Demo board — shop confirms</span></div>
+<div class="board-head"><span>Barber / How to book</span><span class="live">Shop confirms times</span></div>
 <div id="boardRows"></div>
-<div class="board-foot" id="boardFoot">Tap an open or soon chair. Full chairs still take requests for later — pick a name in the lineup below.</div>
-</div>
-</section>
-
-<section class="rv" id="barbers">
-<p class="kicker">The lineup</p>
-<h2>Pick your<br>barber.</h2>
-<div class="lineup" id="lineup">
-<button type="button" data-name="Jose" aria-pressed="false"><span class="n">01</span><b>Jose</b><span>Request by name →</span></button>
-<button type="button" data-name="Erik" aria-pressed="false"><span class="n">02</span><b>Erik</b><span>Request by name →</span></button>
-<button type="button" data-name="Captain Zac" aria-pressed="false"><span class="n">03</span><b>Captain Zac</b><span>Request by name →</span></button>
-<button type="button" data-name="EJ Denney" aria-pressed="false"><span class="n">04</span><b>EJ Denney</b><span>Request by name →</span></button>
-<button type="button" data-name="Jesse Vazquez" aria-pressed="false"><span class="n">05</span><b>Jesse Vazquez</b><span>Request by name →</span></button>
+<div class="board-foot" id="boardFoot">Captain Zac also takes online bookings through Booksy. Everyone else: send the request below or call (319) 200-7777. Lineups change; if your barber is not listed, put the name in the request notes.</div>
 </div>
 </section>
 
@@ -161,11 +175,11 @@ footer{padding:52px 4vw 110px;color:#3c4356;line-height:1.7;font-size:.92rem;max
 <p class="kicker">Services</p>
 <h2>Cut. Beard.<br>Both.</h2>
 <div class="classifieds">
-<a href="#book" data-service="Haircut"><h3>Haircut</h3><p>Traditional cuts, fades, kids welcome. <span class="go">BOOK →</span></p></a>
-<a href="#book" data-service="Beard work"><h3>Beard work</h3><p>Beard trims and razor work, done properly. <span class="go">BOOK →</span></p></a>
-<a href="#book" data-service="Cut + beard"><h3>Cut + beard</h3><p>The full combo in one chair. <span class="go">BOOK →</span></p></a>
+<a href="#book" data-service="Haircut"><h3>Haircut</h3><p>Adult basic cuts and traditional work, plus kids cuts for ages 4 to 16. <span class="go">BOOK</span></p></a>
+<a href="#book" data-service="Beard work"><h3>Beard work</h3><p>Beard trims with razor work and goatee trimming. <span class="go">BOOK</span></p></a>
+<a href="#book" data-service="Cut + beard"><h3>Cut + beard</h3><p>Haircut and beard trim in one chair. <span class="go">BOOK</span></p></a>
 </div>
-<p class="credit" style="padding-left:0">Pricing and today's hours: call (319) 200-7777. Some barbers also take bookings through their own pages — the form below reaches the shop.</p>
+<p class="credit" style="padding-left:0">Hours: Tue–Fri 10 AM–6 PM, Sat 8 AM–2 PM, closed Sunday and Monday. Prices are confirmed by the shop; call (319) 200-7777. Captain Zac books through Booksy, and the form below reaches the shop for everyone else.</p>
 </section>
 
 <section class="rv" id="gallery">
@@ -181,51 +195,46 @@ footer{padding:52px 4vw 110px;color:#3c4356;line-height:1.7;font-size:.92rem;max
 
 <section class="book rv" id="book">
 <h2>Get in<br>the chair</h2>
-<p class="sub">Send a request with your barber and preferred time. The shop confirms before you head over. 1501 1st Ave SE, Cedar Rapids · <a href="tel:+13192007777"><b>(319) 200-7777</b></a> · @mensroomhairandbeardparlor</p>
+<p class="sub">Send a request with your barber and preferred time. The shop confirms before you head over; a request is not a confirmed appointment until they reply. 1501 1st Ave SE, Cedar Rapids · <a href="tel:+13192007777"><b>(319) 200-7777</b></a> · @mensroomhairandbeardparlor</p>
+<p class="steps">1. Pick your barber &nbsp; 2. Add your details &nbsp; 3. Review, then text it</p>
 <form id="bookForm" data-dest="+13192007777" data-mode="sms">
 <div class="field"><label for="name">Your name *</label><input id="name" name="Name" required autocomplete="name" placeholder="Full name"></div>
-<div class="field"><label for="phone">Phone</label><input id="phone" name="Phone" type="tel" autocomplete="tel" placeholder="Your phone number"></div>
+<div class="field"><label for="phone">Phone (optional if texting)</label><input id="phone" name="Phone" type="tel" autocomplete="tel" placeholder="Your phone number"></div>
 <div class="field"><label for="service">Service *</label><select id="service" name="Service" required><option value="">Choose one</option><option>Haircut</option><option>Beard work</option><option>Cut + beard</option></select></div>
-<div class="field"><label for="person">Preferred barber</label><select id="person" name="Preferred barber"><option>No preference</option><option>Jose</option><option>Erik</option><option>Captain Zac</option><option>EJ Denney</option><option>Jesse Vazquez</option></select></div>
+<div class="field"><label for="person">Preferred barber</label><select id="person" name="Preferred barber"><option>No preference</option><option>Jose</option><option>Erik</option><option>Captain Zac</option><option>EJ Denney</option><option>Jesse Vazquez</option><option>Chris</option><option>Jay</option><option>Kewon</option><option>Someone else (see notes)</option></select></div>
 <div class="field full"><label for="when">Preferred day / time</label><input id="when" name="Preferred time" placeholder="e.g. Saturday morning"></div>
-<div class="field full"><label for="notes">Tell us about it</label><textarea id="notes" name="Notes" rows="4" placeholder="The cut you want, chair you tapped — anything that helps"></textarea></div>
-<button class="submit" type="submit">Send booking request →</button>
-<p id="formStatus" role="status" aria-live="polite"></p>
+<div class="field full"><label for="notes">Tell us about it</label><textarea id="notes" name="Notes" rows="4" placeholder="The cut you want, or a barber name that is not listed"></textarea></div>
+<button class="submit" type="submit">Review booking request</button>
+<div class="review" id="reviewBox" hidden tabindex="-1"><strong>Review your request</strong><pre id="reviewText"></pre><div class="acts"><a id="smsSend" href="#">Text it to Men's Room</a><button type="button" id="copyReq">Copy request</button></div><p id="formStatus" role="status" aria-live="polite">Nothing is sent yet. Texting opens your messages app with this filled in; copying works if you are on a computer.</p></div>
 </form>
 </section>
 </main>
 <footer>MEN'S ROOM Hair &amp; Beard Parlor · 1501 1st Ave SE, Cedar Rapids, IA · <a href="tel:+13192007777">(319) 200-7777</a><br>
-<small>Concept preview — chair board is a demo, hours and pricing to be confirmed by the shop. Listing photos via public directories; demo photos swapped at launch.</small></footer>
+<small>Concept preview. Address, hours and review count from public listings, Dec 2026. The request board does not show live openings. Listing photos via public directories; demo photos swapped at launch.</small></footer>
 <div class="stickybar"><a href="tel:+13192007777">Call shop</a><a href="#book">Book a chair</a></div>
 <script>
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-/* chair board — demo states rotate by time of day so it feels alive, shop confirms real openings */
-const barbers=[
- {name:'Jose',states:['open','soon','full'],next:['Walk in now','~25 min','Booked out today']},
- {name:'Erik',states:['soon','open','soon'],next:['~15 min','Walk in now','~30 min']},
- {name:'Captain Zac',states:['full','soon','open'],next:['Booked out today','~20 min','Walk in now']},
- {name:'EJ Denney',states:['open','full','soon'],next:['Walk in now','Booked out today','~10 min']},
- {name:'Jesse Vazquez',states:['soon','soon','full'],next:['~35 min','~15 min','Booked out today']}
-];
-const slot=Math.floor(new Date().getHours()/3)%3;
+/* request board: names only, no invented live availability */
+const barbers=['Jose','Erik','Captain Zac','EJ Denney','Jesse Vazquez','Chris','Jay','Kewon'];
 const rowsEl=document.getElementById('boardRows'),foot=document.getElementById('boardFoot');
-barbers.forEach((b,i)=>{
- const st=b.states[slot],nx=b.next[slot];
- const btn=document.createElement('button');btn.type='button';btn.className='row';btn.dataset.state=st;btn.setAttribute('aria-pressed','false');
- btn.innerHTML='<span class="chair">0'+(i+1)+'</span><span class="who">'+b.name+'</span><span class="next">Next: '+nx+'</span><span class="status">'+(st==='open'?'● Open':st==='soon'?'◐ Soon':'○ Full')+'</span>';
+barbers.forEach((name,i)=>{
+ const btn=document.createElement('button');btn.type='button';btn.className='row';btn.setAttribute('aria-pressed','false');
+ btn.innerHTML='<span class="chair">0'+(i+1)+'</span><span class="who">'+name+'</span><span class="next">'+(name==='Captain Zac'?'Booksy or request below':'Request below or call')+'</span><span class="status">Request</span>';
  btn.onclick=()=>{
   rowsEl.querySelectorAll('.row').forEach(r=>r.setAttribute('aria-pressed','false'));
   btn.setAttribute('aria-pressed','true');
   if(!reduced){btn.classList.remove('flip');void btn.offsetWidth;btn.classList.add('flip')}
-  document.getElementById('person').value=b.name;
-  document.getElementById('when').value=st==='full'?'Later — first opening with '+b.name:'Today — '+nx.toLowerCase()+' with '+b.name;
-  document.getElementById('notes').value='Chair board pick: '+b.name+' ('+(st==='open'?'open now':st==='soon'?'opening '+nx:'full, waitlist')+').';
-  foot.textContent=b.name+' is on your request below. The shop confirms the real time — call (319) 200-7777 if you are already on 1st Ave.';
+  document.getElementById('person').value=name;
+  document.getElementById('notes').value='Requesting '+name+'.';
+  foot.textContent=name+' is on your request below. The shop confirms the real time; call (319) 200-7777 if you are already on 1st Ave.';
   document.getElementById('book').scrollIntoView({behavior:reduced?'auto':'smooth'});
  };
  rowsEl.appendChild(btn);
+ const link=document.createElement('a');
+ if(name==='Captain Zac'){link.className='row';link.href='https://booksy.com/en-us/424423_captain-zac-the-barber-mens-room-hair-and-beard-parlor_barber-shop_17383_cedar-rapids';link.target='_blank';link.rel='noopener';
+ link.innerHTML='<span class="chair">BK</span><span class="who">Captain Zac on Booksy</span><span class="next">Online booking page</span><span class="status">Open Booksy</span>';rowsEl.appendChild(link);}
 });
 document.querySelectorAll('#lineup button').forEach(b=>b.onclick=()=>{
  document.querySelectorAll('#lineup button').forEach(x=>x.setAttribute('aria-pressed','false'));
@@ -236,8 +245,11 @@ document.querySelectorAll('[data-service]').forEach(a=>a.addEventListener('click
 document.getElementById('bookForm').addEventListener('submit',function(ev){
  ev.preventDefault();const f=new FormData(this);
  const lines=[...f.entries()].filter(([k,v])=>String(v).trim()).map(([k,v])=>k+': '+v);
- const body=encodeURIComponent("Booking request — Men's Room\n"+lines.join('\n'));
- document.getElementById('formStatus').textContent='Opening your messages app with the request filled in — just hit send.';
- location.href='sms:'+this.dataset.dest+'?&body='+body;
+ const msg="Booking request \u2014 Men's Room\n"+lines.join('\n');
+ document.getElementById('reviewText').textContent=msg;
+ document.getElementById('smsSend').href='sms:'+this.dataset.dest+'?&body='+encodeURIComponent(msg);
+ const box=document.getElementById('reviewBox');box.hidden=false;box.focus({preventScroll:false});
 });
+
+document.getElementById('copyReq').addEventListener('click',async()=>{const t=document.getElementById('reviewText').textContent;try{await navigator.clipboard.writeText(t);document.getElementById('formStatus').textContent='Copied. Paste it into a text or message to the shop.'}catch(e){document.getElementById('formStatus').textContent='Copy was blocked by the browser. Select the request text above and copy it manually.'}});
 </script></body></html>

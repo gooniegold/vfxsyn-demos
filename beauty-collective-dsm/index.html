@@ -71,23 +71,54 @@ footer{padding:34px 5vw;border-top:1px solid #46315c;display:flex;justify-conten
 .rv{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
 @media(max-width:760px){.mast nav{flex-wrap:wrap;gap:10px 18px;font-size:.68rem}.mast .issue span:nth-child(2){display:none}.hero{min-height:0;padding-top:44px}.hero .ph1{position:relative;right:auto;top:auto;width:82vw;margin:26px 0 0 auto}.hero .ph2{display:none}.proof{margin-top:34px}.index article{grid-template-columns:42px 1fr}.index p{grid-column:2}.builder,.visit,.book{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}.mast nav{gap:16px}.cta.ghost{margin-left:0}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
-</style></head><body>
+</style><style>
+/* batch D fix layer: overflow, focus, honest credits, booking handoff */
+html,body{overflow-x:clip;max-width:100%}
+img,video{max-width:100%}
+input,select,textarea,button{max-width:100%;box-sizing:border-box}
+h1,h2,h3{overflow-wrap:break-word}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.credit{font-size:.82rem!important;line-height:1.55!important;opacity:.92!important;max-width:72ch}
+.done .handoff{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.done .handoff a,.done .handoff button{display:inline-block;padding:11px 16px;border:2px solid currentColor;background:transparent;color:inherit;font:inherit;font-weight:700;cursor:pointer;text-decoration:none;border-radius:999px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+.builder-photo{margin:0}.builder-photo img{width:100%;height:min(560px,70vh);object-fit:cover;display:block}
+.builder-photo figcaption{margin-top:10px;font-size:.82rem;opacity:.85;line-height:1.5}
+@media(max-width:760px){.mast h1{font-size:clamp(2rem,11vw,3rem);line-height:1.05}.mast nav{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding-bottom:6px;scrollbar-width:none}.mast nav a{white-space:nowrap}.hero h2{font-size:clamp(2.6rem,13vw,4rem)}.proof{flex-wrap:wrap;gap:10px 18px}.opts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.opts span{flex-basis:100%}}
+</style><style>@media(max-width:480px){.mast nav{gap:13px;font-size:.66rem;letter-spacing:.08em}}</style>
+<style>
+/* ByCrawford layer: halo / load / micro / motion intention */
+:root{--ease-out:cubic-bezier(.23,1,.32,1)}
+a,button{transition:transform .18s var(--ease-out),opacity .18s ease,background-color .18s ease,color .18s ease,border-color .18s ease}
+a:active,button:active{transform:scale(.97)}
+@media(hover:hover) and (pointer:fine){a:hover,button:hover{opacity:.88}}
+input,select,textarea{transition:border-color .18s ease,box-shadow .18s ease}
+input:focus,select:focus,textarea:focus{outline:none;box-shadow:0 0 0 3px currentColor}
+.done{animation:doneIn .32s var(--ease-out)}
+@keyframes doneIn{from{opacity:0;transform:translateY(8px) scale(.99)}to{opacity:1;transform:none}}
+.nextstep{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;margin:18px 0 0;font-size:.92rem;line-height:1.5;opacity:.92;max-width:62ch}
+.nextstep b{white-space:nowrap}
+.brandmark{display:inline-flex;vertical-align:middle;margin-right:10px}
+.brandmark svg{display:block}
+@media(prefers-reduced-motion:reduce){.done{animation:none}a,button{transition:none}}
+</style><style>section[id],div[id]{scroll-margin-top:96px}</style><style>.kicker{display:inline-block;vertical-align:middle}</style></head><body>
 <header class="mast">
-<div class="issue"><span>Des Moines, Iowa</span><span>Appointment only</span><span>Est. on E. University</span></div>
+<div class="issue"><span>Des Moines, Iowa</span><span>Appointment only</span><span>E. University Ave</span></div>
 <h1>The Beauty <em>Collective</em></h1>
-<nav><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#builder">Set builder</a><a href="#visit">Visit</a><a href="#book-sec">Book</a></nav>
+<nav><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#builder">Plan your set</a><a href="#visit">Visit</a><a href="#book-sec">Book</a></nav>
 </header>
 <main>
 <div class="hero">
-<p class="kicker">Nails · Facials · Lashes · Waxing</p>
+<span class="brandmark" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 34 34" fill="none"><path d="M6 30V17a11 11 0 0 1 22 0v13" stroke="#f0c987" stroke-width="2.4"/><path d="M12 30V19a5 5 0 0 1 10 0v11" stroke="#e8b4d8" stroke-width="2.4"/></svg></span><p class="kicker">Nails · Facials · Lashes · Waxing</p>
 <h2>Beauty,<br><i>collectively</i><br>done right.</h2>
 <img class="ph1" data-parallax="0.06" src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=900&q=80" alt="Manicure in progress under a salon lamp">
 <img class="ph2" data-parallax="-0.04" src="https://images.unsplash.com/photo-1586973762963-9c610b87803d?auto=format&fit=crop&w=700&q=80" alt="Hands with dark red polished nails">
-<p class="lede">Structured gel, Gel-X, custom art, spa pedicures, waxing, facials and Korean lash lifts — one licensed team, one chair that's actually yours.</p>
-<a class="cta" href="#book-sec">Book your chair</a><a class="cta ghost" href="https://www.instagram.com/_the.beauty.collective_">Instagram ↗</a>
+<p class="lede">Structured gel, Gel-X, custom art, spa pedicures, waxing, facials and Korean lash lifts — a women-owned nail and spa salon on E. University Ave.</p>
+<a class="cta" href="#book-sec">Request an appointment</a><a class="cta ghost" href="https://www.instagram.com/_the.beauty.collective_">Instagram ↗</a>
 </div>
-<div class="proof"><span><b>4.8★</b> 110 Google reviews</span><span><b>5.0★</b> 18 GlossGenius reviews</span><span>Women / Latina-owned</span><span>Services listed $5–$165 on GlossGenius</span></div>
-<div class="marquee" aria-hidden="true"><div>Builder gel ✦ Gel-X ✦ Custom art ✦ Spa pedicures ✦ Facials ✦ Korean lash lift ✦ Waxing ✦ Builder gel ✦ Gel-X ✦ Custom art ✦ Spa pedicures ✦ Facials ✦ Korean lash lift ✦ Waxing ✦&nbsp;</div></div>
+<div class="proof"><span>Women-owned</span><span>Nails, waxing, facials and lash lifts</span><span>Services listed $5–$165 on GlossGenius</span><span>2201 E University Ave</span></div>
+<div class="marquee" aria-hidden="true"><div>Builder gel · Gel-X · Custom art · Spa pedicures · Facials · Korean lash lift · Waxing · Builder gel · Gel-X · Custom art · Spa pedicures · Facials · Korean lash lift · Waxing ·&nbsp;</div></div>
 
 <section id="services"><p class="eyebrow rv">The index</p><h3 class="big rv">More than a<br>nail appointment.</h3>
 <div class="index">
@@ -95,11 +126,11 @@ footer{padding:34px 5vw;border-top:1px solid #46315c;display:flex;justify-conten
 <article class="rv"><span class="no">02</span><h4>Acrylic &amp; Gel-X</h4><p>Length with intention. Almond, coffin, square — built to your hand, not a template.</p></article>
 <article class="rv"><span class="no">03</span><h4>Custom nail art</h4><p>Bring the inspo. Chrome, French, hand-painted detail, full sets that turn heads.</p></article>
 <article class="rv"><span class="no">04</span><h4>Spa pedicures</h4><p>Soak, scrub, massage, polish. Leave walking lighter than you came in.</p></article>
-<article class="rv"><span class="no">05</span><h4>Facials &amp; waxing</h4><p>Skin reset and clean waxing, handled by licensed pros on the same team.</p></article>
+<article class="rv"><span class="no">05</span><h4>Facials &amp; waxing</h4><p>Skin reset and clean waxing, handled by the same salon team.</p></article>
 <article class="rv"><span class="no">06</span><h4>Korean lash lift</h4><p>Your lashes, lifted. No extensions, no mascara math in the morning.</p></article>
 </div></section>
 
-<section id="gallery" style="padding-top:0"><p class="eyebrow rv">The spread</p><h3 class="big rv">Drag through<br>the work.</h3>
+<section id="gallery" style="padding-top:0"><p class="eyebrow rv">The spread</p><h3 class="big rv">The look<br>we are after.</h3>
 <div class="strip" id="strip">
 <figure><img loading="lazy" src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=800&q=80" alt="Manicure in progress"><figcaption>Under the lamp</figcaption></figure>
 <figure><img loading="lazy" src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80" alt="Facial treatment"><figcaption>Skin, reset</figcaption></figure>
@@ -111,47 +142,46 @@ footer{padding:34px 5vw;border-top:1px solid #46315c;display:flex;justify-conten
 </section>
 
 <section id="builder" style="padding-top:0"><div class="builder">
-<div><div class="stage"><div><div class="bottle" id="bottle" role="img" aria-label="Rotating 3D polish bottle. Drag to spin.">
-<div class="face f1"></div><div class="face f2"></div><div class="face f3"></div><div class="face f4"></div><div class="cap"></div><div class="label">THE<br>BEAUTY<br>COLLECTIVE</div>
-</div><div class="shadow"></div></div></div><p class="hint">Drag the bottle · it spins</p></div>
+<figure class="builder-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=900&q=80" alt="Hands with dark red polished nails (demo photo)"><figcaption>Demo photo for layout — the salon’s own work replaces it at launch.</figcaption></figure>
 <div>
-<p class="eyebrow">Signature · Set builder</p><h3 class="big" style="margin-bottom:6px">Build your set.<br>See the range.</h3>
+<p class="eyebrow">Plan your set</p><h3 class="big" style="margin-bottom:6px">Build your set.<br>We confirm the price.</h3>
 <div class="nails" id="nails" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
 <div class="opts" data-group="shape"><span>Shape</span>
 <button aria-pressed="true" data-v="Almond" data-r="50% 50% 8px 8px">Almond</button><button aria-pressed="false" data-v="Coffin" data-r="18% 18% 4px 4px">Coffin</button><button aria-pressed="false" data-v="Square" data-r="4px">Square</button><button aria-pressed="false" data-v="Stiletto" data-r="50% 50% 6px 6px / 90% 90% 6px 6px">Stiletto</button></div>
 <div class="opts" data-group="length"><span>Length</span>
-<button aria-pressed="false" data-v="Short" data-add="0" data-h="46">Short</button><button aria-pressed="true" data-v="Medium" data-add="10" data-h="68">Medium +$10</button><button aria-pressed="false" data-v="Long" data-add="20" data-h="92">Long +$20</button><button aria-pressed="false" data-v="XL" data-add="35" data-h="118">XL +$35</button></div>
+<button aria-pressed="false" data-v="Short" data-add="0" data-h="46">Short</button><button aria-pressed="true" data-v="Medium" data-add="10" data-h="68">Medium</button><button aria-pressed="false" data-v="Long" data-add="20" data-h="92">Long</button><button aria-pressed="false" data-v="XL" data-add="35" data-h="118">XL</button></div>
 <div class="opts" data-group="art"><span>Art</span>
-<button aria-pressed="true" data-v="Solid color" data-add="0">Solid</button><button aria-pressed="false" data-v="French" data-add="15">French +$15</button><button aria-pressed="false" data-v="Chrome" data-add="15">Chrome +$15</button><button aria-pressed="false" data-v="Hand-painted" data-add="30">Hand-painted +$30</button></div>
+<button aria-pressed="true" data-v="Solid color" data-add="0">Solid</button><button aria-pressed="false" data-v="French" data-add="15">French</button><button aria-pressed="false" data-v="Chrome" data-add="15">Chrome</button><button aria-pressed="false" data-v="Hand-painted" data-add="30">Hand-painted</button></div>
 <div class="opts swatches"><span>Polish</span>
 <button aria-label="Rose" aria-pressed="true" data-c="#c65d8f" style="background:#c65d8f"></button><button aria-label="Plum" aria-pressed="false" data-c="#4a235a" style="background:#4a235a"></button><button aria-label="Gold" aria-pressed="false" data-c="#c9973f" style="background:#c9973f"></button><button aria-label="Blush" aria-pressed="false" data-c="#e8b4d8" style="background:#e8b4d8"></button><button aria-label="Noir" aria-pressed="false" data-c="#17101f" style="background:#17101f"></button></div>
-<p class="price" id="price">$55–$70</p>
-<p id="summary">Medium almond · solid color. Estimate only — final price confirmed before we start, inside the $5–$165 menu range.</p>
-<button class="cta" id="useSet" type="button">Book this set →</button>
+<p class="price" id="price">Listed $5–$165</p>
+<p id="summary">Medium almond · solid color. Exact price depends on the service you book on GlossGenius, where services are listed from $5 to $165.</p>
+<button class="cta" id="useSet" type="button">Add this to my request</button>
 </div></div></section>
 
 <section id="visit"><div class="visit">
 <img loading="lazy" src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=900&q=80" alt="Salon interior">
 <div><p class="eyebrow rv">Visit</p><h3 class="big rv">Find the<br>collective.</h3>
-<address>2201 E University Ave<br>Des Moines, IA 50317</address>
-<p style="margin:20px 0;line-height:1.6;opacity:.85">Appointment only. Every chair is booked ahead — no walk-in guessing, no waiting-room roulette.<br><br>Fresh sets and openings land on <a href="https://www.instagram.com/_the.beauty.collective_">@_the.beauty.collective_</a> first.</p>
-<a class="cta ghost" style="margin:0" href="https://www.google.com/maps/search/?api=1&query=The+Beauty+Collective+2201+E+University+Ave+Des+Moines+IA+50317">Directions ↗</a></div>
+<address>2201 E University Ave<br>Des Moines, IA</address>
+<p style="margin:20px 0;line-height:1.6;opacity:.85">Book online through GlossGenius or call <a href="tel:+15155056705">(515) 505-6705</a>. Listed hours differ between directories, so the booking calendar is the source to trust for openings.<br><br>See recent work on <a href="https://www.instagram.com/_the.beauty.collective_">@_the.beauty.collective_</a>.</p>
+<a class="cta ghost" style="margin:0" href="https://www.google.com/maps/search/?api=1&query=The+Beauty+Collective+2201+E+University+Ave+Des+Moines+IA">Directions ↗</a></div>
 </div></section>
 
+<div style="padding:0 5vw"><p class="nextstep"><b>How booking works</b><span>1. Pick a service</span><span>2. Pick a day</span><span>3. Send the request through GlossGenius and the salon confirms your exact time.</span></p></div>
 <section id="book-sec"><div class="book">
-<div><p class="eyebrow">Booking</p><h3 class="big">Your chair<br>is waiting.</h3><p style="opacity:.85;line-height:1.6">Tell us the service and the day. We'll text back to lock the exact time with the right artist.</p></div>
+<div><p class="eyebrow">Booking</p><h3 class="big">Your chair<br>is waiting.</h3><p style="opacity:.85;line-height:1.6">Tell us the service and the day, then send the request through GlossGenius or Instagram so the salon can confirm the exact time.</p></div>
 <form id="book" novalidate>
 <div class="grid2"><label>Your name *<input id="nm" autocomplete="name" required placeholder="Full name"></label>
 <label>Phone *<input id="ph" type="tel" autocomplete="tel" required placeholder="(515) 555-0100"></label></div>
 <div class="grid2"><label>Service *<select id="sv" required><option value="">Choose a service</option><option>Structured / builder gel</option><option>Acrylic set</option><option>Gel-X set</option><option>Custom nail art</option><option>Spa pedicure</option><option>Facial</option><option>Waxing</option><option>Korean lash lift</option></select></label>
 <label>Preferred date *<input id="dt" type="date" required></label></div>
 <label>Notes<textarea id="nt" rows="3" placeholder="Length, shape, inspo, allergies"></textarea></label>
-<p class="fine">Appointment only. Final price depends on length, art and add-ons — confirmed before we start.</p>
+<p class="fine">Exact price and time are confirmed by the salon. GlossGenius lists services from $5 to $165.</p>
 <button class="cta" type="submit" style="justify-self:start;margin:0">Request this appointment →</button>
 <p class="err" id="err" role="alert"></p><div class="done" id="done" hidden role="status"></div>
 </form></div></section>
 </main>
-<footer><span>The Beauty Collective · 2201 E University Ave, Des Moines, IA 50317</span><a href="https://www.instagram.com/_the.beauty.collective_">@_the.beauty.collective_</a></footer>
+<footer><span>The Beauty Collective · 2201 E University Ave, Des Moines, IA · (515) 505-6705</span><a href="https://www.instagram.com/_the.beauty.collective_">@_the.beauty.collective_</a></footer>
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const io=new IntersectionObserver(es=>es.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});
@@ -162,17 +192,9 @@ addEventListener('scroll',()=>{if(tick)return;tick=true;requestAnimationFrame(()
 /* drag strip */
 const strip=$('#strip');let down=false,sx=0,sl=0;
 strip.addEventListener('pointerdown',e=>{down=true;sx=e.clientX;sl=strip.scrollLeft});addEventListener('pointermove',e=>{if(down)strip.scrollLeft=sl-(e.clientX-sx)});addEventListener('pointerup',()=>down=false);
-/* 3d bottle */
-const bottle=$('#bottle');let ry=-18,vel=.6,drag=false,lx=0;
-bottle.addEventListener('pointerdown',e=>{drag=true;lx=e.clientX;bottle.setPointerCapture(e.pointerId)});
-bottle.addEventListener('pointermove',e=>{if(!drag)return;vel=(e.clientX-lx)*.45;ry+=vel;lx=e.clientX});
-bottle.addEventListener('pointerup',()=>drag=false);
-(function spin(){if(!drag){ry+=vel;vel+=(0.55-vel)*.02}bottle.style.transform=`rotateX(-6deg) rotateY(${ry}deg)`;requestAnimationFrame(spin)})();
-/* builder */
+/* set planner (no invented pricing) */
 const state={shape:'Almond',length:'Medium',art:'Solid color',add:25};
-function calc(){let add=0;$$('.opts[data-group]').forEach(g=>{const b=g.querySelector('[aria-pressed="true"]');add+=+(b.dataset.add||0)});
-const lo=45+add;$('#price').textContent=`$${lo}–$${lo+15}`;
-$('#summary').textContent=`${state.length} ${state.shape.toLowerCase()} · ${state.art.toLowerCase()}. Estimate only — final price confirmed before we start, inside the $5–$165 menu range.`}
+function calc(){$('#summary').textContent=`${state.length} ${state.shape.toLowerCase()} · ${state.art.toLowerCase()}. Exact price depends on the service you book on GlossGenius, where services are listed from $5 to $165.`}
 $$('.opts[data-group]').forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
 g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));state[g.dataset.group]=b.dataset.v;
 if(g.dataset.group==='shape')$$('#nails i').forEach(n=>n.style.borderRadius=b.dataset.r);
@@ -180,10 +202,10 @@ if(g.dataset.group==='length')$$('#nails i').forEach((n,i)=>n.style.height=(+b.d
 calc()}));
 $('.swatches').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
 $$('.swatches button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
-document.documentElement.style.setProperty('--polish',b.dataset.c);bottle.style.setProperty('--polish',b.dataset.c);$('#nails').style.setProperty('--polish',b.dataset.c)});
+document.documentElement.style.setProperty('--polish',b.dataset.c);$('#nails').style.setProperty('--polish',b.dataset.c)});
 $$('#nails i').forEach((n,i)=>{n.style.height=(68*[.78,1,1.08,.95,.66][i])+'px';n.style.borderRadius='50% 50% 8px 8px'});
 calc();
-$('#useSet').onclick=()=>{$('#sv').value='Custom nail art';$('#nt').value=`Set builder: ${state.length} ${state.shape}, ${state.art}. Estimate ${$('#price').textContent}.`;
+$('#useSet').onclick=()=>{$('#sv').value='Custom nail art';$('#nt').value=`Set plan: ${state.length} ${state.shape}, ${state.art}.`;
 document.querySelector('#book-sec').scrollIntoView({behavior:'smooth'})};
 /* booking */
 $('#book').addEventListener('submit',e=>{e.preventDefault();
@@ -192,4 +214,36 @@ if(!nm||ph.replace(/\D/g,'').length<7||!sv||!dt){$('#err').textContent='Add your
 $('#err').textContent='';const when=new Date(dt+'T12:00').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
 const d=$('#done');d.hidden=false;d.innerHTML=`<strong>Request received, ${nm.split(' ')[0]}.</strong><br>${sv} · ${when}.<br>We'll text ${ph} to confirm the exact time. This demo form doesn't send yet — your spot is held only after that confirmation text.`;
 d.scrollIntoView({behavior:'smooth',block:'center'})});
-</script></body></html>
+</script>
+<script>
+/* Booking handoff: this page has no backend, so build a copyable request and
+   point the client at the business's real channel instead of faking a send. */
+(function(){
+  var form=document.getElementById('book'); if(!form) return;
+  form.addEventListener('submit',function(){
+    var nm=document.getElementById('nm').value.trim(),
+        ph=document.getElementById('ph').value.trim(),
+        sv=document.getElementById('sv').value,
+        dt=document.getElementById('dt').value,
+        nt=(document.getElementById('nt')||{}).value||'';
+    if(!nm||ph.replace(/\D/g,'').length<7||!sv||!dt) return;
+    var when=new Date(dt+'T12:00').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
+    var text='Hi The Beauty Collective, I would like to request an appointment.\nName: '+nm+'\nPhone: '+ph+'\nService: '+sv+'\nPreferred date: '+when+(nt.trim()?'\nNotes: '+nt.trim():'');
+    var d=document.getElementById('done'); d.hidden=false; d.textContent='';
+    var strong=document.createElement('strong'); strong.textContent='Your request is ready, '+nm.split(' ')[0]+'.';
+    d.appendChild(strong); d.appendChild(document.createElement('br'));
+    d.appendChild(document.createTextNode(sv+' · '+when+'. This page does not send it for you — copy the request and send it through GlossGenius, or use the link below. Your spot is held only once the business confirms.'));
+    var row=document.createElement('div'); row.className='handoff';
+    var copy=document.createElement('button'); copy.type='button'; copy.textContent='Copy my request';
+    copy.addEventListener('click',function(){
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){copy.textContent='Copied — paste it in your message';},function(){copy.textContent=text;});
+      } else { copy.textContent=text; }
+    });
+    var link=document.createElement('a'); link.href='https://thebeautycollective.glossgenius.com/'; link.textContent='Open GlossGenius';
+    if(link.href.indexOf('http')===0){link.target='_blank';link.rel='noopener';}
+    row.appendChild(copy); row.appendChild(link); d.appendChild(row);
+  });
+})();
+</script>
+</body></html>

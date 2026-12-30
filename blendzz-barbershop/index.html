@@ -75,16 +75,61 @@ footer{padding:26px 5vw 110px;font-size:12px;text-transform:uppercase;letter-spa
 .sticky .a{background:#c8f31d;color:#0a0a0a}.sticky .b{background:#141414;color:#f2f2e9}
 .rv{opacity:0;transform:translateY(36px);transition:all .85s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
 @media(max-width:820px){.collage{position:relative;right:auto;top:auto;width:100%;height:430px;margin-top:34px}.menu,.gift,form.book{grid-template-columns:1fr}.hero{min-height:auto}}
-/*overflowfix*/html,body{overflow-x:hidden}.hero,.collage{min-width:0}h1{max-width:100%}.top{flex-wrap:wrap;gap:8px}</style></head><body><div class="marquee" aria-hidden="true"><div>BLENDZZ · DES MOINES · WALK-INS + BOOKING · APPRENTICESHIP LLC · BLENDZZ · DES MOINES · WALK-INS + BOOKING · APPRENTICESHIP LLC · BLENDZZ · DES MOINES · WALK-INS + BOOKING · APPRENTICESHIP LLC · BLENDZZ · DES MOINES · WALK-INS + BOOKING · APPRENTICESHIP LLC · BLENDZZ · DES MOINES · WALK-INS + BOOKING · APPRENTICESHIP LLC · BLENDZZ · DES MOINES · WALK-INS + BOOKING · APPRENTICESHIP LLC · BLENDZZ · DES MOINES · WALK-INS + BOOKING · APPRENTICESHIP LLC · BLENDZZ · DES MOINES · WALK-INS + BOOKING · APPRENTICESHIP LLC · </div></div>
+/*overflowfix*/html,body{overflow-x:hidden}.hero,.collage{min-width:0}h1{max-width:100%}.top{flex-wrap:wrap;gap:8px}
+/* batchB-premium: halo spotlight, marquee, micro-interactions, action clarity */
+::selection{background:#c8f31d;color:#111}
+html{scroll-behavior:smooth}
+body{overflow-x:clip}
+.spotlight{position:absolute;inset:0;z-index:6;pointer-events:none;opacity:0;transition:opacity .5s ease;
+ background:radial-gradient(560px circle at var(--mx,72%) var(--my,28%),rgba(200,243,29,.22),transparent 62%);mix-blend-mode:soft-light}
+.hero:hover .spotlight{opacity:1}
+@keyframes heroRise{from{opacity:0;transform:translateY(38px)}to{opacity:1;transform:none}}
+.hero h1{animation:heroRise .95s cubic-bezier(.16,.84,.24,1) both}
+.hero .lede{animation:heroRise .95s .14s cubic-bezier(.16,.84,.24,1) both}
+.hero .proof{animation:heroRise .95s .26s cubic-bezier(.16,.84,.24,1) both}
+.hero .cta{animation:heroRise .95s .38s cubic-bezier(.16,.84,.24,1) both}
+.mq{overflow:hidden;white-space:nowrap;padding:14px 0;position:relative;z-index:2}
+.mq-track{display:flex;width:max-content;animation:mqMove 30s linear infinite;will-change:transform}
+.mq:hover .mq-track{animation-play-state:paused}
+.mq-track span{padding-right:.6em}
+@keyframes mqMove{to{transform:translateX(-50%)}}
+.marquee:hover>*{animation-play-state:paused}
+.chips button{border-radius:2px!important;min-height:48px}
+.chips button:active,.cta:active,.submit:active{transform:scale(.975)}
+a,button,input,select,textarea{outline:none}
+a:focus-visible,button:focus-visible{outline:3px solid #c8f31d;outline-offset:3px}
+form.book input,form.book select,form.book textarea{font-size:16px;min-height:52px;transition:border-color .25s,box-shadow .25s}
+form.book input:focus,form.book select:focus,form.book textarea:focus{box-shadow:0 0 0 3px rgba(200,243,29,.22);border-color:#c8f31d}
+.submit{min-height:60px;transition:filter .25s,transform .15s}
+.submit:hover{filter:brightness(1.08)}
+.strip figure{overflow:hidden}
+.strip img{transition:transform .8s cubic-bezier(.16,.84,.24,1),filter .5s}
+.strip figure:hover img{transform:scale(1.06)}
+.rv{transition-duration:1s}
+.sticky{transition:transform .45s cubic-bezier(.16,.84,.24,1);padding-bottom:env(safe-area-inset-bottom)}
+.sticky a{min-height:56px;display:flex;align-items:center;justify-content:center}
+body.book-in .sticky{transform:translateY(115%)}
+.confirm{scroll-margin-top:90px}
+#book{scroll-margin-top:24px}
+@media(max-width:640px){body{padding-bottom:64px} .mq{padding:11px 0}}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto} .mq-track,.marquee>*{animation:none!important}
+ .hero h1,.hero .lede,.hero .proof,.hero .cta{animation:none!important}
+ .rv{opacity:1!important;transform:none!important;transition:none!important}
+ .spotlight{display:none} .strip img{transition:none}
+}
+/* batchB-critic2 */
+@media(max-width:820px){.hero{min-height:auto;padding-bottom:6vh}.collage{height:380px;margin-top:26px}}
+</style></head><body><div class="marquee" aria-hidden="true"><div>BLENDZZ · DES MOINES · WALK-INS + BOOKING · APPRENTICESHIP LLC · BLENDZZ · DES MOINES · WALK-INS + BOOKING · APPRENTICESHIP LLC · BLENDZZ · DES MOINES · WALK-INS + BOOKING · APPRENTICESHIP LLC · BLENDZZ · DES MOINES · WALK-INS + BOOKING · APPRENTICESHIP LLC · BLENDZZ · DES MOINES · WALK-INS + BOOKING · APPRENTICESHIP LLC · BLENDZZ · DES MOINES · WALK-INS + BOOKING · APPRENTICESHIP LLC · BLENDZZ · DES MOINES · WALK-INS + BOOKING · APPRENTICESHIP LLC · BLENDZZ · DES MOINES · WALK-INS + BOOKING · APPRENTICESHIP LLC · </div></div>
 <header class="hero"><div class="top"><span>E 29th St · Des Moines</span><a href="tel:+15157456527">(515) 745-6527</a></div>
 <h1>Blend<span>zz</span><span class="ghost" aria-hidden="true">Blendzz</span></h1>
 <p class="lede">Barbershop &amp; apprenticeship on the east side. Fades, line-ups, kids' cuts — and memberships if you're in the chair every week.</p>
-<div class="proof"><span>★ 5.0 Booksy · 245+ reviews</span><span>★ 5.0 Google · 26 reviews</span><span>@kblendzz · 3,122 followers</span></div>
+<div class="proof"><span> 5.0 Booksy · 245+ reviews</span><span> 5.0 Google · 26 reviews</span><span>@kblendzz · 3,122 followers</span></div>
 <a class="cta" href="#book">Get in the chair</a>
 <div class="collage" data-zoom>
 <figure class="p1" data-depth="14"><img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/617928/inspiration/8a6570008bf3480094a6f1963d5210-blendzz-barbershop-apprentices-inspiration-97a2a699b0cb46dd85ae5573600516-booksy.jpeg?size=360x360" alt="Blendzz cut from Booksy listing"><figcaption>From the Booksy listing</figcaption></figure>
-<figure class="p2" data-depth="-20"><img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/617928/inspiration/6be2bd0f35a24d68a7f2d857c2056d-blendzz-barbershop-apprentices-inspiration-d862fda75b57440490d6f1db805d76-booksy.jpeg?size=360x360" alt="Blendzz fade from Booksy listing"><figcaption>Fresh fade</figcaption></figure>
-<figure class="p3" data-depth="26"><img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/617928/inspiration/8695555818174a74992b30ee592fcb-blendzz-barbershop-apprentices-inspiration-0b7f328d07ee4343a282fac8692157-booksy.jpeg?size=360x360" alt="Blendzz cut from Booksy listing"><figcaption>East side</figcaption></figure></div></header>
+<figure class="p2" data-depth="-20"><img loading="lazy" decoding="async" src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/617928/inspiration/6be2bd0f35a24d68a7f2d857c2056d-blendzz-barbershop-apprentices-inspiration-d862fda75b57440490d6f1db805d76-booksy.jpeg?size=360x360" alt="Blendzz fade from Booksy listing"><figcaption>Fresh fade</figcaption></figure>
+<figure class="p3" data-depth="26"><img loading="lazy" decoding="async" src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/617928/inspiration/8695555818174a74992b30ee592fcb-blendzz-barbershop-apprentices-inspiration-0b7f328d07ee4343a282fac8692157-booksy.jpeg?size=360x360" alt="Blendzz cut from Booksy listing"><figcaption>East side</figcaption></figure></div></header>
 <div class="strip" data-zoom><figure><img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/617928/inspiration/e5851398865a428d95aa72207d42c4-blendzz-barbershop-apprentices-inspiration-e18d636ed30e47bd9690b6948d21ab-booksy.jpeg?size=360x360" alt="Barbershop photo 1" loading="lazy"><figcaption>Booksy listing</figcaption></figure><figure><img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/617928/inspiration/1e999e25b9744a358902d553206ae4-blendzz-barbershop-apprentices-inspiration-7cb5437516dd4a8391c1e487df23f7-booksy.jpeg?size=360x360" alt="Barbershop photo 2" loading="lazy"><figcaption>Booksy listing</figcaption></figure><figure><img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/617928/biz_photo/fa617d73339d4545a10e3f02947c4d-blendzz-barbershop-apprentices-biz-photo-e4014a8d55bd4176b56dd3d2cc6b44-booksy.jpeg?size=640x427" alt="Barbershop photo 3" loading="lazy"><figcaption>The Blendzz mark</figcaption></figure></div>
 <p class="credit">Demo photos: public listing/stock, swapped for owner photos at launch. Shown: the shop's public Booksy photos.</p>
 <section class="rv"><h2>The <span>menu</span></h2><div class="menu">
@@ -102,9 +147,9 @@ footer{padding:26px 5vw 110px;font-size:12px;text-transform:uppercase;letter-spa
 <button class="cta" type="button" id="giftapply" style="border:0;cursor:pointer">Add gift card to request ↓</button></div>
 <div class="gcard"><div class="face" id="gface"><div class="brand">Blend<span>zz</span> gift card</div><div class="amt" id="gamt">$40</div><div class="to" id="gto">For: somebody fresh</div></div></div></div>
 <h2 style="margin-top:9vh">The <span>wall</span></h2><div class="wall">
-<article class="note"><div class="stars">★★★★★</div><p>“Keon continues to do an outstanding job! His passion for his craft is notable and always appreciated.”</p><small>Manuel · Booksy</small></article>
-<article class="note"><div class="stars">★★★★★</div><p>“Best barber in town.”</p><small>Julian · Booksy</small></article>
-<article class="note"><div class="stars">★★★★★</div><p>“Keon did an AMAZING job with my sons hair! … hard to get a good blend on and Keon knocked it out of the park!”</p><small>DiAngelo · Booksy</small></article></div></section>
+<article class="note"><div class="stars"></div><p>“Keon continues to do an outstanding job! His passion for his craft is notable and always appreciated.”</p><small>Manuel · Booksy</small></article>
+<article class="note"><div class="stars"></div><p>“Best barber in town.”</p><small>Julian · Booksy</small></article>
+<article class="note"><div class="stars"></div><p>“Keon did an AMAZING job with my sons hair! … hard to get a good blend on and Keon knocked it out of the park!”</p><small>DiAngelo · Booksy</small></article></div></section>
 <section class="rv"><h2>The <span>crew</span></h2><div class="crew">
 <div><b>Keon Patton</b><span>Verified staffer · @kblendzz</span></div>
 <div><b>Darnell515</b><span>Associated with the shop</span></div>
@@ -119,7 +164,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 document.querySelectorAll('form.book').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(f),o=f.parentElement.querySelector('.confirm'),esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 o.innerHTML='<strong>Request ready, '+esc(d.get('name'))+'.</strong><br>'+esc(d.get('service'))+' with '+esc(d.get('barber'))+' \u00b7 '+esc(d.get('date'))+(d.get('notes')?'<br>Notes: '+esc(d.get('notes')):'')+'<br><span>Demo preview \u2014 call the shop to lock this in.</span>';o.hidden=false;o.focus();}));
-const lb=document.createElement('div');lb.className='lb';lb.innerHTML='<button aria-label="Close photo">\u00d7</button><img alt="Enlarged gallery photo">';document.body.append(lb);
+const lb=document.createElement('div');lb.className='lb';lb.innerHTML='<button aria-label="Close photo">\u00d7</button><img alt="" aria-hidden="true">';document.body.append(lb);
 lb.onclick=()=>lb.classList.remove('open');
 document.querySelectorAll('[data-zoom] img').forEach(im=>im.addEventListener('click',()=>{lb.querySelector('img').src=im.src;lb.classList.add('open')}));
 function setForm(sel,val){const el=document.querySelector(sel);if(!el)return;[...el.options||[]].forEach(o=>{if(o.text===val)el.selectedIndex=[...el.options].indexOf(o)});}
@@ -143,4 +188,34 @@ document.getElementById('stampmsg').textContent=filled===8?'Card full — bring 
 stamps.append(b);}
 document.getElementById('giftapply').onclick=()=>{const to=document.getElementById('giftto').value.trim();
 addNote('Gift card: $'+amt+(to?' for '+to:'')+'. Loyalty stamps tapped: '+filled+'/8.');document.getElementById('book').scrollIntoView({behavior:'smooth'});};
-</script></body></html>
+</script>
+<script>/* batchB-premium */
+(function(){
+ var hero=document.querySelector('.hero');
+ if(hero&&matchMedia('(pointer:fine)').matches){
+  var s=document.createElement('div');s.className='spotlight';s.setAttribute('aria-hidden','true');hero.appendChild(s);
+  var raf=0;hero.addEventListener('pointermove',function(e){if(raf)return;raf=requestAnimationFrame(function(){
+   var r=hero.getBoundingClientRect();
+   s.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');
+   s.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%');raf=0;});});
+ }
+ var book=document.querySelector('#book');
+ if(book&&'IntersectionObserver' in window){
+  new IntersectionObserver(function(es){es.forEach(function(e){
+   document.body.classList.toggle('book-in',e.isIntersecting);});},{threshold:.12}).observe(book);
+ }
+ var d=document.querySelector('form.book input[type=date]');
+ if(d){var n=new Date();d.min=n.toISOString().slice(0,10);}
+ var nm=document.querySelector('form.book input[type=text],form.book input:not([type])');
+ if(nm){nm.autocomplete='name';}
+ var tel=document.querySelector('form.book input[type=tel]');
+ if(tel){tel.autocomplete='tel';tel.inputMode='tel';}
+ document.querySelectorAll('form.book').forEach(function(f){
+  f.addEventListener('submit',function(){
+   setTimeout(function(){var c=f.parentElement.querySelector('.confirm');
+    if(c&&c.textContent.trim()){c.setAttribute('tabindex','-1');c.scrollIntoView({behavior:'smooth',block:'center'});}},60);
+  });
+ });
+})();
+</script>
+</body></html>

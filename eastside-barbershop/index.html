@@ -59,18 +59,64 @@ footer{padding:26px 6vw 110px;font-size:12px;text-transform:uppercase;letter-spa
 .sticky .a{background:#7a2418;color:#f7ecd9}.sticky .b{background:#2a1a12;color:#e8b34b}
 .rv{opacity:0;transform:translateY(36px);transition:all .85s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
 @media(max-width:820px){.strip{grid-template-columns:repeat(3,1fr)}.strip figure:nth-child(4),.strip figure:nth-child(5){display:none}.gallery{grid-template-columns:1fr 1fr}.gallery img{height:220px}form.book{grid-template-columns:1fr}.board{padding:24px 16px}.ticket{grid-template-columns:1fr}.ticket .stub{writing-mode:horizontal-tb;border-left:0;border-top:3px dashed #7a2418;padding:16px 0 0}}
-/*overflowfix*/html,body{overflow-x:hidden}.hero,.board{min-width:0}h1{max-width:100%}</style></head><body><div class="top"><span>E University Ave</span><a href="tel:+15154942025">(515) 494-2025</a></div>
+/*overflowfix*/html,body{overflow-x:hidden}.hero,.board{min-width:0}h1{max-width:100%}
+/* batchB-premium: halo spotlight, marquee, micro-interactions, action clarity */
+::selection{background:#e8b34b;color:#111}
+html{scroll-behavior:smooth}
+body{overflow-x:clip}
+.spotlight{position:absolute;inset:0;z-index:6;pointer-events:none;opacity:0;transition:opacity .5s ease;
+ background:radial-gradient(560px circle at var(--mx,72%) var(--my,28%),rgba(232,179,75,.30),transparent 62%);mix-blend-mode:soft-light}
+.hero:hover .spotlight{opacity:1}
+@keyframes heroRise{from{opacity:0;transform:translateY(38px)}to{opacity:1;transform:none}}
+.hero h1{animation:heroRise .95s cubic-bezier(.16,.84,.24,1) both}
+.hero .lede{animation:heroRise .95s .14s cubic-bezier(.16,.84,.24,1) both}
+.hero .proof{animation:heroRise .95s .26s cubic-bezier(.16,.84,.24,1) both}
+.hero .cta{animation:heroRise .95s .38s cubic-bezier(.16,.84,.24,1) both}
+.mq{overflow:hidden;white-space:nowrap;padding:14px 0;position:relative;z-index:2}
+.mq-track{display:flex;width:max-content;animation:mqMove 30s linear infinite;will-change:transform}
+.mq:hover .mq-track{animation-play-state:paused}
+.mq-track span{padding-right:.6em}
+@keyframes mqMove{to{transform:translateX(-50%)}}
+.marquee:hover>*{animation-play-state:paused}
+.chips button{border-radius:2px!important;min-height:48px}
+.chips button:active,.cta:active,.submit:active{transform:scale(.975)}
+a,button,input,select,textarea{outline:none}
+a:focus-visible,button:focus-visible{outline:3px solid #e8b34b;outline-offset:3px}
+form.book input,form.book select,form.book textarea{font-size:16px;min-height:52px;transition:border-color .25s,box-shadow .25s}
+form.book input:focus,form.book select:focus,form.book textarea:focus{box-shadow:0 0 0 3px rgba(232,179,75,.30);border-color:#e8b34b}
+.submit{min-height:60px;transition:filter .25s,transform .15s}
+.submit:hover{filter:brightness(1.08)}
+.strip figure{overflow:hidden}
+.strip img{transition:transform .8s cubic-bezier(.16,.84,.24,1),filter .5s}
+.strip figure:hover img{transform:scale(1.06)}
+.rv{transition-duration:1s}
+.sticky{transition:transform .45s cubic-bezier(.16,.84,.24,1);padding-bottom:env(safe-area-inset-bottom)}
+.sticky a{min-height:56px;display:flex;align-items:center;justify-content:center}
+body.book-in .sticky{transform:translateY(115%)}
+.confirm{scroll-margin-top:90px}
+#book{scroll-margin-top:24px}
+@media(max-width:640px){body{padding-bottom:64px} .mq{padding:11px 0}}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto} .mq-track,.marquee>*{animation:none!important}
+ .hero h1,.hero .lede,.hero .proof,.hero .cta{animation:none!important}
+ .rv{opacity:1!important;transform:none!important;transition:none!important}
+ .spotlight{display:none} .strip img{transition:none}
+}
+/* batchB-critic2 */
+@media(max-width:480px){.hero{padding-left:5vw;padding-right:5vw}}
+</style></head><body><div class="top"><span>E University Ave</span><a href="tel:+15154942025">(515) 494-2025</a></div>
 <header class="hero"><div class="signwrap"><div class="sign"><b>EST. ON THE EAST SIDE</b><small>Walk-ins · Booksy · Five chairs</small></div></div>
 <h1>Eastside<br>Barbershop</h1><p class="lede">Five barbers, one east-side shop. Pick your barber below and request the chair — no hunting through separate booking pages.</p>
-<div class="proof"><span>★ 4.6 Google · 194 reviews</span><span>★ 4.9 Booksy · ~1,206 reviews</span><span>Tue–Sat · 9–6</span></div>
+<div class="proof"><span> 4.6 Google · 194 reviews</span><span> 4.9 Booksy · ~1,206 reviews</span><span>Tue–Sat · 9–6</span></div>
 <a class="cta" href="#picker">Pick your barber ↓</a></header>
+<div class="mq" aria-hidden="true" style="background:#7a2418;color:#f7ecd9;font-weight:900;text-transform:uppercase;font-size:clamp(15px,2.2vw,22px);letter-spacing:.1em"><div class="mq-track"><span>Five chairs  Ben  Charlie  Cristal  ChrisPkutz  Tru  Tue–Sat 9–6  E University Ave  Five chairs  Ben  Charlie  Cristal  ChrisPkutz  Tru  Tue–Sat 9–6  E University Ave  </span><span>Five chairs  Ben  Charlie  Cristal  ChrisPkutz  Tru  Tue–Sat 9–6  E University Ave  Five chairs  Ben  Charlie  Cristal  ChrisPkutz  Tru  Tue–Sat 9–6  E University Ave  </span></div></div>
 <div class="strip" data-zoom><figure><img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1104970/inspiration/af47a271306c45789a30e34dd043b1-charlie-the-barber-eastside-ba-inspiration-c9a39a591e0e4068b959adadb53bb2-booksy.jpeg?size=360x360" alt="Barbershop photo 1" loading="lazy"><figcaption>Charlie's work</figcaption></figure><figure><img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1104970/inspiration/f5e2959f3ddb47b5bb45487790c9d2-charlie-the-barber-eastside-ba-inspiration-83548c7a322e442a9323b710a25e26-booksy.jpeg?size=360x360" alt="Barbershop photo 2" loading="lazy"><figcaption>Charlie's work</figcaption></figure><figure><img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1104970/inspiration/fb2a5e841d7f457897c8c86e37bb71-charlie-the-barber-eastside-ba-inspiration-f9e491a283394a7ca231e8a409ffbd-booksy.jpeg?size=360x360" alt="Barbershop photo 3" loading="lazy"><figcaption>Charlie's work</figcaption></figure><figure><img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1104970/inspiration/b22fa3a7a49244df9e22ef39c02586-charlie-the-barber-eastside-ba-inspiration-f967738d00dd47fb9761ac643ffdf5-booksy.jpeg?size=360x360" alt="Barbershop photo 4" loading="lazy"><figcaption>Charlie's work</figcaption></figure><figure><img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1104970/inspiration/12bd1f7b208d41b18aa5250f5f67b1-charlie-the-barber-eastside-ba-inspiration-1e71a2a9464a4f45835e651595611b-booksy.jpeg?size=360x360" alt="Barbershop photo 5" loading="lazy"><figcaption>Charlie's work</figcaption></figure></div>
 <p class="credit">Demo photos: public listing/stock, swapped for owner photos at launch. Shown: Charlie Vang's public Booksy photos.</p>
 <section class="rv"><h2>The roster</h2><div class="board"><table><thead><tr><th>Barber</th><th>Booksy</th><th>Price</th></tr></thead><tbody>
-<tr><td>Ben Kodken</td><td>★ 4.8 · 598</td><td>$45 flat</td></tr>
-<tr><td>Charlie Vang</td><td>★ 5.0 · 246–270</td><td>$25–55 by service</td></tr>
-<tr><td>Cristal Villanueva</td><td>★ 4.9 · 250–265</td><td>Ask in form</td></tr>
-<tr><td>ChrisPkutz</td><td>★ 4.8 · 73</td><td>Ask in form</td></tr>
+<tr><td>Ben Kodken</td><td> 4.8 · 598</td><td>$45 flat</td></tr>
+<tr><td>Charlie Vang</td><td> 5.0 · 246–270</td><td>$25–55 by service</td></tr>
+<tr><td>Cristal Villanueva</td><td> 4.9 · 250–265</td><td>Ask in form</td></tr>
+<tr><td>ChrisPkutz</td><td> 4.8 · 73</td><td>Ask in form</td></tr>
 <tr><td>Tru</td><td>On the roster</td><td>Ask in form</td></tr></tbody></table>
 <p>Review counts move — ranges shown where listings differed. Prices only where verified; the rest confirmed by the shop.</p></div></section>
 <section id="picker" class="rv"><h2>Who's your barber?</h2><p class="lede" style="margin:0">Three taps. We match you to a chair and load the booking form.</p>
@@ -97,17 +143,17 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 document.querySelectorAll('form.book').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(f),o=f.parentElement.querySelector('.confirm'),esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 o.innerHTML='<strong>Request ready, '+esc(d.get('name'))+'.</strong><br>'+esc(d.get('service'))+' with '+esc(d.get('barber'))+' \u00b7 '+esc(d.get('date'))+(d.get('notes')?'<br>Notes: '+esc(d.get('notes')):'')+'<br><span>Demo preview \u2014 call the shop to lock this in.</span>';o.hidden=false;o.focus();}));
-const lb=document.createElement('div');lb.className='lb';lb.innerHTML='<button aria-label="Close photo">\u00d7</button><img alt="Enlarged gallery photo">';document.body.append(lb);
+const lb=document.createElement('div');lb.className='lb';lb.innerHTML='<button aria-label="Close photo">\u00d7</button><img alt="" aria-hidden="true">';document.body.append(lb);
 lb.onclick=()=>lb.classList.remove('open');
 document.querySelectorAll('[data-zoom] img').forEach(im=>im.addEventListener('click',()=>{lb.querySelector('img').src=im.src;lb.classList.add('open')}));
 function setForm(sel,val){const el=document.querySelector(sel);if(!el)return;[...el.options||[]].forEach(o=>{if(o.text===val)el.selectedIndex=[...el.options].indexOf(o)});}
 function addNote(t){const n=document.querySelector('textarea[name=notes]');if(n&&!n.value.includes(t))n.value=(n.value?n.value+' ':'')+t;}
 </script><script>
 const pick={};let matched=null;
-const BARBERS={ben:{name:'Ben Kodken',why:'★ 4.8 across 598 Booksy reviews and a $45 flat price — the most-booked chair in the shop, no price maths.',svc:'Cut — Ben $45 flat'},
-charlie:{name:'Charlie Vang',why:'★ 5.0 on Booksy, $25–55 by service — the gallery above is his work, fades and designs included.',svc:'Cut — Charlie $25–55 by service'},
-cristal:{name:'Cristal Villanueva',why:'★ 4.9 across 250–265 Booksy reviews. Price confirmed by the shop in your request.',svc:'Cut — price confirmed by shop'},
-chris:{name:'ChrisPkutz',why:'★ 4.8 on Booksy and building a book — a strong pick if the big chairs are full. Price confirmed by the shop.',svc:'Cut — price confirmed by shop'}};
+const BARBERS={ben:{name:'Ben Kodken',why:' 4.8 across 598 Booksy reviews and a $45 flat price — the most-booked chair in the shop, no price maths.',svc:'Cut — Ben $45 flat'},
+charlie:{name:'Charlie Vang',why:' 5.0 on Booksy, $25–55 by service — the gallery above is his work, fades and designs included.',svc:'Cut — Charlie $25–55 by service'},
+cristal:{name:'Cristal Villanueva',why:' 4.9 across 250–265 Booksy reviews. Price confirmed by the shop in your request.',svc:'Cut — price confirmed by shop'},
+chris:{name:'ChrisPkutz',why:' 4.8 on Booksy and building a book — a strong pick if the big chairs are full. Price confirmed by the shop.',svc:'Cut — price confirmed by shop'}};
 function decide(){if(Object.keys(pick).length<3)return;
 let key='charlie';
 if(pick.prio==='reviews'||pick.prio==='flat')key='ben';
@@ -123,4 +169,34 @@ document.querySelectorAll('.chips[data-q]').forEach(group=>group.querySelectorAl
 group.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');pick[group.dataset.q]=b.dataset.v;decide();}));
 document.getElementById('vbook').onclick=()=>{if(!matched)return;setForm('select[name=barber]',matched.name);setForm('select[name=service]',matched.svc);
 addNote('Barber picker matched me with '+matched.name+' ('+pick.style+', '+pick.prio+').');document.getElementById('book').scrollIntoView({behavior:'smooth'});};
-</script></body></html>
+</script>
+<script>/* batchB-premium */
+(function(){
+ var hero=document.querySelector('.hero');
+ if(hero&&matchMedia('(pointer:fine)').matches){
+  var s=document.createElement('div');s.className='spotlight';s.setAttribute('aria-hidden','true');hero.appendChild(s);
+  var raf=0;hero.addEventListener('pointermove',function(e){if(raf)return;raf=requestAnimationFrame(function(){
+   var r=hero.getBoundingClientRect();
+   s.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');
+   s.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%');raf=0;});});
+ }
+ var book=document.querySelector('#book');
+ if(book&&'IntersectionObserver' in window){
+  new IntersectionObserver(function(es){es.forEach(function(e){
+   document.body.classList.toggle('book-in',e.isIntersecting);});},{threshold:.12}).observe(book);
+ }
+ var d=document.querySelector('form.book input[type=date]');
+ if(d){var n=new Date();d.min=n.toISOString().slice(0,10);}
+ var nm=document.querySelector('form.book input[type=text],form.book input:not([type])');
+ if(nm){nm.autocomplete='name';}
+ var tel=document.querySelector('form.book input[type=tel]');
+ if(tel){tel.autocomplete='tel';tel.inputMode='tel';}
+ document.querySelectorAll('form.book').forEach(function(f){
+  f.addEventListener('submit',function(){
+   setTimeout(function(){var c=f.parentElement.querySelector('.confirm');
+    if(c&&c.textContent.trim()){c.setAttribute('tabindex','-1');c.scrollIntoView({behavior:'smooth',block:'center'});}},60);
+  });
+ });
+})();
+</script>
+</body></html>

@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Den Hair &amp; Beard Parlor — Cedar Rapids</title>
-<meta name="description" content="Haircuts and beard work at 3633 1st Ave, Cedar Rapids. Appointments recommended, walk-ins welcome. Check the walk-in wait, get directions, book your chair.">
+<meta name="description" content="Haircuts, fades and beard work at 3633 1st Ave NE, Cedar Rapids. Walk-ins welcome, appointments recommended, open Tuesday to Saturday.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500;1,9..144,700&family=Archivo:wght@400;600;800&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -106,20 +106,39 @@ footer{padding:56px 5vw 110px;color:#9d9077;font-family:'Archivo',sans-serif;lin
 .rv{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.22,1,.36,1)}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+
+.review{grid-column:1/3;border:1px dashed currentColor;padding:20px;line-height:1.6}
+.review[hidden]{display:none}.review pre{white-space:pre-wrap;font:inherit;margin:10px 0}
+.review .acts{display:flex;flex-wrap:wrap;gap:10px}.review .acts a,.review .acts button{flex:1;min-width:170px;text-align:center;padding:15px 12px;font:inherit;font-weight:800;text-decoration:none;cursor:pointer;border:0}
+@media(max-width:680px){.review{grid-column:auto}}
+section[id]{scroll-margin-top:84px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+img{background:#222}
+
+.review{background:#0b150f}.review .acts a{background:#c9a45c;color:#101d16}.review .acts button{background:#f2ead9;color:#101d16}
+@media(max-width:420px){.hero{padding-left:18px;padding-right:18px}.hero h1{font-size:clamp(2.9rem,15.5vw,4rem)}.names button{flex-wrap:wrap}.names span{white-space:normal}.stickybar{left:52px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom))}}
+
+/* micro-interactions: press feedback only, hover gated, motion with a job */
+a,button{transition:transform .16s cubic-bezier(.22,1,.36,1),background-color .16s,color .16s,border-color .16s}
+a:active,button:active{transform:scale(.98)}
+@media(hover:none){a:hover,button:hover{transform:none}}
+.steps{font-weight:800;letter-spacing:.02em;opacity:.92}
+.review{color:#f2ead9}
+@media(max-width:720px){.hero .kicker{background:#0b150fd9;display:inline-block;padding:8px 10px;align-self:flex-start}}
 </style></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="rail"><span class="mark">THE DEN · CEDAR RAPIDS</span>
 <nav aria-label="Sections"><a href="#wait">Walk-ins</a><a href="#menu">Menu</a><a href="#barbers">Barbers</a><a href="#gallery">Photos</a><a href="#book">Book</a></nav>
-<a class="call" href="tel:+13193207371" aria-label="Call The Den">☎</a></div>
+<a class="call" href="tel:+13193207371" aria-label="Call The Den">Call</a></div>
 <main id="main">
 <section class="hero">
-<img class="hero-photo" data-parallax="0.12" src="https://www.barbershops.net/storage/barber-shop-photos/799292d4-93db-42db-ad23-0ee3ed537526.jpg" alt="The Den Hair and Beard Parlor storefront at 3633 1st Ave, Cedar Rapids" fetchpriority="high">
-<p class="kicker">Hair &amp; Beard Parlor · 3633 1st Ave</p>
+<img class="hero-photo" data-parallax="0.12" src="https://www.barbershops.net/storage/barber-shop-photos/799292d4-93db-42db-ad23-0ee3ed537526.jpg" alt="The Den Hair and Beard Parlor storefront at 3633 1st Ave NE, Cedar Rapids" fetchpriority="high">
+<p class="kicker">Hair &amp; Beard Parlor · 3633 1st Ave NE</p>
 <h1>Pull up<br>a chair<br>at <em>The Den.</em></h1>
 <div class="pole-wrap" aria-hidden="true"><div class="pole-cap"></div><div class="pole"><i></i></div><div class="pole-cap"></div><small>Walk-ins welcome</small></div>
 <div class="hero-row">
-<p>Appointments recommended, walk-ins welcome. Call for booking — or check the wait below and send a request without the phone tag.</p>
-<div><a class="bookbtn" href="#book">Request an appointment</a><p class="rating">★ 4.9 rated · 387+ reviews · @thedenofcr</p></div>
+<p>Walk-ins welcome, appointments recommended. The shop takes booking inquiries by phone, and the request form below puts your name, service and barber in one text.</p>
+<div><a class="bookbtn" href="#book">Request an appointment</a><p class="rating">Open Tuesday to Saturday · Walk-ins welcome · @thedenofcr</p></div>
 </div>
 </section>
 
@@ -135,50 +154,50 @@ footer{padding:56px 5vw 110px;color:#9d9077;font-family:'Archivo',sans-serif;lin
 <section class="entry rv" id="wait">
 <p class="no">ENTRY 01 — BEFORE YOU LEAVE THE HOUSE</p>
 <h2>Walk in, or<br><em>time it right.</em></h2>
-<p class="lede">Tell the board how many heads are ahead of you and what you're getting. It works out a rough wait — the shop confirms the real one when you call or book.</p>
+<p class="lede">This is planning math, not a live wait. Tell it how many heads are ahead of you and it gives a rough range. The shop confirms the real wait when you call.</p>
 <div class="board">
 <div>
-<h3>Walk-in wait estimator</h3>
+<h3>Rough wait, before you leave</h3>
 <p>People ahead of you in line:</p>
 <div class="stepper"><button type="button" id="minus" aria-label="One fewer person ahead">−</button><output id="ahead" aria-live="polite">2</output><button type="button" id="plus" aria-label="One more person ahead">+</button></div>
 <p>You're getting:</p>
 <div class="svcrow" role="group" aria-label="Service">
-<button type="button" data-min="30" data-svc="Haircut" aria-pressed="true">Haircut · ~30m</button>
-<button type="button" data-min="20" data-svc="Beard work" aria-pressed="false">Beard · ~20m</button>
-<button type="button" data-min="50" data-svc="Cut + beard" aria-pressed="false">Cut + beard · ~50m</button>
+<button type="button" data-min="30" data-svc="Haircut" aria-pressed="true">Haircut</button>
+<button type="button" data-min="20" data-svc="Beard work" aria-pressed="false">Beard work</button>
+<button type="button" data-min="50" data-svc="Cut + beard" aria-pressed="false">Cut + beard</button>
 </div>
 <p class="waitread" id="waitRead" aria-live="polite"></p>
 </div>
 <div>
 <h3>Find the parlor</h3>
-<p>3633 1st Ave, Cedar Rapids — Town &amp; Country Shopping Center, with the center lot right out front. Look for the beard over the door.</p>
-<a class="dirbtn" href="https://www.google.com/maps/dir/?api=1&destination=The+Den+Hair+%26+Beard+Parlor+3633+1st+Ave+Cedar+Rapids+IA" target="_blank" rel="noopener">Get directions ↗</a>
-<div class="hoursline"><span><b>Tue–Fri</b> 10:00–6:30</span><span><b>Saturday</b> 10:00–4:00</span><span><b>Sun–Mon</b> closed</span></div>
-<p style="margin-top:18px">Running late or want a name on the list? <a href="tel:+13193207371"><b>Call (319) 320-7371</b></a>.</p>
+<p>3633 1st Ave NE, Cedar Rapids, IA 52403 — Town &amp; Country Shopping Center, with the center lot right out front. Look for the beard over the door.</p>
+<a class="dirbtn" href="https://www.google.com/maps/dir/?api=1&destination=The+Den+Hair+%26+Beard+Parlor+3633+1st+Ave+NE+Cedar+Rapids+IA+52403" target="_blank" rel="noopener">Get directions</a>
+<div class="hoursline"><span><b>Tue–Fri</b> 10:30 AM–6:00 PM</span><span><b>Saturday</b> 10:30 AM–4:00 PM</span><span><b>Sun–Mon</b> closed</span></div>
+<p style="margin-top:18px">Want a name on the list, or checking the real wait? <a href="tel:+13193207371"><b>Call (319) 320-7371</b></a>.</p>
 </div>
 </div>
 </section>
 
 <section class="entry rv" id="menu">
 <p class="no">ENTRY 02 — THE MENU</p>
-<h2>Three ways<br>to <em>leave fresh.</em></h2>
+<h2>Cut, fade,<br><em>beard work.</em></h2>
 <div class="menu">
-<a href="#book" data-service="Haircut"><h3>Haircut</h3><span class="go">BOOK →</span><p>Your regular, done right — tell us how you wear it.</p></a>
-<a href="#book" data-service="Beard work"><h3>Beard work</h3><span class="go">BOOK →</span><p>Shape, line-up and a clean finish to match the cut.</p></a>
-<a href="#book" data-service="Cut + beard"><h3>Cut + beard</h3><span class="go">BOOK →</span><p>The full parlor visit in one sitting.</p></a>
+<a href="#book" data-service="Haircut"><h3>Haircut and fades</h3><span class="go">BOOK</span><p>Classic cuts and precision fades. Tell us how you wear it, kids included.</p></a>
+<a href="#book" data-service="Beard work"><h3>Beard work</h3><span class="go">BOOK</span><p>Beard trim, shape and line-up with a clean finish to match the cut.</p></a>
+<a href="#book" data-service="Cut + beard"><h3>Cut + beard</h3><span class="go">BOOK</span><p>Haircut and beard work in one sitting, one chair.</p></a>
 </div>
-<p class="credit" style="padding-left:0">Prices confirmed when you book — call (319) 320-7371.</p>
+<p class="credit" style="padding-left:0">No price list is posted online. Ask for the price when you call (319) 320-7371 and the shop will tell you before you sit down.</p>
 </section>
 
 <section class="entry rv" id="barbers">
 <p class="no">ENTRY 03 — IN THE CHAIRS</p>
 <h2>Ask for them<br><em>by name.</em></h2>
-<p class="lede">Tap a name and it lands on your booking request.</p>
+<p class="lede">Names regulars ask for in reviews. Tap one and it lands on your booking request; the shop confirms who is in that day.</p>
 <div class="names" id="names">
-<button type="button" data-name="Dee" aria-pressed="false"><b>Dee</b><span>Chair at The Den →</span></button>
-<button type="button" data-name="Yellow" aria-pressed="false"><b>Yellow</b><span>Chair at The Den →</span></button>
-<button type="button" data-name="Sox" aria-pressed="false"><b>Sox</b><span>Chair at The Den →</span></button>
-<button type="button" data-name="Abo Omar" aria-pressed="false"><b>Abo Omar</b><span>Chair at The Den →</span></button>
+<button type="button" data-name="Dee" aria-pressed="false"><b>Dee</b><span>Request this barber</span></button>
+<button type="button" data-name="Yellow" aria-pressed="false"><b>Yellow</b><span>Request this barber</span></button>
+<button type="button" data-name="Sox" aria-pressed="false"><b>Sox</b><span>Request this barber</span></button>
+<button type="button" data-name="Abo Omar" aria-pressed="false"><b>Abo Omar</b><span>Request this barber</span></button>
 </div>
 </section>
 
@@ -186,7 +205,7 @@ footer{padding:56px 5vw 110px;color:#9d9077;font-family:'Archivo',sans-serif;lin
 <p class="no">ENTRY 04 — THE ROOM</p>
 <h2>Inside<br><em>the parlor.</em></h2>
 <div class="gal">
-<figure class="a"><img src="https://www.barbershops.net/storage/barber-shop-photos/799292d4-93db-42db-ad23-0ee3ed537526.jpg" alt="The Den storefront with its sign and glass front" loading="lazy"><figcaption>3633 1st Ave · public listing photo</figcaption></figure>
+<figure class="a"><img src="https://www.barbershops.net/storage/barber-shop-photos/799292d4-93db-42db-ad23-0ee3ed537526.jpg" alt="The Den storefront with its sign and glass front" loading="lazy"><figcaption>3633 1st Ave NE · public listing photo</figcaption></figure>
 <figure class="b"><div class="crop" role="img" aria-label="Client profile showing a finished cut at The Den" style="background-image:url('https://cdn6.localdatacdn.com/images/6908764/m_the_den_hair_beard_parlor_barber_shop_photo.jpg?q=69f56d5fa133a');background-position:0 100%"></div><figcaption>Fresh off the chair · public listing photo</figcaption></figure>
 <figure class="c"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1000&q=80" alt="Straight-razor shave, demo photo" loading="lazy"><figcaption>Razor finish · demo photo</figcaption></figure>
 <figure class="d"><img src="https://images.unsplash.com/photo-1593702288056-7927b442d0fa?auto=format&fit=crop&w=1200&q=80" alt="Tufted leather barber chair, demo photo" loading="lazy"><figcaption>Waiting on you · demo photo</figcaption></figure>
@@ -195,21 +214,22 @@ footer{padding:56px 5vw 110px;color:#9d9077;font-family:'Archivo',sans-serif;lin
 
 <section class="book rv" id="book">
 <h2>Book your <em>spot</em></h2>
-<p class="sub">All booking inquiries run through the shop. Send a request and we'll confirm your barber and time — or call <a href="tel:+13193207371"><b>(319) 320-7371</b></a>. 3633 1st Ave, Cedar Rapids · Tue–Fri 10–6:30 · Sat 10–4 · @thedenofcr</p>
+<p class="sub">All booking inquiries run through the shop. Send a request and the shop confirms your barber and time, or call <a href="tel:+13193207371"><b>(319) 320-7371</b></a>. 3633 1st Ave NE, Cedar Rapids · Tue–Fri 10:30–6 · Sat 10:30–4 · @thedenofcr</p>
+<p class="steps">1. Pick a service and barber &nbsp; 2. Add your details &nbsp; 3. Review, then text it</p>
 <form id="bookForm" data-dest="+13193207371" data-mode="sms">
 <div class="field"><label for="name">Your name *</label><input id="name" name="Name" required autocomplete="name" placeholder="Full name"></div>
-<div class="field"><label for="phone">Phone</label><input id="phone" name="Phone" type="tel" autocomplete="tel" placeholder="Your phone number"></div>
+<div class="field"><label for="phone">Phone (optional if texting)</label><input id="phone" name="Phone" type="tel" autocomplete="tel" placeholder="Your phone number"></div>
 <div class="field"><label for="service">Service *</label><select id="service" name="Service" required><option value="">Choose one</option><option>Haircut</option><option>Beard work</option><option>Cut + beard</option></select></div>
 <div class="field"><label for="person">Preferred barber</label><select id="person" name="Preferred barber"><option>No preference</option><option>Dee</option><option>Yellow</option><option>Sox</option><option>Abo Omar</option></select></div>
 <div class="field full"><label for="when">Preferred day / time</label><input id="when" name="Preferred time" placeholder="e.g. Saturday afternoon"></div>
 <div class="field full"><label for="notes">Tell us about it</label><textarea id="notes" name="Notes" rows="4" placeholder="The cut you want, walk-in timing — anything that helps"></textarea></div>
-<button class="submit" type="submit">Send booking request →</button>
-<p id="formStatus" role="status" aria-live="polite"></p>
+<button class="submit" type="submit">Review booking request</button>
+<div class="review" id="reviewBox" hidden tabindex="-1"><strong>Review your request</strong><pre id="reviewText"></pre><div class="acts"><a id="smsSend" href="#">Text it to The Den</a><button type="button" id="copyReq">Copy request</button></div><p id="formStatus" role="status" aria-live="polite">Nothing is sent yet. Texting opens your messages app with this filled in; copying works if you are on a computer.</p></div>
 </form>
 </section>
 </main>
-<footer>The Den Hair &amp; Beard Parlor · 3633 1st Ave, Cedar Rapids, IA · <a href="tel:+13193207371">(319) 320-7371</a><br>
-<small>Concept preview — hours, wait estimate and pricing to be confirmed by the shop. Listing photos via public directories; demo photos swapped at launch.</small></footer>
+<footer>The Den Hair &amp; Beard Parlor · 3633 1st Ave NE, Cedar Rapids, IA · <a href="tel:+13193207371">(319) 320-7371</a><br>
+<small>Concept preview. Hours and address from public listings, Dec 2026; confirm before a special trip. The wait range is an estimate, not live availability. Listing photos via public directories; demo photos swapped at launch.</small></footer>
 <div class="stickybar"><a href="tel:+13193207371">Call the Den</a><a href="#book">Book now</a></div>
 <script>
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -225,8 +245,8 @@ const out=document.getElementById('ahead'),read=document.getElementById('waitRea
 function renderWait(){
  out.textContent=ahead;
  const lo=ahead*20,hi=ahead*35;
- read.textContent=ahead===0?('No line in your scenario — walk in for a '+svc.toLowerCase()+' (~'+mins+' min in the chair). Call ahead and we will hold the chair.')
-  :('Rough wait: '+lo+'–'+hi+' min before your '+svc.toLowerCase()+' (~'+mins+' min). Add your name below or call (319) 320-7371 to lock it in.');
+ read.textContent=ahead===0?('No line in your scenario. Walk in for a '+svc.toLowerCase()+', or call ahead to check the real wait.')
+  :('Rough range: '+lo+' to '+hi+' min before your '+svc.toLowerCase()+', if each person ahead takes about 20 to 35 min. Call (319) 320-7371 for the real wait.');
  const notes=document.getElementById('notes');
  notes.value='Walk-in check: '+ahead+' ahead of me, '+svc.toLowerCase()+', est. wait '+(ahead===0?'none':lo+'–'+hi+' min')+'.';
  document.getElementById('service').value=svc;
@@ -244,8 +264,11 @@ document.querySelectorAll('#names button').forEach(b=>b.onclick=()=>{
 document.getElementById('bookForm').addEventListener('submit',function(ev){
  ev.preventDefault();const f=new FormData(this);
  const lines=[...f.entries()].filter(([k,v])=>String(v).trim()).map(([k,v])=>k+': '+v);
- const body=encodeURIComponent('Booking request — The Den\n'+lines.join('\n'));
- document.getElementById('formStatus').textContent='Opening your messages app with the request filled in — just hit send.';
- location.href='sms:'+this.dataset.dest+'?&body='+body;
+ const msg='Booking request \u2014 The Den\n'+lines.join('\n');
+ document.getElementById('reviewText').textContent=msg;
+ document.getElementById('smsSend').href='sms:'+this.dataset.dest+'?&body='+encodeURIComponent(msg);
+ const box=document.getElementById('reviewBox');box.hidden=false;box.focus({preventScroll:false});
 });
+
+document.getElementById('copyReq').addEventListener('click',async()=>{const t=document.getElementById('reviewText').textContent;try{await navigator.clipboard.writeText(t);document.getElementById('formStatus').textContent='Copied. Paste it into a text or message to the shop.'}catch(e){document.getElementById('formStatus').textContent='Copy was blocked by the browser. Select the request text above and copy it manually.'}});
 </script></body></html>
