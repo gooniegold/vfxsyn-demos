@@ -1,0 +1,89 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hometown Roofing &amp; Exteriors — Ankeny, IA</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Archivo,system-ui,sans-serif;background:#f6efe3;color:#241a12}
+:root{--brick:#a83a22;--ink:#241a12;--cream:#f6efe3;--gold:#d99a3d;--ease:cubic-bezier(.23,1,.32,1)}
+.rail{position:fixed;left:0;top:0;bottom:0;width:210px;background:var(--ink);color:var(--cream);padding:28px 22px;display:flex;flex-direction:column;gap:18px;z-index:5}
+.rail b{font-family:Fraunces,Georgia,serif;font-size:26px;line-height:1.05}.rail span{color:var(--gold);font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+.rail a{color:#e8dcc8;text-decoration:none;font-weight:600;padding:10px 0;border-bottom:1px solid #ffffff22;transition:transform .18s var(--ease),color .18s}
+.rail a:hover{transform:translateX(4px);color:#fff}.rail .call{margin-top:auto;background:var(--brick);color:#fff;text-align:center;border-radius:999px;padding:14px;border:0}
+main{margin-left:210px}.hero{min-height:92vh;padding:64px 6vw 40px;position:relative;overflow:hidden;background:linear-gradient(180deg,#f9f2e4,#efdcc0)}
+.hero h1{font-family:Fraunces,Georgia,serif;font-size:clamp(44px,6.2vw,88px);line-height:.98;margin:18px 0;max-width:11ch;position:relative;z-index:2}
+.hero h1 em{color:var(--brick);font-style:normal}.badge{display:inline-block;background:var(--ink);color:#fff;padding:8px 14px;border-radius:999px;font-size:13px;font-weight:800}
+.lede{font-size:19px;max-width:52ch;line-height:1.55}.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{background:var(--brick);color:#fff;border:0;border-radius:999px;padding:16px 26px;font-weight:800;font-size:16px;text-decoration:none;transition:transform .16s var(--ease),box-shadow .16s;box-shadow:0 10px 24px #a83a2233}
+.btn:active{transform:scale(.97)}.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink);box-shadow:none}
+.roof{position:absolute;right:-30px;bottom:-10px;width:min(46vw,600px);opacity:.9;z-index:0}.hero>*{position:relative;z-index:2}.hero .roof{z-index:0}
+.proof{position:relative;z-index:2;display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}.proof div{background:#fff8;border:1px solid #241a1222;border-radius:16px;padding:14px 18px}
+.proof b{font-family:Fraunces,serif;font-size:26px;display:block}
+section{padding:72px 6vw}h2{font-family:Fraunces,serif;font-size:clamp(32px,4.5vw,56px);margin:0 0 14px;line-height:1.05}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:28px}
+.card{background:#fff;border:1px solid #241a1218;border-radius:20px;padding:24px;transition:transform .2s var(--ease),box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px #241a1218}.card h3{margin:0 0 8px;font-size:20px}.card p{margin:0;line-height:1.55;color:#5b4a38}
+.shield{background:var(--ink);color:var(--cream)}.shield .card{background:#332619;color:var(--cream);border-color:#ffffff1c}.shield .card p{color:#d9c9ae}
+.gbp{background:#fff}.gap{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+.bar{height:18px;background:#eee2cf;border-radius:999px;overflow:hidden}.bar i{display:block;height:100%;background:var(--gold);border-radius:999px;transition:width 1s var(--ease)}
+.bar.red i{background:var(--brick)} .ask{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.ask span{background:#f6efe3;border:1px dashed var(--brick);padding:10px 14px;border-radius:999px;font-weight:700}
+.book{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:start;background:linear-gradient(135deg,#a83a22,#7c2815);color:#fff}
+form{background:#fff;color:var(--ink);border-radius:24px;padding:26px;display:grid;gap:12px;box-shadow:0 24px 50px #0003}
+label{font-weight:700;font-size:14px}input,select,textarea{width:100%;padding:14px;border:1.5px solid #d8c9ae;border-radius:12px;font:inherit;font-size:16px}
+input:focus,select:focus,textarea:focus{outline:3px solid #d99a3d66;border-color:var(--brick)}
+form .btn{width:100%}.ok{display:none;background:#e7f4e4;border:1px solid #7db87a;padding:14px;border-radius:12px;font-weight:700}
+footer{padding:34px 6vw;background:var(--ink);color:#d9c9ae;line-height:1.6}.note{font-size:13px;opacity:.8}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s var(--ease),transform .7s var(--ease)}.reveal.in{opacity:1;transform:none}
+.sticky{display:none}
+@media(max-width:820px){.rail{position:sticky;top:0;bottom:auto;width:auto;flex-direction:row;align-items:center;padding:14px 18px}.rail a:not(.call){display:none}.rail b{font-size:19px}.rail .call{margin:0 0 0 auto;padding:11px 16px}main{margin:0}.hero{padding:38px 20px 210px}.roof{width:110vw;right:-30vw}.gap,.book{grid-template-columns:1fr}section{padding:52px 20px}
+.sticky{display:flex;position:fixed;left:12px;right:12px;bottom:12px;gap:10px;z-index:9}.sticky a{flex:1;text-align:center;background:var(--ink);color:#fff;padding:15px;border-radius:999px;font-weight:800;text-decoration:none}.sticky a:last-child{background:var(--brick)}body{padding-bottom:76px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<nav class="rail"><span>Ankeny, Iowa</span><b>Hometown Roofing &amp; Exteriors</b>
+<a href="#services">Services</a><a href="#shield">S.H.I.E.L.D. inspection</a><a href="#google">Google reviews</a><a href="#book">Free quote</a>
+<a class="call" href="tel:+15154467663">515-446-ROOF</a></nav>
+<main>
+<header class="hero"><span class="badge">Best of 2026 Ankeny Award Winner, Roofing Contractor</span>
+<h1>A roof over <em>Ankeny,</em> done right.</h1>
+<p class="lede">Locally owned in Ankeny, serving the Des Moines metro. Roof replacement, windows, siding, gutters, decks, fencing and painting, with a combined 50+ years of roofing, sales and insurance experience on the team.</p>
+<div class="cta"><a class="btn" href="#book">Get my free quote</a><a class="btn ghost" href="#shield">Book a S.H.I.E.L.D. inspection</a></div>
+<div class="proof"><div><b>5.0</b>Google rating</div><div><b>12</b>Google reviews, growing</div><div><b>50+</b>years combined experience</div></div>
+<svg class="roof" viewBox="0 0 760 300" aria-hidden="true"><path d="M40 260 L380 60 L720 260" fill="none" stroke="#a83a22" stroke-width="26" stroke-linecap="round"/><path d="M110 260 L380 105 L650 260" fill="none" stroke="#241a12" stroke-width="10" stroke-linecap="round" opacity=".35"/><rect x="330" y="185" width="100" height="75" rx="6" fill="#241a12"/><rect x="360" y="205" width="40" height="55" fill="#d99a3d"/></svg>
+</header>
+<section id="services" class="reveal"><h2>Everything outside the house, one local crew.</h2>
+<div class="grid">
+<div class="card"><h3>Roof replacement</h3><p>Age, storm damage or a roof at the end of its life. Walked through step by step before work starts.</p></div>
+<div class="card"><h3>Windows</h3><p>Installation and replacement fitted to the home, not forced into it.</p></div>
+<div class="card"><h3>Siding &amp; gutters</h3><p>Exterior renovations that protect the house and clean up the curb appeal.</p></div>
+<div class="card"><h3>Decks &amp; fencing</h3><p>Outdoor spaces built for Iowa summers and Iowa winters.</p></div>
+<div class="card"><h3>Painting</h3><p>Interior and exterior painting to finish the job properly.</p></div>
+<div class="card"><h3>Free quotes</h3><p>Call or text 515-446-ROOF, or send the form below and get a written quote.</p></div>
+</div></section>
+<section id="shield" class="shield reveal"><h2>Hometown S.H.I.E.L.D.</h2>
+<p style="max-width:62ch;line-height:1.6">Superior Home Inspection, Evaluation, and Loss Detection. Buying, selling, or just checking on your home, one visit covers the whole exterior.</p>
+<div class="grid"><div class="card"><h3>Roof</h3><p>Shingles, flashing, ventilation and signs of storm loss.</p></div>
+<div class="card"><h3>Siding &amp; windows</h3><p>Seals, damage and water entry points.</p></div>
+<div class="card"><h3>Gutters</h3><p>Drainage, slope and foundation risk.</p></div>
+<div class="card"><h3>Walkthrough</h3><p>Findings explained in plain language, with photos.</p></div></div></section>
+<section id="google" class="gbp reveal"><h2>5 stars. Only 12 reviews. That is the fix.</h2>
+<p style="max-width:64ch;line-height:1.6">Hometown won Best of 2026 in Ankeny on verified Google review data, yet Google shows just 12 reviews while a nearby competitor shows 174. Every finished job now ends with the same simple review ask.</p>
+<div class="gap"><div><b>Hometown on Google: 12 reviews</b><div class="bar red"><i style="width:7%"></i></div></div>
+<div><b>Nearby competitor: 174 reviews</b><div class="bar"><i style="width:100%"></i></div></div></div>
+<div class="ask"><span>Job finished</span><span>Text with Google review link</span><span>Same ask, every customer</span><span>Owner replies to every review</span></div>
+<p class="note">Review counts from public listings, December 2026. Demo concept, counts rechecked before launch.</p></section>
+<section id="book" class="book reveal"><div><h2>Get a free quote.</h2>
+<p style="line-height:1.65;max-width:46ch">Tell us what the house needs. Roof, windows, siding, gutters, deck, fence or paint. Prefer talking? Call or text <b>515-446-ROOF</b> (515-446-7663).</p>
+<p>1011 N. Ankeny Blvd. Suite 112<br>Ankeny, IA 50023<br>hometown@hometownroofingia.com</p></div>
+<form id="f"><label>Name<input required name="name" autocomplete="name"></label>
+<label>Phone<input required name="phone" type="tel" autocomplete="tel"></label>
+<label>What do you need?<select name="service"><option>Roof replacement</option><option>S.H.I.E.L.D. inspection</option><option>Windows</option><option>Siding or gutters</option><option>Deck or fencing</option><option>Painting</option></select></label>
+<label>Preferred date<input type="date" name="date"></label>
+<label>Notes<textarea name="notes" rows="3" placeholder="Roof age, storm damage, anything we should know"></textarea></label>
+<button class="btn" type="submit">Request my free quote</button><div class="ok" id="ok">Request noted. Hometown will call to confirm your quote time.</div></form></section>
+<footer>Hometown Roofing and Exteriors, LLC · Ankeny, IA · Serving Des Moines and surrounding communities.<br>
+<span class="note">Demo mockup. Imagery is illustrative and swaps for real job photos at launch. Award and review figures as published by the business and public listings, Dec 2026.</span></footer>
+</main>
+<div class="sticky"><a href="tel:+15154467663">Call</a><a href="#book">Free quote</a></div>
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').style.display='block';e.target.querySelector('button').textContent='Request sent';});
+</script></body></html>

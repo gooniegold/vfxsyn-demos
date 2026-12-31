@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FLY Dance Fitness — Des Moines / Clive, IA</title>
+<meta name="description" content="FLY Dance Fitness in Clive, Iowa. Dance fitness, heels, circuit training with weights, twerk, So Fly Step, Throw Down, and Core & Restore in a nightclub-atmosphere workout.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--coral:#ff4632;--coral2:#ff7a45;--ink:#0b0908;--paper:#fff4ec;--mut:#6f625b;--line:#e8d8cc;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Archivo,system-ui,sans-serif;background:var(--paper);color:var(--ink);overflow-x:hidden}
+a{color:inherit}h1,h2,h3,.black{font-weight:900;font-family:"Archivo Black","Arial Black",sans-serif;text-transform:uppercase;line-height:.92;letter-spacing:-.02em}
+.top{position:sticky;top:0;z-index:30;background:var(--ink);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:14px clamp(16px,4vw,44px)}
+.logo{font-weight:900;font-family:"Archivo Black","Arial Black",sans-serif;font-size:28px}.logo span{color:var(--coral)} .top nav{display:flex;gap:26px;font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.08em}.top nav a{text-decoration:none}.top nav a:hover{color:var(--coral2)}
+.btn{display:inline-block;background:var(--coral);color:#fff;border:2px solid var(--ink);padding:14px 22px;font-weight:900;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;box-shadow:5px 5px 0 var(--ink);transition:transform .25s var(--ease),box-shadow .25s var(--ease);cursor:pointer;font:inherit}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink)} .btn.dark{background:#fff;color:var(--ink);box-shadow:5px 5px 0 var(--coral)}
+.hero{background:var(--ink);color:#fff;position:relative;padding:clamp(30px,4.5vw,54px) clamp(16px,4vw,44px) 92px;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 90px,rgba(255,70,50,.16) 90px 92px,transparent 92px 180px)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,5vw,64px);max-width:1320px;margin:auto;align-items:center}
+.kicker{color:var(--coral2);font-weight:900;letter-spacing:.18em;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(50px,7.6vw,112px);margin:14px 0;white-space:nowrap}h1 .stroke{color:transparent;-webkit-text-stroke:2px #fff}h1 .coral{color:var(--coral)}
+.lede{font-size:clamp(17px,2vw,21px);line-height:1.55;color:#e9ddd5;max-width:620px}
+.hero-cta{display:flex;gap:16px;flex-wrap:wrap;margin-top:28px}.addr{margin-top:22px;color:#cbb9ad;font-weight:600}
+.visual{position:relative;min-height:520px;background:linear-gradient(150deg,var(--coral) 0 45%,#1b1210 45% 100%);clip-path:polygon(6% 0,100% 0,94% 100%,0 100%);overflow:hidden}
+.visual:before{content:"FLY";position:absolute;font-family:"Archivo Black","Arial Black",sans-serif;font-size:190px;transform:rotate(-90deg);left:-58px;bottom:120px;color:rgba(255,255,255,.9)}
+.visual:after{content:"";position:absolute;width:340px;height:340px;border:34px solid rgba(255,255,255,.22);border-radius:50%;right:-90px;top:36px}
+.vlist{position:absolute;right:26px;bottom:70px;text-align:right;display:grid;gap:8px}.vlist span{font-family:"Archivo Black","Arial Black",sans-serif;text-transform:uppercase;color:#fff;font-size:clamp(18px,2.4vw,30px);text-shadow:3px 3px 0 var(--ink)}
+.dancers i{display:block;width:34px;background:#fff;clip-path:polygon(35% 0,70% 0,100% 100%,0 100%)}
+.dancers i:nth-child(1){height:150px}.dancers i:nth-child(2){height:215px;background:var(--ink)}.dancers i:nth-child(3){height:180px}.dancers i:nth-child(4){height:120px;background:var(--coral2)}
+.demo-label{position:absolute;left:22px;bottom:20px;z-index:2;background:#fff;color:var(--ink);padding:7px 10px;font-size:11px;font-weight:900;letter-spacing:.08em;text-transform:uppercase}
+.ticker{background:var(--coral);color:#fff;transform:rotate(-1.6deg) scale(1.03);margin:-34px 0 0;padding:13px 0;overflow:hidden;white-space:nowrap;font-family:"Archivo Black","Arial Black",sans-serif;text-transform:uppercase;font-size:20px;position:relative;z-index:3}
+.ticker div{display:inline-block;animation:tick 22s linear infinite}@keyframes tick{to{transform:translateX(-50%)}}
+section{padding:clamp(56px,8vw,104px) clamp(16px,4vw,44px)} .wrap{max-width:1320px;margin:auto}
+h2{font-size:clamp(40px,6vw,76px);margin:10px 0 16px} .sub{color:var(--mut);font-size:18px;line-height:1.6;max-width:720px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin:30px 0 22px}
+.chip{border:2px solid var(--ink);background:#fff;padding:11px 18px;border-radius:999px;font-weight:900;cursor:pointer;transition:all .25s var(--ease);font:inherit}
+.chip:hover{transform:translateY(-2px)} .chip[aria-pressed="true"]{background:var(--ink);color:#fff;box-shadow:4px 4px 0 var(--coral)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:2px solid var(--ink);padding:26px;min-height:205px;display:flex;flex-direction:column;transition:transform .3s var(--ease),opacity .3s var(--ease)}
+.card:hover{transform:translateY(-5px) rotate(-.4deg)} .card.hide{display:none}
+.card .tag{color:var(--coral);font-weight:900;letter-spacing:.14em;text-transform:uppercase;font-size:11px}
+.card h3{font-size:30px;margin:14px 0 10px}.card p{color:var(--mut);line-height:1.55;margin:0}.card a{margin-top:auto;padding-top:20px;font-weight:900;text-transform:uppercase;font-size:13px}
+.card.feature{background:var(--ink);color:#fff}.card.feature p{color:#d8c8bc}
+.count{font-weight:800;color:var(--mut);margin:0 0 14px}
+.book{background:var(--coral);color:#fff;clip-path:polygon(0 34px,100% 0,100% calc(100% - 34px),0 100%);padding-top:110px;padding-bottom:110px}
+.book-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,80px);align-items:start}
+.book .sub{color:#ffe2d8}.steps{display:grid;gap:14px;margin-top:28px}.step{display:flex;gap:16px;align-items:flex-start;background:rgba(0,0,0,.16);padding:18px}.step b{font-family:"Archivo Black","Arial Black",sans-serif;font-size:28px}.step p{margin:4px 0 0;line-height:1.5}
+form{background:#fff;color:var(--ink);border:2px solid var(--ink);box-shadow:10px 10px 0 var(--ink);padding:clamp(22px,4vw,36px)}
+form h3{font-size:30px;margin:0 0 6px}form>p{color:var(--mut);line-height:1.5}
+label{display:block;font-weight:900;font-size:13px;text-transform:uppercase;letter-spacing:.06em;margin:18px 0 7px}
+input,select,textarea{width:100%;padding:14px;border:2px solid var(--ink);font:inherit;background:#fffdfb;border-radius:0}textarea{min-height:84px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--coral2);outline-offset:2px}
+form .btn{width:100%;margin-top:22px}.fine{font-size:13px;color:var(--mut);line-height:1.5}
+.confirm{display:none;margin-top:18px;background:#e9f7ee;border:2px solid #177245;padding:16px;line-height:1.55}.confirm.show{display:block}
+.google{background:var(--ink);color:#fff}.google .sub{color:#cdb9ac}
+.fixgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:36px}
+.fix{border:1px solid #463832;padding:26px;background:#171110}.fix .n{color:var(--coral);font-family:"Archivo Black","Arial Black",sans-serif;font-size:34px}.fix h3{font-size:24px;margin:12px 0}.fix p{color:#cdb9ac;line-height:1.6;margin:0}
+.fix .before{margin-top:16px;padding:12px;background:#241a16;font-size:14px;line-height:1.55}.fix .before b{color:var(--coral2);text-transform:uppercase;letter-spacing:.08em}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.map{min-height:360px;background:repeating-linear-gradient(0deg,#ead9ca 0 2px,transparent 2px 54px),repeating-linear-gradient(90deg,#ead9ca 0 2px,transparent 2px 54px),#fff8f1;border:2px solid var(--ink);position:relative;overflow:hidden}
+.map:before{content:"";position:absolute;left:-10%;right:-10%;top:56%;height:26px;background:var(--ink);transform:rotate(-7deg)}
+.map:after{content:"SWANSON BLVD";position:absolute;left:36%;top:53.5%;color:#fff;font-weight:900;letter-spacing:.14em;transform:rotate(-7deg)}
+.pin{position:absolute;left:58%;top:30%;background:var(--coral);color:#fff;border:2px solid var(--ink);padding:12px 14px;font-family:"Archivo Black","Arial Black",sans-serif;box-shadow:5px 5px 0 var(--ink);z-index:2}
+footer{background:var(--ink);color:#cdb9ac;padding:44px clamp(16px,4vw,44px) 110px;line-height:1.65}
+.foot{max-width:1320px;margin:auto;display:grid;grid-template-columns:1.2fr .8fr;gap:36px}footer .logo{color:#fff}
+.verify{border-left:4px solid var(--coral);padding-left:16px}
+.dock{display:none}
+@media(max-width:900px){.hero-grid,.book-grid,.visit-grid{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.visual{min-height:380px}.top nav{display:none}}
+@media(max-width:640px){body{padding-bottom:76px}.cards,.fixgrid,.foot{grid-template-columns:1fr}h1{font-size:min(53px,13.2vw)}.visual{min-height:330px}.visual:before{font-size:96px;left:-30px;bottom:70px}.ticker{font-size:16px}
+.dock{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:10px;right:10px;bottom:10px;z-index:50;background:var(--ink);border:2px solid #fff;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.dock a{color:#fff;text-decoration:none;text-align:center;padding:13px 4px;font-size:11px;font-weight:900;text-transform:uppercase;letter-spacing:.06em}.dock a.cta{background:var(--coral)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<header class="top"><div class="logo">FLY<span>.</span></div><nav><a href="#classes">Classes</a><a href="#book">First class</a><a href="#google">Google fix</a><a href="#visit">Visit</a></nav><a class="btn" href="#book" style="padding:10px 16px">Book first class</a></header>
+
+<main>
+<div class="hero"><div class="hero-grid">
+<div><p class="kicker">Clive, Iowa — dance fitness studio</p>
+<h1>Workout<br><span class="stroke">like it's</span><br><span class="coral">a night out.</span></h1>
+<p class="lede">FLY Dance Fitness brings a nightclub atmosphere to the workout — dance fitness, heels, twerk, step, weights, and restore under one roof in Clive.</p>
+<div class="hero-cta"><a class="btn" href="#book">Claim your first class</a><a class="btn dark" href="#classes">Pick a class</a></div>
+<p class="addr">9914 Swanson Blvd, Clive, IA 50325</p></div>
+<div class="visual" role="img" aria-label="Abstract demo artwork for FLY Dance Fitness"><div class="vlist"><span>So Fly Step</span><span>Throw Down</span><span>Core &amp; Restore</span><span>Heels / Twerk</span></div><span class="demo-label">Demo imagery — replace with studio photos</span></div>
+</div></div>
+<div class="ticker" aria-hidden="true"><div>So Fly Step &nbsp;/&nbsp; Throw Down &nbsp;/&nbsp; Core &amp; Restore &nbsp;/&nbsp; Heels &nbsp;/&nbsp; Twerk &nbsp;/&nbsp; Circuit + Weights &nbsp;/&nbsp; So Fly Step &nbsp;/&nbsp; Throw Down &nbsp;/&nbsp; Core &amp; Restore &nbsp;/&nbsp; Heels &nbsp;/&nbsp; Twerk &nbsp;/&nbsp; Circuit + Weights &nbsp;/&nbsp;</div></div>
+
+<section id="classes"><div class="wrap">
+<p class="kicker">Class picker</p><h2>Find your<br>kind of loud.</h2>
+<p class="sub">Tap a vibe. The cards filter live — no schedule or prices are shown here until the studio confirms them.</p>
+<div class="chips" role="group" aria-label="Filter classes">
+<button class="chip" data-filter="all" aria-pressed="true">All classes</button>
+<button class="chip" data-filter="dance" aria-pressed="false">Dance</button>
+<button class="chip" data-filter="heels" aria-pressed="false">Heels</button>
+<button class="chip" data-filter="strength" aria-pressed="false">Strength</button>
+<button class="chip" data-filter="step" aria-pressed="false">Step</button>
+<button class="chip" data-filter="restore" aria-pressed="false">Restore</button>
+</div>
+<p class="count" id="count" aria-live="polite"></p>
+<div class="cards" id="cards">
+<article class="card feature" data-cat="dance"><span class="tag">Dance fitness</span><h3>Dance Fitness</h3><p>The core FLY workout: choreography-driven cardio in a nightclub atmosphere.</p><a href="#book" data-pick="Dance Fitness">Book this class</a></article>
+<article class="card" data-cat="heels dance"><span class="tag">Heels</span><h3>Heels</h3><p>Heels classes for dancers who want the confidence work with the cardio.</p><a href="#book" data-pick="Heels">Book this class</a></article>
+<article class="card" data-cat="strength"><span class="tag">Weights</span><h3>Circuit Training</h3><p>Circuit training with weights — the strength side of the FLY schedule.</p><a href="#book" data-pick="Circuit Training with Weights">Book this class</a></article>
+<article class="card" data-cat="dance"><span class="tag">Dance</span><h3>Twerk</h3><p>Twerk classes, FLY style. Come ready to move and not take yourself too serious.</p><a href="#book" data-pick="Twerk">Book this class</a></article>
+<article class="card" data-cat="step dance"><span class="tag">Brand class</span><h3>So Fly Step</h3><p>FLY's own step class — rhythm, footwork, and full-room energy.</p><a href="#book" data-pick="So Fly Step">Book this class</a></article>
+<article class="card" data-cat="dance strength"><span class="tag">Brand class</span><h3>Throw Down</h3><p>A FLY brand class built to throw down. Pick it and bring the energy.</p><a href="#book" data-pick="Throw Down">Book this class</a></article>
+<article class="card" data-cat="restore"><span class="tag">Brand class</span><h3>Core &amp; Restore</h3><p>Core work plus restore — the reset button in the FLY lineup.</p><a href="#book" data-pick="Core &amp; Restore">Book this class</a></article>
+</div></div></section>
+
+<section class="book" id="book"><div class="wrap book-grid">
+<div><p class="kicker" style="color:#fff">First class</p><h2>Your first<br>class starts<br>right here.</h2>
+<p class="sub">Tell the studio who you are and what you want to try. They confirm the spot — and Mindbody booking stays linked for regulars who already use it.</p>
+<div class="steps">
+<div class="step"><b>01</b><div><strong>Pick a class</strong><p>Use the picker above or choose in the form.</p></div></div>
+<div class="step"><b>02</b><div><strong>Send the form</strong><p>Name, phone, class, and the date you want.</p></div></div>
+<div class="step"><b>03</b><div><strong>Get confirmed</strong><p>The studio confirms before you show up. No guessing.</p></div></div>
+</div></div>
+<form id="bookForm" novalidate>
+<h3>Book a first class</h3><p>Demo form — submissions are not sent anywhere in this mockup.</p>
+<label for="name">Name</label><input id="name" name="name" autocomplete="name" required placeholder="Your name">
+<label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="(515) 555-0100">
+<label for="cls">Class</label><select id="cls" name="class" required>
+<option value="">Choose a class</option><option>Dance Fitness</option><option>Heels</option><option>Circuit Training with Weights</option><option>Twerk</option><option>So Fly Step</option><option>Throw Down</option><option>Core &amp; Restore</option><option>Not sure yet</option></select>
+<label for="date">Preferred date</label><input id="date" name="date" type="date" required>
+<label for="notes">Notes</label><textarea id="notes" name="notes" placeholder="First time? Bringing a friend? Anything the studio should know?"></textarea>
+<button class="btn" type="submit">Request my first class</button>
+<p class="fine">Prefer Mindbody? FLY already has Mindbody booking — this page links straight to it once the studio confirms the booking URL.</p>
+<div class="confirm" id="confirm" role="status"></div>
+</form>
+</div></section>
+
+<section class="google" id="google"><div class="wrap">
+<p class="kicker">Google setup</p><h2>Google still thinks<br>you're "coming soon."</h2>
+<p class="sub">The Google Business Profile still says "Coming September 12, 2026" and points people to a Monday form. That is the first thing to fix — before ads, before anything.</p>
+<div class="fixgrid">
+<div class="fix"><div class="n">01</div><h3>Kill the coming-soon</h3><p>Update the profile status and description so searchers see an open studio with real classes, not a launch announcement.</p><div class="before"><b>Now:</b> "Coming September 12, 2026"</div></div>
+<div class="fix"><div class="n">02</div><h3>One phone number, everywhere</h3><p>Listings conflict on the phone number. Pick the real one, then match it on Google, Mindbody, and every directory.</p><div class="before"><b>Now:</b> multiple different numbers across listings</div></div>
+<div class="fix"><div class="n">03</div><h3>Booking link that books</h3><p>Point Google's booking button at Mindbody or this first-class form — not a Monday form people have to wait on.</p><div class="before"><b>Now:</b> Google points to a Monday form</div></div>
+<div class="fix"><div class="n">04</div><h3>Ask for the review after class</h3><p>Right after class, while the energy is still up: a short text or QR at the door asking for a Google review. Every class, every week.</p><div class="before"><b>Move:</b> post-class review ask, built into checkout</div></div>
+</div></div></section>
+
+<section id="visit"><div class="wrap visit-grid">
+<div><p class="kicker">Visit</p><h2>9914 Swanson<br>Blvd, Clive.</h2>
+<p class="sub">FLY Dance Fitness Des Moines<br>9914 Swanson Blvd<br>Clive, IA 50325</p>
+<p class="sub">Class times and prices are confirmed by the studio before this page goes live — nothing invented here.</p>
+<div class="hero-cta"><a class="btn" href="#book">Book first class</a><a class="btn dark" href="https://www.google.com/maps/search/?api=1&amp;query=9914+Swanson+Blvd+Clive+IA+50325" target="_blank" rel="noopener">Get directions</a></div></div>
+<div class="map" role="img" aria-label="Stylized demo map showing Swanson Blvd in Clive"><div class="pin">FLY — 9914 Swanson Blvd</div><span class="demo-label">Demo map — replace with live map</span></div>
+</div></section>
+</main>
+
+<footer><div class="foot">
+<div><div class="logo">FLY<span>.</span></div><p>FLY Dance Fitness Des Moines<br>9914 Swanson Blvd, Clive, IA 50325</p><p>Demo mockup. Demo imagery throughout — replace with real studio photos before launch.</p></div>
+<div class="verify"><strong style="color:#fff">Verify before launch — phone:</strong><br>Mindbody lists (515) 383-8755, but other listings conflict — including 515-207-1992 and 386-852-3374. Confirm the studio's real number and use that one number on Google, Mindbody, and this site.</div>
+</div></footer>
+
+<nav class="dock" aria-label="Mobile"><a href="#classes">Classes</a><a href="#google">Google</a><a href="#visit">Visit</a><a class="cta" href="#book">Book</a></nav>
+
+<script>
+const chips=[...document.querySelectorAll('.chip')],cards=[...document.querySelectorAll('.card')],count=document.getElementById('count');
+function filter(f){let n=0;cards.forEach(c=>{const show=f==='all'||c.dataset.cat.split(' ').includes(f);c.classList.toggle('hide',!show);if(show)n++});count.textContent=n+(n===1?' class':' classes')+' shown';}
+chips.forEach(ch=>ch.addEventListener('click',()=>{chips.forEach(c=>c.setAttribute('aria-pressed','false'));ch.setAttribute('aria-pressed','true');filter(ch.dataset.filter)}));
+filter('all');
+const sel=document.getElementById('cls');
+document.querySelectorAll('[data-pick]').forEach(a=>a.addEventListener('click',()=>{sel.value=a.dataset.pick;}));
+document.getElementById('bookForm').addEventListener('submit',e=>{e.preventDefault();
+const name=document.getElementById('name').value.trim(),phone=document.getElementById('phone').value.trim(),cls=sel.value,date=document.getElementById('date').value,box=document.getElementById('confirm');
+if(!name||!phone||!cls||!date){box.className='confirm show';box.style.background='#fdecea';box.style.borderColor='#b3261e';box.textContent='Fill in name, phone, class, and date so the studio can confirm you.';return;}
+box.className='confirm show';box.style.background='';box.style.borderColor='';
+box.innerHTML='<strong>Request received (demo).</strong><br>'+name+' — '+cls+' on '+date+'. The studio would text '+phone+' to confirm. Nothing was sent in this mockup.';});
+</script>
+</body></html>

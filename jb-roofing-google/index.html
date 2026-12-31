@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JB Roofing &amp; Gutters — Ankeny, Iowa | Roofing, Gutters, Siding, Windows</title>
+<meta name="description" content="Locally owned roofing in Central Iowa for 20+ years. Owens Corning Preferred, BBB A+ accredited since 2018. Free inspections. Call (515) 554-1964.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Archivo+Narrow:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0b2340; --navy2:#102f55; --red:#c1272d; --red-d:#9c1e24;
+  --paper:#ffffff; --wash:#f2f5f9; --line:#d7dee8; --ink:#16283f; --muted:#5a6b80;
+  --ease-out:cubic-bezier(0.23,1,0.32,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Archivo",system-ui,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img,svg{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.cond{font-family:"Archivo Narrow","Archivo",sans-serif}
+.num{font-variant-numeric:tabular-nums}
+
+/* ---------- utility bar ---------- */
+.utility{background:var(--navy);color:#c9d6e8;font-size:12.5px;letter-spacing:.02em}
+.utility .wrap{display:flex;align-items:center;gap:26px;min-height:38px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.utility .u-item{display:flex;align-items:center;gap:7px;white-space:nowrap}
+.utility .dot{width:6px;height:6px;background:var(--red);flex:none}
+.utility .spacer{flex:1}
+.utility a{color:#fff;font-weight:700}
+.utility a:hover{text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- header ---------- */
+header{border-bottom:3px solid var(--navy);background:#fff;position:sticky;top:0;z-index:50}
+.header-in{display:flex;align-items:center;gap:34px;min-height:78px}
+.logo{display:flex;align-items:center;gap:13px;flex:none}
+.logo-mark{width:52px;height:52px;background:var(--red);color:#fff;display:grid;place-items:center;font-weight:900;font-size:24px;letter-spacing:-.02em;position:relative}
+.logo-mark::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:var(--navy)}
+.logo-name{line-height:1.02}
+.logo-name b{display:block;font-size:21px;font-weight:900;letter-spacing:.01em;color:var(--navy);text-transform:uppercase}
+.logo-name span{display:block;font-family:"Archivo Narrow",sans-serif;font-size:13.5px;font-weight:600;letter-spacing:.32em;color:var(--red);text-transform:uppercase;margin-top:3px}
+nav.main{display:flex;gap:30px;margin-left:auto}
+nav.main a{font-family:"Archivo Narrow",sans-serif;font-size:17px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);padding:6px 0;border-bottom:3px solid transparent;transition:border-color .18s var(--ease-out),color .18s var(--ease-out)}
+nav.main a:hover{border-color:var(--red);color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:16px;padding:14px 24px;border:2px solid var(--navy);cursor:pointer;transition:transform .16s var(--ease-out),background .18s var(--ease-out),color .18s var(--ease-out)}
+.btn:active{transform:scale(.97)}
+.btn-red{background:var(--red);border-color:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-d);border-color:var(--red-d)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy2)}
+.btn-ghost{background:transparent;color:var(--navy)}
+.btn-ghost:hover{background:var(--navy);color:#fff}
+.header-call{flex:none}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:
+  linear-gradient(var(--wash) 1px,transparent 1px) 0 0/100% 44px,
+  #fff;border-bottom:1px solid var(--line);overflow:hidden}
+.hero .wrap>*{min-width:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(340px,.75fr);gap:56px;padding-top:46px;padding-bottom:54px;position:relative;z-index:2}
+.kicker{display:flex;align-items:center;gap:12px;font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.3em;text-transform:uppercase;font-size:14px;color:var(--red)}
+.kicker::before{content:"";width:38px;height:3px;background:var(--red)}
+h1{font-size:clamp(44px,5.2vw,70px);line-height:.98;font-weight:900;letter-spacing:-.015em;color:var(--navy);text-transform:uppercase;margin:20px 0 0;font-stretch:110%}
+h1 .thin{display:block;font-weight:400;color:var(--muted)}
+h1 .red{color:var(--red)}
+.lede{font-size:18.5px;line-height:1.55;color:#33465e;max-width:34em;margin-top:22px}
+.lede b{color:var(--navy)}
+
+/* review ledger */
+.ledger{margin-top:38px;border:2px solid var(--navy);background:#fff;box-shadow:8px 8px 0 var(--navy)}
+.ledger-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;background:var(--navy);color:#fff;padding:12px 18px}
+.ledger-head b{font-family:"Archivo Narrow",sans-serif;letter-spacing:.26em;text-transform:uppercase;font-size:15px}
+.ledger-head span{font-size:12.5px;color:#b9cadd;letter-spacing:.04em;text-align:right}
+.ledger-body{padding:20px 18px 16px}
+.bar-row{display:grid;grid-template-columns:150px 1fr 92px;align-items:center;gap:14px;padding:9px 0}
+.bar-row + .bar-row{border-top:1px dashed var(--line)}
+.bar-label{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:15px;color:var(--navy);line-height:1.15}
+.bar-label small{display:block;font-family:"Archivo",sans-serif;font-weight:500;letter-spacing:0;text-transform:none;font-size:12px;color:var(--muted);margin-top:2px}
+.bar-track{height:22px;background:var(--wash);border:1px solid var(--line);position:relative;overflow:hidden}
+.bar-fill{position:absolute;inset:0;transform-origin:left center;transform:scaleX(var(--w));animation:barIn .9s var(--ease-out) both}
+@keyframes barIn{from{transform:scaleX(0)}}
+.bar-fill.navy{background:repeating-linear-gradient(-45deg,var(--navy) 0 10px,var(--navy2) 10px 20px)}
+.bar-fill.red{background:var(--red)}
+.bar-fill.grey{background:#c3cedd}
+.bar-val{text-align:right;font-weight:900;font-size:24px;color:var(--navy);line-height:1}
+.bar-val small{display:block;font-size:11.5px;font-weight:600;color:var(--muted);margin-top:3px;letter-spacing:.05em}
+.bar-val.red{color:var(--red)}
+.ledger-foot{border-top:2px solid var(--navy);padding:13px 18px;display:flex;gap:14px;align-items:center;background:var(--wash)}
+.ledger-foot .big{font-size:30px;font-weight:900;color:var(--red);line-height:1;flex:none}
+.ledger-foot p{font-size:14.5px;line-height:1.45;color:#33465e}
+.ledger-foot p b{color:var(--navy)}
+
+/* quote form */
+.quote-card{background:#fff;border:2px solid var(--navy);border-top:10px solid var(--red);box-shadow:8px 8px 0 rgba(11,35,64,.14);align-self:start;position:sticky;top:104px}
+.quote-card .qc-head{padding:22px 24px 0}
+.qc-head .tag{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.28em;text-transform:uppercase;font-size:13px;color:var(--red)}
+.qc-head h2{font-size:30px;font-weight:900;text-transform:uppercase;color:var(--navy);line-height:1.05;margin-top:7px}
+.qc-head p{font-size:14.5px;color:var(--muted);line-height:1.5;margin-top:8px}
+.qc-head p a{color:var(--navy);font-weight:700;white-space:nowrap}
+form.quote{padding:18px 24px 24px;display:grid;gap:13px}
+.field label{display:block;font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:13px;color:var(--navy);margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #b9c6d8;padding:12px 13px;border-radius:0;transition:border-color .16s var(--ease-out),box-shadow .16s var(--ease-out)}
+.field textarea{resize:vertical;min-height:76px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--navy);box-shadow:3px 3px 0 var(--red)}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+form.quote .btn{width:100%;font-size:16.5px;letter-spacing:.1em;padding:16px 10px;white-space:nowrap}
+.form-note{font-size:12.5px;color:var(--muted);line-height:1.45;text-align:center}
+.confirm{display:none;padding:24px}
+.confirm.show{display:block}
+.confirm .check{width:52px;height:52px;border:3px solid var(--navy);display:grid;place-items:center;margin-bottom:16px}
+.confirm h3{font-size:24px;font-weight:900;text-transform:uppercase;color:var(--navy)}
+.confirm p{font-size:15px;line-height:1.55;color:#33465e;margin-top:9px}
+.confirm .recap{border:1px dashed #b9c6d8;background:var(--wash);padding:14px 16px;margin-top:16px;font-size:14.5px;line-height:1.7}
+.confirm .recap b{color:var(--navy)}
+.confirm .btn{margin-top:18px;width:100%}
+
+/* ---------- trust strip ---------- */
+.trust{border-bottom:1px solid var(--line);background:#fff}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.trust-item{padding:26px 24px;border-left:1px solid var(--line)}
+.trust-item:first-child{border-left:none;padding-left:0}
+.trust-item .t-big{font-size:27px;font-weight:900;color:var(--navy);line-height:1.05;text-transform:uppercase}
+.trust-item .t-big em{font-style:normal;color:var(--red)}
+.trust-item p{font-size:13.5px;color:var(--muted);line-height:1.45;margin-top:6px}
+
+/* ---------- sections ---------- */
+section{padding:76px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;margin-bottom:36px}
+.sec-head .kicker{margin-bottom:14px}
+.sec-head h2{font-size:clamp(34px,4vw,52px);font-weight:900;text-transform:uppercase;color:var(--navy);line-height:1;letter-spacing:-.01em}
+.sec-head h2 .red{color:var(--red)}
+.sec-head .side{max-width:36ch;font-size:15.5px;line-height:1.55;color:var(--muted);padding-bottom:4px}
+
+/* services table */
+.svc-table{border-top:3px solid var(--navy)}
+.svc-row{display:grid;grid-template-columns:74px 1.1fr 1.6fr 170px;gap:26px;align-items:center;padding:24px 14px;border-bottom:1px solid var(--line);transition:background .18s var(--ease-out)}
+.svc-row:hover{background:var(--wash)}
+.svc-no{font-family:"Archivo Narrow",sans-serif;font-weight:700;font-size:19px;color:var(--red);letter-spacing:.08em}
+.svc-name{font-size:23px;font-weight:800;text-transform:uppercase;color:var(--navy);line-height:1.12}
+.svc-desc{font-size:15px;line-height:1.55;color:#44586f}
+.svc-cta{justify-self:end;font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:15px;color:var(--navy);border:2px solid var(--navy);padding:11px 18px;transition:background .16s var(--ease-out),color .16s var(--ease-out),transform .16s var(--ease-out);white-space:nowrap}
+.svc-cta:hover{background:var(--red);border-color:var(--red);color:#fff}
+.svc-cta:active{transform:scale(.97)}
+.svc-note{margin-top:20px;font-size:15px;color:#33465e}
+.svc-note b{color:var(--red)}
+
+/* quote band */
+.quote-band{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.quote-band::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(-45deg,transparent 0 46px,rgba(255,255,255,.035) 46px 48px)}
+.quote-band .wrap{position:relative;display:grid;grid-template-columns:auto 1fr auto;gap:44px;align-items:center}
+.qmark{font-size:120px;font-weight:900;color:var(--red);line-height:.7;font-family:"Archivo",sans-serif}
+blockquote{font-size:clamp(24px,3vw,36px);font-weight:700;line-height:1.3;letter-spacing:-.005em}
+blockquote footer{margin-top:18px;font-family:"Archivo Narrow",sans-serif;font-size:15px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#b9cadd}
+.qstats{display:grid;gap:0;border-left:1px solid rgba(255,255,255,.25)}
+.qstat{padding:14px 0 14px 30px;border-bottom:1px solid rgba(255,255,255,.25)}
+.qstat:last-child{border-bottom:none}
+.qstat b{display:block;font-size:36px;font-weight:900;line-height:1}
+.qstat b em{font-style:normal;color:#ff8f94}
+.qstat span{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#b9cadd;font-family:"Archivo Narrow",sans-serif;font-weight:600}
+
+/* google section */
+.google-sec{background:var(--wash);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.g-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.g-card{background:#fff;border:2px solid var(--navy);padding:30px}
+.g-card.red-top{border-top:10px solid var(--red)}
+.g-card.navy-top{border-top:10px solid var(--navy)}
+.g-card h3{font-size:25px;font-weight:900;text-transform:uppercase;color:var(--navy);line-height:1.12}
+.g-card>p{font-size:15px;line-height:1.6;color:#44586f;margin-top:11px}
+.steps{margin-top:22px;border-top:2px solid var(--navy)}
+.step{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:16px 0;border-bottom:1px dashed var(--line);align-items:start}
+.step .n{width:40px;height:40px;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:900;font-size:18px}
+.step:nth-child(2) .n{background:var(--red)}
+.step b{display:block;font-size:16.5px;color:var(--navy)}
+.step p{font-size:14.5px;line-height:1.55;color:var(--muted);margin-top:3px}
+.g-card .btn{margin-top:24px;width:100%}
+.g-fine{font-size:12.5px;color:var(--muted);line-height:1.5;margin-top:12px;text-align:center}
+.reply-rows{margin-top:22px;border-top:2px solid var(--navy)}
+.reply-row{display:grid;grid-template-columns:150px 1fr;gap:18px;padding:15px 0;border-bottom:1px dashed var(--line)}
+.reply-row b{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:14.5px;color:var(--red);padding-top:2px}
+.reply-row p{font-size:14.5px;line-height:1.55;color:#44586f}
+.reply-row p b{font-family:"Archivo",sans-serif;letter-spacing:0;text-transform:none;font-size:14.5px;color:var(--navy);padding:0}
+
+/* contact / footer */
+.contact-sec{padding:70px 0 0}
+.contact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:start}
+.contact-grid h2{font-size:clamp(34px,4vw,52px);font-weight:900;text-transform:uppercase;color:var(--navy);line-height:1}
+.contact-grid h2 .red{color:var(--red)}
+.contact-grid .lede2{font-size:16.5px;line-height:1.6;color:#44586f;margin-top:16px;max-width:46ch}
+.contact-ledger{border:2px solid var(--navy);box-shadow:8px 8px 0 var(--navy);background:#fff}
+.cl-row{display:grid;grid-template-columns:130px 1fr;gap:18px;padding:17px 20px;border-bottom:1px dashed var(--line);align-items:baseline}
+.cl-row:last-child{border-bottom:none}
+.cl-row .k{font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:13.5px;color:var(--red)}
+.cl-row .v{font-size:16.5px;font-weight:600;color:var(--navy);line-height:1.45}
+.cl-row .v a:hover{color:var(--red);text-decoration:underline;text-underline-offset:3px}
+.cl-row .v small{display:block;font-weight:500;font-size:13.5px;color:var(--muted)}
+footer.site{margin-top:70px;background:var(--navy);color:#b9cadd}
+footer.site .wrap{padding-top:34px;padding-bottom:34px;display:flex;gap:30px;flex-wrap:wrap;align-items:flex-start;justify-content:space-between}
+.f-brand b{color:#fff;font-size:19px;font-weight:900;text-transform:uppercase;display:block}
+.f-brand span{font-family:"Archivo Narrow",sans-serif;letter-spacing:.3em;text-transform:uppercase;font-size:12.5px;color:#ff8f94;font-weight:600}
+.f-col{font-size:13.5px;line-height:1.75}
+.f-col b{color:#fff;font-family:"Archivo Narrow",sans-serif;letter-spacing:.2em;text-transform:uppercase;font-size:13px;display:block;margin-bottom:5px}
+.f-col a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.demo-note{border-top:1px solid rgba(255,255,255,.2);font-size:12px;line-height:1.6;color:#8fa5c0}
+.demo-note .wrap{padding-top:16px;padding-bottom:20px;display:block}
+
+/* sticky mobile bar */
+.mobile-bar{display:none}
+
+/* reveal */
+.reveal{opacity:0}
+.reveal.inview{animation:rise .65s var(--ease-out) both}
+.reveal.d1{animation-delay:.07s}.reveal.d2{animation-delay:.14s}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;animation:none}
+  .bar-fill{animation:none;transform:scaleX(var(--w))}
+  .btn,.svc-cta{transition:none}
+}
+
+/* ---------- responsive ---------- */
+@media(max-width:1020px){
+  nav.main{display:none}
+  .hero .wrap{grid-template-columns:1fr;gap:44px}
+  .quote-card{position:static;max-width:560px}
+  .trust .wrap{grid-template-columns:1fr 1fr}
+  .trust-item{border-left:none;border-top:1px solid var(--line);padding-left:0}
+  .trust-item:nth-child(-n+2){border-top:none}
+  .svc-row{grid-template-columns:56px 1fr 150px}
+  .svc-desc{grid-column:2/3}
+  .svc-cta{grid-row:1/3;grid-column:3}
+  .quote-band .wrap{grid-template-columns:1fr;gap:28px}
+  .qmark{display:none}
+  .qstats{grid-template-columns:repeat(3,1fr);border-left:none;border-top:1px solid rgba(255,255,255,.25)}
+  .qstat{padding:16px 18px 4px 0;border-bottom:none}
+  .g-grid,.contact-grid{grid-template-columns:1fr}
+  .sec-head{flex-direction:column;align-items:flex-start;gap:14px}
+}
+@media(max-width:640px){
+  .wrap{padding:0 18px}
+  .utility .u-hide{display:none}
+  .utility .wrap{gap:14px;font-size:12px}
+  .header-in{min-height:66px;gap:14px}
+  .logo-mark{width:44px;height:44px;font-size:20px}
+  .logo-name b{font-size:17px}
+  .logo-name span{font-size:11.5px;letter-spacing:.24em}
+  .header-call{padding:11px 16px;font-size:15px;margin-left:auto;white-space:nowrap}
+  .call-num{display:none}
+  .hero .wrap{padding-top:38px;padding-bottom:46px}
+  h1{font-size:42px}
+  .kicker{letter-spacing:.14em;font-size:12.5px}
+  .lede{font-size:16.5px}
+  .bar-row{grid-template-columns:104px 1fr 66px;gap:10px}
+  .bar-label{font-size:13.5px}
+  .bar-val{font-size:20px}
+  .ledger{box-shadow:5px 5px 0 var(--navy)}
+  .ledger-head{flex-direction:column;align-items:flex-start;gap:3px}
+  .ledger-head span{text-align:left}
+  .quote-card{box-shadow:5px 5px 0 rgba(11,35,64,.14)}
+  .field-row{grid-template-columns:1fr}
+  section{padding:54px 0}
+  .trust .wrap{grid-template-columns:1fr 1fr}
+  .trust-item .t-big{font-size:21px}
+  .svc-row{grid-template-columns:44px 1fr;gap:8px 14px;padding:20px 4px}
+  .svc-desc{grid-column:2}
+  .svc-cta{grid-column:2;grid-row:auto;justify-self:start;margin-top:6px}
+  .svc-name{font-size:20px}
+  .qstats{grid-template-columns:1fr 1fr 1fr}
+  .qstat b{font-size:27px}
+  .g-card{padding:24px 20px}
+  .reply-row{grid-template-columns:1fr;gap:5px}
+  .cl-row{grid-template-columns:96px 1fr;padding:15px 16px}
+  body{padding-bottom:64px}
+  .mobile-bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;border-top:3px solid var(--navy)}
+  .mobile-bar a{display:flex;align-items:center;justify-content:center;gap:8px;padding:17px 6px;font-family:"Archivo Narrow",sans-serif;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:15.5px;white-space:nowrap}
+  .mobile-bar .mb-call{background:#fff;color:var(--navy)}
+  .mobile-bar .mb-quote{background:var(--red);color:#fff}
+  .mobile-bar a:active{transform:scale(.98)}
+}
+@media(max-width:380px){
+  h1{font-size:37px}
+  .bar-row{grid-template-columns:92px 1fr 58px}
+  .trust .wrap{grid-template-columns:1fr}
+  .trust-item:nth-child(2){border-top:1px solid var(--line)}
+  .header-call{display:none}
+  .qstats{grid-template-columns:1fr}
+  .qstat{padding:12px 0 0}
+}
+</style>
+</head>
+<body>
+
+<div class="utility">
+  <div class="wrap">
+    <span class="u-item"><span class="dot"></span>1410 SE Cortina Dr Ste 108, Ankeny, IA 50021</span>
+    <span class="u-item u-hide"><span class="dot"></span>BBB A+ accredited since 2018</span>
+    <span class="u-item u-hide"><span class="dot"></span>Owens Corning Preferred</span>
+    <span class="spacer"></span>
+    <span class="u-item"><a href="mailto:office@jbroofingiowa.com">office@jbroofingiowa.com</a></span>
+    <span class="u-item"><a href="tel:+15155541964">(515) 554-1964</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap header-in">
+    <a class="logo" href="#top" aria-label="JB Roofing and Gutters home">
+      <span class="logo-mark">JB</span>
+      <span class="logo-name"><b>JB Roofing</b><span>&amp; Gutters</span></span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#google">Google</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-red header-call" href="tel:+15155541964">Call<span class="call-num">&nbsp;(515) 554-1964</span></a>
+  </div>
+</header>
+
+<main id="top">
+<!-- ================= HERO ================= -->
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <p class="kicker reveal inview">Ankeny &middot; Central Iowa &middot; 20+ Years</p>
+      <h1 class="reveal inview d1">Roofing done right.<span class="thin">The record</span>proves <span class="red">it.</span></h1>
+      <p class="lede reveal inview d2">JB Roofing &amp; Gutters is <b>locally owned</b> and has served Central Iowa for <b>more than 20 years</b> — roof installation, replacement and repair, storm damage, gutters, siding and windows. <b>Free inspections</b>, straight answers, work scheduled around you.</p>
+
+      <div class="ledger reveal" id="ledger">
+        <div class="ledger-head">
+          <b>The Review Ledger</b>
+          <span>Where the proof sits today</span>
+        </div>
+        <div class="ledger-body">
+          <div class="bar-row">
+            <div class="bar-label">GuildQuality<small>Verified customer reviews</small></div>
+            <div class="bar-track"><div class="bar-fill navy" style="--w:.31"></div></div>
+            <div class="bar-val num">206<small>4.9 average</small></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-label">Google<small>What searchers see first</small></div>
+            <div class="bar-track"><div class="bar-fill red" style="--w:.05"></div></div>
+            <div class="bar-val red num">33<small>4.8 average</small></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-label">Bakeris<small>Nearby competitor, Google</small></div>
+            <div class="bar-track"><div class="bar-fill grey" style="--w:1"></div></div>
+            <div class="bar-val num" style="color:#5a6b80">664<small>Google reviews</small></div>
+          </div>
+        </div>
+        <div class="ledger-foot">
+          <span class="big num">173</span>
+          <p><b>reviews of proven work</b> are sitting where Google searchers never see them. Same crew, same quality — the count just has to catch up. <b>204 of 206</b> GuildQuality customers say they would recommend JB.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- quote form -->
+    <div class="quote-card reveal inview d1" id="quote">
+      <div id="formWrap">
+        <div class="qc-head">
+          <p class="tag">Free Inspection</p>
+          <h2>Get a quote</h2>
+          <p>Tell us what the roof is doing. We will call back to schedule — or reach us now at <a href="tel:+15155541964">(515) 554-1964</a>.</p>
+        </div>
+        <form class="quote" id="quoteForm" novalidate>
+          <div class="field">
+            <label for="qName">Name</label>
+            <input id="qName" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <label for="qPhone">Phone</label>
+            <input id="qPhone" name="phone" type="tel" autocomplete="tel" placeholder="(515) 000-0000" required>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="qService">Service</label>
+              <select id="qService" name="service" required>
+                <option value="">Select…</option>
+                <option>Roof installation</option>
+                <option>Roof replacement</option>
+                <option>Roof repair</option>
+                <option>Storm damage</option>
+                <option>Commercial roofing</option>
+                <option>Gutters &amp; gutter guards</option>
+                <option>Siding</option>
+                <option>Windows</option>
+                <option>Free inspection</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="qDate">Preferred date</label>
+              <input id="qDate" name="date" type="date">
+            </div>
+          </div>
+          <div class="field">
+            <label for="qNotes">Notes</label>
+            <textarea id="qNotes" name="notes" placeholder="Leak over the garage, shingles in the yard after the storm, age of roof if you know it…"></textarea>
+          </div>
+          <button class="btn btn-red" type="submit">Request my free inspection</button>
+          <p class="form-note">No obligation. Prefer email? <a href="mailto:office@jbroofingiowa.com" style="color:var(--navy);font-weight:700">office@jbroofingiowa.com</a></p>
+        </form>
+      </div>
+      <div class="confirm" id="confirmBox" role="status" aria-live="polite">
+        <div class="check" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 12.5 9.5 18 20 6" stroke="#c1272d" stroke-width="3.2" stroke-linecap="square"/></svg>
+        </div>
+        <h3>Request received</h3>
+        <p id="confirmText">Thanks — JB Roofing &amp; Gutters will call to confirm your inspection time.</p>
+        <div class="recap" id="confirmRecap"></div>
+        <p style="font-size:13px;color:var(--muted)">Demo mockup: this form shows the confirmation a customer would see. Nothing was sent.</p>
+        <button class="btn btn-ghost" id="confirmReset" type="button">Send another request</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= TRUST ================= -->
+<div class="trust">
+  <div class="wrap">
+    <div class="trust-item reveal"><div class="t-big">20<em>+</em> Years</div><p>Locally owned, serving Central Iowa homes and businesses.</p></div>
+    <div class="trust-item reveal d1"><div class="t-big">BBB <em>A+</em></div><p>Accredited with the Better Business Bureau since 2018.</p></div>
+    <div class="trust-item reveal d2"><div class="t-big">Owens Corning</div><p>Preferred contractor — materials and installation held to the manufacturer&rsquo;s standard.</p></div>
+    <div class="trust-item reveal"><div class="t-big">Free <em>Inspections</em></div><p>Know where your roof stands before you spend a dollar on it.</p></div>
+  </div>
+</div>
+
+<!-- ================= SERVICES ================= -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="kicker">Services</p>
+        <h2>One crew.<br>Roof to <span class="red">gutter.</span></h2>
+      </div>
+      <p class="side">Every job below starts the same way: a free inspection and a straight read on what the house actually needs. Pick a row and the quote form fills itself in.</p>
+    </div>
+
+    <div class="svc-table reveal">
+      <div class="svc-row">
+        <span class="svc-no num">01</span>
+        <span class="svc-name">Roof Installation</span>
+        <p class="svc-desc">New roofs for new builds and additions, installed to Owens Corning Preferred standards.</p>
+        <a class="svc-cta" href="#quote" data-service="Roof installation">Get a quote</a>
+      </div>
+      <div class="svc-row">
+        <span class="svc-no num">02</span>
+        <span class="svc-name">Roof Replacement</span>
+        <p class="svc-desc">Full tear-off and replacement when the old roof has given all it has. Honest call on repair vs. replace first.</p>
+        <a class="svc-cta" href="#quote" data-service="Roof replacement">Get a quote</a>
+      </div>
+      <div class="svc-row">
+        <span class="svc-no num">03</span>
+        <span class="svc-name">Roof Repair</span>
+        <p class="svc-desc">Leaks, lifted shingles, flashing and vent issues — fixed at the source, not patched over.</p>
+        <a class="svc-cta" href="#quote" data-service="Roof repair">Get a quote</a>
+      </div>
+      <div class="svc-row">
+        <span class="svc-no num">04</span>
+        <span class="svc-name">Storm Damage</span>
+        <p class="svc-desc">Hail and wind damage inspected and documented, so you know exactly what the storm did to the roof.</p>
+        <a class="svc-cta" href="#quote" data-service="Storm damage">Get a quote</a>
+      </div>
+      <div class="svc-row">
+        <span class="svc-no num">05</span>
+        <span class="svc-name">Commercial Roofing</span>
+        <p class="svc-desc">Roofing for Central Iowa businesses, scheduled around your operation, not the other way around.</p>
+        <a class="svc-cta" href="#quote" data-service="Commercial roofing">Get a quote</a>
+      </div>
+      <div class="svc-row">
+        <span class="svc-no num">06</span>
+        <span class="svc-name">Gutters &amp; Guards</span>
+        <p class="svc-desc">Gutter installation and gutter guards that move water away from the house and keep debris out.</p>
+        <a class="svc-cta" href="#quote" data-service="Gutters & gutter guards">Get a quote</a>
+      </div>
+      <div class="svc-row">
+        <span class="svc-no num">07</span>
+        <span class="svc-name">Siding</span>
+        <p class="svc-desc">Siding work that finishes the exterior and protects what the roof already covers.</p>
+        <a class="svc-cta" href="#quote" data-service="Siding">Get a quote</a>
+      </div>
+      <div class="svc-row">
+        <span class="svc-no num">08</span>
+        <span class="svc-name">Windows</span>
+        <p class="svc-desc">Window replacement handled by the same local crew that stands behind the roof.</p>
+        <a class="svc-cta" href="#quote" data-service="Windows">Get a quote</a>
+      </div>
+    </div>
+    <p class="svc-note reveal">Not sure which row you are? <b>Start with the free inspection</b> — call <a href="tel:+15155541964" style="font-weight:700;color:var(--navy)">(515) 554-1964</a> and we will sort it out on the roof, not over the phone.</p>
+  </div>
+</section>
+
+<!-- ================= QUOTE / REVIEWS ================= -->
+<section class="quote-band" id="reviews" style="padding:70px 0">
+  <div class="wrap">
+    <div class="qmark" aria-hidden="true">&ldquo;</div>
+    <blockquote class="reveal">
+      JB Roofing is top-notch! Joe and Jenn work to get responses, schedulings and work completed on your schedule
+      <footer>Verified customer review &middot; GuildQuality</footer>
+    </blockquote>
+    <div class="qstats reveal d1">
+      <div class="qstat"><b class="num">4.9<em>/5</em></b><span>GuildQuality average</span></div>
+      <div class="qstat"><b class="num">206</b><span>GuildQuality reviews</span></div>
+      <div class="qstat"><b class="num">204</b><span>Would recommend JB</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GOOGLE ================= -->
+<section class="google-sec" id="google">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <p class="kicker">The Google Fix</p>
+        <h2>Move the proof<br>where people <span class="red">search.</span></h2>
+      </div>
+      <p class="side">Homeowners compare roofers on Google first. JB&rsquo;s 4.8 stars there are real — there just are not enough of them yet. Here is the system that closes the gap, one finished job at a time.</p>
+    </div>
+
+    <div class="g-grid">
+      <div class="g-card red-top reveal">
+        <h3>Route every happy customer to Google</h3>
+        <p>After each completed job, the customer gets one short message with one tap straight to JB&rsquo;s Google review form. No searching, no hunting for the right listing — the link lands on the review box.</p>
+        <div class="steps">
+          <div class="step"><span class="n num">1</span><div><b>Job finished, walkthrough done</b><p>The ask goes out while the work is fresh — same day, while the new roof is still the topic at the dinner table.</p></div></div>
+          <div class="step"><span class="n num">2</span><div><b>One text or email, one link</b><p>A short thank-you from JB with a direct Google review link. Every customer gets the same ask — no filtering, no incentives, nothing against Google&rsquo;s rules.</p></div></div>
+          <div class="step"><span class="n num">3</span><div><b>One gentle reminder</b><p>If there is no review after a few days, a single follow-up. Then it stops. Happy customers say it in their own words.</p></div></div>
+        </div>
+        <a class="btn btn-red" href="#quote">Worked with JB? Review us on Google</a>
+        <p class="g-fine">Button points to JB&rsquo;s Google review form once the profile link is wired in.</p>
+      </div>
+
+      <div class="g-card navy-top reveal d1">
+        <h3>Every review gets an answer</h3>
+        <p>A review count only works if the profile looks alive. JB replies to every Google review — the five-stars and the hard ones — so the next homeowner sees an owner who shows up.</p>
+        <div class="reply-rows">
+          <div class="reply-row"><b>Thank</b><p><b>By name, for the specific job.</b> &ldquo;Thanks for trusting us with the replacement&rdquo; beats a copy-paste &ldquo;thanks for the review&rdquo; every time.</p></div>
+          <div class="reply-row"><b>Confirm</b><p><b>Name what was done.</b> Roof, gutters, storm repair — the reply quietly tells the next reader what JB actually does.</p></div>
+          <div class="reply-row"><b>Invite</b><p><b>Leave the door open.</b> Inspections, gutter checks, the next project — every reply ends with a reason to call (515) 554-1964.</p></div>
+          <div class="reply-row"><b>Own it</b><p><b>Concerns answered in public, fixed in private.</b> A calm reply plus a direct phone number turns a bad review into proof JB stands behind the work.</p></div>
+        </div>
+        <a class="btn btn-navy" href="tel:+15155541964">Talk to JB — (515) 554-1964</a>
+        <p class="g-fine">Replies written in JB&rsquo;s voice, approved by Joe and Jenn before anything posts.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact-sec" id="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="reveal">
+        <p class="kicker">Contact</p>
+        <h2 style="margin-top:14px">Get eyes<br>on your <span class="red">roof.</span></h2>
+        <p class="lede2">Free inspection, straight answer, no pressure. Serving Ankeny and Central Iowa for more than 20 years — the same local crew the 206 GuildQuality reviews are talking about.</p>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:28px">
+          <a class="btn btn-red" href="#quote">Request a free inspection</a>
+          <a class="btn btn-ghost" href="tel:+15155541964">Call<span class="call-num">&nbsp;(515) 554-1964</span></a>
+        </div>
+      </div>
+      <div class="contact-ledger reveal d1">
+        <div class="cl-row"><span class="k">Office</span><span class="v">1410 SE Cortina Dr Ste 108<small>Ankeny, IA 50021</small></span></div>
+        <div class="cl-row"><span class="k">Phone</span><span class="v"><a href="tel:+15155541964">(515) 554-1964</a></span></div>
+        <div class="cl-row"><span class="k">Email</span><span class="v"><a href="mailto:office@jbroofingiowa.com">office@jbroofingiowa.com</a></span></div>
+        <div class="cl-row"><span class="k">Area</span><span class="v">Ankeny &amp; Central Iowa<small>Locally owned for 20+ years</small></span></div>
+        <div class="cl-row"><span class="k">Standing</span><span class="v">Owens Corning Preferred<small>BBB A+ accredited since 2018</small></span></div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site">
+    <div class="wrap">
+      <div class="f-brand"><b>JB Roofing</b><span>&amp; Gutters</span></div>
+      <div class="f-col"><b>Services</b>Roof installation &amp; replacement<br>Roof repair &amp; storm damage<br>Commercial roofing<br>Gutters, siding &amp; windows</div>
+      <div class="f-col"><b>Contact</b>1410 SE Cortina Dr Ste 108<br>Ankeny, IA 50021<br><a href="tel:+15155541964">(515) 554-1964</a><br><a href="mailto:office@jbroofingiowa.com">office@jbroofingiowa.com</a></div>
+      <div class="f-col"><b>The Record</b>GuildQuality 4.9 &middot; 206 reviews<br>204 would recommend<br>Google 4.8 &middot; 33 reviews<br>BBB A+ since 2018</div>
+    </div>
+    <div class="demo-note">
+      <div class="wrap">Demo mockup prepared for JB Roofing &amp; Gutters. Layout, graphics and any imagery are illustrative placeholders for design review — final photography and the live Google review link to be supplied/confirmed by the business before launch. Review figures shown: GuildQuality 206 reviews at 4.9 (204 would recommend), Google 33 reviews at 4.8, nearby competitor Bakeris 664 Google reviews.</div>
+    </div>
+  </footer>
+</section>
+</main>
+
+<div class="mobile-bar">
+  <a class="mb-call" href="tel:+15155541964">Call JB</a>
+  <a class="mb-quote" href="#quote">Free Inspection</a>
+</div>
+
+<script>
+(function(){
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var io = ('IntersectionObserver' in window && !reduced) ? new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('inview'); io.unobserve(e.target); } });
+  },{threshold:.18}) : null;
+  document.querySelectorAll('.reveal:not(.inview), #ledger').forEach(function(el){
+    var r = el.getBoundingClientRect();
+    if(!io || r.top < window.innerHeight * 0.92){ el.classList.add('inview'); }
+    else { io.observe(el); }
+  });
+
+  // service rows prefill the quote form
+  var serviceSel = document.getElementById('qService');
+  document.querySelectorAll('[data-service]').forEach(function(a){
+    a.addEventListener('click', function(){
+      var v = a.getAttribute('data-service');
+      for(var i=0;i<serviceSel.options.length;i++){
+        if(serviceSel.options[i].text.replace(/\s+/g,' ').trim() === v){ serviceSel.selectedIndex = i; break; }
+      }
+    });
+  });
+
+  // date floor = today
+  var dateInput = document.getElementById('qDate');
+  var today = new Date(); today.setMinutes(today.getMinutes() - today.getTimezoneOffset());
+  dateInput.min = today.toISOString().slice(0,10);
+
+  var form = document.getElementById('quoteForm');
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var name = document.getElementById('qName').value.trim();
+    var phone = document.getElementById('qPhone').value.trim();
+    var service = serviceSel.value;
+    var date = dateInput.value;
+    var notes = document.getElementById('qNotes').value.trim();
+    var missing = [];
+    if(!name) missing.push('your name');
+    if(!phone) missing.push('a phone number');
+    if(!service) missing.push('a service');
+    if(missing.length){
+      alert('Almost there — add ' + missing.join(', ') + ' so JB can call you back.');
+      return;
+    }
+    var dateText = date ? new Date(date + 'T12:00:00').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'}) : 'First available';
+    document.getElementById('confirmText').textContent =
+      'Thanks, ' + name.split(' ')[0] + ' — JB Roofing & Gutters will call ' + phone + ' to confirm your inspection time.';
+    document.getElementById('confirmRecap').innerHTML =
+      '<b>Service:</b> ' + service + '<br><b>Preferred date:</b> ' + dateText +
+      (notes ? '<br><b>Notes:</b> ' + notes.replace(/</g,'&lt;') : '');
+    document.getElementById('formWrap').style.display = 'none';
+    document.getElementById('confirmBox').classList.add('show');
+    document.getElementById('quote').scrollIntoView({behavior: reduced ? 'auto' : 'smooth', block:'center'});
+  });
+  document.getElementById('confirmReset').addEventListener('click', function(){
+    form.reset();
+    document.getElementById('confirmBox').classList.remove('show');
+    document.getElementById('formWrap').style.display = '';
+  });
+})();
+</script>
+</body>
+</html>
