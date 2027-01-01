@@ -8,7 +8,7 @@
 html{scroll-behavior:auto}body{font-family:Archivo,system-ui,sans-serif;background:#0a0908;color:var(--bone);overflow-x:hidden}
 ::selection{background:var(--red);color:#fff}
 .journey{position:relative;height:600svh;background:#0a0908}
-.stage{position:sticky;top:0;height:100svh;min-height:540px;overflow:hidden;isolation:isolate}
+.stage{position:sticky;top:0;height:100svh;min-height:min(540px,100svh);overflow:hidden;isolation:isolate}
 #gl{position:absolute;inset:0;z-index:2;opacity:0;transition:opacity .45s var(--ease)} .stage.glready #gl{opacity:1} #gl{width:100%;height:100%;display:block}
 .stage::after{content:"";position:absolute;inset:0;z-index:5;pointer-events:none;opacity:.3;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E")}
 .vignette{position:absolute;inset:0;z-index:4;pointer-events:none;background:radial-gradient(ellipse 95% 85% at 50% 42%,transparent 50%,rgba(0,0,0,.68) 100%)}
@@ -113,7 +113,7 @@ h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .swatches{display:flex;gap:10px;flex-wrap:wrap}
 .swatches button{width:58px;height:26px;border:2px solid transparent;cursor:pointer;transform:rotate(-2deg);padding:0}
 .swatches button[aria-pressed="true"]{border-color:var(--bone);outline:2px solid var(--red);outline-offset:2px}
-.shop input[type=text]{width:100%;background:#0a0908;color:var(--bone);border:1px solid rgba(232,224,208,.35);padding:15px 16px;font-family:var(--mono);font-size:14px}
+.shop input[type=text]{width:100%;background:#0a0908;color:var(--bone);border:1px solid rgba(232,224,208,.35);padding:15px 16px;font-family:var(--mono);font-size:16px}
 .qty{display:flex;align-items:center;gap:18px;font-family:var(--mono);font-size:18px}
 .qty button{width:44px;height:44px;background:none;color:var(--bone);border:1px solid rgba(232,224,208,.4);font-size:20px;cursor:pointer}
 .stamp{display:inline-block;margin-top:34px;background:linear-gradient(180deg,#ddd4c1,#9d927c 52%,#c6bca4);color:var(--ink);border:0;padding:17px 26px 15px;transform:rotate(-2deg);font-family:var(--mono);font-weight:700;letter-spacing:.13em;text-transform:uppercase;font-size:15px;cursor:pointer;clip-path:polygon(2% 8%,97% 0,100% 82%,94% 100%,3% 96%,0 22%);transition:transform 160ms var(--ease)}
@@ -175,6 +175,7 @@ html{scroll-padding-top:76px}section[id],.journey[id],.cart[id]{scroll-margin-to
  .foot{padding-bottom:104px}
 }
 @media(max-width:430px){.guide .brand span{display:none}.tabs a{padding:10px 7px}}
+@media(max-width:700px){.guide{backdrop-filter:none;background:rgba(10,9,8,.96)}.tabs a{min-height:44px;display:flex;align-items:center}.stage::after{display:none}}
 @media(prefers-reduced-motion:reduce){.cartbar{transition:none}.tabs a{transition:none}}
 
 .brandShort{display:none}
@@ -332,12 +333,13 @@ async function bootGL(){if(glStarted)return;glStarted=true;
     import('three/addons/geometries/RoundedBoxGeometry.js')]);
   await import('./tex.js');
   start();
- }catch(e){loadTxt.textContent='3D unavailable — shop below';console.error(e);}}
+ }catch(e){loadTxt.textContent='3D unavailable — shop below';document.getElementById('build').style.height='100svh';console.error(e);}}
 const stageEl=document.querySelector('.stage'),loadTxt=document.getElementById('loadTxt');
 setTimeout(()=>{if(!stageEl.classList.contains('glready'))loadTxt.textContent='Still loading — scroll, the shop is below';},6000);
 const glWatch=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){glWatch.disconnect();bootGL();}},{rootMargin:'600px'});
 glWatch.observe(document.getElementById('build'));
-if('requestIdleCallback' in window)requestIdleCallback(()=>bootGL(),{timeout:2500});else setTimeout(bootGL,1200);
+if(navigator.connection&&(navigator.connection.saveData||/2g/.test(navigator.connection.effectiveType||''))){loadTxt.textContent='Data saver on — shop below';document.getElementById('build').style.height='100svh';}
+else if('requestIdleCallback' in window)requestIdleCallback(()=>bootGL(),{timeout:2500});else setTimeout(bootGL,1200);
 
 function start(){
 const IS_PHONE=innerWidth<700||matchMedia('(pointer:coarse)').matches&&innerWidth<900;
@@ -606,7 +608,7 @@ function applyProgress(p,t){
     m.material.opacity=o;m.visible=o>0.004&&draw>0;
     if(i===0&&p<0.57)m.material.clippingPlanes=[floodPlane];else m.material.clippingPlanes=null;
     woodAmt+=o*colorways[i].wood;});
-  steelBar.material.opacity=1-flood*0.999;
+  steelBar.material.opacity=1-flood*0.999;steelBar.visible=draw>0&&flood<0.999;steelBar.castShadow=steelBar.visible;
   if(p>=0.74){steelBar.material.opacity=0;}
   woodMat.opacity=clamp01(woodAmt);
   parts.woods.forEach(w=>w.visible=woodMat.opacity>0.004);
@@ -649,7 +651,7 @@ function applyProgress(p,t){
     dustGeo.attributes.position.needsUpdate=true;}
 }
 let px=0,py=0,tx=0,ty=0;
-addEventListener('pointermove',e=>{tx=(e.clientX/innerWidth-0.5)*2;ty=(e.clientY/innerHeight-0.5)*2;});
+addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;tx=(e.clientX/innerWidth-0.5)*2;ty=(e.clientY/innerHeight-0.5)*2;});
 function resize(){const w=innerWidth,h=innerHeight;
   renderer.setSize(w,h,false);camera.aspect=w/h;
   camera.fov=w<700?50:34;
@@ -659,7 +661,7 @@ function resize(){const w=innerWidth,h=innerHeight;
 addEventListener('resize',resize);resize();
 
 const journey=document.getElementById('build');
-let progress=freezeP!==null?freezeP:0,shown=progress;
+let progress=freezeP!==null?freezeP:readScroll(),shown=progress;
 function readScroll(){const r=journey.getBoundingClientRect();
   return clamp01(-r.top/Math.max(1,r.height-innerHeight));}
 if(freezeP!==null){scrollTo(0,(journey.offsetHeight-innerHeight)*freezeP);addEventListener('load',()=>scrollTo(0,(journey.offsetHeight-innerHeight)*freezeP));}
