@@ -7,8 +7,8 @@
 *{margin:0;box-sizing:border-box}
 html{scroll-behavior:auto}body{font-family:Archivo,system-ui,sans-serif;background:#0a0908;color:var(--bone);overflow-x:hidden}
 ::selection{background:var(--red);color:#fff}
-.journey{position:relative;height:500svh;background:#0a0908}
-@media(max-width:700px){.journey{height:460svh}}
+.journey{position:relative;height:260svh;background:#0a0908}
+@media(max-width:700px){.journey{height:240svh}}
 .stage{position:sticky;top:0;height:100svh;min-height:min(540px,100svh);overflow:hidden;isolation:isolate}
 #gl{position:absolute;inset:0;z-index:2;opacity:0;transition:opacity .45s var(--ease)} .stage.glready #gl{opacity:1} #gl{width:100%;height:100%;display:block}
 .stage::after{content:"";position:absolute;inset:0;z-index:5;pointer-events:none;opacity:.3;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E")}
@@ -102,7 +102,7 @@ h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .faq summary::after{content:"+";float:right;color:#e0565c}
 .faq details[open] summary::after{content:"–"}
 .faq p{margin-top:12px;max-width:72ch}
-.shop{padding:11vh 5vw;background:#12100e;border-top:1px solid rgba(232,224,208,.14)}
+.shop{padding:7vh 5vw;background:#12100e;border-top:1px solid rgba(232,224,208,.14)}
 .shopgrid{display:grid;grid-template-columns:1.25fr .75fr;gap:5vw;margin-top:6vh;align-items:start}
 .pick{border-top:1px solid rgba(232,224,208,.22);padding:18px 0 18px 8px;cursor:pointer;display:flex;gap:14px;align-items:baseline;width:100%;background:none;color:inherit;text-align:left;font-family:inherit}
 .pick:last-of-type{border-bottom:1px solid rgba(232,224,208,.22)}
@@ -351,7 +351,7 @@ h3,h2{text-wrap:balance}.benefit p,.steps p,.faq p,.beltcopy p,.founder p,.cart 
  .poster img{height:auto;object-position:50% 50%}
  .chapter .no{font-size:10px}
  .row{padding:20px 8px}.row .go{display:inline;opacity:1;transform:none;margin-left:auto;font-size:10px;letter-spacing:.08em}
- .pick{padding:20px 12px}.pick::after{top:6px;right:10px}
+ .pick{padding:20px 12px 36px}.pick::after{top:auto;bottom:8px;right:10px}
  .swatches button{width:56px;height:38px}
  .cart .stamp{font-size:15px}
  .order::after{opacity:.55}
@@ -422,12 +422,52 @@ section[id],.journey[id],.cart[id]{scroll-margin-top:calc(var(--guideH) + var(--
 .cart .dm{padding:10px 4px}
 .row{min-height:44px}
 @media(prefers-reduced-motion:reduce){.poster{transition:none}}
+
+/* Louie simple shop: MPDS grid, type your colors */
+.products{padding:8vh 5vw 6vh}.products .k,.how .k{font-family:var(--mono);font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#e0565c;margin-bottom:14px}.products h3,.how h3{font-size:clamp(44px,7vw,96px);line-height:.9;font-weight:900;font-stretch:76%;text-transform:uppercase}
+.products .sub{font-family:var(--mono);font-size:13px;line-height:1.7;opacity:.8;margin:16px 0 26px;max-width:56ch}
+.catTabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.catTabs button{font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;background:transparent;color:var(--bone);border:1px solid rgba(232,224,208,.35);padding:13px 18px;min-height:44px;cursor:pointer;transition:background 160ms var(--ease),color 160ms var(--ease)}
+.catTabs button[aria-pressed="true"]{background:var(--bone);color:var(--ink)}
+.catTabs button:active{transform:scale(.97)}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pcard{border:1px solid rgba(232,224,208,.22);background:#14110f;display:flex;flex-direction:column;overflow:hidden}
+.pcard[hidden]{display:none}
+.part{aspect-ratio:16/11;background:radial-gradient(ellipse at 50% 78%,#3a332b,#100e0c 72%);display:grid;place-items:center;position:relative;overflow:hidden}
+.part svg{width:86%}
+.part img{width:100%;height:100%;object-fit:cover;display:block}
+.pbadge{position:absolute;top:12px;left:12px;font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;background:var(--red);color:#fff;padding:6px 9px;z-index:2}
+.pbody{padding:20px;display:flex;flex-direction:column;gap:9px;flex:1}
+.pbody h4{font-size:26px;font-weight:900;font-stretch:78%;text-transform:uppercase;line-height:1}
+.pbody p{font-size:15px;line-height:1.55;opacity:.78;flex:1}
+.pprice{font-size:30px;font-weight:900}.pprice small{font-family:var(--mono);font-size:11px;letter-spacing:.12em;opacity:.65;text-transform:uppercase}
+.pbtn{display:block;text-align:center;text-decoration:none;font-family:var(--mono);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;background:var(--bone);color:var(--ink);padding:16px 12px;min-height:50px;transition:transform 160ms var(--ease)}
+.pbtn:active{transform:scale(.97)}
+.pnote{font-family:var(--mono);font-size:11px;letter-spacing:.06em;opacity:.6;margin-top:16px;line-height:1.7}
+.beltToggle{display:flex;gap:8px}.beltToggle button{flex:1;font-family:var(--mono);font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;background:transparent;color:var(--bone);border:1px solid rgba(232,224,208,.4);padding:12px;min-height:44px;cursor:pointer}
+.beltToggle button.on{background:var(--bone);color:var(--ink)}
+.how{padding:7vh 5vw;border-top:1px solid rgba(232,224,208,.14)}
+.howGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.howGrid div{border-top:3px solid var(--red);padding-top:18px}
+.howGrid b{display:block;font-size:24px;font-weight:900;font-stretch:78%;text-transform:uppercase;margin:8px 0}
+.howGrid p{line-height:1.6;opacity:.78}.howGrid .n{font-family:var(--mono);font-size:11px;letter-spacing:.26em;color:#e0565c}
+.ideas{font-family:var(--mono);font-size:12px;line-height:1.9;letter-spacing:.05em;opacity:.75;margin-top:30px}
+.ideas a{color:var(--bone)}
+.typeField{width:100%;font:inherit;font-size:16px;color:var(--bone);background:#171310;border:1px solid rgba(232,224,208,.4);padding:16px;min-height:54px;border-radius:0}
+.typeField::placeholder{color:rgba(232,224,208,.45)}
+.typeField:focus{outline:3px solid var(--red);outline-offset:2px}
+.opt .help{font-family:var(--mono);font-size:11px;line-height:1.7;opacity:.65;margin-top:8px}
+#formMsg{font-family:var(--mono);font-size:12px;line-height:1.7;color:#ffb3b7;min-height:20px;margin:6px 0}
+.beltChoice{display:flex;gap:10px}.beltChoice button{flex:1;font-family:var(--mono);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;background:transparent;color:var(--bone);border:1px solid rgba(232,224,208,.4);padding:16px;min-height:52px;cursor:pointer}
+.beltChoice button[aria-pressed="true"]{background:var(--bone);color:var(--ink)}
+@media(max-width:700px){.pgrid{grid-template-columns:1fr 1fr;gap:12px}.pcard.beltCard{grid-column:1/-1}.pbody{padding:15px}.pbody h4{font-size:20px}.pbody p{font-size:13.5px}.howGrid{grid-template-columns:1fr}.products,.how{padding-left:20px;padding-right:20px}}
+@media(prefers-reduced-motion:reduce){.pbtn,.catTabs button{transition:none}}
 </style>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.188.0/+esm","three/addons/environments/RoomEnvironment.js":"https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/environments/RoomEnvironment.js/+esm","three/addons/geometries/RoundedBoxGeometry.js":"https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/geometries/RoundedBoxGeometry.js/+esm","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/"}}</script>
 </head><body>
 <main>
 <nav class="guide" aria-label="Page guide"><a class="brand" href="#build" style="color:inherit;text-decoration:none"><span class="brandLong">Street Strength</span><span class="brandShort">SSC</span> <b>Co</b></a><div class="tabs">
-<a href="#build" data-tab="build" class="active">Build</a><a href="#colors" data-tab="colors">Colors</a><a href="#shop" data-tab="shop">Shop</a><a href="#checkout" data-tab="checkout" class="checkoutTab">Cart <span id="navCartCount">0</span></a><a href="#faq" data-tab="faq">FAQ</a></div></nav><div class="progress" id="pageProgress" aria-hidden="true"></div>
+<a href="#shop" data-tab="shop" class="active">Shop</a><a href="#how" data-tab="how">How</a><a href="#checkout" data-tab="checkout" class="checkoutTab">Cart <span id="navCartCount">0</span></a><a href="#faq" data-tab="faq">FAQ</a></div></nav><div class="progress" id="pageProgress" aria-hidden="true"></div>
 <div class="cartbar" id="cartBar"><div class="sum"><span id="cartBarCount">0 items</span> · <b id="cartBarTotal">$0</b></div><a href="#checkout">Review cart</a></div>
 <div class="journey" id="build">
  <section class="stage">
@@ -455,75 +495,51 @@ section[id],.journey[id],.cart[id]{scroll-margin-top:calc(var(--guideH) + var(--
   <div class="fallback" id="fallback">Street Strength push-up bar<br>Original $75 · Custom $100<br>DM @streetstrengthco to order</div>
   <div class="chapter"><div class="no" id="chNo">01 / The slabs</div><h2 id="chTitle">Built from<br>the floor up</h2><p id="chBody">Two low slabs. Bolted down. Nothing wobbles, nothing slides.</p></div>
   <div class="spec">Original <b>$75</b> · Custom <b>$100</b> · Dip belts Jan 2027 <b>$50</b></div>
-  <div class="scrollcue" id="cue">Scroll <b>↓</b> watch it build</div>
+  <div class="scrollcue" id="cue">Scroll <b>↓</b> shop below</div>
   <div class="rail"><span>Assembly</span><i id="railFill"></i></div>
-  <a class="cta" id="cta" href="#shop">Shop the bar<small>Pickup + shipping</small></a>
+  <a class="cta" id="cta" href="#shop">Shop products<small>Pickup + shipping</small></a>
  </section>
 </div>
 
 <div class="after">
  <div class="marquee"><div>Built in Des Moines <b>·</b> Original $75 <b>·</b> Custom $100 <b>·</b> Local pickup + shipping <b>·</b> DM to order <b>·</b> Built in Des Moines <b>·</b> Original $75 <b>·</b> Custom $100 <b>·</b> Local pickup + shipping <b>·</b> DM to order <b>·</b>&nbsp;</div></div>
 
- <div class="split">
-  <section class="orig"><div class="k">01 — The Original</div><h3>Pick your<br>two colors</h3><div class="price">$75</div>
-   <ul><li>One color for the bar</li><li>One color for the blocks</li><li>No design, all business</li><li>Better form · wrist comfort · deeper range</li></ul><a class="panelcta" href="#shop" data-pick="0" data-bar="Red" data-block="Black" data-design="">Build the Original — $75 →</a></section>
-  <section class="cust"><div class="k">02 — The Custom</div><h3>Any theme.<br>Any design.</h3><div class="price">$100</div>
-   <ul><li>Artwork on bar or blocks</li><li>Unlimited colors</li><li>Your name, your shop, your set</li><li>One of one, built to order</li></ul><a class="panelcta" href="#shop" data-pick="1" data-design="">Build the Custom — $100 →</a></section>
- </div>
+<section class="products" id="shop"><div class="k">Shop</div><h3>Pick yours.</h3>
+<p class="sub">No set colors. Type the colors you want. Custom? Type your design too. Louie confirms everything by DM before building.</p>
+<div class="catTabs" role="group" aria-label="Product categories"><button type="button" data-cat="all" aria-pressed="true">All</button><button type="button" data-cat="bars" aria-pressed="false">Push-Up Bars</button><button type="button" data-cat="belts" aria-pressed="false">Dip Belts</button></div>
+<div class="pgrid">
+<article class="pcard" data-cat="bars"><div class="part"><span class="pbadge">Made to order</span><svg viewBox="0 55 600 225" aria-hidden="true"><polygon points="40,238 150,238 162,258 28,258" fill="#4a4238"/><polygon points="450,238 560,238 572,258 438,258" fill="#4a4238"/><path d="M95,240 L95,120 Q95,92 124,92 L476,92 Q505,92 505,120 L505,240" fill="none" stroke="#a3161d" stroke-width="34" stroke-linecap="round"/></svg></div><div class="pbody"><h4>Original Push-Up Bar</h4><p>Two colors, no design. Type your bar color and your block color.</p><div class="pprice">$75</div><a class="pbtn" href="#order" data-pick="0">Choose colors</a></div></article>
+<article class="pcard" data-cat="bars"><div class="part"><span class="pbadge">One of one</span><svg viewBox="0 55 600 225" aria-hidden="true"><polygon points="40,238 150,238 162,258 28,258" fill="#4a4238"/><polygon points="450,238 560,238 572,258 438,258" fill="#4a4238"/><path d="M95,240 L95,120 Q95,92 124,92 L476,92 Q505,92 505,120 L505,240" fill="none" stroke="#3d3831" stroke-width="34" stroke-linecap="round"/></svg></div><div class="pbody"><h4>Custom Push-Up Bar</h4><p>Any theme or design. Type your colors and describe your design.</p><div class="pprice">$100</div><a class="pbtn" href="#order" data-pick="1">Describe yours</a></div></article>
+<article class="pcard beltCard" data-cat="belts"><div class="part"><span class="pbadge">Jan 2027 preorder</span><img id="beltPhoto" data-belt-src="black" alt="Real black Street Strength Co. 2-in-1 dip belt with D-rings and clip strap on concrete" loading="lazy"></div><div class="pbody"><h4>2-in-1 Dip Belt</h4><p>D-rings + clip strap for weighted dips and pull-ups. Black or grey. Real product photo.</p><div class="beltToggle" role="group" aria-label="Dip belt photo color"><button type="button" class="on" data-belt="black" aria-pressed="true">Black</button><button type="button" data-belt="grey" aria-pressed="false">Grey</button></div><div class="pprice">$50 <small>preorder</small></div><a class="pbtn" href="#order" data-pick="2">Preorder</a></div></article>
+</div>
+<p class="pnote">Bars shown in red/black. Yours is built in the colors you type. Local pickup in Des Moines + shipping.</p></section>
 
- <section class="designs" id="colors"><div class="k">Colorways already out the door</div><h3>Seen on<br>the street</h3>
-  <div style="height:4vh"></div>
-  <a class="row" href="#shop" data-pick="0" data-bar="Red" data-block="Black" data-design=""><i class="sw" style="background:linear-gradient(90deg,#7d1216 60%,#1c1a18 60%)"></i><b>Red / Black Original</b><span>The one that started it</span><span class="go">Build this →</span></a>
-  <a class="row" href="#shop" data-pick="1" data-bar="Black" data-block="Black" data-design="Black bandanna print"><i class="sw" style="background:repeating-radial-gradient(circle at 8px 7px,#e8e0d0 0 2px,#171512 2px 9px)"></i><b>Black Bandanna</b><span>Custom print wrap</span><span class="go">Build this →</span></a>
-  <a class="row" href="#shop" data-pick="1" data-bar="White" data-block="Wood" data-design="White / Wood"><i class="sw" style="background:linear-gradient(90deg,#e8e0d0 55%,#8a6b4a 55%)"></i><b>White / Wood</b><span>Northend Barbershop set</span><span class="go">Build this →</span></a>
-  <a class="row" href="#shop" data-pick="1" data-bar="Blue" data-design="Blue / Yellow"><i class="sw" style="background:linear-gradient(90deg,#274b73 60%,#c9a227 60%)"></i><b>Blue / Yellow</b><span>Custom two-tone</span><span class="go">Build this →</span></a>
-  <a class="row" href="#shop" data-pick="1" data-bar="Orange" data-block="Black" data-design="Full orange"><i class="sw" style="background:linear-gradient(90deg,#b3541e 60%,#1c1a18 60%)"></i><b>Full Orange</b><span>Loud on purpose</span><span class="go">Build this →</span></a>
-  <a class="row" href="#shop" data-pick="1" data-bar="Green" data-block="Black" data-design="Green / Black"><i class="sw" style="background:linear-gradient(90deg,#2e4a38 60%,#1c1a18 60%)"></i><b>Green / Black</b><span>Themed set</span><span class="go">Build this →</span></a>
- </section>
+<section class="how" id="how"><div class="k">How it works</div><h3>Simple.</h3>
+<div class="howGrid">
+<div><span class="n">STEP 1</span><b>Pick your product</b><p>Original $75, Custom $100, or dip belt $50 preorder.</p></div>
+<div><span class="n">STEP 2</span><b>Type your colors</b><p>No set color list. Custom? Describe your design too.</p></div>
+<div><span class="n">STEP 3</span><b>DM Louie to finish</b><p>He confirms colors, design, payment, and pickup or shipping.</p></div>
+</div>
+<p class="ideas">Need an idea? <a href="#order" data-pick="0" data-bar="Red" data-block="Black">Red / black Original</a> · <a href="#order" data-pick="1" data-bar="Black" data-block="Black" data-design="Black bandanna print">Black bandanna Custom</a> · <a href="#order" data-pick="1" data-bar="White" data-block="Wood" data-design="White bar, wood blocks">White / wood Custom</a><br>Ideas only. Type any colors you want.</p></section>
 
- <section class="belt" id="belt"><div class="beltgrid"><div class="beltcopy">
-  <div class="k">Next drop — January 2027</div><h3>2-in-1<br>Dip belts</h3>
-  <p>Real Street Strength Co. 2-in-1 dip belt with D-rings and a clip strap for adding weight to dips and pull-ups. Dropping in black and grey.</p>
-  <div class="beltfacts"><span><b>Drop</b><br>January 2027</span><span><b>Colors</b><br>Black or grey</span><span><b>Hardware</b><br>D-rings + clip strap</span><span><b>Order</b><br>Cart or DM preorder</span></div>
-  <div class="price"><b>$50</b> · Black or grey · Preorder by DM</div>
-  <a class="beltcta" href="#shop">Add a belt in the shop →</a></div>
-  <figure class="beltart"><img id="beltPhoto" data-belt-src="black" alt="Real black Street Strength Co. 2-in-1 dip belt with D-rings and clip strap on concrete" loading="lazy"><figcaption>Real product photo · @streetstrengthco</figcaption><div class="beltcolors" role="group" aria-label="Dip belt color"><button type="button" class="on" data-belt="black" aria-pressed="true">Black</button><button type="button" data-belt="grey" aria-pressed="false">Grey</button></div></figure></div>
- </section>
-<section class="info"><div class="k">Why a bar, not the floor</div><h3>Form.<br>Wrists. Depth.</h3>
-  <div style="height:4vh"></div>
-  <div class="benefit"><span class="n">01</span><b>Better form</b><p>A fixed grip on a solid bar keeps your hands planted and your body in line, rep after rep. No sliding palms, no guessing where your hands go.</p></div>
-  <div class="benefit"><span class="n">02</span><b>Wrist comfort</b><p>Gripping a bar keeps your wrists in a straighter, more neutral position than pressing flat palms into the floor.</p></div>
-  <div class="benefit"><span class="n">03</span><b>Greater range</b><p>The bar lifts you off the ground so your chest can travel deeper than floor level. More range of motion on every rep.</p></div>
-  <div class="steps">
-   <div><span class="n">STEP 1</span><b>Pick Original or Custom</b><p>Original $75: choose one color for the bar and one for the blocks. Custom $100: any theme or design on the bar or blocks, unlimited colors.</p></div>
-   <div><span class="n">STEP 2</span><b>Send your colors</b><p>Order below or DM @streetstrengthco with your colors, theme, name, or design idea.</p></div>
-   <div><span class="n">STEP 3</span><b>Built to order</b><p>Your bar gets built in Des Moines, Iowa. Custom pieces are one of one.</p></div>
-   <div><span class="n">STEP 4</span><b>Pickup or shipping</b><p>Local pickup in Des Moines or shipping available. Confirm details with Louie when you order.</p></div>
-  </div>
- </section>
-
- <section class="shop" id="shop"><div class="k">Shop — online checkout not live yet, order by DM</div><h3>Build yours.<br>Order it here.</h3>
+ <section class="shop" id="order"><div class="k">Your order — online checkout not live yet, order by DM</div><h3>Type yours.<br>Add to cart.</h3>
   <div class="shopgrid"><div>
    <button class="pick" data-product="Original Push-Up Bar" data-price="75" aria-pressed="true"><b>Original</b><span>Two colors · no design</span><span class="pr">$75</span></button>
    <button class="pick" data-product="Custom Push-Up Bar" data-price="100" aria-pressed="false"><b>Custom</b><span>Any theme · unlimited colors</span><span class="pr">$100</span></button>
    <button class="pick" data-product="2-in-1 Dip Belt (Jan 2027 preorder)" data-price="50" aria-pressed="false"><b>Dip Belt</b><span>Jan 2027 · black or grey</span><span class="pr">$50</span></button>
-   <div class="opt" id="barOpt"><label>Bar color</label><div class="swatches" data-group="Bar color">
-    <button style="background:#7d1216" data-value="Red" aria-pressed="true" aria-label="Red bar"></button>
-    <button style="background:#1b1917" data-value="Black" aria-pressed="false" aria-label="Black bar"></button>
-    <button style="background:#ddd5c4" data-value="White" aria-pressed="false" aria-label="White bar"></button>
-    <button style="background:#274b73" data-value="Blue" aria-pressed="false" aria-label="Blue bar"></button>
-    <button style="background:#a34d1c" data-value="Orange" aria-pressed="false" aria-label="Orange bar"></button>
-    <button style="background:#2c4636" data-value="Green" aria-pressed="false" aria-label="Green bar"></button></div></div>
-   <div class="opt" id="blockOpt"><label>Block color</label><div class="swatches" data-group="Block color">
-    <button style="background:#1b1917" data-value="Black" aria-pressed="true" aria-label="Black blocks"></button>
-    <button style="background:#8a6b4a" data-value="Wood" aria-pressed="false" aria-label="Wood blocks"></button>
-    <button style="background:#7d1216" data-value="Red" aria-pressed="false" aria-label="Red blocks"></button>
-    <button style="background:#ddd5c4" data-value="White" aria-pressed="false" aria-label="White blocks"></button></div></div>
-   <div class="opt" id="beltOpt" hidden><label>Belt color</label><div class="swatches" data-group="Belt color">
-    <button style="background:#1b1917" data-value="Black" aria-pressed="true" aria-label="Black belt"></button>
-    <button style="background:#6d6a64" data-value="Grey" aria-pressed="false" aria-label="Grey belt"></button></div></div>
-   <div class="opt" id="designOpt" hidden><label>Your design / theme / name</label>
-    <input type="text" id="designText" maxlength="80" placeholder="e.g. shop logo, bandanna print, your name"></div>
+   <div class="opt" id="barOpt"><label for="barColorText">Bar color</label>
+    <input class="typeField" type="text" id="barColorText" maxlength="40" placeholder="Type any color — e.g. red" autocomplete="off"></div>
+   <div class="opt" id="blockOpt"><label for="blockColorText">Block color</label>
+    <input class="typeField" type="text" id="blockColorText" maxlength="40" placeholder="Type any color — e.g. black" autocomplete="off">
+    <p class="help">Any colors you want. Louie confirms them by DM before building.</p></div>
+   <div class="opt" id="beltOpt" hidden><label>Belt color</label><div class="beltChoice" data-group="Belt color">
+    <button type="button" data-value="Black" aria-pressed="true">Black</button>
+    <button type="button" data-value="Grey" aria-pressed="false">Grey</button></div>
+    <p class="help">January 2027 drop. Preorder by DM — Louie confirms timing and payment with you.</p></div>
+   <div class="opt" id="designOpt" hidden><label for="designText">Your design</label>
+    <input class="typeField" type="text" id="designText" maxlength="120" placeholder="Logo, name, theme, print — describe it" autocomplete="off">
+    <p class="help">Send reference photos by DM after ordering. Louie confirms the design before building.</p></div>
+   <p id="formMsg" role="alert"></p>
    <div class="opt"><label>Quantity</label><div class="qty">
     <button id="qMinus" aria-label="Decrease quantity">−</button><span id="qVal">1</span><button id="qPlus" aria-label="Increase quantity">+</button></div></div>
    <button class="stamp" id="addCart">Add to cart</button>
@@ -541,8 +557,9 @@ section[id],.journey[id],.cart[id]{scroll-margin-top:calc(var(--guideH) + var(--
  </section>
 
  <section class="info faq" id="faq"><div class="k">Questions</div><h3>Before<br>you order</h3><div style="height:4vh"></div>
-  <details><summary>Original vs Custom?</summary><p>Original is $75: pick two colors, one for the bar and one for the blocks, no design. Custom is $100: any theme or design on the bar or blocks, unlimited colors.</p></details>
-  <details><summary>How do I order?</summary><p>Build your bar in the shop above, then DM @streetstrengthco with your cart, colors, or design idea. Online checkout is not live yet, so Louie finishes every order by DM.</p></details>
+  <details><summary>Original vs Custom?</summary><p>Original is $75: type one color for the bar and one for the blocks, no design. Custom is $100: type your colors and describe any theme or design.</p></details>
+  <details><summary>How do I order?</summary><p>Type your colors above, add to cart, then tap Order by DM — your order copies so you can paste it to @streetstrengthco. Online checkout is not live yet, so Louie finishes every order and payment by DM. No card details are collected on this page.</p></details>
+  <details><summary>What colors can I pick?</summary><p>Any colors you want — there is no set list. Type them when you order and Louie confirms them by DM before building.</p></details>
   <details><summary>Pickup or shipping?</summary><p>Both. Local pickup in Des Moines, Iowa, and shipping is available. Confirm shipping details and timing with Louie when you order.</p></details>
   <details><summary>When do dip belts drop?</summary><p>The 2-in-1 dip belts drop January 2027 at $50, in black or grey. Preorder by DM or add one to your cart above.</p></details>
   <details><summary>How do I use and care for it?</summary><p>Set the bar on a flat, stable surface. Grip the bar with both hands, keep your body in one straight line, and lower with control. Wipe the bar and blocks down after training and store it dry, indoors. Stop and check your setup if anything feels unstable.</p></details>
@@ -977,7 +994,7 @@ kickLoop();
   b.setAttribute('aria-pressed','true');product=b.dataset.product;price=+b.dataset.price;
   const belt=product.includes('Dip Belt'),custom=product.includes('Custom');
   beltOpt.hidden=!belt;barOpt.hidden=belt;blockOpt.hidden=belt;designOpt.hidden=!custom;}));
- document.querySelectorAll('.swatches').forEach(g=>{g.addEventListener('click',e=>{
+ document.querySelectorAll('.swatches,.beltChoice').forEach(g=>{g.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
   g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));
   b.setAttribute('aria-pressed','true');});});
@@ -991,29 +1008,41 @@ kickLoop();
   else lines.innerHTML=cart.map((c,i)=>'<div class="line"><span>'+c.qty+' × '+c.product+'<br>'+c.detail+'</span><span>$'+(c.price*c.qty)+'<br><a href="#" data-rm="'+i+'" style="color:#e0565c">remove</a></span></div>').join('');
   document.getElementById('cartTotal').textContent='$'+cart.reduce((a,c)=>a+c.price*c.qty,0);
   lines.querySelectorAll('[data-rm]').forEach(a=>a.onclick=e=>{e.preventDefault();cart.splice(+a.dataset.rm,1);render();});}
+ const esc=t=>t.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  document.getElementById('addCart').onclick=()=>{
+  const msg=document.getElementById('formMsg');msg.textContent='';
   let detail='';
-  if(product.includes('Dip Belt'))detail='Belt: '+sel('Belt color');
-  else{detail='Bar: '+sel('Bar color')+' · Blocks: '+sel('Block color');
-   const d=document.getElementById('designText').value.trim();
-   if(product.includes('Custom')&&d)detail+=' · Design: '+d;}
+  if(product.includes('Dip Belt'))detail='Belt color: '+sel('Belt color')+' · Jan 2027 preorder';
+  else{const bar=document.getElementById('barColorText').value.trim(),
+   block=document.getElementById('blockColorText').value.trim(),
+   d=document.getElementById('designText').value.trim();
+   if(!bar){msg.textContent='Type a bar color first.';document.getElementById('barColorText').focus();return;}
+   if(!block){msg.textContent='Type a block color first.';document.getElementById('blockColorText').focus();return;}
+   if(product.includes('Custom')&&!d){msg.textContent='Describe your design first.';document.getElementById('designText').focus();return;}
+   detail='Bar color: '+esc(bar)+' · Block color: '+esc(block);
+   if(product.includes('Custom'))detail+=' · Design: '+esc(d);}
   cart.push({product,price,qty,detail});render();
   document.querySelector('.cart').scrollIntoView({behavior:'smooth',block:'nearest'});};
  document.getElementById('checkoutBtn').onclick=()=>{
   document.getElementById('checkoutNote').textContent=cart.length
    ? 'Opening Instagram DM — send Louie your cart above and he will finish your order. Online checkout is not live yet and no payment was taken here.'
    : 'Add a bar or belt to your cart first, then order by DM. Online checkout is not live yet and no card details are collected on this page.';
-  if(cart.length)window.open('https://www.instagram.com/streetstrengthco','_blank','noopener');};
+  if(cart.length){const total=cart.reduce((a,c)=>a+c.price*c.qty,0);
+   const plain=t=>t.replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;/g,"'");
+   const summary='Street Strength Co order\n'+cart.map(c=>c.qty+' × '+c.product+' — $'+(c.price*c.qty)+'\n'+plain(c.detail)).join('\n')+'\nTotal: $'+total+'\nPickup or shipping: ';
+   if(navigator.clipboard)navigator.clipboard.writeText(summary).catch(()=>{});
+   document.getElementById('checkoutNote').textContent='Order copied. Paste it in the DM to @streetstrengthco and Louie finishes your order. Online checkout is not live yet and no payment was taken here.';
+   window.open('https://www.instagram.com/streetstrengthco','_blank','noopener');}};
 
  const tabs=[...document.querySelectorAll('[data-tab]')];
- const sections=['build','colors','shop','checkout','faq'].map(id=>document.getElementById(id)).filter(Boolean);
+ const sections=['shop','how','order','checkout','faq'].map(id=>document.getElementById(id)).filter(Boolean);
  function syncGuide(){
   const max=document.documentElement.scrollHeight-innerHeight;
   document.getElementById('pageProgress').style.width=(max>0?Math.min(100,scrollY/max*100):0)+'%';
-  let current='build';const probe=scrollY+innerHeight*0.42;
+  let current='shop';const probe=scrollY+innerHeight*0.42;
   sections.forEach(sec=>{const top=sec.getBoundingClientRect().top+scrollY;if(top<=probe)current=sec.id;});
   if(scrollY+innerHeight>=document.documentElement.scrollHeight-8)current='faq';
-  tabs.forEach(a=>a.classList.toggle('active',a.dataset.tab===current));
+  tabs.forEach(a=>a.classList.toggle('active',a.dataset.tab===(current==='order'?'shop':current)));
   const count=cart.reduce((a,c)=>a+c.qty,0),total=cart.reduce((a,c)=>a+c.price*c.qty,0);
   document.getElementById('navCartCount').textContent=count;
   document.getElementById('cartBarCount').textContent=count+(count===1?' item':' items');
@@ -1086,9 +1115,12 @@ function pressSwatch(group,value){if(!value)return;
  var b=g.querySelector('[data-value="'+value+'"]');if(b)b.click();}
 function preselect(d){
  var picks=$$('.pick');if(picks[+d.pick])picks[+d.pick].click();
- pressSwatch('Bar color',d.bar);pressSwatch('Block color',d.block);
+ var bc=document.getElementById('barColorText'),bl=document.getElementById('blockColorText');
+ if(bc&&d.bar!==undefined)bc.value=d.bar;
+ if(bl&&d.block!==undefined)bl.value=d.block;
  var dt=document.getElementById('designText');
  if(dt&&d.design!==undefined)dt.value=d.design;
+ var fm=document.getElementById('formMsg');if(fm)fm.textContent='';
  syncAdd();}
 $$('[data-pick]').forEach(function(a){a.addEventListener('click',function(){
  preselect({pick:a.dataset.pick,bar:a.dataset.bar,block:a.dataset.block,design:a.dataset.design});});});
@@ -1133,4 +1165,4 @@ if(beltPhoto&&!reduced)new MutationObserver(function(){
 function load(){if(!P)P=import(innerWidth<700?'./belt-m.bf6e3564.js':'./belt.e5f3b45a.js').then(m=>{window.__BELT=m.default;show(document.querySelector('[data-belt].on').dataset.belt)});return P}
 function show(c){if(window.__BELT)img.src=window.__BELT[c];img.alt='Real '+c+' Street Strength Co. 2-in-1 dip belt with D-rings and clip strap on concrete'}
 new IntersectionObserver((es,o)=>{if(es.some(e=>e.isIntersecting)){o.disconnect();load()}},{rootMargin:'800px'}).observe(img);
-document.querySelectorAll('[data-belt]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-belt]').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});load().then(()=>show(b.dataset.belt))}));})();</script></body></html>
+document.querySelectorAll('[data-belt]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-belt]').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});load().then(()=>show(b.dataset.belt))}));})();</script><script>document.querySelectorAll('.catTabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.catTabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('.pcard').forEach(c=>{c.hidden=b.dataset.cat!=='all'&&c.dataset.cat!==b.dataset.cat;});}));</script></body></html>
