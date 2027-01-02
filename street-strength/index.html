@@ -41,7 +41,7 @@ nav .links a:hover{color:var(--ink)}
 .cartBtn .n{background:var(--red);color:#fff;min-width:20px;height:20px;display:inline-flex;align-items:center;justify-content:center;font-size:11px;padding:0 5px}
 .hero{border-bottom:1px solid var(--line);background:radial-gradient(900px 420px at 78% -10%,rgba(196,35,43,.16),transparent 60%),linear-gradient(180deg,#101012,#0b0b0c)}
 .hero .wrap{padding-top:clamp(34px,6vw,72px);padding-bottom:clamp(30px,5vw,56px);display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,64px);align-items:center}
-.hero h1{font-size:clamp(44px,7.2vw,96px)}
+.hero h1{font-size:clamp(42px,6vw,78px)}
 .hero h1 .out{color:transparent;-webkit-text-stroke:2px var(--ink)}
 .hero p.sub{margin-top:18px;font-size:clamp(16px,2vw,19px);line-height:1.45;color:#cfc8b8;max-width:34em}
 .hero p.sub b{color:var(--ink)}
@@ -60,7 +60,7 @@ nav .links a:hover{color:var(--ink)}
 .heroArt .cap b{color:var(--ink);font-size:15px}
 section{padding:clamp(44px,7vw,84px) 0}
 .secHead{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:30px}
-.secHead h2{font-size:clamp(34px,5vw,58px);margin-top:10px}
+.secHead h2{font-size:clamp(32px,4.4vw,46px);margin-top:10px}
 .secHead p{color:var(--mut);max-width:38em;line-height:1.5;font-size:15.5px}
 .cats{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
 .cats button{background:transparent;color:var(--mut);border:1px solid var(--line);font-family:"Space Mono",monospace;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:0 18px;min-height:44px;transition:color .16s ease,border-color .16s ease,transform .16s var(--ease-out)}
@@ -241,13 +241,13 @@ footer .small{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);
     <div class="part"><span class="pbadge">Made to order</span>
      <svg viewBox="0 105 640 230" aria-hidden="true"><ellipse cx="320" cy="302" rx="272" ry="20" fill="#000" opacity=".55"/><path d="M96 282 V190 Q96 148 138 148 H502 Q544 148 544 190 V282" fill="none" stroke="#c4232b" stroke-width="34" stroke-linecap="round"/><text x="320" y="162" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="900" font-size="25" letter-spacing="6" fill="#ece5d8">STREET STRENGTH</text><rect x="21" y="268" width="150" height="34" fill="#232326"/><rect x="469" y="268" width="150" height="34" fill="#232326"/></svg></div>
     <div class="pbody"><h3>Original Push-Up Bar</h3><p>Two colors, no design. Type your bar color and your block color.</p>
-     <div class="prow"><div class="pprice">$75</div><a class="pbtn" href="#order" data-pick="0">Choose colors</a></div></div>
+     <div class="prow"><div class="pprice">$75</div><a class="pbtn" href="#order" data-pick="0">Build yours</a></div></div>
    </article>
    <article class="pcard rv" data-cat="bars">
     <div class="part"><span class="pbadge">One of one</span>
      <svg viewBox="0 105 640 230" aria-hidden="true"><ellipse cx="320" cy="302" rx="272" ry="20" fill="#000" opacity=".55"/><path d="M96 282 V190 Q96 148 138 148 H502 Q544 148 544 190 V282" fill="none" stroke="#ece5d8" stroke-width="34" stroke-linecap="round"/><text x="320" y="162" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="900" font-size="25" letter-spacing="6" fill="#0b0b0c">YOUR DESIGN</text><rect x="21" y="268" width="150" height="34" fill="#8a6b48"/><rect x="469" y="268" width="150" height="34" fill="#8a6b48"/></svg></div>
     <div class="pbody"><h3>Custom Push-Up Bar</h3><p>Any theme or design. Type your colors and describe your design.</p>
-     <div class="prow"><div class="pprice">$100</div><a class="pbtn" href="#order" data-pick="1">Describe yours</a></div></div>
+     <div class="prow"><div class="pprice">$100</div><a class="pbtn" href="#order" data-pick="1">Build yours</a></div></div>
    </article>
    <article class="pcard beltCard rv" data-cat="belts">
     <div class="part"><span class="pbadge">Jan 2027 preorder</span>
@@ -256,7 +256,7 @@ footer .small{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);
      <div class="beltToggle" role="group" aria-label="Dip belt color">
       <button type="button" class="on" data-belt="black" aria-pressed="true">Black</button>
       <button type="button" data-belt="grey" aria-pressed="false">Grey</button></div>
-     <div class="prow"><div class="pprice">$50 <small>preorder</small></div><a class="pbtn" href="#order" data-pick="2">Preorder</a></div></div>
+     <div class="prow"><div class="pprice">$50 <small>preorder</small></div><a class="pbtn" href="#order" data-pick="2">Preorder yours</a></div></div>
    </article>
   </div>
   <p class="shopNote">Bars shown in red/black and white/wood as examples. Yours is built in the colors you type. Local pickup in Des Moines + shipping available.</p>
@@ -365,7 +365,7 @@ footer .small{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);
 (function(){
 "use strict";
 var PRODUCTS=[{name:"Original Push-Up Bar",price:75},{name:"Custom Push-Up Bar",price:100},{name:"2-in-1 Dip Belt",price:50}];
-var sel=0,qty=1,belt="black",cart=[];
+var sel=0,qty=1,belt="black",cart=[];try{cart=JSON.parse(localStorage.getItem("ssc-cart")||"[]")}catch(e){cart=[]}
 var $=function(id){return document.getElementById(id)};
 var esc=function(s){return s.replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
 var money=function(n){return "$"+n};
@@ -410,6 +410,8 @@ function renderCart(){
   }).join("");
   box.querySelectorAll("[data-rm]").forEach(function(b){b.addEventListener("click",function(){cart.splice(+b.dataset.rm,1);renderCart()})});
  }
+ try{localStorage.setItem("ssc-cart",JSON.stringify(cart))}catch(e){}
+ $("copyMsg").textContent="";
  var n=cartCount(),t=cartTotal();
  $("cartTotal").textContent=money(t);$("navCartCount").textContent=n;
  $("cartBarCount").textContent=n+(n===1?" item":" items");$("cartBarTotal").textContent=money(t);
@@ -433,7 +435,8 @@ $("addCart").addEventListener("click",function(){
   detail="Bar: "+bar+" · Blocks: "+block+" · Design: "+design;
  }else{detail="Color: "+belt+" · Jan 2027 preorder"}
  $("formMsg").textContent="";
- cart.push({name:PRODUCTS[sel].name,price:PRODUCTS[sel].price,qty:qty,detail:detail});
+ var ex=null;cart.forEach(function(l){if(l.name===PRODUCTS[sel].name&&l.detail===detail)ex=l});
+ if(ex)ex.qty+=qty;else cart.push({name:PRODUCTS[sel].name,price:PRODUCTS[sel].price,qty:qty,detail:detail});
  renderCart();
  $("addCart").textContent="Added ✓";
  setTimeout(updateAddBtn,1200);
@@ -450,7 +453,7 @@ $("dmBtn").addEventListener("click",function(){
  var text=lines.join("\n");
  function done(ok){
   $("copyMsg").textContent=ok?"Order copied — paste it in your DM to Louie.":"Copy this order and DM it to @streetstrengthco: "+text;
-  window.open("https://www.instagram.com/streetstrengthco","_blank","noopener");
+  window.open("https://ig.me/m/streetstrengthco","_blank","noopener");
  }
  if(navigator.clipboard&&navigator.clipboard.writeText){
   navigator.clipboard.writeText(text).then(function(){done(true)},function(){done(false)});
