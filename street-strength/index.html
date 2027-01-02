@@ -8,7 +8,7 @@
 html{scroll-behavior:auto}body{font-family:Archivo,system-ui,sans-serif;background:#0a0908;color:var(--bone);overflow-x:hidden}
 ::selection{background:var(--red);color:#fff}
 .journey{position:relative;height:260svh;background:#0a0908}
-@media(max-width:700px){.journey{height:240svh}}
+@media(max-width:700px){.journey{height:200svh}}
 .stage{position:sticky;top:0;height:100svh;min-height:min(540px,100svh);overflow:hidden;isolation:isolate}
 #gl{position:absolute;inset:0;z-index:2;opacity:0;transition:opacity .45s var(--ease)} .stage.glready #gl{opacity:1} #gl{width:100%;height:100%;display:block}
 .stage::after{content:"";position:absolute;inset:0;z-index:5;pointer-events:none;opacity:.3;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E")}
@@ -994,7 +994,7 @@ kickLoop();
   b.setAttribute('aria-pressed','true');product=b.dataset.product;price=+b.dataset.price;
   const belt=product.includes('Dip Belt'),custom=product.includes('Custom');
   beltOpt.hidden=!belt;barOpt.hidden=belt;blockOpt.hidden=belt;designOpt.hidden=!custom;}));
- document.querySelectorAll('.swatches,.beltChoice').forEach(g=>{g.addEventListener('click',e=>{
+ document.querySelectorAll('.swatches,.beltChoice').forEach(g=>{g.addEventListener('click',e=>{const bb=e.target.closest('button');if(bb&&g.classList.contains('beltChoice')){const t=document.querySelector('[data-belt="'+bb.dataset.value.toLowerCase()+'"]');if(t&&!t.classList.contains('on'))t.click();}
   const b=e.target.closest('button');if(!b)return;
   g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));
   b.setAttribute('aria-pressed','true');});});
